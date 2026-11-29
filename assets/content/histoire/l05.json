@@ -1,0 +1,198 @@
+{
+ "id": "histoire-6e-05",
+ "matiere": "Histoire",
+ "partie": "La préhistoire au Burkina Faso et en Afrique",
+ "chapitre": "La préhistoire au Burkina Faso et en Afrique",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La métallurgie ancienne au Burkina Faso et en Afrique",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir la métallurgie et distinguer minerai, métal et objet fabriqué.",
+  "Situer quelques repères de la métallurgie ancienne en Afrique et au Burkina Faso.",
+  "Expliquer les grandes étapes de la production et du travail du fer.",
+  "Lire une date ancienne et interpréter prudemment une source archéologique."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La métallurgie ancienne au Burkina Faso et en Afrique"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : La préhistoire au Burkina Faso et en Afrique"
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Définir la métallurgie et distinguer le minerai, le métal et les objets fabriqués.",
+    "Situer quelques étapes de la métallurgie ancienne en Afrique et au Burkina Faso.",
+    "Expliquer les principales étapes de la production du fer et ses effets sur les sociétés.",
+    "Lire une date ancienne et tirer des informations d’une source archéologique."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La métallurgie est l’ensemble des techniques qui permettent d’extraire un métal de son minerai, puis de le transformer en objets. Le minerai est une roche contenant une matière métallique. Le métal obtenu peut être chauffé, martelé, moulé ou assemblé. La métallurgie ancienne désigne les pratiques développées avant les procédés industriels modernes. Elle comprend notamment le travail du cuivre et du fer. Le bronze, lui, est un alliage, c’est-à-dire un mélange de métaux, généralement de cuivre et d’étain."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Repères chronologiques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les dates ci-dessous sont approximatives. La métallurgie ne s’est pas développée partout au même moment : les sociétés échangeaient des techniques, mais chacune avait son histoire."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Période ou date",
+    "Repère"
+   ],
+   "lignes": [
+    [
+     "À partir du IIIe millénaire avant notre ère",
+     "Le cuivre et le bronze sont travaillés dans plusieurs régions d’Afrique du Nord-Est, notamment en Égypte."
+    ],
+    [
+     "Vers le Ier millénaire avant notre ère",
+     "Le travail du fer est attesté dans différentes régions d’Afrique. Les dates varient selon les lieux et les découvertes."
+    ],
+    [
+     "Vers le VIIIe siècle avant notre ère",
+     "À Douroula, dans l’actuel Burkina Faso, des vestiges témoignent d’une production ancienne du fer."
+    ],
+    [
+     "À partir du Ier millénaire avant notre ère",
+     "Des objets et des vestiges de métallurgie sont associés, entre autres, aux sociétés Nok de l’actuel Nigeria."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Comment produisait-on le fer ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les artisans repéraient et recueillaient le minerai de fer, souvent dans le sol ou dans des roches. Ils préparaient ensuite un four en terre, du combustible — principalement du charbon de bois — et parfois des soufflets pour envoyer de l’air dans le foyer. L’air permettait d’obtenir une chaleur très forte. Le charbon contribuait à séparer le fer contenu dans le minerai des autres matières."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans beaucoup de fours anciens, le fer ne devenait pas entièrement liquide. On obtenait plutôt une masse chaude et solide, mêlée à des déchets appelés scories. Les artisans retiraient cette masse, la réchauffaient et la martelaient pour éliminer une partie des impuretés. Le métal pouvait ensuite être forgé pour fabriquer des outils, des armes ou des objets de la vie quotidienne. La forme du four, les gestes techniques et la qualité du minerai influençaient le résultat."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La production demandait une bonne connaissance des roches, du feu et des matériaux. Elle mobilisait plusieurs personnes : certaines cherchaient le minerai ou le bois, d’autres construisaient les fours, actionnaient les soufflets ou travaillaient le métal. Dans certains lieux, les traces d’ateliers montrent que la production était organisée et répétée. Le savoir-faire se transmettait au sein des communautés, par l’apprentissage et l’observation."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Des exemples africains et burkinabè"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En Afrique, la métallurgie a connu des formes diverses. Dans l’Égypte ancienne, le cuivre et le bronze ont servi à fabriquer des outils, des récipients et des objets de prestige. Plus au sud, les vestiges liés aux sociétés de Nok, dans l’actuel Nigeria, témoignent notamment de la fabrication de figurines en terre cuite et de la connaissance du fer. Ces exemples ne signifient pas que tout le continent utilisait les mêmes métaux ou les mêmes techniques au même moment."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Burkina Faso actuel, le site de Douroula est particulièrement important : des restes de fours, des scories et d’autres indices archéologiques y témoignent du travail ancien du fer, avec des repères de datation autour du VIIIe siècle avant notre ère. D’autres lieux, notamment Tiwêga, Yamané, Kindibo et Békuy, conservent des vestiges associés à la production du fer. Ils aident les chercheurs à comparer les techniques et à comprendre la diversité des pratiques. Les frontières du Burkina Faso n’existaient pas alors : il s’agit de sites situés sur le territoire du pays actuel."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les métaux ont permis de fabriquer des outils solides, utiles pour le travail de la terre, la coupe du bois et l’artisanat. Ils pouvaient aussi servir à produire des armes et des objets de prestige. La maîtrise du fer a donc transformé certaines activités et favorisé des échanges entre communautés. Des artisans spécialisés ont pu jouer un rôle important. Toutefois, le métal n’a pas remplacé immédiatement la pierre, le bois ou l’os : ces matériaux ont continué à être employés selon les besoins et les ressources disponibles."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Méthode : lire une date et étudier une source"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une date ancienne, repère d’abord l’expression « avant notre ère ». Les années se comptent alors en allant vers le passé : 800 avant notre ère est antérieur à 500 avant notre ère. Le VIIIe siècle avant notre ère couvre approximativement les années 800 à 701 avant notre ère. Un siècle dure cent ans. Les dates données par les archéologues sont souvent des estimations obtenues grâce à des méthodes scientifiques, par exemple l’étude de charbons retrouvés dans une couche archéologique."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier une source archéologique, commence par identifier sa nature : s’agit-il d’un four, d’une scorie, d’un outil ou d’un dessin ? Situe ensuite le lieu de découverte et la date proposée. Décris ce que l’objet ou le vestige permet d’observer, puis formule une conclusion prudente. Par exemple, des scories près d’un four indiquent probablement une activité de production du métal. Mais elles ne permettent pas, à elles seules, de connaître le nom des artisans, leur langue ou toute leur organisation sociale. Il faut comparer plusieurs indices."
+  },
+  {
+   "type": "titre",
+   "texte": "6. Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne confonds pas la première preuve retrouvée par les archéologues avec la date exacte à laquelle une technique a été inventée. Une découverte archéologique indique qu’une pratique existait au plus tard à cette époque dans le lieu étudié ; d’autres preuves plus anciennes peuvent être découvertes ailleurs. Évite aussi de dire que les peuples anciens du territoire burkinabè formaient déjà un État appelé Burkina Faso."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La métallurgie transforme un minerai en métal, puis en objets.",
+    "Les techniques métallurgiques se sont développées à des dates différentes selon les régions d’Afrique.",
+    "La production du fer utilisait notamment du minerai, des fours et du charbon de bois ; le métal était ensuite travaillé par martelage et forge.",
+    "Douroula fournit des preuves anciennes du travail du fer sur le territoire du Burkina Faso actuel.",
+    "Les vestiges archéologiques renseignent sur les techniques, mais ne répondent pas à toutes les questions sur les sociétés anciennes."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La métallurgie regroupe l’extraction du métal à partir du minerai et sa transformation en objets.",
+   "question": "Que désigne la métallurgie ?",
+   "reponses": [
+    "La fabrication exclusive d’objets en pierre",
+    "L’extraction et la transformation des métaux",
+    "La culture des céréales dans les champs"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Dans beaucoup de fours anciens, on obtenait une masse de fer solide mêlée à des scories, puis on la forgeait.",
+   "question": "Que se passait-il souvent dans un ancien four à fer ?",
+   "reponses": [
+    "Le fer était obtenu sous forme d’une masse chaude et solide",
+    "Le minerai se transformait directement en bronze",
+    "Le métal était toujours entièrement liquide"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Douroula, situé dans l’actuel Burkina Faso, possède des vestiges anciens liés à la production du fer.",
+   "question": "Quel site burkinabè est présenté comme un lieu important pour l’étude du fer ancien ?",
+   "reponses": [
+    "Nok",
+    "Méroé",
+    "Douroula"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le VIIIe siècle avant notre ère correspond approximativement aux années 800 à 701 avant notre ère.",
+   "question": "À quelles années correspond approximativement le VIIIe siècle avant notre ère ?",
+   "reponses": [
+    "Les années 800 à 701 de notre ère",
+    "Les années 800 à 701 avant notre ère",
+    "Les années 80 à 71 avant notre ère"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Des scories près d’un four sont un indice de production du métal, mais elles ne révèlent pas à elles seules toute l’histoire des artisans.",
+   "question": "Que peut-on conclure prudemment de la découverte de scories près d’un four ?",
+   "reponses": [
+    "Qu’une activité de production du métal a probablement eu lieu",
+    "Que l’on connaît le nom et la langue des artisans",
+    "Que tous les habitants du lieu travaillaient le fer"
+   ]
+  }
+ ]
+}

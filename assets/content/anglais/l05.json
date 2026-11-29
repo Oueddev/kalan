@@ -1,0 +1,205 @@
+{
+ "id": "anglais-6e-05",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "My schoolbag",
+ "duree_min": 10,
+ "objectifs": [
+  "Nommer en anglais les fournitures scolaires courantes que l’on trouve dans un sac d’école.",
+  "Associer les noms comptables singuliers à a ou an et former leur pluriel simple.",
+  "Distinguer quelques mots proches, notamment book, textbook, exercise book et notebook.",
+  "Utiliser le vocabulaire du sac d’école dans des phrases courtes et comprendre les indications de quantité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "My schoolbag"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : Vocabulary"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, tu vas apprendre à nommer en anglais les objets que tu peux trouver dans un sac d’école. Au Burkina Faso, ton schoolbag peut contenir des cahiers, des manuels, une ardoise ou des fournitures pour écrire. Il ne suffit pas de mémoriser une liste de mots : il faut apprendre chaque nom avec son article, savoir le mettre au pluriel et pouvoir l’utiliser dans une phrase. Le tableau donne les mots essentiels. Lis chaque mot à voix haute, observe sa forme et associe-le à l’objet correspondant."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mot anglais",
+    "Sens en français",
+    "Forme au pluriel ou remarque"
+   ],
+   "lignes": [
+    [
+     "a schoolbag",
+     "un sac d’école, un cartable",
+     "schoolbags"
+    ],
+    [
+     "a book",
+     "un livre",
+     "books"
+    ],
+    [
+     "a textbook",
+     "un manuel scolaire",
+     "textbooks"
+    ],
+    [
+     "an exercise book",
+     "un cahier d’exercices",
+     "exercise books"
+    ],
+    [
+     "a notebook",
+     "un cahier ou un carnet",
+     "notebooks"
+    ],
+    [
+     "a pen",
+     "un stylo",
+     "pens"
+    ],
+    [
+     "a pencil",
+     "un crayon",
+     "pencils"
+    ],
+    [
+     "a ruler",
+     "une règle",
+     "rulers"
+    ],
+    [
+     "a rubber / an eraser",
+     "une gomme (britannique / américain)",
+     "rubbers / erasers"
+    ],
+    [
+     "a pencil sharpener",
+     "un taille-crayon",
+     "pencil sharpeners"
+    ],
+    [
+     "a pencil case",
+     "une trousse",
+     "pencil cases"
+    ],
+    [
+     "a slate",
+     "une ardoise",
+     "slates"
+    ],
+    [
+     "a pair of scissors",
+     "une paire de ciseaux",
+     "two pairs of scissors"
+    ],
+    [
+     "some chalk",
+     "de la craie",
+     "a piece of chalk : un morceau de craie"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle : apprends un nom anglais avec son article. Pour un nom comptable singulier, on emploie généralement a ou an : a pen signifie « un stylo », et an exercise book signifie « un cahier d’exercices ». On choisit a ou an selon le premier son du mot qui suit, et non seulement selon sa première lettre. On utilise a devant un son consonne, comme dans a ruler, et an devant un son voyelle, comme dans an exercise book ou an eraser. Au pluriel, l’article a ou an disparaît : a pencil devient pencils, et a pen devient pens. Après un nombre, le nom comptable prend aussi sa forme plurielle : two books signifie « deux livres ». Attention, chalk, qui veut dire « craie », est généralement indénombrable. On dit some chalk pour « de la craie », ou a piece of chalk pour « un morceau de craie » ; on ne dit pas a chalk pour parler de la matière."
+  },
+  {
+   "type": "formule",
+   "texte": "a + nom comptable singulier commençant par un son consonne : a pencil. an + nom comptable singulier commençant par un son voyelle : an eraser. nombre supérieur à un + nom pluriel : three pens. some + nom indénombrable : some chalk."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Certains mots proches ne désignent pas exactement la même chose. A book est un livre en général, tandis qu’un textbook est un manuel utilisé pour étudier une matière. Un exercise book sert à faire les exercices et à écrire les leçons ; notebook peut désigner un cahier ou un carnet. Pour gomme, rubber est courant en anglais britannique et eraser en anglais américain : les deux formes sont correctes. Enfin, scissors s’emploie normalement au pluriel. Pour compter l’objet, utilise a pair of scissors, littéralement « une paire de ciseaux ». Le verbe qui accompagne scissors seul est au pluriel : The scissors are in my schoolbag signifie « Les ciseaux sont dans mon sac d’école »."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour apprendre le vocabulaire",
+   "items": [
+    "Observe l’objet et nomme-le d’abord en français, puis retrouve le mot anglais dans le tableau. Par exemple, pour une règle, cherche ruler.",
+    "Répète le mot anglais à voix haute en regardant l’objet. Tu peux poser les fournitures sur une table ou les montrer à un camarade : le geste aide à retenir le sens.",
+    "Mémorise le mot avec son article. Répète a pen, an exercise book ou a pencil sharpener, plutôt que d’apprendre seulement pen, exercise book ou pencil sharpener.",
+    "Classe ensuite les mots par catégorie : les objets pour écrire (pen, pencil), les objets pour mesurer ou couper (ruler, scissors), et les livres ou cahiers (textbook, exercise book, notebook).",
+    "Pour réviser, cache la colonne française et retrouve le sens de chaque mot, puis cache la colonne anglaise et essaie de traduire les mots français. Termine en inventant une phrase sur le contenu de ton sac."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "In my schoolbag, I have a textbook, two exercise books and a ruler. Traduction : Dans mon sac d’école, j’ai un manuel, deux cahiers d’exercices et une règle. Commentaire : textbook désigne le manuel scolaire. Exercise books est au pluriel parce qu’il y en a deux ; ruler reste au singulier après a, qui signifie ici « une »."
+  },
+  {
+   "type": "exemple",
+   "texte": "This is an eraser, and these are coloured pencils. Traduction : Ceci est une gomme, et voici des crayons de couleur. Commentaire : This is présente un objet singulier ; these are présente plusieurs objets. On écrit an eraser parce que eraser commence par un son voyelle. Coloured signifie « de couleur » ; l’orthographe britannique coloured peut aussi s’écrire colored en anglais américain."
+  },
+  {
+   "type": "exemple",
+   "texte": "There is a pencil case in my schoolbag. It contains a pen, a pencil and a sharpener. Traduction : Il y a une trousse dans mon sac d’école. Elle contient un stylo, un crayon et un taille-crayon. Commentaire : A pencil case signifie « une trousse ». Le mot sharpener est une forme courte de pencil sharpener ; le contexte permet de comprendre qu’il s’agit du taille-crayon. Chaque objet est singulier, donc on trouve a devant chaque nom comptable."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire les mots français directement sans mettre l’article ou sans former le pluriel. En anglais, on ne dit pas I have pen pour « J’ai un stylo » : il faut dire I have a pen. On ne dit pas aussi two pencil pour « deux crayons » : il faut ajouter s et dire two pencils. Dans les réponses, prends le temps de vérifier deux choses : l’objet est-il singulier ou pluriel, et faut-il a, an, un nombre ou some ? N’ajoute pas a devant un nom indénombrable comme chalk."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : a schoolbag est un sac d’école ; a pen est un stylo ; a pencil est un crayon ; a ruler est une règle ; an exercise book est un cahier d’exercices. Apprends les noms avec a ou an au singulier et ajoute généralement s au pluriel. Pour « des ciseaux », retiens a pair of scissors ; pour « de la craie », retiens some chalk."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est a pencil sharpener, qui signifie « un taille-crayon ». A pencil case signifie « une trousse » et a ruler signifie « une règle ». Repère la partie sharpener pour reconnaître l’objet qui taille les crayons.",
+   "question": "Quel mot anglais signifie « un taille-crayon » ?",
+   "reponses": [
+    "a pencil case",
+    "a pencil sharpener",
+    "a ruler"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est an exercise book, qui signifie « un cahier d’exercices ». On met an devant exercise book parce que le premier son de exercise est un son voyelle. A book signifie « un livre » et a notebook signifie « un cahier ou un carnet ».",
+   "question": "Choisis la traduction correcte de « un cahier d’exercices ».",
+   "reponses": [
+    "an exercise book",
+    "a book",
+    "a notebook"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est pencils. Au pluriel, on ajoute généralement s au nom : one pencil, two pencils. Pencilcase est mal écrit et pencil ne convient pas après le nombre two, qui indique qu’il y en a plusieurs.",
+   "question": "Quelle est la forme correcte pour dire « deux crayons » ?",
+   "reponses": [
+    "two pencil",
+    "two pencilcase",
+    "two pencils"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est an. La phrase complète est I have an eraser, qui signifie « J’ai une gomme ». Eraser commence par un son voyelle, donc on choisit an. A s’emploie devant un son consonne et three signifie « trois », ce qui ne convient pas à la traduction demandée.",
+   "question": "Complète la phrase : I have ___ eraser. Traduction : « J’ai une gomme. »",
+   "reponses": [
+    "a",
+    "an",
+    "three"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est These are two pens, qui signifie « Voici deux stylos ». These are sert à présenter plusieurs objets ; pens est au pluriel après two. This is est employé pour un objet singulier, et two pencil est incorrect parce qu’il manque s à pencil.",
+   "question": "Quelle phrase signifie « Voici deux stylos » ?",
+   "reponses": [
+    "This is a pen.",
+    "These are two pencil.",
+    "These are two pens."
+   ]
+  }
+ ]
+}

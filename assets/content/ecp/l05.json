@@ -1,0 +1,184 @@
+{
+ "id": "ecp-6e-05",
+ "matiere": "ECP",
+ "partie": "La connaissance de l'établissement",
+ "chapitre": "La connaissance de l'établissement",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le règlement intérieur et les instances de l'établissement",
+ "duree_min": 45,
+ "objectifs": [
+  "Expliquer le rôle du règlement intérieur et distinguer les droits des devoirs de l’élève.",
+  "Identifier quelques instances de l’établissement et comprendre leurs fonctions.",
+  "Adopter une conduite responsable et savoir à qui s’adresser en cas de difficulté."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le règlement intérieur et les instances de l'établissement"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : La connaissance de l'établissement"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Expliquer le rôle du règlement intérieur et distinguer les droits des devoirs de l’élève.",
+    "Identifier quelques instances de l’établissement et comprendre leurs fonctions.",
+    "Adopter une conduite responsable et savoir à qui s’adresser en cas de difficulté."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Le règlement intérieur est un document officiel propre à un établissement scolaire. Il précise les règles qui permettent à chacun d’y étudier, d’y travailler et d’y vivre en sécurité. Il indique les droits et les devoirs des élèves, les règles de présence, de travail, de comportement et d’utilisation des locaux, ainsi que les suites possibles en cas de manquement. Il concerne les élèves et, selon les dispositions prévues, les autres membres de la communauté éducative. Il doit être porté à la connaissance des élèves et appliqué de manière équitable. Ce n’est ni une simple liste de punitions ni une règle inventée par un élève ou un groupe."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Des règles scolaires dans le respect des droits"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’établissement accueille des élèves différents par leur âge, leur situation familiale, leur langue ou leur lieu d’habitation. Des règles communes évitent le désordre et protègent les personnes et les biens. Elles peuvent porter sur l’assiduité, les retards, la tenue adaptée aux activités, le respect des enseignants et des camarades, la propreté des salles, la protection du matériel, les déplacements dans la cour ou l’usage des téléphones. Les règles précises peuvent varier d’un établissement à l’autre : il faut donc consulter le règlement effectivement adopté et les consignes de la direction."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le règlement ne peut pas supprimer les droits reconnus par les textes supérieurs. La Constitution du Burkina Faso, en son article 18, reconnaît notamment l’éducation parmi les droits sociaux et culturels que l’État vise à promouvoir. La Convention relative aux droits de l’enfant (CDE), ratifiée par le Burkina Faso en 1990, reconnaît le droit à l’éducation à l’article 28 et précise les buts de l’éducation à l’article 29. Elle demande aussi que l’intérêt supérieur de l’enfant soit une considération primordiale (article 3), interdit les discriminations (article 2) et reconnaît à l’enfant capable de discernement le droit d’exprimer son opinion sur les questions qui le concernent (article 12). Cela ne signifie pas que l’élève décide seul de toutes les règles : il peut s’exprimer dans les cadres prévus et doit respecter les décisions régulières."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une règle doit être comprise, applicable à tous et compatible avec la loi. Les réponses à un manquement doivent suivre les procédures prévues par les textes et le règlement. Elles doivent viser à faire comprendre la faute et à améliorer le comportement, sans violence, humiliation ni discrimination. Un élève accusé doit pouvoir expliquer sa version aux responsables concernés. Les élèves ne sont pas autorisés à infliger eux-mêmes des sanctions."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les instances : réfléchir, organiser et traiter les difficultés"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Instance ou acteur",
+    "Rôle général"
+   ],
+   "lignes": [
+    [
+     "Direction et administration",
+     "Organisent le fonctionnement de l’établissement, communiquent les règles et veillent à leur application dans le cadre de leurs responsabilités."
+    ],
+    [
+     "Conseil de classe",
+     "Examine les apprentissages et la situation de la classe. Il peut étudier les difficultés et proposer des mesures d’accompagnement."
+    ],
+    [
+     "Conseil de discipline",
+     "Examine certains manquements importants selon la procédure applicable. Il ne doit pas remplacer une enquête sérieuse par une rumeur ou une décision prise sous la colère."
+    ],
+    [
+     "Conseil d’établissement ou organe équivalent",
+     "Échange sur des questions générales de fonctionnement, de sécurité ou de vie scolaire, dans les limites des compétences que lui donnent les textes."
+    ],
+    [
+     "Association des parents d’élèves et représentants des élèves, lorsqu’ils sont prévus",
+     "Favorisent le dialogue et transmettent des préoccupations. Ils ne remplacent ni la direction ni les instances chargées de prendre les décisions."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les appellations, les membres et les compétences exactes des instances peuvent dépendre du niveau d’enseignement et des textes d’organisation en vigueur. Il faut se renseigner auprès de la direction plutôt que supposer que tous les établissements ont exactement les mêmes organes. Une instance est un cadre de travail collectif : elle écoute des informations, examine une question et agit dans les limites de sa mission. Elle ne donne pas à chaque participant le pouvoir de commander ou de punir."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code général des collectivités territoriales, notamment la loi n° 055-2004/AN du 21 décembre 2004 et ses modifications, organise les collectivités territoriales et leurs responsabilités locales. Il aide à comprendre que la commune et les autres collectivités participent à l’organisation de services de proximité selon les compétences qui leur sont attribuées. Cela encourage le dialogue entre établissement, familles et acteurs locaux, mais ne permet pas à un conseil de village de remplacer la direction dans la gestion quotidienne du collège. De même, le Code de la route burkinabè, issu de la loi n° 025-2008/AN du 8 mai 2008, rappelle que les déplacements sur la voie publique sont soumis à des règles de sécurité. Le règlement scolaire peut compléter ces règles pour l’entrée, la sortie et la circulation dans l’enceinte, sans les contredire."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Des situations concrètes"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un collège de Koudougou, une élève arrive en retard après une forte pluie. Elle ne doit pas se cacher ni accuser un camarade : elle se présente au responsable indiqué par l’établissement, explique calmement la situation et suit la procédure prévue. Le responsable vérifie les faits et applique la règle de façon juste. Si les retards se répètent, l’équipe peut chercher avec la famille la cause du problème et une solution."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un établissement d’un village proche d’une route fréquentée, des élèves traversent sans prudence à la sortie des cours. Les élèves doivent écouter les consignes, utiliser un passage sûr lorsqu’il existe et éviter les jeux sur la chaussée. La direction peut sensibiliser les classes et dialoguer avec les familles. Les parents, les responsables locaux et la commune peuvent contribuer à une action de prévention selon leurs rôles. Un délégué peut transmettre le danger observé ; il ne doit pas décider seul de fermer la route ou de sanctionner ses camarades."
+  },
+  {
+   "type": "exemple",
+   "texte": "Si du matériel est abîmé dans une salle, accuser immédiatement un élève sans preuve est injuste. Il faut signaler le fait à un adulte responsable, décrire ce que l’on a vu et laisser les personnes compétentes vérifier. La réparation d’un dommage peut être discutée selon les règles applicables, mais personne ne doit être humilié devant toute la classe."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode et comportement attendu"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire ou faire expliquer le règlement intérieur au début de l’année et demander ce qui n’est pas compris.",
+    "Respecter les règles dans la classe, la cour, les toilettes, les espaces de sport et sur le trajet de l’établissement.",
+    "En cas de problème, rester calme, raconter les faits sans insulte ni rumeur et s’adresser à l’adulte ou à l’instance compétente.",
+    "Écouter les autres, reconnaître une erreur et participer à une solution de réparation ou d’amélioration lorsqu’elle est demandée.",
+    "Comme délégué ou représentant, transmettre les préoccupations de la classe avec respect, sans se prendre pour un surveillant ou un juge."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Certains pensent que le règlement intérieur est seulement un moyen de punir, ou qu’un délégué peut imposer ses propres sanctions. C’est faux. Les règles protègent la vie collective ; les décisions appartiennent aux responsables et instances compétents. Une accusation entendue dans la cour ou publiée dans un groupe de messages n’est pas une preuve."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le règlement intérieur organise la vie de l’établissement et doit respecter les lois et les droits de l’enfant. Chaque élève a des droits, mais aussi des devoirs : apprendre, être assidu, respecter autrui, protéger les biens et suivre les règles de sécurité. Les instances ont des missions différentes. En cas de difficulté, on explique les faits et on s’adresse à la bonne personne, sans violence ni règlement de comptes."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le règlement intérieur fixe des règles communes pour organiser le travail, protéger les personnes et maintenir un cadre de vie scolaire. Il ne sert pas uniquement à punir.",
+   "question": "À quoi sert principalement le règlement intérieur ?",
+   "reponses": [
+    "À donner aux élèves le droit de punir leurs camarades.",
+    "À organiser la vie scolaire et à protéger la communauté éducative.",
+    "À remplacer toutes les lois du Burkina Faso."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’article 28 de la CDE reconnaît le droit de l’enfant à l’éducation. L’article 29 traite des buts de l’éducation.",
+   "question": "Quel article de la CDE reconnaît le droit à l’éducation ?",
+   "reponses": [
+    "L’article 28.",
+    "L’article 3.",
+    "L’article 12."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le conseil de classe examine notamment les apprentissages et la situation scolaire des élèves. Il peut étudier les difficultés et les mesures d’accompagnement.",
+   "question": "Quelle instance examine notamment les apprentissages et la situation de la classe ?",
+   "reponses": [
+    "L’association des parents d’élèves uniquement.",
+    "Le conseil de discipline dans tous les cas.",
+    "Le conseil de classe."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Il faut signaler les faits à un responsable, les décrire sans rumeur et laisser les personnes compétentes vérifier selon la procédure prévue.",
+   "question": "Que faire lorsqu’on constate qu’un matériel scolaire est abîmé ?",
+   "reponses": [
+    "Accuser l’élève que l’on soupçonne devant toute la classe.",
+    "Signaler les faits à un adulte responsable et expliquer ce que l’on sait.",
+    "Punir soi-même toute la classe."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un représentant d’élèves transmet des préoccupations et contribue au dialogue. Il ne remplace pas la direction et ne peut pas infliger ses propres sanctions.",
+   "question": "Quel comportement convient à un délégué de classe ?",
+   "reponses": [
+    "Imposer des sanctions dès qu’un camarade enfreint une règle.",
+    "Décider seul de modifier le règlement intérieur.",
+    "Transmettre les préoccupations de la classe avec respect."
+   ]
+  }
+ ]
+}

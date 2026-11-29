@@ -1,0 +1,187 @@
+{
+ "id": "technologie-6e-03",
+ "matiere": "Technologie",
+ "partie": "Les objets techniques",
+ "chapitre": "Les objets techniques",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le fonctionnement d'un objet technique : fonctions techniques et composants",
+ "duree_min": 45,
+ "objectifs": [
+  "Distinguer la fonction d’usage, les fonctions techniques et les composants d’un objet.",
+  "Expliquer comment plusieurs composants réalisent ensemble les fonctions techniques.",
+  "Décrire une chaîne simple d’énergie et d’actions à l’aide d’un schéma en mots.",
+  "Analyser un objet courant et appliquer les règles de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le fonctionnement d'un objet technique : fonctions techniques et composants"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Les objets techniques"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet technique est un objet fabriqué ou transformé par l’être humain pour répondre à un besoin. Il peut être simple, comme une cuillère, ou composé de nombreuses pièces, comme une moto ou un téléphone. On l’utilise pour accomplir une action dans une situation précise. Ainsi, une charrette aide à transporter des sacs de mil, tandis qu’une lampe solaire permet de s’éclairer lorsque la lumière du jour manque."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La fonction d’usage indique le service rendu par l’objet et répond à la question : « À quoi sert-il ? » Pour un vélo, la fonction d’usage est de permettre le déplacement d’une personne. Les fonctions techniques sont les actions nécessaires pour réaliser cette fonction d’usage. Elles répondent plutôt à la question : « Que faut-il faire pour que l’objet fonctionne ? » Enfin, un composant est une pièce ou un élément identifiable de l’objet, par exemple une roue, une chaîne ou une batterie. Chaque composant participe à une ou plusieurs fonctions techniques."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : un vélo doit porter le cycliste, avancer, être dirigé et pouvoir ralentir. Son cadre et sa selle contribuent à le porter ; les pédales, le pédalier et la chaîne transmettent l’effort des jambes à la roue arrière ; le guidon et la fourche permettent de diriger ; les freins agissent sur les roues pour ralentir. Le besoin de se déplacer est donc réalisé grâce à plusieurs fonctions techniques coordonnées."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé : fonctions et composants"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet ne fonctionne généralement pas grâce à une seule pièce. Ses composants sont organisés pour accomplir différentes actions. Dans un vélo, la transmission relie l’effort du cycliste à la roue motrice. Si la chaîne est absente ou sort des pignons, l’effort ne passe plus correctement : le vélo ne peut pas avancer normalement. Une fonction technique peut donc dépendre de plusieurs composants qui travaillent ensemble. Inversement, un composant peut contribuer à plusieurs fonctions : le cadre supporte le cycliste et maintient aussi les différentes pièces en place."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Certains objets utilisent une énergie pour agir. Le cycliste fournit un effort musculaire au vélo. Une moto utilise l’énergie de son carburant et son moteur produit un mouvement. Une lampe solaire capte l’énergie du soleil avec un panneau, la stocke dans une batterie, puis la transforme en lumière grâce à une lampe à LED. Le téléphone utilise l’énergie électrique de sa batterie pour faire fonctionner son écran, son haut-parleur et ses circuits. Dans un moulin à mil, une personne ou un moteur fournit l’énergie qui entraîne les éléments de broyage. Une charrette, quant à elle, est tirée par une personne ou un animal ; ses roues facilitent le déplacement de la charge."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Objet courant",
+    "Fonction d’usage",
+    "Fonction technique et composants associés"
+   ],
+   "lignes": [
+    [
+     "Moulin à mil",
+     "Moudre les grains",
+     "Recevoir les grains : trémie ; les broyer : meules ou disques ; recueillir la farine : récipient."
+    ],
+    [
+     "Lampe solaire",
+     "Éclairer",
+     "Capter et stocker l’énergie : panneau et batterie ; produire la lumière : circuit et LED."
+    ],
+    [
+     "Charrette",
+     "Transporter une charge",
+     "Porter la charge : plateau et châssis ; rouler : roues et essieux ; être tirée : timon."
+    ],
+    [
+     "Téléphone",
+     "Communiquer et traiter des informations",
+     "Saisir et afficher des informations : écran et touches ; transmettre le son : microphone, haut-parleur et antenne."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les matériaux et la forme des composants sont aussi importants. Les roues d’une charrette doivent supporter la charge et rouler sur le terrain ; le plateau doit recevoir les objets transportés. Un moulin doit être assez solide pour résister aux efforts du broyage et pouvoir être nettoyé. Les composants sont choisis et assemblés en fonction de leur rôle, de l’usage prévu et des conditions locales. Un objet peut être manuel, comme certaines charrettes et certains moulins, ou utiliser une source d’énergie électrique, solaire ou issue d’un carburant."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine le schéma d’une lampe solaire, lu de gauche à droite. À gauche, le soleil fournit l’énergie. Une flèche mène au panneau solaire, qui capte cette énergie. La flèche suivante va vers la batterie, qui la stocke. Puis l’énergie passe par un interrupteur et un circuit électrique jusqu’à la LED. À droite, on indique le résultat : de la lumière dans la pièce. Sous chaque élément, on écrit son nom et sa fonction technique. Ce schéma montre une chaîne d’actions : capter, stocker, commander et éclairer. Les flèches indiquent le sens de circulation de l’énergie ; elles ne représentent pas forcément des fils ou des pièces."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet technique"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Observer l’objet sans le démonter. Repérer sa forme, les pièces visibles, les commandes et les éléments qui bougent ou restent fixes.",
+    "2. Dire le besoin auquel il répond et formuler sa fonction d’usage avec un verbe précis : transporter, éclairer, moudre, communiquer ou déplacer.",
+    "3. Repérer ce qui entre dans l’objet ou ce qui lui fournit une action : effort humain, grains, charge, lumière du soleil, carburant ou énergie électrique. Repérer aussi le résultat obtenu.",
+    "4. Découper le fonctionnement en actions successives. Se demander ce que l’objet doit faire pour parvenir au résultat : capter, transmettre, supporter, broyer, diriger ou freiner.",
+    "5. Associer chaque action aux composants qui la réalisent. Écrire une relation claire, par exemple : « freiner — leviers, câbles et patins » ou « stocker l’énergie — batterie ».",
+    "6. Présenter les relations dans un tableau ou un schéma avec des flèches, puis vérifier que les actions décrites expliquent bien la fonction d’usage."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Appliquons cette méthode à la charrette. Son besoin est de transporter une charge, par exemple des sacs récoltés au village. Le plateau reçoit les sacs, le châssis supporte leur poids, les roues et les essieux permettent de rouler, et le timon transmet l’effort de traction. Une charge trop lourde ou mal répartie peut rendre la charrette difficile à tirer et dangereuse. L’analyse ne consiste donc pas seulement à nommer les pièces : il faut expliquer le rôle de chacune et montrer comment elles contribuent ensemble au service rendu."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "attention",
+   "texte": "Pour analyser un objet, on commence par l’observer de l’extérieur. Il ne faut pas démonter une moto, un téléphone ou un appareil électrique sans l’autorisation et la présence d’un adulte compétent. Une batterie peut être endommagée si elle est percée ou mise en court-circuit ; un moulin peut blesser si l’on approche les doigts des pièces en mouvement. Avant d’observer un équipement électrique, ne touchez pas des fils dénudés et ne manipulez pas l’appareil avec les mains mouillées. Pour une charrette ou un vélo, vérifiez que l’objet est stable avant de regarder ses composants. La sécurité fait partie du bon usage de tout objet technique."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une erreur fréquente consiste à confondre la fonction d’usage avec le nom d’un composant. Dire « une roue » ne répond pas à la question « À quoi sert la charrette ? ». La fonction d’usage est de transporter une charge ; la roue est un composant qui contribue à la fonction technique « permettre le déplacement par roulement ». Il faut également éviter d’affirmer qu’un composant réalise toujours seul une action : le freinage d’un vélo dépend de plusieurs pièces qui agissent ensemble."
+  },
+  {
+   "type": "attention",
+   "texte": "Encadré À retenir : un objet technique répond à un besoin. Sa fonction d’usage exprime le service rendu. Ses fonctions techniques sont les actions nécessaires pour obtenir ce service. Ses composants sont les pièces qui réalisent ces actions ensemble. Pour analyser un objet, il faut donc relier le besoin, les actions, les composants, l’énergie éventuelle et le résultat, sans oublier les règles de sécurité."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La fonction d’usage décrit le service rendu par l’objet. Le vélo permet à une personne de se déplacer ; « chaîne » désigne seulement un composant.",
+   "question": "Quelle est la fonction d’usage d’un vélo ?",
+   "reponses": [
+    "Transmettre l’effort aux roues",
+    "Permettre le déplacement d’une personne",
+    "Faire tourner la chaîne"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La batterie stocke l’énergie captée par le panneau. La LED produit la lumière, tandis que l’interrupteur commande l’allumage.",
+   "question": "Dans une lampe solaire, quel composant stocke l’énergie électrique ?",
+   "reponses": [
+    "La batterie",
+    "La LED",
+    "L’interrupteur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les roues et les essieux permettent à la charrette de rouler. Le plateau reçoit la charge et le timon sert à tirer la charrette.",
+   "question": "Quels composants contribuent principalement au déplacement d’une charrette par roulement ?",
+   "reponses": [
+    "Le plateau et les sacs",
+    "Le timon et la charge",
+    "Les roues et les essieux"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une fonction technique est une action nécessaire au fonctionnement de l’objet, comme broyer les grains. Le moulin réalise cette action grâce à ses éléments de broyage.",
+   "question": "Laquelle de ces propositions est une fonction technique d’un moulin à mil ?",
+   "reponses": [
+    "Être fabriqué en métal",
+    "Broyer les grains",
+    "Être posé près d’une maison"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’observation extérieure permet de repérer les composants sans s’exposer à un danger. Le démontage d’un appareil électrique ou d’une moto exige l’autorisation et l’aide d’un adulte compétent.",
+   "question": "Quelle attitude est la plus sûre pour commencer l’analyse d’un téléphone ?",
+   "reponses": [
+    "L’observer sans le démonter",
+    "Percer sa batterie pour voir son contenu",
+    "Toucher ses fils avec les mains mouillées"
+   ]
+  }
+ ]
+}

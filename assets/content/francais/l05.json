@@ -1,0 +1,182 @@
+{
+ "id": "francais-6e-05",
+ "matiere": "Français",
+ "partie": "Orthographe",
+ "chapitre": "Orthographe",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'accord de l'adjectif qualificatif",
+ "duree_min": 15,
+ "objectifs": [
+  "Identifier le nom ou le pronom auquel se rapporte un adjectif qualificatif.",
+  "Accorder l'adjectif en genre et en nombre avec le nom qu'il précise.",
+  "Former correctement le féminin et le pluriel des adjectifs courants.",
+  "Accorder un adjectif attribut avec son sujet, y compris lorsque celui-ci est composé de plusieurs noms."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'accord de l'adjectif qualificatif"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Orthographe"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L'adjectif qualificatif donne une précision sur un nom ou un pronom : il indique, par exemple, une qualité, une forme, une couleur ou un état. Dans une phrase, il peut être placé près du nom, avant ou après lui : un grand marché, une cour propre. Il peut aussi être séparé du nom par un verbe comme être : La cour est propre. Dans tous les cas, l'adjectif s'accorde avec le nom ou le pronom auquel il se rapporte. Il prend le même genre (masculin ou féminin) et le même nombre (singulier ou pluriel)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les règles d'accord"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L'adjectif placé auprès d'un nom s'accorde avec ce nom. Dans un groupe comme une calebasse ronde, ronde est féminin singulier parce qu'il précise calebasse, qui est féminin singulier. La place de l'adjectif ne change jamais la règle : une cour calme et une calme cour sont toutes deux au féminin singulier.",
+    "Pour former le féminin, on ajoute le plus souvent un e à l'adjectif masculin : petit devient petite, grand devient grande. Si l'adjectif masculin se termine déjà par e, il garde généralement la même forme à l'écrit : un élève calme, une élève calme. Certains adjectifs changent davantage : sportif devient sportive, heureux devient heureuse, blanc devient blanche.",
+    "Pour former le pluriel, on ajoute généralement un s : un sac lourd, des sacs lourds. Les adjectifs terminés par s ou x ne changent habituellement pas au masculin pluriel : un tissu épais, des tissus épais ; un garçon heureux, des garçons heureux. Beaucoup d'adjectifs en -al prennent -aux au masculin pluriel : un parc national, des parcs nationaux.",
+    "Quand un adjectif se rapporte à plusieurs noms, il se met au pluriel. Si les noms sont tous féminins, l'adjectif est féminin pluriel. Si le groupe comprend des noms masculins et féminins, l'adjectif se met au masculin pluriel : une sœur et un frère sont attentifs.",
+    "L'adjectif attribut, relié au sujet par un verbe comme être, s'accorde aussi avec le sujet. Dans Les feuilles sont sèches, l'adjectif sèches se rapporte à feuilles, même si les deux mots ne sont pas côte à côte. Les verbes sembler, rester ou devenir peuvent également relier le sujet à un adjectif."
+   ]
+  },
+  {
+   "type": "tableau",
+   "texte": "Quelques formes fréquentes de l'adjectif",
+   "entetes": [
+    "Masculin singulier",
+    "Féminin singulier",
+    "Masculin pluriel",
+    "Féminin pluriel"
+   ],
+   "lignes": [
+    [
+     "petit",
+     "petite",
+     "petits",
+     "petites"
+    ],
+    [
+     "calme",
+     "calme",
+     "calmes",
+     "calmes"
+    ],
+    [
+     "sportif",
+     "sportive",
+     "sportifs",
+     "sportives"
+    ],
+    [
+     "heureux",
+     "heureuse",
+     "heureux",
+     "heureuses"
+    ],
+    [
+     "blanc",
+     "blanche",
+     "blancs",
+     "blanches"
+    ],
+    [
+     "national",
+     "nationale",
+     "nationaux",
+     "nationales"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une méthode en cinq étapes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour accorder un adjectif sans hésiter, suis ces étapes dans l'ordre. Cette méthode fonctionne pour l'adjectif près du nom comme pour celui qui vient après un verbe."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère l'adjectif à accorder. Demande-toi quel mot il décrit : une personne, un animal, un objet ou un lieu.",
+    "Trouve le nom ou le pronom auquel il se rapporte. Ne choisis pas automatiquement le mot le plus proche : vérifie le sens de la phrase.",
+    "Détermine le genre et le nombre de ce nom. Le déterminant aide souvent : la indique un nom féminin singulier, les indique un nom pluriel. Pense aussi aux formes des noms que tu connais.",
+    "Choisis la forme correcte de l'adjectif au féminin ou au masculin, puis au singulier ou au pluriel. Applique la règle générale ou la terminaison particulière apprise.",
+    "Relis le groupe nominal ou la phrase. Vérifie que l'adjectif et le nom ont bien le même genre et le même nombre, même s'ils sont séparés par un verbe."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : Dans le marché de Ouagadougou, les vendeuses souriantes rangent des mangues mûres. On repère deux adjectifs : souriantes et mûres. Souriantes décrit vendeuses : le nom est féminin pluriel, car il désigne plusieurs femmes. On écrit donc souriantes avec -es. Mûres décrit mangues : ce nom est également féminin pluriel. On écrit mûres avec -es. Le fait que souriantes soit placé après vendeuses et mûres après mangues ne change pas l'accord."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Le maître et les élèves sont attentifs pendant la leçon. L'adjectif attentifs est relié au sujet par le verbe sont : c'est un adjectif attribut. Il décrit le maître et les élèves ensemble. Le sujet comprend un nom masculin et un nom pluriel ; pour le groupe mixte, l'adjectif est au masculin pluriel. On écrit attentifs. On ne l'accorde pas seulement avec élèves, même si ce nom est plus proche de l'adjectif."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Après la pluie, les pistes rouges sont glissantes. Rouge est placé auprès du nom pistes : c'est un adjectif qui précise directement ce nom. Glissante est relié à pistes par le verbe sont : c'est un adjectif attribut. Dans les deux cas, le nom de référence est pistes, féminin pluriel. On écrit donc rouges et glissantes, avec la marque du féminin et celle du pluriel. La présence de sont entre pistes et glissantes ne doit pas faire oublier le nom auquel l'adjectif se rapporte."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : accorder l'adjectif avec le nom le plus proche au lieu de chercher le nom qu'il décrit. Dans Le grand panier contient des tomates mûres, mûres s'accorde avec tomates, et non avec panier. Autre erreur courante : oublier le féminin quand l'adjectif est éloigné du nom. Pour éviter ces fautes, relie mentalement l'adjectif au nom qu'il précise, puis contrôle le genre et le nombre de ce nom. Ne te fie pas seulement à la place des mots."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — L'adjectif qualificatif s'accorde en genre et en nombre avec le nom ou le pronom qu'il décrit. Au féminin, on ajoute souvent e ; au pluriel, on ajoute souvent s. Certaines formes changent davantage, comme sportif/sportive et national/nationaux. Avec plusieurs noms, l'adjectif se met au pluriel ; pour un groupe mixte, il est au masculin pluriel. Même après être, il s'accorde avec le sujet."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse est attentive. Vendeuses est un nom féminin pluriel ; l'adjectif doit donc être au féminin pluriel. On forme attentive au féminin, puis on ajoute s : attentives. Attention, dans la phrase proposée, l'adjectif est au féminin pluriel et s'écrit attentives.",
+   "question": "Les vendeuses du marché sont…",
+   "reponses": [
+    "attentif",
+    "attentives",
+    "attentive"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Équipe est un nom féminin singulier. L'adjectif doit donc être féminin singulier : sportive. La terminaison -if devient -ive au féminin. Sportifs est masculin pluriel et sportive au féminin singulier seulement si le nom est au singulier.",
+   "question": "Une équipe… représente son école au tournoi.",
+   "reponses": [
+    "sportif",
+    "sportive",
+    "sportives"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Parcs est masculin pluriel. Les adjectifs en -al prennent souvent -aux au masculin pluriel. On écrit donc des parcs nationaux. Nationales serait féminin pluriel et national serait masculin singulier.",
+   "question": "La commune aménage des parcs…",
+   "reponses": [
+    "national",
+    "nationaux",
+    "nationales"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le sujet réunit Aïcha et son frère : il est composé d'une fille et d'un garçon. L'adjectif attribut se met au masculin pluriel pour ce groupe mixte. On écrit heureux. Heureuse est féminin singulier et heureuses est féminin pluriel.",
+   "question": "Aïcha et son frère sont… de retrouver leurs amis.",
+   "reponses": [
+    "heureuse",
+    "heureuses",
+    "heureux"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Routes est féminin pluriel. L'adjectif attribut poussiéreuses décrit ce nom et s'accorde avec lui, même si le verbe sont les sépare. On écrit donc poussiéreuses, au féminin pluriel.",
+   "question": "Pendant la saison sèche, les routes de la province sont…",
+   "reponses": [
+    "poussiéreuse",
+    "poussiéreux",
+    "poussiéreuses"
+   ]
+  }
+ ]
+}

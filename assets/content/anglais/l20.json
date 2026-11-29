@@ -1,0 +1,175 @@
+{
+ "id": "anglais-6e-20",
+ "matiere": "Anglais",
+ "partie": "Speaking",
+ "chapitre": "Speaking",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Time expressions with the simple past",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître les principales expressions de temps employées avec le simple past.",
+  "Choisir correctement yesterday, last, ago, on, at et in selon le moment indiqué.",
+  "Construire des phrases affirmatives, négatives et interrogatives au simple past.",
+  "Poser une question sur une activité passée et y répondre à l’oral."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Speaking"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, tu vas apprendre à dire quand une action passée s’est produite et à poser des questions à ce sujet. Les expressions de temps comme yesterday, last week ou two days ago accompagnent souvent le prétérit, appelé simple past. Elles indiquent que l’action est terminée et située dans le passé. Elles répondent à la question When? qui signifie Quand ? À l’oral, elles permettent de raconter une activité, de parler d’une visite ou de demander à un camarade ce qu’il a fait. Dans les exemples, observe à la fois l’expression de temps et la forme du verbe."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle : pour raconter une action terminée à un moment passé, utilise le simple past. À la forme affirmative, les verbes réguliers prennent généralement -ed : play devient played. Les verbes irréguliers changent de forme : go devient went et see devient saw. L’expression de temps précise quand l’action a eu lieu. Elle se place souvent à la fin de la phrase, mais peut aussi être placée au début pour mettre le moment en évidence. Une virgule suit généralement l’expression lorsqu’elle est au début."
+  },
+  {
+   "type": "formule",
+   "texte": "Formes utiles : affirmation : sujet + verbe au simple past + complément + expression de temps. Négation : sujet + did not (didn’t) + verbe à la base + complément + expression de temps. Question : Did + sujet + verbe à la base + complément + expression de temps ? Après did ou didn’t, le verbe principal reste à sa forme de base. Pour répondre brièvement, dis Yes, I did (Oui) ou No, I didn’t (Non)."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Expression",
+    "Emploi",
+    "Exemple en anglais",
+    "Traduction"
+   ],
+   "lignes": [
+    [
+     "yesterday",
+     "Pour dire hier, sans préposition.",
+     "We studied yesterday.",
+     "Nous avons étudié hier."
+    ],
+    [
+     "last + période",
+     "Pour une période passée : week, month, year, night.",
+     "She visited us last week.",
+     "Elle nous a rendu visite la semaine dernière."
+    ],
+    [
+     "durée + ago",
+     "Pour dire il y a une durée ; ago se place après celle-ci.",
+     "He arrived two hours ago.",
+     "Il est arrivé il y a deux heures."
+    ],
+    [
+     "on + jour ou date",
+     "Avec un jour de la semaine ou une date.",
+     "I played football on Monday.",
+     "J’ai joué au football lundi."
+    ],
+    [
+     "at + heure précise",
+     "Avec une heure ou certains moments précis.",
+     "They left at 6 o’clock.",
+     "Ils sont partis à six heures."
+    ],
+    [
+     "in + année ou moment de la journée",
+     "Avec une année, in the morning ou in the afternoon.",
+     "We travelled in 2023.",
+     "Nous avons voyagé en 2023."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Attention aux combinaisons : on utilise last Monday, et non on last Monday ; yesterday morning, et non in yesterday morning. On dit at night, mais last night signifie hier soir ou la nuit dernière et ne prend pas de préposition. Avec ago, l’expression de durée vient avant : three days ago signifie il y a trois jours. Ne confonds pas last year, l’année dernière, et in 2023, en 2023 : les deux situent un fait dans le passé, mais leur construction est différente."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour parler :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Pense d’abord au moment exact : hier, dimanche dernier, il y a deux jours ou à sept heures.",
+    "2. Choisis l’expression anglaise correspondante : yesterday, last Sunday, two days ago ou at seven o’clock.",
+    "3. Construis une phrase affirmative au simple past. Vérifie si le verbe est régulier ou irrégulier.",
+    "4. Pour demander le moment, commence par When did you…? (Quand as-tu… ?) Puis utilise le verbe à la base après did.",
+    "5. Réponds avec une phrase complète si possible : I visited my uncle yesterday. (J’ai rendu visite à mon oncle hier.) Prononce clairement l’expression de temps : elle aide ton interlocuteur à comprendre quand l’action s’est passée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Awa played volleyball last Saturday. Traduction : Awa a joué au volley-ball samedi dernier. Commentaire : played est le simple past régulier de play. Last Saturday indique le moment terminé et se place à la fin. Pour poser la question, on dit When did Awa play volleyball? Traduction : Quand Awa a-t-elle joué au volley-ball ? Après did, on dit play, et non played."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. We went to the market yesterday morning. Traduction : Nous sommes allés au marché hier matin. Commentaire : went est le simple past irrégulier de go. Yesterday morning se dit sans in. L’expression de temps est placée à la fin, mais on peut aussi dire Yesterday morning, we went to the market. Traduction : Hier matin, nous sommes allés au marché. La virgule marque la pause après l’expression placée au début."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Did your brother clean the classroom two days ago? Traduction : Ton frère a-t-il nettoyé la classe il y a deux jours ? Commentaire : la question commence par Did, puis vient your brother, puis le verbe à la base clean. Two days ago précise quand le nettoyage a eu lieu. Une réponse possible est Yes, he did. Traduction : Oui. Il l’a fait. On peut aussi répondre No, he didn’t. Traduction : Non. Il ne l’a pas fait."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : ajouter la marque du passé au verbe après did. On entend parfois Did you played football yesterday? ou I didn’t went to school. Ces phrases sont incorrectes. Did et didn’t portent déjà la marque du passé ; le verbe qui les suit reste à la base : Did you play football yesterday? (As-tu joué au football hier ?) et I didn’t go to school yesterday. (Je ne suis pas allé à l’école hier.) Pense à cette règle avant de parler, surtout dans une question ou une négation."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : yesterday signifie hier et s’emploie sans préposition. Last précède directement une période passée. Ago suit une durée. On utilise on avec les jours et les dates, at avec une heure précise et in avec une année ou certains moments de la journée. Le simple past raconte une action achevée. Dans une question avec Did ou une négation avec didn’t, le verbe principal reste à la base. Pour parler, indique clairement le moment et écoute bien la question When did…?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Entraînement oral : travaille avec un camarade. Demande-lui When did you visit your family? (Quand as-tu rendu visite à ta famille ?) ou What did you do last weekend? (Qu’as-tu fait le week-end dernier ?) Il répond avec une phrase complète, par exemple I visited my family last month. (J’ai rendu visite à ma famille le mois dernier.) Ensuite, échangez les rôles. Tu peux remplacer visit par play, watch, help ou go. Choisis des moments différents et vérifie que le verbe est bien au simple past dans une affirmation."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est She visited her aunt yesterday. Yesterday signifie hier et ne prend pas de préposition. Visited est le simple past de visit.",
+   "question": "Choisis la phrase correcte pour dire Elle a rendu visite à sa tante hier.",
+   "reponses": [
+    "She visited her aunt in yesterday.",
+    "She visited her aunt yesterday.",
+    "She visit her aunt yesterday."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est We arrived three days ago. Ago se place après la durée : three days ago signifie il y a trois jours. Arrived est le simple past de arrive.",
+   "question": "Complète : We arrived … Traduction visée : Nous sommes arrivés il y a trois jours.",
+   "reponses": [
+    "ago three days",
+    "three days ago",
+    "last three days"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est I played football on Sunday. On s’emploie devant un jour de la semaine. On ne met pas on devant last Sunday : on dit I played football last Sunday.",
+   "question": "Choisis la bonne expression pour dire J’ai joué au football dimanche.",
+   "reponses": [
+    "I played football on Sunday.",
+    "I played football at Sunday.",
+    "I played football in Sunday."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est Did you see the teacher yesterday? Après Did, le verbe principal reste à la base : see, et non saw. La phrase signifie As-tu vu le professeur hier ?",
+   "question": "Complète correctement la question : Did you … the teacher yesterday?",
+   "reponses": [
+    "saw",
+    "seeing",
+    "see"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est He didn’t go to the market last week. Après didn’t, le verbe reste à la base : go, et non went. Last week signifie la semaine dernière.",
+   "question": "Choisis la négation correcte pour dire Il n’est pas allé au marché la semaine dernière.",
+   "reponses": [
+    "He didn’t went to the market last week.",
+    "He didn’t go to the market last week.",
+    "He doesn’t go to the market last week."
+   ]
+  }
+ ]
+}

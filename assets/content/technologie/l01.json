@@ -1,0 +1,198 @@
+{
+ "id": "technologie-6e-01",
+ "matiere": "Technologie",
+ "partie": "Les objets techniques",
+ "chapitre": "Les objets techniques",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Objet naturel et objet technique",
+ "duree_min": 55,
+ "objectifs": [
+  "Distinguer un objet naturel d’un objet technique en s’appuyant sur son origine et sa fabrication.",
+  "Associer un objet technique courant à un besoin et formuler sa fonction d’usage.",
+  "Repérer des pièces, des matériaux et une source d’énergie pour expliquer simplement le fonctionnement d’un objet.",
+  "Analyser des objets en respectant les consignes de sécurité et en réfléchissant à leur entretien et à leur environnement."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les objets techniques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans la vie quotidienne, nous utilisons des objets pour nous déplacer, nous éclairer, communiquer ou préparer les aliments. Certains objets existent dans la nature ; d’autres ont été fabriqués ou transformés par des êtres humains pour répondre à un besoin. La technologie étudie notamment ces objets techniques, leur fonctionnement, leur fabrication et leur utilisation responsable."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet naturel est un élément que l’on trouve dans la nature sans qu’il ait été fabriqué par l’être humain : une pierre, une branche, une graine ou une calebasse qui pousse sur une plante. Un objet technique est un objet fabriqué ou transformé par des personnes afin de satisfaire un besoin. Il peut être simple, comme une cuillère taillée dans le bois, ou complexe, comme un téléphone. Il est conçu, assemblé ou adapté pour être utilisé d’une certaine manière."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Il faut donc regarder comment l’objet a été obtenu et à quoi il sert. Une pierre est naturelle ; si elle est taillée en meule pour écraser du mil, elle devient une partie d’un outil technique. Le bois reste une matière naturelle, mais une charrette fabriquée avec du bois, des roues et des pièces métalliques est un objet technique. Un objet technique peut ainsi être composé de matières venant de la nature."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement : besoins, fonctions et fonctionnement"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour comprendre un objet technique, on commence par repérer le besoin auquel il répond. Le besoin est ce qui manque ou ce que l’on souhaite accomplir : se rendre au marché, éclairer une cour après le coucher du soleil, moudre des céréales ou parler avec une personne éloignée. L’objet rend alors un service à un utilisateur. Sa fonction d’usage exprime ce service avec un verbe : transporter, éclairer, moudre, communiquer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet est souvent formé de plusieurs pièces qui collaborent. Le cadre, les roues, le guidon et les freins d’un vélo ont des rôles différents. Les pièces sont faites de matériaux choisis selon leur usage : le métal résiste aux efforts, le caoutchouc adhère à la route et le plastique peut être léger. Dans un moulin à mil, des meules ou des pièces de broyage écrasent les grains ; un moteur ou une manivelle peut fournir le mouvement selon le modèle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Certains objets fonctionnent grâce à l’énergie musculaire, fournie par une personne ou un animal ; d’autres utilisent du carburant, l’électricité ou l’énergie solaire. Une lampe solaire reçoit la lumière du soleil, la transforme et la conserve dans une batterie, puis fournit de la lumière lorsqu’on l’allume. Une moto utilise l’énergie de son carburant pour faire tourner son moteur et entraîner la roue. Les modèles et les sources d’énergie peuvent varier : il faut donc observer l’objet réel avant de décrire son fonctionnement."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Le vélo répond au besoin de se déplacer. Le pédalage entraîne la chaîne, qui fait tourner la roue arrière ; les freins permettent de ralentir.",
+    "La moto transporte une ou plusieurs personnes et peut parcourir de plus grandes distances. Son moteur fonctionne avec du carburant, et son usage exige un casque et le respect du code de la route.",
+    "Le moulin à mil transforme les grains en farine ou en pâte selon son type. Il peut être manuel ou motorisé ; on ne doit jamais approcher les doigts des pièces de broyage en mouvement.",
+    "La lampe solaire apporte de la lumière sans raccordement au réseau électrique. Son panneau doit recevoir suffisamment de soleil et sa batterie doit être utilisée conformément aux consignes.",
+    "Le téléphone permet de communiquer à distance et, selon le modèle, de prendre des photos ou de consulter des informations. Il a besoin d’une batterie chargée et d’un réseau pour certains services.",
+    "La charrette sert à transporter des personnes, du bois, de l’eau ou des récoltes. Elle est souvent tirée par une personne ou un animal et doit être chargée de manière équilibrée."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple d’analyse rapide"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Objet",
+    "Besoin satisfait",
+    "Énergie ou action principale"
+   ],
+   "lignes": [
+    [
+     "Vélo",
+     "Se déplacer",
+     "Effort des jambes"
+    ],
+    [
+     "Lampe solaire",
+     "S’éclairer",
+     "Soleil puis batterie"
+    ],
+    [
+     "Moulin à mil",
+     "Broyer les grains",
+     "Effort manuel ou moteur"
+    ],
+    [
+     "Charrette",
+     "Transporter une charge",
+     "Traction humaine ou animale"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut représenter le fonctionnement d’un objet en décrivant ce qui entre, ce que l’objet fait et ce qui en sort. Pour une lampe solaire, imaginez une suite de trois cases reliées par des flèches : première case, lumière du soleil reçue par le panneau ; deuxième case, panneau et batterie qui captent et stockent l’énergie ; troisième case, lumière produite dans la pièce lorsque la lampe est allumée. Pour un moulin, les grains et l’énergie entrent ; le mécanisme les broie ; de la farine sort. Ce schéma simplifié aide à expliquer le service rendu, mais ne montre pas forcément toutes les pièces."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet technique"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Observer sans démonter : relever le nom de l’objet, sa forme, ses pièces visibles et son état. Si possible, demander à une personne qui le connaît de montrer son usage.",
+    "Identifier l’utilisateur, le lieu et le besoin : qui s’en sert, où, et pour faire quoi ? Un vélo peut servir à aller à l’école ou à transporter une petite charge.",
+    "Énoncer la fonction d’usage par une phrase courte : par exemple, une charrette permet de transporter une charge. Ne confondez pas cette fonction avec une pièce : la roue est un élément, pas le service complet.",
+    "Repérer les pièces importantes, les matériaux et la source d’énergie. Pour une lampe solaire, on peut observer le panneau, le boîtier, l’interrupteur et la batterie, sans ouvrir l’appareil.",
+    "Expliquer la transformation réalisée : l’objet reçoit une action ou de l’énergie et produit un résultat utile. Vérifier son explication par une observation, une notice ou une démonstration sûre.",
+    "Terminer en indiquant les précautions d’utilisation et les effets possibles sur l’environnement : entretien, consommation de carburant, piles ou batterie à remplacer, objets à réparer ou à recycler."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "attention",
+   "texte": "L’observation d’un objet ne signifie pas qu’il faut le démonter ou le faire fonctionner soi-même. Demandez l’autorisation à un adulte et suivez ses consignes. Ne touchez pas une chaîne, une roue, une courroie ou une meule en mouvement. Pour un moulin, éloignez les mains des ouvertures de broyage et attendez son arrêt complet avant tout nettoyage. Pour une moto, ne manipulez ni le moteur chaud ni le carburant ; portez un casque lorsque vous êtes passager. Ne regardez pas directement le soleil pour tester un panneau solaire et ne démontez pas la batterie d’un téléphone ou d’une lampe. Une charrette doit être chargée sans dépasser sa capacité et ne doit pas gêner la circulation."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une erreur fréquente consiste à croire qu’un objet fabriqué avec une matière naturelle est lui-même un objet naturel. Ce n’est pas exact : la matière peut venir de la nature, tandis que la forme et l’assemblage sont le résultat du travail humain. Une charrette en bois reste donc un objet technique. Autre confusion à éviter : le besoin est se déplacer, alors que le vélo est l’objet choisi pour répondre à ce besoin."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet naturel existe dans la nature sans fabrication humaine. Un objet technique est fabriqué ou transformé pour répondre à un besoin. Pour l’analyser, je nomme l’objet, j’identifie son utilisateur et son besoin, je repère ses pièces et son énergie, puis j’explique le résultat obtenu. J’observe toujours sans danger et j’utilise l’objet de manière responsable."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une charrette est assemblée par des personnes pour transporter une charge : c’est donc un objet technique, même si elle est fabriquée en partie avec du bois.",
+   "question": "Laquelle de ces propositions décrit un objet technique ?",
+   "reponses": [
+    "Une pierre trouvée au bord d’un chemin",
+    "Une charrette fabriquée pour transporter des récoltes",
+    "Une graine qui pousse dans un champ"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La fonction d’usage du vélo est de permettre le déplacement. La roue est une pièce qui contribue à ce service, mais elle ne désigne pas le besoin satisfait.",
+   "question": "Quel est le besoin auquel répond principalement un vélo ?",
+   "reponses": [
+    "Se déplacer",
+    "Être fabriqué en métal",
+    "Avoir des roues"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La lampe solaire reçoit l’énergie du soleil, la stocke dans sa batterie et produit de la lumière lorsqu’elle est allumée. Elle ne transforme pas la lumière en carburant.",
+   "question": "Que fait une lampe solaire pour éclairer ?",
+   "reponses": [
+    "Elle broie les grains pour produire de la lumière",
+    "Elle utilise toujours du carburant",
+    "Elle capte l’énergie solaire et fournit de la lumière"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les doigts peuvent être happés ou blessés par les pièces de broyage. Il faut garder les mains éloignées du mécanisme, suivre les consignes et attendre l’arrêt complet avant le nettoyage.",
+   "question": "Quelle précaution faut-il prendre près d’un moulin à mil en marche ?",
+   "reponses": [
+    "Approcher la main pour vérifier la farine",
+    "Éloigner les mains des pièces de broyage",
+    "Nettoyer les meules pendant qu’elles tournent"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne méthode commence par l’observation et l’identification du besoin, des pièces et de l’énergie. Il ne faut pas démonter un objet, surtout s’il contient une batterie ou un mécanisme dangereux.",
+   "question": "Quelle est une bonne première démarche pour analyser un téléphone ?",
+   "reponses": [
+    "Observer ses éléments visibles et chercher à quoi il sert",
+    "Ouvrir sa batterie sans autorisation",
+    "Le brancher avec n’importe quel câble"
+   ]
+  }
+ ]
+}

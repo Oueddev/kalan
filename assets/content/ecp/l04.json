@@ -1,0 +1,158 @@
+{
+ "id": "ecp-6e-04",
+ "matiere": "ECP",
+ "partie": "La connaissance de l'établissement",
+ "chapitre": "La connaissance de l'établissement",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'établissement scolaire : présentation et personnel",
+ "duree_min": 45,
+ "objectifs": [
+  "Définir un établissement scolaire et reconnaître ses principaux espaces.",
+  "Identifier les principales catégories de personnel et expliquer leurs rôles.",
+  "Relier la vie scolaire aux droits de l’enfant et aux textes burkinabè étudiés.",
+  "Adopter un comportement respectueux, prudent et responsable dans l’établissement et sur le trajet."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'établissement scolaire : présentation et personnel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : La connaissance de l'établissement. Une école ou un collège est un lieu organisé où les élèves apprennent, se forment et vivent avec d’autres personnes. Le connaître aide chacun à s’y orienter, à respecter ses règles et à participer à son bon fonctionnement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un établissement scolaire est une structure organisée pour assurer l’éducation et l’instruction des élèves. Il comprend des locaux, du matériel, des règles et des personnes ayant des responsabilités différentes. Il peut être public ou privé, primaire ou secondaire. Au collège, l’élève rencontre plusieurs enseignants, suit des cours dans différentes salles et utilise des espaces communs. L’établissement n’est donc pas seulement un bâtiment : c’est une communauté de travail et de vie. Les élèves en sont les usagers et les principaux bénéficiaires, mais ils ne sont pas le personnel de l’établissement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "I. Les espaces et l’organisation de l’établissement. Les salles de classe servent aux apprentissages. La cour est un espace commun où l’on circule et où l’on se rassemble selon les consignes. Le bureau de la direction accueille les démarches administratives et les échanges avec les responsables. Selon les moyens disponibles, l’établissement peut aussi posséder une bibliothèque, un laboratoire, une salle informatique, un terrain de sport, une infirmerie ou des sanitaires. Ces espaces ne sont pas présents partout. Le matériel scolaire, les bâtiments, les arbres et les équipements sont des biens à protéger : les dégrader nuit à toute la communauté."
+  },
+  {
+   "type": "tableau",
+   "texte": "Les fonctions et les intitulés varient d’un établissement à l’autre ; tous les postes ne sont pas présents partout.",
+   "entetes": [
+    "Personne ou groupe",
+    "Rôle principal"
+   ],
+   "lignes": [
+    [
+     "Chef ou cheffe d’établissement : principal, proviseur ou directeur selon le niveau",
+     "Dirige l’établissement, organise son fonctionnement et veille à l’application des règles."
+    ],
+    [
+     "Censeur ou responsable adjoint, lorsqu’il existe",
+     "Participe à l’organisation pédagogique et au suivi du travail scolaire."
+    ],
+    [
+     "Enseignants",
+     "Préparent et dispensent les cours, évaluent les apprentissages et accompagnent les élèves."
+    ],
+    [
+     "Surveillants et personnel de vie scolaire",
+     "Aident à assurer la présence, la sécurité et le respect des règles dans les espaces communs."
+    ],
+    [
+     "Personnel administratif et de soutien",
+     "Le secrétariat, l’intendance, les agents d’entretien et les gardiens contribuent, selon les postes disponibles, aux services et à l’entretien."
+    ],
+    [
+     "Parents et représentants de la communauté",
+     "Ils échangent avec l’établissement et peuvent participer aux structures prévues par les textes et l’organisation locale."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "II. Les règles et les responsabilités. Les règles précisent les horaires, les déplacements, la tenue attendue, l’usage du matériel et les comportements interdits. Elles sont présentées dans le règlement intérieur ou expliquées par l’équipe éducative. Elles concernent chacun : un élève doit être ponctuel, respecter les personnes, protéger les biens et demander de l’aide en cas de difficulté. Le personnel, de son côté, exerce ses fonctions dans le cadre de ses responsabilités. Un désaccord se règle par le dialogue et les voies prévues, et non par la violence ou la dégradation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Des textes burkinabè éclairent cette vie scolaire. L’article 18 de la Constitution du Burkina Faso reconnaît notamment l’éducation, l’instruction et la formation parmi les droits sociaux et culturels. La Convention relative aux droits de l’enfant (CDE), en ses articles 28 et 29, reconnaît le droit à l’éducation et précise les buts de celle-ci ; l’article 28 demande aussi que la discipline scolaire respecte la dignité de l’enfant. L’article 2 protège les enfants contre les discriminations dans l’exercice de leurs droits. Ces textes rappellent que l’école doit permettre d’apprendre et que chacun doit y être traité avec respect."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code général des collectivités territoriales, institué par la loi n°055-2004/AN du 21 décembre 2004 et modifié, organise la décentralisation. Les collectivités territoriales, notamment les communes, contribuent à des actions et à des infrastructures éducatives selon les compétences que les textes leur attribuent ou leur transfèrent. Cela ne signifie pas que le maire dirige les cours ou remplace le chef d’établissement : les responsabilités sont distinctes et complémentaires. Enfin, la loi n°025-2008/AN du 6 mai 2008 portant Code de la route fixe des règles de circulation et de sécurité. Sur le trajet, l’élève doit rester prudent, observer la circulation et respecter la signalisation ainsi que les consignes des agents."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemples. Dans un collège de Koudougou, une élève qui ne trouve pas sa salle consulte son emploi du temps et demande calmement son chemin à un surveillant ; elle ne traverse pas un bureau réservé sans autorisation. Dans un village, la commune peut participer à la construction ou à l’équipement d’une école selon ses compétences, tandis que la direction organise le travail de l’établissement. Si des élèves découvrent un robinet cassé dans la cour, ils préviennent un adulte au lieu de jouer avec l’eau ou d’accuser un camarade sans preuve. Sur le chemin de l’école, ils traversent avec prudence et ne se bousculent pas près de la route."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode et comportement attendus. Pour connaître son établissement, l’élève peut suivre ces étapes :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer l’entrée, les salles, les bureaux accessibles, les sanitaires et les espaces communs, sans entrer dans un lieu réservé sans permission.",
+    "Lire l’emploi du temps et les consignes affichées ; demander une explication poliment si une information n’est pas comprise.",
+    "Identifier les adultes à qui s’adresser : enseignant, surveillant, responsable de la vie scolaire ou chef d’établissement, selon le problème.",
+    "Respecter les horaires, les personnes et le matériel ; signaler un danger ou une dégradation à un adulte responsable.",
+    "Participer à la vie collective sans exclure un camarade et sans régler un conflit par les coups, les insultes ou la destruction de biens."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Croire que le chef d’établissement est la seule personne à qui l’on peut s’adresser est une erreur : plusieurs membres du personnel ont des fonctions utiles. Il est également faux de penser qu’un espace commun ou un matériel appartenant à l’école peut être utilisé sans précaution. En cas de problème, l’élève choisit l’adulte compétent, explique les faits calmement et suit la démarche indiquée."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. L’établissement scolaire est une communauté organisée composée de locaux, de règles et de personnes aux rôles complémentaires. Connaître les lieux et le personnel aide l’élève à être autonome et en sécurité. L’élève respecte les autres, protège les biens, suit les consignes et demande de l’aide de manière appropriée. Le droit à l’éducation s’accompagne de responsabilités et doit être exercé sans discrimination ni atteinte à la dignité."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B : l’établissement réunit des locaux, des personnes, des règles et une organisation au service de l’éducation. Ce n’est pas seulement un bâtiment.",
+   "question": "Qu’est-ce qu’un établissement scolaire ?",
+   "reponses": [
+    "Un bâtiment où l’on entre uniquement pour passer des examens.",
+    "Une structure organisée pour assurer l’éducation et l’instruction des élèves.",
+    "Un groupe composé uniquement des enseignants."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A : les enseignants dispensent les cours et accompagnent les apprentissages. La direction organise l’établissement, tandis que le secrétariat traite notamment des démarches administratives.",
+   "question": "Quel est le rôle principal des enseignants ?",
+   "reponses": [
+    "Préparer et dispenser les cours, puis accompagner les apprentissages.",
+    "Diriger seuls la commune et l’établissement.",
+    "Assurer uniquement la surveillance de la cour."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C : l’article 18 de la Constitution du Burkina Faso reconnaît notamment l’éducation, l’instruction et la formation parmi les droits sociaux et culturels.",
+   "question": "Quel texte burkinabè reconnaît l’éducation parmi les droits sociaux et culturels ?",
+   "reponses": [
+    "Le Code de la route.",
+    "Le règlement intérieur de chaque classe.",
+    "La Constitution du Burkina Faso, à son article 18."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B : l’élève doit signaler le problème à un adulte responsable. Abîmer davantage le robinet ou accuser quelqu’un sans preuve ne règle pas la situation.",
+   "question": "Que faire si l’on remarque un équipement cassé dans la cour ?",
+   "reponses": [
+    "Jouer avec l’équipement pour vérifier s’il fonctionne encore.",
+    "Prévenir calmement un adulte responsable.",
+    "Désigner immédiatement un camarade comme coupable."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A : le Code de la route concerne la circulation et la sécurité. Sur le trajet de l’école, l’élève doit observer la circulation et respecter les règles et les consignes.",
+   "question": "Quel comportement est attendu sur le trajet de l’école ?",
+   "reponses": [
+    "Rester prudent et respecter la signalisation et les consignes des agents.",
+    "Traverser sans regarder lorsque des camarades courent devant soi.",
+    "Se bousculer près de la route pour arriver le premier."
+   ]
+  }
+ ]
+}

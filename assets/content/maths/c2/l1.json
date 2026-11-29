@@ -1,0 +1,135 @@
+{
+ "id": "maths-6e-c2-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Angles",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Mesure d'un angle",
+ "duree_min": 12,
+ "objectifs": [
+  "Identifier le sommet et les côtés d’un angle désigné par trois lettres.",
+  "Mesurer un angle au rapporteur en choisissant la bonne échelle.",
+  "Classer un angle à partir de sa mesure en degrés.",
+  "Calculer la mesure d’un angle composé à partir de mesures connues."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Mesure d'un angle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Angles. Mesurer un angle, c’est déterminer l’ouverture entre ses deux côtés à l’aide d’une unité et d’un instrument gradué. Cette mesure permet de comparer des angles, de les classer et de calculer certaines mesures sans se fier à l’apparence du dessin."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un angle est une figure géométrique formée par deux demi-droites de même origine. Cette origine est le sommet de l’angle et les demi-droites sont ses côtés. Dans cette leçon, on mesure l’angle convexe compris entre les côtés, c’est-à-dire celui dont la mesure va de 0° à 180°. Pour l’angle XÔY, O est le sommet et [OX) et [OY) sont les côtés. La mesure de cet angle indique son ouverture ; elle ne dépend pas de la longueur des côtés dessinés."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’unité de mesure est le degré, dont le symbole est °. On écrit par exemple m(XÔY) = 64°. Le rapporteur est l’instrument qui permet de mesurer un angle. Un rapporteur semi-circulaire comporte un centre, une ligne de base et des graduations allant de 0° à 180°. Il présente généralement deux échelles graduées en sens opposés : il faut choisir celle dont le zéro est placé sur le côté de départ de l’angle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés à connaître. Ces repères servent à contrôler une mesure et à classer un angle."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Un angle nul mesure 0° : ses deux côtés sont confondus.",
+    "Un angle aigu a une mesure strictement comprise entre 0° et 90°.",
+    "Un angle droit mesure exactement 90°.",
+    "Un angle obtus a une mesure strictement comprise entre 90° et 180°.",
+    "Un angle plat mesure exactement 180° ; ses côtés sont des demi-droites opposées.",
+    "Si une demi-droite [OY) est à l’intérieur de l’angle XÔZ, alors m(XÔZ) = m(XÔY) + m(YÔZ). Cette propriété s’applique lorsque les deux petits angles composent bien l’angle considéré."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour mesurer un angle au rapporteur. Il faut d’abord repérer le sommet et les deux côtés, puis installer correctement l’instrument. Une lecture précise commence par le bon alignement ; le choix de l’échelle vient ensuite."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer le sommet de l’angle. Vérifier que l’angle à mesurer est bien celui désigné par ses trois lettres : la lettre du sommet est au milieu.",
+    "2. Placer le centre du rapporteur exactement sur le sommet. Si le sommet ou les côtés sont peu visibles, on peut prolonger un côté à la règle, dans la même direction.",
+    "3. Faire coïncider la ligne de base du rapporteur avec un côté de l’angle. Le zéro de l’échelle choisie doit être du côté de départ de la mesure.",
+    "4. Suivre l’échelle à partir de ce zéro, dans le sens allant vers l’autre côté. Lire la graduation où ce second côté coupe le bord gradué.",
+    "5. Écrire la mesure avec le symbole °, puis vérifier qu’elle est cohérente avec le dessin et la classification attendue : aigu, droit, obtus ou plat."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Le sommet O est placé au centre du rapporteur et le côté [OA) est aligné sur la base, vers la droite. Le zéro de l’échelle intérieure se trouve donc sur [OA). Le côté [OB) coupe cette échelle à 64°. On lit cette graduation, et non 116° sur l’échelle opposée. Ainsi, m(AÔB) = 64°. Comme 0° < 64° < 90°, l’angle AÔB est aigu."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. On place le centre du rapporteur sur le sommet P et sa base sur [PQ). Le zéro de l’échelle choisie est aligné avec [PQ). Le côté [PR) coupe cette échelle à 138° ; l’autre échelle indique 42°, mais son zéro est du côté opposé. La lecture correcte est donc m(QP̂R) = 138°. Puisque 90° < 138° < 180°, l’angle QP̂R est obtus. La vérification par la classification permet de repérer l’erreur si l’on avait retenu 42°."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Les angles AÔB et BÔC sont côte à côte, sans se recouvrir, et [OB) est à l’intérieur de AÔC. On connaît m(AÔB) = 37° et m(BÔC) = 58°. Par addition des mesures des deux angles qui composent AÔC : m(AÔC) = 37° + 58° = 95°. Comme 90° < 95° < 180°, AÔC est obtus. Il n’est pas nécessaire de mesurer de nouveau le grand angle au rapporteur."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Un rapporteur a souvent deux séries de nombres qui se font face. Lire la graduation du mauvais côté peut transformer un angle aigu en angle obtus, ou l’inverse : à une même intersection, on peut voir par exemple 64° sur une échelle et 116° sur l’autre. Il faut toujours commencer par le zéro placé sur le côté aligné à la base, puis suivre cette échelle jusqu’à l’autre côté. Ne choisissez pas une valeur uniquement parce qu’elle semble mieux correspondre au dessin : un dessin peut ne pas être tracé à l’échelle."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. La mesure d’un angle s’exprime en degrés. Pour la lire, on place le centre du rapporteur sur le sommet, on aligne sa base sur un côté, puis on choisit l’échelle dont le zéro correspond à ce côté. Les repères essentiels sont 90° pour l’angle droit et 180° pour l’angle plat. Si un angle est partagé en deux angles sans chevauchement, la mesure du tout est la somme des mesures des deux parties."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un angle de 72° est strictement inférieur à 90° et supérieur à 0°. C’est donc un angle aigu.",
+   "question": "Un angle mesure 72°. Comment le classe-t-on ?",
+   "reponses": [
+    "Angle obtus",
+    "Angle aigu",
+    "Angle plat"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On lit à partir du zéro aligné avec le côté de départ. La graduation atteinte par l’autre côté est 145°. La valeur 35° appartient à l’échelle opposée et ne convient pas.",
+   "question": "Le zéro du rapporteur est aligné avec un côté. L’autre côté coupe l’échelle qui commence à ce zéro à 145°. Quelle est la mesure de l’angle ?",
+   "reponses": [
+    "35°",
+    "180°",
+    "145°"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Par définition, un angle droit mesure exactement 90°. Une mesure de 90° ne correspond ni à un angle aigu ni à un angle obtus.",
+   "question": "Quelle mesure a un angle droit ?",
+   "reponses": [
+    "90°",
+    "100°",
+    "180°"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La demi-droite intérieure partage l’angle en deux parties. On calcule 41° + 56° = 97°. Comme 97° est compris entre 90° et 180°, l’angle entier est obtus.",
+   "question": "Deux angles composent un angle plus grand et mesurent respectivement 41° et 56°. Quelle est la mesure de l’angle entier ?",
+   "reponses": [
+    "15°",
+    "97°",
+    "180°"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le centre du rapporteur doit être placé sur le sommet et sa base alignée sur l’un des côtés. Sans cet alignement, la graduation lue ne mesure pas correctement l’angle.",
+   "question": "Quelle installation du rapporteur est nécessaire pour mesurer un angle ?",
+   "reponses": [
+    "Placer son bord gradué sur le sommet seulement",
+    "Aligner le centre sur un côté et lire immédiatement une graduation",
+    "Placer son centre sur le sommet et sa base sur un côté"
+   ]
+  }
+ ]
+}

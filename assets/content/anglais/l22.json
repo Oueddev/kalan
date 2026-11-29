@@ -1,0 +1,148 @@
+{
+ "id": "anglais-6e-22",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The comparative of inferiority",
+ "duree_min": 25,
+ "objectifs": [
+  "Comprendre le sens de la comparaison d’infériorité en anglais.",
+  "Construire une phrase avec less + adjectif + than.",
+  "Employer correctement am, is ou are dans une comparaison.",
+  "Distinguer less devant un adjectif de fewer devant un nom comptable."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, nous apprenons à comparer deux personnes, deux animaux ou deux choses en disant que l’un possède une qualité à un degré moins élevé que l’autre. En français, nous utilisons souvent la structure « moins… que ». En anglais, la structure principale est less + adjectif + than. Cette forme s’emploie dans des situations de la vie quotidienne : comparer la taille de deux maisons, la difficulté de deux matières ou le prix de deux objets. Il faut retenir l’ordre des mots anglais, car il n’est pas le même que dans une phrase française."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle générale est : sujet + verbe be + less + adjectif + than + personne ou chose comparée. Less signifie « moins » et than signifie « que » lorsqu’on compare. L’adjectif se place après less et avant than. Contrairement à certaines formes de comparaison, on ne modifie pas l’adjectif : il ne prend ni -er ni une autre terminaison. Less reste également inchangé, quel que soit le sujet : il ne devient pas lesses ou lesser dans cette construction."
+  },
+  {
+   "type": "formule",
+   "texte": "Formule : sujet + am / is / are + less + adjectif + than + complément. Avec un autre verbe, on peut aussi placer less + adjectif après un verbe qui relie le sujet à une qualité, mais en 6ème, on s’entraîne d’abord avec be. Dans une phrase affirmative, le sujet est généralement le nom ou le pronom que l’on décrit. Le complément après than indique la personne ou la chose qui sert de comparaison."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Élément",
+    "Forme à employer",
+    "Rôle"
+   ],
+   "lignes": [
+    [
+     "Marque de degré inférieur",
+     "less",
+     "Exprime « moins »"
+    ],
+    [
+     "Qualité comparée",
+     "adjectif à sa forme simple",
+     "Nomme la qualité"
+    ],
+    [
+     "Mot de comparaison",
+     "than",
+     "Introduit le second élément"
+    ],
+    [
+     "Construction complète",
+     "less + adjectif + than",
+     "Équivaut à « moins… que »"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Pour construire la phrase, suis ces étapes. Premièrement, choisis les deux éléments à comparer et décide lequel possède la qualité à un degré inférieur. Deuxièmement, écris le sujet que tu veux décrire. Troisièmement, ajoute la forme correcte de be : am avec I, is avec he, she, it ou un nom singulier, et are avec you, we, they ou un nom pluriel. Quatrièmement, ajoute less, puis l’adjectif sous sa forme simple. Enfin, place than et le second élément. Relis la phrase en vérifiant que l’adjectif est bien après less et que than introduit bien l’élément de comparaison. Dans les exercices, il faut parfois remettre les mots dans l’ordre : repère d’abord less et than, puis place l’adjectif entre les deux."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « A donkey is less fast than a motorbike. » Traduction : « Un âne est moins rapide qu’une moto. » Commentaire : le sujet comparé est a donkey. Le verbe is s’accorde avec ce nom singulier. Less se place avant l’adjectif fast, qui garde sa forme simple, et than introduit a motorbike. La phrase ne dit pas que l’âne n’est pas rapide ; elle dit seulement qu’il est moins rapide que la moto dans cette comparaison."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « This classroom is less clean than that classroom. » Traduction : « Cette salle de classe est moins propre que cette salle de classe-là. » Commentaire : this classroom est au singulier, donc on emploie is. L’adjectif clean ne change pas. Le premier classroom est celui dont on décrit la qualité ; that classroom est le second élément de la comparaison. On peut éviter la répétition à l’oral en employant that one : « Cette salle de classe est moins propre que celle-là. »"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « For me, maths is less difficult than English. » Traduction : « Pour moi, les mathématiques sont moins difficiles que l’anglais. » Commentaire : for me indique que l’avis est personnel ; ce n’est pas une vérité valable pour tout le monde. Maths est traité comme un nom singulier dans cette phrase, donc on utilise is. Difficult est un adjectif assez long, mais la règle ne change pas : less se place devant lui et than devant English. Il ne faut pas ajouter -er à difficult."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut transformer le modèle en question en plaçant be avant le sujet : « Is the bag less heavy than the box? » signifie « Le sac est-il moins lourd que la boîte ? » Pour répondre, on peut reprendre le sujet et le verbe : « Yes, it is. » signifie « Oui. » ou « No, it isn’t. » signifie « Non. » Dans une phrase négative, not se place après be : « The bag is not less heavy than the box. » signifie « Le sac n’est pas moins lourd que la boîte. » Attention : cette négation ne signifie pas exactement que le sac est plus lourd ; elle indique seulement qu’il n’est pas moins lourd. Pour exprimer une comparaison positive, il faut choisir la forme qui correspond au sens voulu."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire chaque mot dans l’ordre français et écrire « The room is clean less than the other room » ou remplacer than par that. Ces phrases ne suivent pas la règle. En anglais, less précède toujours l’adjectif et than vient après celui-ci : less clean than. Une autre erreur consiste à écrire « less easier ». Easier contient déjà la forme comparative de easy ; on ne met donc pas less devant ce mot pour fabriquer une comparaison d’infériorité. Pour cette leçon, choisis un adjectif simple après less, par exemple less easy, ou exprime la qualité opposée avec un adjectif approprié. N’oublie pas non plus le verbe be : « The bag less heavy than the box » est incomplet ; il faut écrire is entre le sujet et less."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ne confonds pas la comparaison d’une qualité et la comparaison d’une quantité. La leçon porte sur less + adjectif, comme less expensive, « moins cher ». Quand on compare le nombre d’objets que l’on peut compter, l’anglais scolaire emploie généralement fewer : « fewer books » signifie « moins de livres ». Pour une quantité que l’on ne compte pas objet par objet, on peut employer less : « less water » signifie « moins d’eau ». Cette remarque aide à choisir le bon mot, mais elle ne change pas la construction étudiée avec un adjectif."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : pour dire qu’une personne ou une chose possède une qualité à un degré inférieur à une autre, utilise less + adjectif + than. Avec be, place le verbe entre le sujet et less : sujet + am / is / are + less + adjectif + than + complément. L’adjectif reste à sa forme simple. Than introduit le second élément ; ne l’oublie pas et ne le remplace pas par that. Avant de répondre, vérifie le sens de la comparaison, l’ordre des mots et l’accord de be avec le sujet."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « less strong than ». Less précède l’adjectif simple strong et than introduit l’élément comparé. On écrit donc : « The goat is less strong than the ox. » signifie « La chèvre est moins forte que le bœuf. »",
+   "question": "Complète la phrase : « The goat is ___ strong ___ the ox. »",
+   "reponses": [
+    "strong less / that",
+    "less / than",
+    "less than / than"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « less interesting than ». Interesting est l’adjectif qui décrit the story. Less se place avant l’adjectif et than après lui. La phrase signifie : « Cette histoire est moins intéressante que celle-là. »",
+   "question": "Quelle phrase est correctement construite ?",
+   "reponses": [
+    "This story is less interesting than that one.",
+    "This story is interesting less that one.",
+    "This story is lesser interesting than that one."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne traduction est « My bag is less heavy than your bag. » My bag est le sujet ; is est le verbe be ; less heavy signifie « moins lourd » ; than introduit « ton sac ». L’adjectif heavy reste à sa forme simple.",
+   "question": "Comment traduit-on « Mon sac est moins lourd que ton sac » ?",
+   "reponses": [
+    "My bag is heavy less than your bag.",
+    "My bag is less heavier that your bag.",
+    "My bag is less heavy than your bag."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse correcte est « less difficult than ». Difficult reste à sa forme simple et than signifie « que » dans une comparaison. « Less difficult » signifie « moins difficile » ; il ne faut pas ajouter -er à l’adjectif.",
+   "question": "Choisis le groupe de mots qui complète correctement : « This exercise is ___ ___ the first one. »",
+   "reponses": [
+    "difficult less than",
+    "less difficult than",
+    "less difficult that"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « fewer ». Books sont des objets que l’on peut compter : one book, two books. On emploie donc généralement fewer books pour dire « moins de livres ». Less s’emploie notamment avec un adjectif dans la règle de la leçon, par exemple less difficult.",
+   "question": "Quel mot convient pour comparer le nombre de livres : « We have ___ books than they have » ?",
+   "reponses": [
+    "fewer",
+    "less",
+    "than"
+   ]
+  }
+ ]
+}

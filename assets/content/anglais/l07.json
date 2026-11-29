@@ -1,0 +1,161 @@
+{
+ "id": "anglais-6e-07",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Possessive pronouns",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître les pronoms possessifs et les distinguer des déterminants possessifs.",
+  "Choisir le pronom possessif selon la personne qui possède l’objet.",
+  "Employer un pronom possessif seul pour éviter de répéter un nom.",
+  "Construire des phrases simples avec mine, yours, his, hers, ours et theirs."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un pronom possessif sert à montrer à qui appartient une chose, sans répéter le nom de cette chose. En français, on utilise par exemple le mien, la mienne, les nôtres ou les leurs. En anglais, les principaux pronoms possessifs sont mine, yours, his, hers, ours et theirs. Ils remplacent un groupe composé d’un déterminant possessif et d’un nom : my pencil devient mine, your book devient yours. Le pronom permet donc d’éviter une répétition et rend la phrase plus naturelle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle essentielle est simple : le pronom possessif s’emploie seul, sans nom juste après lui. On dit This pencil is mine, et non This pencil is mine pencil. À l’inverse, les formes my, your, his, her, our et their sont des déterminants possessifs : elles doivent accompagner un nom. On dit my pencil, mais pas my tout seul pour dire le mien. Le nom remplacé peut être compris grâce à la phrase ou à la situation."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Possesseur",
+    "Avec un nom : déterminant possessif",
+    "Sans le nom : pronom possessif",
+    "Sens en français"
+   ],
+   "lignes": [
+    [
+     "I",
+     "my bag",
+     "mine",
+     "mon sac, le mien"
+    ],
+    [
+     "you",
+     "your bag",
+     "yours",
+     "ton sac, le tien ; votre sac, le vôtre"
+    ],
+    [
+     "he",
+     "his bag",
+     "his",
+     "son sac, le sien, appartenant à un garçon ou un homme"
+    ],
+    [
+     "she",
+     "her bag",
+     "hers",
+     "son sac, le sien, appartenant à une fille ou une femme"
+    ],
+    [
+     "we",
+     "our bag",
+     "ours",
+     "notre sac, le nôtre"
+    ],
+    [
+     "they",
+     "their bag",
+     "theirs",
+     "leur sac, le leur"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Attention au sens de la colonne « possesseur » : c’est la personne qui possède l’objet qui détermine la forme. His signifie à lui et hers signifie à elle, que l’objet soit masculin ou féminin en français. Ainsi, pour parler du cahier d’Awa, on peut employer hers, même si le mot cahier est masculin en français. En anglais, on ne choisit donc pas hers parce que l’objet est féminin : on choisit cette forme parce que la propriétaire est une fille ou une femme. Yours s’utilise aussi bien pour une seule personne que pour plusieurs personnes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La forme its demande une remarque particulière. Its est généralement un déterminant possessif placé devant un nom, comme dans The dog is eating its food (Le chien mange sa nourriture). Dans l’anglais courant enseigné à ce niveau, on n’utilise pas de pronom possessif its pour remplacer le nom. Pour exprimer clairement la possession d’un animal ou d’une chose, on peut répéter le nom ou employer une autre construction."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour choisir la bonne forme : premièrement, repère la personne qui possède l’objet : I, you, he, she, we ou they. Deuxièmement, regarde si le nom de l’objet est écrit dans le même groupe. S’il est présent, utilise un déterminant possessif : our classroom. S’il est déjà connu et qu’on veut éviter de le répéter, utilise le pronom possessif : ours. Troisièmement, vérifie que le pronom est bien employé seul. Enfin, relis toute la phrase pour vérifier son sens. Le pronom possessif ne change pas selon que l’objet possédé est singulier ou pluriel : on dit This is mine et These are mine. C’est le verbe qui s’accorde avec le sujet."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : This pencil is mine. Traduction : Ce crayon est le mien. Commentaire : le nom pencil est déjà présent après This, et mine le remplace à la fin de la phrase. On ne répète donc pas pencil après mine. Si l’on voulait garder le nom dans le groupe possessif, on dirait This is my pencil (C’est mon crayon)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Is this your ruler? No, it is hers. Traduction : Est-ce ta règle ? Non, c’est la sienne, à elle. Commentaire : your accompagne le nom ruler dans la question. Dans la réponse, la règle est déjà connue ; hers remplace her ruler. Le mot hers indique que la propriétaire est une fille ou une femme. Si l’objet appartenait au garçon qui répond, il pourrait dire No, it is his (Non, c’est le sien, à lui)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Our classroom is clean, but theirs is dirty. Traduction : Notre salle de classe est propre, mais la leur est sale. Commentaire : our est suivi du nom classroom. Dans la deuxième partie, on comprend que le nom classroom est sous-entendu après theirs ; on ne le répète pas. Theirs signifie à eux ou à elles, selon les personnes dont on parle. Le verbe is reste au singulier parce que chaque partie de la phrase parle d’une seule salle de classe."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : écrire This bag is my pour traduire Ce sac est le mien. Cette erreur vient du fait qu’en français mon peut s’employer dans des constructions où l’anglais exige le pronom mine. En anglais, my doit être suivi d’un nom : my bag. Après is, si le nom bag n’est pas répété, il faut employer mine : This bag is mine. De même, her signifie son ou sa lorsqu’il est suivi d’un nom, tandis que hers signifie le sien ou la sienne sans nom après. Ne confonds pas non plus his et he’s : his exprime la possession, alors que he’s est la forme courte de he is, c’est-à-dire il est."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : my, your, his, her, our et their se placent devant un nom. Mine, yours, his, hers, ours et theirs remplacent le nom et s’emploient seuls. His a la même forme comme déterminant et comme pronom : his book, puis the book is his. Il n’y a pas d’apostrophe dans les pronoms possessifs : yours, hers et theirs ne prennent pas d’apostrophe. Pour faire le bon choix, demande-toi toujours : le nom qui désigne l’objet est-il écrit après la forme possessive ?"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est mine. Le nom pencil est déjà nommé ; mine signifie le mien et le remplace. My doit être suivi d’un nom.",
+   "question": "Complète : This pencil is ___.",
+   "reponses": [
+    "my",
+    "mine",
+    "me"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est hers. La propriétaire est une fille et le nom bag n’est pas répété. Her doit accompagner un nom, par exemple her bag.",
+   "question": "Awa has a red bag. The red bag is ___.",
+   "reponses": [
+    "her",
+    "she",
+    "hers"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est his. His peut être placé devant un nom, comme dans his book, mais il peut aussi s’employer seul pour signifier le sien, à lui.",
+   "question": "This is my book. That book is ___.",
+   "reponses": [
+    "his",
+    "he",
+    "him"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est ours. Our s’emploie devant un nom, mais ici classroom est sous-entendu après le blanc. Ours remplace donc our classroom.",
+   "question": "Our classroom is large. ___ is small.",
+   "reponses": [
+    "Our",
+    "Ours",
+    "We"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est theirs. Theirs signifie le leur ou la leur et remplace le groupe their ball. Their doit obligatoirement être suivi d’un nom.",
+   "question": "This is our ball. The blue ball is ___.",
+   "reponses": [
+    "their",
+    "they",
+    "theirs"
+   ]
+  }
+ ]
+}

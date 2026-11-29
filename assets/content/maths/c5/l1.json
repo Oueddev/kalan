@@ -1,0 +1,172 @@
+{
+ "id": "maths-6e-c5-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Entiers et décimaux positifs, opérations",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Entiers naturels et décimaux positifs",
+ "duree_min": 25,
+ "objectifs": [
+  "Définir les entiers naturels et les nombres décimaux positifs, puis reconnaître leurs écritures.",
+  "Lire, écrire et décomposer un nombre décimal en utilisant la valeur de position de ses chiffres.",
+  "Comparer et ranger des entiers naturels et des nombres décimaux positifs.",
+  "Utiliser les rangs décimaux et les priorités opératoires pour calculer et contrôler un résultat."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Entiers naturels et décimaux positifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans le chapitre « Entiers et décimaux positifs, opérations », il faut savoir lire et écrire les nombres avec précision, interpréter la valeur de chacun de leurs chiffres et les comparer. Ces connaissances permettent aussi de poser correctement des calculs et de contrôler si un résultat est vraisemblable."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Les entiers naturels sont les nombres 0, 1, 2, 3, 4, etc. On note leur ensemble ℕ. Un nombre décimal positif est un nombre supérieur ou égal à zéro qui peut s’écrire sous la forme a/10ⁿ, où a est un entier naturel et n un entier naturel. Il possède donc une écriture décimale avec un nombre fini de chiffres après la virgule. Par exemple, 4,375 est décimal car 4,375 = 4 375/1 000. Un entier naturel est aussi un nombre décimal : 28 = 28,0. Dans cette leçon, « positif » inclut zéro ; un nombre strictement positif est supérieur à zéro."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans l’écriture d’un nombre décimal, la virgule sépare la partie entière de la partie décimale. Chaque chiffre a une valeur liée à son rang. À gauche de la virgule, les rangs sont les unités, dizaines, centaines, milliers, etc. À droite, ce sont les dixièmes, centièmes, millièmes, etc. Chaque rang à droite vaut dix fois moins que le rang précédent."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Rang",
+    "Valeur du chiffre",
+    "Dans 2 508,034"
+   ],
+   "lignes": [
+    [
+     "Milliers",
+     "1 000",
+     "2 vaut 2 000"
+    ],
+    [
+     "Centaines",
+     "100",
+     "5 vaut 500"
+    ],
+    [
+     "Dizaines",
+     "10",
+     "0 vaut 0"
+    ],
+    [
+     "Unités",
+     "1",
+     "8 vaut 8"
+    ],
+    [
+     "Dixièmes",
+     "1/10",
+     "0 vaut 0"
+    ],
+    [
+     "Centièmes",
+     "1/100",
+     "3 vaut 0,03"
+    ],
+    [
+     "Millièmes",
+     "1/1 000",
+     "4 vaut 0,004"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Un nombre décimal peut avoir plusieurs écritures équivalentes : ajouter ou supprimer des zéros à la fin de sa partie décimale ne change pas sa valeur. Ainsi, 6,4 = 6,40 = 6,400. En revanche, un zéro placé au milieu de l’écriture peut modifier le nombre : 6,04 n’est pas égal à 6,4.",
+    "La décomposition d’un nombre met en évidence la valeur de ses chiffres. Par exemple, 3 041,25 = 3 000 + 40 + 1 + 0,2 + 0,05.",
+    "Pour multiplier un nombre décimal par 10, 100 ou 1 000, on décale la virgule respectivement d’un, deux ou trois rangs vers la droite. Pour diviser par ces nombres, on la décale du même nombre de rangs vers la gauche. Par exemple, 4,72 × 100 = 472 et 4,72 ÷ 10 = 0,472.",
+    "Pour comparer deux décimaux positifs, on compare d’abord leurs parties entières. Si elles sont égales, on compare les chiffres décimaux rang par rang, en commençant par les dixièmes. On peut ajouter des zéros à droite pour obtenir le même nombre de chiffres après la virgule.",
+    "La somme et le produit de deux nombres décimaux positifs sont encore des nombres décimaux positifs. Une différence n’est positive que si le premier nombre est supérieur ou égal au second. Un quotient n’a pas toujours une écriture décimale finie : par exemple, 1 ÷ 3 = 0,333…"
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode",
+   "items": [
+    "Pour lire ou décomposer un nombre, repère la virgule, puis identifie le rang de chaque chiffre. Vérifie qu’aucun rang n’a été oublié : un zéro peut indiquer une place vide.",
+    "Pour comparer deux nombres, commence par leurs parties entières. Si celles-ci sont égales, écris les parties décimales avec le même nombre de chiffres en complétant par des zéros à droite. Compare ensuite les chiffres de gauche à droite, rang après rang. Dès qu’un rang diffère, le nombre ayant le plus grand chiffre à ce rang est le plus grand.",
+    "Pour calculer une expression contenant plusieurs opérations, respecte les priorités : les multiplications et divisions se font avant les additions et soustractions. À priorité égale, on calcule de gauche à droite. Pour additionner ou soustraire des décimaux, aligne les virgules et, si nécessaire, complète les écritures avec des zéros.",
+    "Pour vérifier un résultat, estime son ordre de grandeur : remplace mentalement les nombres par des nombres proches et contrôle que le résultat obtenu n’est ni trop grand ni trop petit."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Décomposer et lire 7 025,306. Les chiffres correspondent à 7 milliers, 0 centaine, 2 dizaines, 5 unités, 3 dixièmes, 0 centième et 6 millièmes. On écrit donc : 7 025,306 = 7 × 1 000 + 2 × 10 + 5 × 1 + 3 × 0,1 + 0 × 0,01 + 6 × 0,001. En regroupant les termes non nuls : 7 025,306 = 7 000 + 20 + 5 + 0,3 + 0,006. On peut le lire « sept mille vingt-cinq unités et trois cent six millièmes ». Le zéro des centièmes est nécessaire pour montrer que le chiffre 6 occupe le rang des millièmes."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Comparer 12,407 et 12,39. Les parties entières sont identiques : 12. On complète la deuxième écriture : 12,39 = 12,390. Les chiffres des dixièmes sont égaux (4), mais ceux des centièmes diffèrent : dans 12,407, le chiffre est 0 ; dans 12,390, il est 9. Comme 0 < 9, on a 12,407 < 12,390, donc 12,407 < 12,39. On vérifie qu’il est logique de comparer au même rang : les centièmes départagent les nombres avant d’avoir besoin d’examiner les millièmes."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Calculer A = 24,5 − 3,78 + 1,2 × 4. La multiplication est prioritaire. Pour la réaliser, on calcule 12 × 4 = 48 ; comme 1,2 comporte un chiffre après la virgule, on obtient 1,2 × 4 = 4,8. Alors A = 24,50 − 3,78 + 4,80. On calcule de gauche à droite les additions et soustractions : 24,50 − 3,78 = 20,72, puis 20,72 + 4,80 = 25,52. Ainsi, A = 25,52. L’alignement des virgules rend visibles les rangs correspondants."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Comparer les parties décimales comme des nombres entiers sans tenir compte de leur rang conduit à croire que 12,407 est plus grand que 12,39 parce que 407 est supérieur à 39. C’est faux : 12,39 = 12,390, et la comparaison doit se faire rang par rang. Autre erreur : écrire 5,07 = 5,7. Le zéro indique ici l’absence de dixièmes ; le supprimer change la valeur du nombre."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un nombre décimal possède une écriture avec un nombre fini de chiffres après la virgule. La position d’un chiffre détermine sa valeur. Des zéros ajoutés à droite de la partie décimale ne changent pas le nombre. Pour comparer, on examine les chiffres dans l’ordre des rangs, en complétant au besoin par des zéros. Dans une expression, on effectue d’abord les multiplications et divisions, puis les additions et soustractions."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le chiffre 7 est au rang des centièmes : sa valeur est 7/100, soit 0,07. Le chiffre 4 est celui des millièmes.",
+   "question": "Dans 3,047, quelle est la valeur du chiffre 7 ?",
+   "reponses": [
+    "7 dixièmes",
+    "7 centièmes",
+    "7 millièmes"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On écrit 5,8 sous la forme 5,80. Comme 5,80 > 5,08, on a bien 5,8 > 5,08.",
+   "question": "Quelle comparaison est correcte ?",
+   "reponses": [
+    "5,08 > 5,8",
+    "5,08 = 5,8",
+    "5,08 < 5,8"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Dans 4 016,205, il y a 4 milliers, 1 dizaine, 6 unités, 2 dixièmes et 5 millièmes. La décomposition correcte est donc 4 000 + 10 + 6 + 0,2 + 0,005.",
+   "question": "Quelle décomposition correspond à 4 016,205 ?",
+   "reponses": [
+    "4 000 + 10 + 6 + 0,2 + 0,005",
+    "4 000 + 100 + 6 + 0,02 + 0,005",
+    "4 000 + 10 + 6 + 2 + 0,05"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On aligne les virgules : 8,40 + 2,75 = 11,15. Les zéros ajoutés à la fin de la partie décimale ne modifient pas la valeur de 8,4.",
+   "question": "Combien vaut 8,4 + 2,75 ?",
+   "reponses": [
+    "10,79",
+    "11,15",
+    "11,05"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La multiplication est prioritaire : 2,5 × 2 = 5. On calcule ensuite 10 − 5 = 5. Le résultat est donc 5.",
+   "question": "Quelle est la valeur de 10 − 2,5 × 2 ?",
+   "reponses": [
+    "15",
+    "5,5",
+    "5"
+   ]
+  }
+ ]
+}

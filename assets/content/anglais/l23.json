@@ -1,0 +1,175 @@
+{
+ "id": "anglais-6e-23",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The comparative of superiority",
+ "duree_min": 20,
+ "objectifs": [
+  "Expliquer le sens du comparatif de supériorité en anglais.",
+  "Former correctement les comparatifs des adjectifs courts et longs.",
+  "Employer les formes irrégulières usuelles et le mot than.",
+  "Écrire et traduire des phrases comparant deux éléments."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The comparative of superiority"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Niveau : 6ème. Dans cette leçon, nous allons apprendre à comparer deux personnes, deux animaux ou deux choses en indiquant que l’un possède une qualité à un degré supérieur à l’autre. Cette structure est utile pour parler, par exemple, de la taille de deux élèves, de la vitesse de deux animaux ou de la longueur de deux routes au Burkina Faso. L’adjectif anglais ne change pas selon le genre ou le nombre du nom : tall peut décrire un garçon ou une fille, une chose ou plusieurs choses."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Comprendre le sens du comparatif de supériorité et reconnaître le mot than.",
+    "Former le comparatif des adjectifs courts en respectant leur orthographe.",
+    "Employer more avec les adjectifs longs et connaître quelques formes irrégulières.",
+    "Construire et traduire correctement une phrase de comparaison."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. Règle générale\nLe comparatif de supériorité sert à dire qu’une personne ou une chose possède davantage une qualité qu’une autre. En français, on exprime souvent cette idée avec plus… que. En anglais, on place le comparatif après le verbe be, puis on ajoute than devant la personne ou la chose avec laquelle on compare. Than signifie que dans cette construction. Le mot than ne varie pas.\n\nLa structure de base est : sujet + be + adjectif au comparatif + than + élément comparé. Le verbe be s’accorde avec le sujet : is avec he, she, it ou un nom singulier ; are avec you, we, they ou un nom pluriel. L’adjectif comparatif reste invariable. On compare normalement deux éléments : A est plus grand que B, ou ce sac est plus lourd que cet autre sac."
+  },
+  {
+   "type": "formule",
+   "texte": "Sujet + be + comparatif de l’adjectif + than + personne ou chose comparée"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Comment former le comparatif\nLa forme dépend de l’adjectif. Pour beaucoup d’adjectifs courts, généralement ceux d’une syllabe, on ajoute -er. Si l’adjectif se termine déjà par e, on ajoute seulement -r. Si un adjectif court se termine par une consonne, une voyelle puis une consonne, on double souvent la consonne finale avant d’ajouter -er : big devient bigger. Cette règle aide à conserver le son court de la voyelle.\n\nQuand l’adjectif se termine par une consonne suivie de y, le y devient i avant -er : happy devient happier. Avec les adjectifs longs, généralement ceux de deux syllabes ou plus, on utilise more devant l’adjectif, sans ajouter -er. On dit donc more beautiful, et non beautifuler. Certains adjectifs de deux syllabes admettent aussi -er ; pour débuter, retiens les formes courantes étudiées dans ton cours et vérifie les nouvelles formes dans un dictionnaire.\n\nCertains adjectifs ont une forme irrégulière qu’il faut mémoriser. On ne forme pas ces comparatifs en ajoutant simplement -er ou more. La comparaison est toujours suivie de than lorsque l’on nomme le deuxième élément."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Adjectif",
+    "Formation du comparatif",
+    "Exemple et traduction"
+   ],
+   "lignes": [
+    [
+     "tall (grand)",
+     "tall + er = taller",
+     "Issa is taller than Adama. (Issa est plus grand qu’Adama.)"
+    ],
+    [
+     "large (grand, vaste)",
+     "large + r = larger",
+     "This classroom is larger than that one. (Cette classe est plus grande que celle-là.)"
+    ],
+    [
+     "big (gros, grand)",
+     "big + g + er = bigger",
+     "The mango is bigger than the orange. (La mangue est plus grosse que l’orange.)"
+    ],
+    [
+     "happy (heureux)",
+     "y devient i : happier",
+     "Awa is happier than Ali. (Awa est plus heureuse qu’Ali.)"
+    ],
+    [
+     "beautiful (beau, belle)",
+     "more + beautiful",
+     "This flower is more beautiful than that one. (Cette fleur est plus belle que celle-là.)"
+    ],
+    [
+     "good (bon, bonne)",
+     "forme irrégulière : better",
+     "This book is better than that book. (Ce livre est meilleur que cet autre livre.)"
+    ],
+    [
+     "bad (mauvais, mauvaise)",
+     "forme irrégulière : worse",
+     "The weather is worse than yesterday. (Le temps est plus mauvais qu’hier.)"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "3. Méthode pour construire une phrase",
+   "items": [
+    "Lis la phrase et repère les deux éléments comparés. Le sujet est le premier élément.",
+    "Choisis l’adjectif qui exprime la qualité : tall, big, beautiful, par exemple.",
+    "Décide si l’adjectif est court ou long. Pour un adjectif court, applique la règle de -er et vérifie son orthographe. Pour un adjectif long, place more devant lui.",
+    "Place le comparatif après be. Vérifie que be s’accorde avec le sujet : Awa is…, les élèves are…",
+    "Ajoute than, puis nomme le deuxième élément. Relis le sens en français pour t’assurer que tu compares bien les deux éléments."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Adjectif court\nIssa is taller than Adama. — Issa est plus grand qu’Adama.\nCommentaire : l’adjectif tall est court. On ajoute -er pour obtenir taller. Le sujet Issa est singulier, donc on utilise is. Than introduit la personne comparée, Adama. La phrase indique qu’Issa a une taille supérieure à celle d’Adama."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Adjectif long\nThe road to Ouagadougou is more dangerous than this road. — La route vers Ouagadougou est plus dangereuse que cette route.\nCommentaire : dangerous est un adjectif long. On place more devant l’adjectif et on ne lui ajoute pas -er. Le premier élément comparé est the road to Ouagadougou ; le second est this road. La traduction française s’accorde avec route, mais l’adjectif anglais dangerous ne change pas."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Forme irrégulière\nThis bag is better than that bag. — Ce sac est meilleur que cet autre sac.\nCommentaire : good signifie bon, mais son comparatif est better, et non gooder ou more good. On utilise is parce que le sujet this bag est singulier. Than introduit le sac auquel on compare le premier. Pour traduire, on peut dire meilleur que ; selon le nom, le français peut aussi employer meilleure que."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone\nUn élève peut écrire more taller than, parce qu’en français il pense à plus grand que et veut traduire plus avec more. C’est une double formation incorrecte : taller contient déjà l’idée de plus. On écrit taller than, sans more. À l’inverse, avec un adjectif long, on écrit more beautiful than, sans ajouter -er. Une autre confusion fréquente est d’écrire that au lieu de than. That signifie généralement ce, cette ou que dans d’autres constructions ; pour comparer avec plus… que, il faut écrire than. Enfin, ne supprime pas le verbe be : on dit Awa is happier than Ali, et non Awa happier than Ali."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nUn adjectif court prend généralement -er ; un adjectif long est précédé de more ; les formes good → better et bad → worse sont irrégulières. La phrase suit l’ordre sujet + be + comparatif + than + élément comparé. N’emploie pas more et -er ensemble. Pense à traduire than par que dans une comparaison."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est taller : tall est un adjectif court auquel on ajoute -er. La phrase complète est Issa is taller than Ali, qui signifie Issa est plus grand qu’Ali. On n’ajoute pas more devant taller.",
+   "question": "Complète : Issa is _____ than Ali. (Issa est plus grand qu’Ali.)",
+   "reponses": [
+    "more tall",
+    "taller",
+    "tall"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est more expensive. Expensive est un adjectif long ; on le fait précéder de more et on ne lui ajoute pas -er. La phrase signifie Ce vélo est plus cher que cette moto.",
+   "question": "Complète : This bicycle is _____ than this motorcycle. (Ce vélo est plus cher que cette moto.)",
+   "reponses": [
+    "expensiver",
+    "more expensiver",
+    "more expensive"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est bigger. Big se termine par consonne-voyelle-consonne ; on double donc le g avant -er. The baobab is bigger than the mango tree signifie Le baobab est plus grand que le manguier.",
+   "question": "Complète : The baobab is _____ than the mango tree. (Le baobab est plus grand que le manguier.)",
+   "reponses": [
+    "bigger",
+    "biger",
+    "more big"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est happier. Le y de happy devient i avant -er. Awa is happier than Kadi signifie Awa est plus heureuse que Kadi. Le verbe is convient au sujet singulier Awa.",
+   "question": "Complète : Awa is _____ than Kadi. (Awa est plus heureuse que Kadi.)",
+   "reponses": [
+    "happyer",
+    "happier",
+    "more happyer"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est better. Good a une forme irrégulière : better. La phrase complète signifie Ce résultat est meilleur que l’autre. Than introduit le deuxième résultat, et l’adjectif anglais ne s’accorde pas.",
+   "question": "Complète : This result is _____ than the other one. (Ce résultat est meilleur que l’autre.)",
+   "reponses": [
+    "gooder",
+    "more good",
+    "better"
+   ]
+  }
+ ]
+}

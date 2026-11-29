@@ -1,0 +1,138 @@
+{
+ "id": "maths-6e-c15-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Repérage dans le plan",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Repérage sur la droite",
+ "duree_min": 45,
+ "objectifs": [
+  "Identifier l’origine, l’unité et le sens positif d’une droite graduée.",
+  "Lire et écrire l’abscisse d’un point, y compris lorsque le point est à gauche de l’origine.",
+  "Placer un point à partir de son abscisse en respectant les graduations et l’échelle.",
+  "Comparer des abscisses et calculer la distance entre deux points."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Repérage sur la droite"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Repérage dans le plan. Dans cette leçon, on apprend à associer un nombre à chaque point d’une droite graduée et à retrouver la position d’un point à partir de son nombre. Un repérage précis exige de connaître l’origine, l’unité et le sens choisi sur la droite."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une droite graduée est une droite sur laquelle on a choisi une origine O, un point I qui fixe l’unité de longueur, et un sens positif. Le segment [OI] est appelé segment unité. On place habituellement I à droite de O : son abscisse est alors 1, tandis que celle de O est 0. À chaque point M de la droite correspond un unique nombre appelé abscisse de M. Réciproquement, chaque nombre correspond à un unique point. Si l’abscisse de M est 2,5, on note M(2,5). Les points situés à gauche de O ont des abscisses négatives ; ceux situés à droite ont des abscisses positives."
+  },
+  {
+   "type": "formule",
+   "texte": "Notation utile : si M a pour abscisse x, on écrit M(x). Le signe de x indique de quel côté de l’origine se trouve M ; sa valeur numérique indique combien de fois le segment unité sépare O de M."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L’origine O a toujours pour abscisse 0 et le point I, choisi pour unité, a pour abscisse 1. Ces deux points permettent de fixer le repérage.",
+    "Sur une droite orientée de gauche à droite, les abscisses augmentent lorsqu’on se déplace vers la droite. Ainsi, si xA < xB, le point A est à gauche du point B.",
+    "Deux points distincts ont des abscisses différentes. Si deux points ont la même abscisse, ils désignent le même point.",
+    "Le signe d’une abscisse dépend du côté de l’origine : il est positif à droite de O et négatif à gauche de O. Une distance, elle, n’est jamais négative.",
+    "Pour calculer la distance entre deux points, on soustrait la plus petite abscisse de la plus grande. La distance obtenue est exprimée en unités de la droite graduée."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour lire ou placer une abscisse"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avant de lire un point, repère les graduations qui indiquent O et I. L’écart entre ces deux points représente une unité, même si la longueur dessinée de cette unité n’est pas un centimètre. Pour placer un point, pars de l’origine et utilise l’abscisse en tenant compte de son signe."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère l’origine O, puis le point I d’abscisse 1. Vérifie le sens positif, indiqué par l’orientation de la droite.",
+    "Détermine la valeur d’une graduation. Si l’intervalle de O à I est partagé en plusieurs intervalles égaux, chaque intervalle vaut une fraction de l’unité.",
+    "Pour lire un point, compte les intervalles entre O et ce point. Si le point est à droite, l’abscisse est positive ; s’il est à gauche, elle est négative.",
+    "Pour placer un point d’abscisse x, pars de O. Avance de x unités vers la droite si x est positif ; pour une abscisse négative, avance de sa valeur numérique vers la gauche.",
+    "Contrôle le résultat : le point doit être du bon côté de O et respecter l’échelle des graduations. Pour deux points, vérifie également que l’ordre gauche-droite correspond à l’ordre de leurs abscisses."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Sur une droite graduée, O et I sont séparés par une graduation, et chaque intervalle vaut une unité. Le point A est situé quatre intervalles à droite de O ; le point B est situé deux intervalles à gauche de O. Pour A, on compte 4 unités dans le sens positif : l’abscisse est +4, que l’on écrit généralement 4. Donc A(4). Pour B, on compte 2 unités dans le sens opposé au sens positif : l’abscisse est −2. Donc B(−2). On constate bien que B est à gauche de O et A à droite."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Le segment unité [OI] mesure 5 cm sur le dessin. Un point C se trouve à 7,5 cm à gauche de O. Il faut comparer la distance OC à la longueur d’une unité : 7,5 ÷ 5 = 1,5. Le point C est donc à 1,5 unité de O. Comme il est à gauche, son abscisse est négative : C(−1,5). Le quotient donne la valeur numérique de l’abscisse ; la position du point donne son signe. Il ne faut donc pas écrire C(1,5)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Les points A et B ont pour abscisses 0,75 et 2,5. Pour les placer, on repère d’abord 0,75 unité à droite de O, puis 2,5 unités à droite de O. Comme 0,75 < 2,5, A est à gauche de B. Pour déterminer leur distance, on soustrait la plus petite abscisse de la plus grande : 2,5 − 0,75 = 1,75. Ainsi, la distance AB vaut 1,75 unité. Elle est positive, même si les deux abscisses sont positives."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — Erreur fréquente. Confondre l’abscisse d’un point avec sa distance à l’origine. Une distance est toujours positive : pour le point C de l’exemple 2, OC vaut 1,5 unité, mais l’abscisse de C est −1,5. Le signe renseigne sur la position par rapport à O, il ne modifie pas la longueur OC. Autre erreur possible : compter les traits au lieu des intervalles. Entre deux graduations consécutives, il y a un intervalle ; c’est cet intervalle qui porte une valeur."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une droite graduée est définie par une origine O, une unité [OI] et un sens positif. O a pour abscisse 0 ; I a pour abscisse 1. À droite de O, les abscisses sont positives ; à gauche, elles sont négatives. L’ordre des points de gauche à droite suit l’ordre croissant des abscisses. Pour calculer une distance, on fait toujours la différence entre la plus grande et la plus petite abscisse."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "À gauche de O, l’abscisse est négative. P est à 4 unités de O, donc son abscisse est −4, et non +4.",
+   "question": "Sur une droite graduée, le sens positif va vers la droite. Le point P est situé 4 unités à gauche de O. Quelle est son abscisse ?",
+   "reponses": [
+    "4",
+    "−4",
+    "0"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une unité mesure 4 cm. La distance OP représente 6 ÷ 4 = 1,5 unité. P étant à droite de O, son abscisse est positive : 1,5.",
+   "question": "Le segment unité [OI] mesure 4 cm. Le point P se trouve à 6 cm à droite de O. Quelle est son abscisse ?",
+   "reponses": [
+    "1,5",
+    "2,5",
+    "−1,5"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Comme 0,6 < 1,8, le point B est à gauche du point A sur une droite dont les abscisses augmentent vers la droite.",
+   "question": "A a pour abscisse 1,8 et B a pour abscisse 0,6. Où se trouve B par rapport à A ?",
+   "reponses": [
+    "À droite de A",
+    "Au même endroit que A",
+    "À gauche de A"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La plus grande abscisse est 2,3 et la plus petite est −1,2. La distance vaut 2,3 − (−1,2) = 3,5 unités. Une distance est positive.",
+   "question": "Les abscisses de A et B sont respectivement −1,2 et 2,3. Quelle est la distance AB ?",
+   "reponses": [
+    "1,1 unité",
+    "3,5 unités",
+    "−3,5 unités"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "De 0 à 1, il y a quatre intervalles égaux. Chaque intervalle vaut 1 ÷ 4 = 1/4. Au troisième trait après 0, l’abscisse vaut 3 × 1/4 = 3/4.",
+   "question": "L’intervalle de 0 à 1 est partagé en quatre intervalles égaux. Le point R est au troisième trait après 0. Quelle est son abscisse ?",
+   "reponses": [
+    "3/4",
+    "1/3",
+    "4/3"
+   ]
+  }
+ ]
+}

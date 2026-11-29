@@ -1,0 +1,130 @@
+{
+ "id": "maths-6e-c3-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogramme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Formule de l'aire du parallélogramme",
+ "duree_min": 8,
+ "objectifs": [
+  "Identifier une base et la hauteur qui lui correspond dans un parallélogramme.",
+  "Calculer l’aire d’un parallélogramme et donner le résultat avec une unité adaptée.",
+  "Déterminer une hauteur à partir de l’aire et de la base.",
+  "Éviter la confusion entre hauteur et côté oblique, et traiter les unités correctement."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Formule de l'aire du parallélogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélogramme. Dans cette leçon, nous apprenons à calculer l’aire d’un parallélogramme à partir de ses dimensions. Cette aire mesure la surface intérieure de la figure. Pour effectuer un calcul juste, il faut distinguer la base de la hauteur qui lui correspond : ces deux longueurs ne sont pas nécessairement deux côtés du parallélogramme."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soit ABCD un parallélogramme. Si [AB] est choisi comme base, la hauteur correspondante est la distance entre les droites parallèles (AB) et (CD). Elle se mesure sur une droite perpendiculaire à ces deux droites. On peut choisir un autre côté comme base, mais il faut alors prendre la hauteur qui lui est associée. Une hauteur n’est donc pas toujours un côté de la figure."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "La hauteur relative à une base est perpendiculaire à cette base et à la droite qui porte le côté opposé.",
+    "Une même figure admet plusieurs choix de base. À chaque choix correspond une hauteur particulière.",
+    "L’aire se calcule avec une base et sa hauteur correspondante. On ne remplace pas la hauteur par le côté oblique, sauf si ce côté est lui-même perpendiculaire à la base.",
+    "L’aire s’exprime en unités d’aire : mm², cm², m², etc. Les deux longueurs utilisées doivent d’abord être exprimées dans une même unité."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Si b désigne la longueur d’une base et h la hauteur correspondante, alors : A = b × h. L’aire A est exprimée dans l’unité d’aire associée à l’unité choisie pour b et h. Par exemple, des longueurs en centimètres donnent une aire en centimètres carrés. Pour retrouver une hauteur lorsque l’aire et la base sont connues, on utilise h = A ÷ b. De même, b = A ÷ h."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode de calcul"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer la base choisie dans l’énoncé ou sur la figure, puis relever sa longueur.",
+    "Repérer la hauteur perpendiculaire à cette base. Si elle n’est pas déjà indiquée, vérifier qu’elle relie bien la base à la droite parallèle qui porte le côté opposé.",
+    "Contrôler les unités. Convertir une longueur si nécessaire afin que la base et la hauteur soient exprimées dans la même unité.",
+    "Écrire la formule adaptée : A = b × h pour calculer l’aire, ou h = A ÷ b si l’aire et la base sont données.",
+    "Effectuer le calcul, ajouter l’unité d’aire et rédiger une phrase qui répond à la question."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Un parallélogramme a pour base 8,5 cm et pour hauteur relative à cette base 4 cm. Calculons son aire. Les deux mesures sont en centimètres, donc le résultat sera en centimètres carrés. A = b × h. A = 8,5 × 4 = 34. L’aire du parallélogramme est 34 cm². On ne donne pas une unité de longueur comme cm, car une aire mesure une surface."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. La base d’un parallélogramme mesure 12 m. Le côté oblique adjacent mesure 7 m et la hauteur relative à la base mesure 5 m. Pour calculer l’aire, on retient 12 m et 5 m : la hauteur est la longueur perpendiculaire à la base. Le côté de 7 m n’est pas la hauteur. A = 12 × 5 = 60. L’aire est 60 m². Le calcul 12 × 7 = 84 m² serait incorrect, car il utiliserait le côté oblique à la place de la hauteur."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un parallélogramme a une aire de 0,96 m² et une base de 1,2 m. Cherchons la hauteur relative à cette base. On utilise h = A ÷ b. h = 0,96 ÷ 1,2 = 0,8. La hauteur mesure 0,8 m, soit 80 cm. Vérification : 1,2 × 0,8 = 0,96 ; on retrouve bien l’aire donnée. L’unité convient aussi : m² ÷ m donne m."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Il ne faut pas confondre la hauteur et le côté incliné. Dans un parallélogramme penché, la hauteur relative à une base est souvent située à l’intérieur, mais elle peut aussi tomber à l’extérieur de la figure : c’est alors la distance perpendiculaire entre les droites qui portent les côtés opposés. Un segment tracé à l’intérieur n’est pas une hauteur s’il n’est pas perpendiculaire à la base. Avant de multiplier, vérifie donc l’angle droit et l’association entre la base choisie et sa hauteur."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Pour calculer l’aire d’un parallélogramme, on multiplie la longueur d’une base par la hauteur correspondante : A = b × h. Base et hauteur doivent être exprimées dans la même unité. Le résultat s’écrit en unités carrées. Si l’aire et la base sont connues, la hauteur se calcule par h = A ÷ b. Le côté oblique ne remplace pas la hauteur."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On utilise A = b × h. Donc A = 10 × 6 = 60. Les mesures étant en centimètres, l’aire est 60 cm².",
+   "question": "Un parallélogramme a une base de 10 cm et la hauteur correspondante de 6 cm. Quelle est son aire ?",
+   "reponses": [
+    "16 cm²",
+    "60 cm²",
+    "60 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La hauteur relative à la base mesure 4 cm. Le côté oblique de 5 cm ne sert pas au calcul. A = 8 × 4 = 32 cm².",
+   "question": "La base mesure 8 cm, le côté oblique adjacent 5 cm et la hauteur relative à cette base 4 cm. Quelle aire faut-il retenir ?",
+   "reponses": [
+    "40 cm²",
+    "20 cm²",
+    "32 cm²"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On cherche la hauteur : h = A ÷ b. Ainsi, h = 54 ÷ 9 = 6 cm. La vérification donne 9 × 6 = 54 cm².",
+   "question": "L’aire d’un parallélogramme est 54 cm² et sa base mesure 9 cm. Quelle est la hauteur correspondante ?",
+   "reponses": [
+    "6 cm",
+    "45 cm",
+    "63 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Il faut exprimer les deux longueurs dans la même unité. 40 cm = 0,4 m. Alors A = 2,5 × 0,4 = 1. L’aire est 1 m².",
+   "question": "Une base mesure 2,5 m et sa hauteur correspondante 40 cm. Quelle est l’aire en m² ?",
+   "reponses": [
+    "100 m²",
+    "10 m²",
+    "1 m²"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le choix de la base impose celui de la hauteur correspondante. Ici, A = 7 × 3,5 = 24,5. L’aire est 24,5 cm².",
+   "question": "Un parallélogramme a une base de 7 cm et la hauteur correspondante de 3,5 cm. Quelle est son aire ?",
+   "reponses": [
+    "10,5 cm²",
+    "24,5 cm²",
+    "21 cm²"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "maths-6e-c7-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Triangle",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Dessins et définitions du triangle",
+ "duree_min": 30,
+ "objectifs": [
+  "Nommer les sommets, les côtés et les angles d’un triangle en respectant les notations géométriques.",
+  "Énoncer et utiliser l’inégalité triangulaire pour décider si trois longueurs permettent de construire un triangle.",
+  "Construire un triangle à la règle et au compas à partir de ses trois longueurs.",
+  "Reconnaître les triangles équilatéraux, isocèles, scalènes et rectangles."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Dessins et définitions du triangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Triangle. En géométrie, un dessin doit respecter les propriétés de la figure représentée. On apprend donc à nommer précisément un triangle, à reconnaître ses caractéristiques et à le construire à partir de mesures données. Les instruments utilisés sont la règle graduée et le compas ; le rapporteur sert à mesurer ou à construire un angle lorsqu’une mesure d’angle est fournie."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un triangle est une figure formée par trois points non alignés, appelés sommets, et par les trois segments qui joignent ces points. Ces segments sont les côtés du triangle. Les trois sommets ne doivent donc pas être sur une même droite : sinon, la figure est aplatie et ne constitue pas un triangle."
+  },
+  {
+   "type": "tableau",
+   "texte": "Vocabulaire et notation pour la figure ABC",
+   "entetes": [
+    "Figure",
+    "Sommets",
+    "Côtés",
+    "Angles"
+   ],
+   "lignes": [
+    [
+     "Triangle ABC",
+     "A, B et C",
+     "[AB], [BC] et [CA]",
+     "angle ABC, angle BCA et angle CAB"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un triangle se nomme à l’aide de ses trois sommets : ABC, BCA ou CAB désignent le même triangle. L’ordre des lettres peut changer, mais les trois sommets doivent être cités. Le segment [AB] désigne le côté lui-même ; AB désigne sa longueur, par exemple AB = 5 cm. Un angle du triangle a pour sommet la lettre du milieu : l’angle ABC a pour sommet B et ses côtés sont les demi-droites [BA) et [BC)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés. Dans tout triangle, la somme des longueurs de deux côtés est strictement supérieure à la longueur du troisième côté. Ainsi, si les côtés sont AB, BC et CA, on a AB + BC > CA, AB + CA > BC et BC + CA > AB. Cette propriété est appelée inégalité triangulaire. Elle permet de vérifier si trois longueurs peuvent former un triangle. Si la somme de deux longueurs est égale à la troisième, les trois points sont alignés : on n’obtient pas un triangle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une autre propriété importante est que la somme des mesures des trois angles d’un triangle vaut 180°. Par exemple, si deux angles mesurent 50° et 60°, le troisième mesure 180° − 50° − 60° = 70°. Cette propriété concerne les angles ; elle ne remplace pas la vérification des longueurs lors d’une construction."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On distingue plusieurs triangles d’après leurs côtés ou leurs angles. Un triangle équilatéral a trois côtés de même longueur. Un triangle isocèle a deux côtés de même longueur : si AB = AC, il est isocèle en A et [BC] est sa base. Un triangle scalène a trois côtés de longueurs différentes. Un triangle rectangle possède un angle droit ; s’il est rectangle en A, son angle BAC mesure 90°. Ces désignations peuvent se combiner : un triangle peut, par exemple, être à la fois rectangle et isocèle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode : construire un triangle connaissant ses trois côtés. 1. Repérer les trois longueurs et choisir les lettres des sommets. 2. Vérifier l’inégalité triangulaire pour les trois paires de côtés. Si une somme est inférieure ou égale au troisième côté, la construction est impossible. 3. Tracer à la règle un côté de référence, de préférence le plus long, et le nommer. 4. Ouvrir le compas à la longueur du deuxième côté ; avec une pointe sur une extrémité du segment, tracer un arc. 5. Régler le compas à la longueur du troisième côté et tracer, depuis l’autre extrémité, un second arc. 6. Le point d’intersection des arcs est le troisième sommet. Le placer d’un seul côté du segment de référence, puis tracer les deux côtés restants à la règle. 7. Nommer les sommets et vérifier les longueurs. Les deux intersections possibles de part et d’autre du segment donnent des dessins symétriques du même triangle."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire un triangle ABC tel que AB = 6 cm, AC = 5 cm et BC = 4 cm. Vérifions d’abord les trois inégalités : 6 + 5 = 11 > 4 ; 6 + 4 = 10 > 5 ; 5 + 4 = 9 > 6. Les longueurs conviennent. À la règle, traçons [AB] de 6 cm. Avec le compas, traçons un arc de centre A et de rayon 5 cm, puis un arc de centre B et de rayon 4 cm. Appelons C l’un de leurs points d’intersection. Relions A à C et B à C. On obtient bien AB = 6 cm, AC = 5 cm et BC = 4 cm. Les trois côtés ayant des longueurs différentes, ABC est scalène."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Peut-on construire un triangle dont les côtés mesurent 2,5 cm, 3,5 cm et 6 cm ? Comparons la somme des deux plus petites longueurs à la plus grande : 2,5 + 3,5 = 6. Or il faudrait obtenir une somme strictement supérieure à 6. L’égalité ne suffit pas : les arcs se rejoindraient sur la droite du côté de 6 cm, sans former un troisième sommet non aligné. La construction est donc impossible."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Construire un triangle ABC isocèle en A avec AB = AC = 5 cm et BC = 6 cm. Vérifions les longueurs : 5 + 5 = 10 > 6 ; 5 + 6 = 11 > 5, et la troisième inégalité donne aussi 6 + 5 = 11 > 5. Traçons [BC] de 6 cm. Avec le compas ouvert à 5 cm, dessinons un arc de centre B puis un arc de centre C. Leur intersection, choisie au-dessus de [BC], est A. Relions A à B et A à C. Comme AB = AC = 5 cm, le triangle est isocèle en A ; [BC], de 6 cm, est sa base."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Vérifier seulement que chaque côté est plus court que la somme des deux autres ne signifie pas que le dessin réalisé est juste : il faut respecter les ouvertures du compas et placer les arcs aux bons centres. Inversement, ne pas vérifier l’inégalité triangulaire peut conduire à commencer une construction impossible. Une égalité, comme 2,5 + 3,5 = 6, ne permet pas de former un triangle."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un triangle a trois sommets, trois côtés et trois angles. Ses sommets ne sont pas alignés. Pour le construire à partir de trois longueurs, vérifier que la somme de deux côtés est toujours strictement supérieure au troisième, puis utiliser la règle et le compas. Équilatéral signifie trois côtés égaux ; isocèle signifie deux côtés égaux ; rectangle signifie un angle droit. La somme des trois angles d’un triangle est 180°."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. Un triangle est formé de trois sommets non alignés et des trois segments qui les joignent. Une figure à quatre côtés est un quadrilatère.",
+   "question": "Quelle affirmation définit correctement un triangle ?",
+   "reponses": [
+    "Une figure formée de quatre segments.",
+    "Une figure formée de trois points non alignés et des segments qui les joignent.",
+    "Trois points situés sur une même droite."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. Il faut 3 + 4 > 8, mais 7 < 8. L’inégalité triangulaire n’est pas respectée ; ces longueurs ne peuvent pas former un triangle.",
+   "question": "Les longueurs 3 cm, 4 cm et 8 cm permettent-elles de construire un triangle ?",
+   "reponses": [
+    "Oui, car les trois longueurs sont différentes.",
+    "Oui, car 3 + 4 est égal à 8.",
+    "Non, car 3 + 4 < 8."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A. AB = AC signifie que deux côtés issus de A ont la même longueur : ABC est isocèle en A. Le côté opposé au sommet A, [BC], est la base.",
+   "question": "Dans le triangle ABC, AB = AC. Comment le classe-t-on ?",
+   "reponses": [
+    "Triangle isocèle en A.",
+    "Triangle isocèle en B.",
+    "Triangle équilatéral."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. Pour construire, on trace d’abord [AB] de 6 cm, puis des arcs de centres A et B et de rayons respectifs 5 cm et 4 cm. Leur intersection fournit C.",
+   "question": "Pour construire AB = 6 cm, AC = 5 cm et BC = 4 cm, quelle étape vient après le tracé de [AB] ?",
+   "reponses": [
+    "Tracer deux droites parallèles à [AB].",
+    "Tracer un cercle de centre A et de rayon 6 cm.",
+    "Tracer des arcs de centres A et B, de rayons 5 cm et 4 cm."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. La somme des angles d’un triangle vaut 180°. Le troisième angle mesure donc 180° − 40° − 65° = 75°.",
+   "question": "Deux angles d’un triangle mesurent 40° et 65°. Quelle est la mesure du troisième ?",
+   "reponses": [
+    "65°",
+    "75°",
+    "105°"
+   ]
+  }
+ ]
+}

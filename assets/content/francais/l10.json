@@ -1,0 +1,139 @@
+{
+ "id": "francais-6e-10",
+ "matiere": "Français",
+ "partie": "Expression écrite",
+ "chapitre": "Expression écrite",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Production d'un texte descriptif",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir le texte descriptif et reconnaître son but.",
+  "Choisir et organiser des détails pertinents.",
+  "Rédiger une description cohérente avec un vocabulaire précis.",
+  "Relire et corriger les accords et la ponctuation."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Production d'un texte descriptif"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Expression écrite. Un texte descriptif présente une personne, un animal, un lieu ou un objet afin que le lecteur puisse se le représenter. Il donne des informations sur son apparence, ses dimensions, ses couleurs, sa position et parfois son caractère ou son utilité. Décrire, ce n'est donc pas seulement nommer : il faut choisir des détails précis et les organiser. Le texte peut faire ressentir une ambiance, par exemple la fraîcheur d'un jardin après la pluie ou l'animation d'un marché."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le sujet indique ce qu'il faut décrire et le cadre dans lequel on le décrit. Avant d'écrire, on observe ou on se représente le sujet, puis on sélectionne les détails utiles. On n'est pas obligé de tout dire : les informations choisies doivent aider le lecteur à imaginer le sujet."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à respecter",
+   "items": [
+    "Choisir un ordre : présenter d'abord l'ensemble, puis les détails, ou suivre un parcours, par exemple de l'entrée au fond d'une cour.",
+    "Employer des mots précis. « Un grand arbre au tronc rugueux » est plus parlant que « un arbre joli ».",
+    "Utiliser surtout le présent quand on décrit ce qui est sous les yeux. Le passé peut convenir si la consigne demande de décrire un lieu autrefois.",
+    "Accorder correctement les adjectifs avec les noms : une cour propre, des murs propres, un arbre majestueux.",
+    "Varier les indications de lieu : près de, au fond, à droite, derrière, au centre.",
+    "Ajouter, si cela convient, des sensations ou une comparaison simple : le bruit des voix, l'odeur du dolo, rouge comme la latérite."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La description doit rester cohérente : chaque phrase apporte un détail en rapport avec le sujet. Les noms et les verbes sont indispensables, mais les adjectifs et les compléments les enrichissent. Il faut éviter les répétitions et les accumulations de détails sans ordre. Une description peut être objective, lorsqu'elle rapporte surtout des faits observables, ou faire connaître l'impression personnelle de celui qui écrit."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de rédaction étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire la consigne et souligner le sujet à décrire ainsi que les précisions demandées : lieu, personne, objet, moment ou longueur.",
+    "Observer ou se rappeler le sujet. Noter quelques détails concrets sur son aspect, sa taille, ses couleurs, sa position, ses sons ou son utilité.",
+    "Classer les notes. Choisir un parcours ou passer de l'ensemble aux parties. Écarter les détails inutiles.",
+    "Préparer un début qui nomme le sujet et le situe. Prévoir ensuite un paragraphe pour le décrire dans l'ordre choisi.",
+    "Rédiger avec des phrases complètes. Relier les détails par des indications de lieu et choisir des verbes précis.",
+    "Relire : vérifier les accords, les temps, la ponctuation, les répétitions et le respect de la consigne."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : décrire la cour de l'école. Consigne : « Décris ta cour en allant de l'entrée vers le fond. » Notes classées : portail en métal, sol rouge, salles de classe, neem à l'ombre, bancs. Texte rédigé : « Dès l'entrée, on voit une vaste cour au sol rouge et poussiéreux. À gauche, les salles de classe alignent leurs murs clairs. Au centre, quelques bancs sont disposés sous un grand neem. Son feuillage épais protège les élèves du soleil. Au fond, un robinet permet de remplir les gourdes. La cour est simple, mais elle est animée aux heures de récréation. » Commentaire : le texte suit le parcours demandé, de l'entrée au fond. Les indications « à gauche », « au centre » et « au fond » guident le lecteur. Les adjectifs précisent l'aspect des éléments."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : décrire un marché. Consigne : « Présente un marché que tu connais. » Notes : étals de légumes, paniers, vendeuses, voix, odeurs d'épices. Texte rédigé : « Le marché de mon quartier s'étend le long d'une rue animée. Sur les étals, des tomates rouges, des oignons violets et des aubergines brillantes sont rangés dans des paniers. Les vendeuses appellent les clients d'une voix forte. Près des épices, une odeur piquante se mêle au parfum des mangues mûres. Les allées sont étroites et toujours fréquentées. » Commentaire : les détails visuels et auditifs rendent le lieu vivant. La dernière phrase donne une impression générale sans interrompre la description."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : décrire une personne. Consigne : « Décris une personne de ton entourage sans raconter sa vie. » Notes : grand-mère, foulard, regard, voix douce, gestes attentifs. Texte rédigé : « Ma grand-mère est une femme de taille moyenne. Elle porte souvent un foulard bleu noué autour de la tête et une robe longue aux couleurs vives. Son visage ridé s'éclaire lorsqu'elle sourit. Elle parle d'une voix calme et pose des gestes attentifs quand elle prépare le repas. Sa présence rend la maison accueillante. » Commentaire : le texte associe des traits physiques à une attitude. La dernière phrase exprime une impression liée aux détails précédents, au lieu de raconter un événement."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : écrire une liste de noms sans phrases, par exemple « le neem, les bancs, les salles, le robinet ». Le lecteur ne sait pas où se trouvent les éléments ni à quoi ils ressemblent. Il faut les relier dans des phrases et préciser leur place. Attention aussi aux accords : on écrit « des mangues mûres », car l'adjectif féminin pluriel s'accorde avec « mangues »."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Je respecte le sujet et les indications de la consigne.",
+    "Je choisis des détails utiles et je les classe dans un ordre clair.",
+    "Je nomme, je situe et je précise avec un vocabulaire adapté.",
+    "Je relis les accords, les temps et la ponctuation."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La description présente les caractéristiques d'un sujet pour aider le lecteur à se le représenter. Elle ne consiste pas principalement à raconter une suite d'événements.",
+   "question": "Quel est le but principal d'un texte descriptif ?",
+   "reponses": [
+    "Raconter une aventure dans l'ordre",
+    "Faire imaginer un sujet au lecteur",
+    "Donner des consignes à suivre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le présent convient pour décrire ce qui est sous les yeux. Un autre temps peut être choisi si la consigne situe la description dans le passé.",
+   "question": "Quel temps emploie-t-on généralement pour décrire ce que l'on observe ?",
+   "reponses": [
+    "Le présent",
+    "Le futur simple",
+    "Le passé antérieur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Suivre un parcours, de l'entrée vers le fond, aide le lecteur à comprendre où se trouvent les éléments décrits.",
+   "question": "Quel ordre convient pour décrire une cour de l'entrée vers le fond ?",
+   "reponses": [
+    "Mélanger les détails au hasard",
+    "Décrire seulement les couleurs",
+    "Suivre le parcours indiqué"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Mûres » est au féminin pluriel pour s'accorder avec « mangues ». Le nom et l'adjectif doivent s'accorder en genre et en nombre.",
+   "question": "Quelle expression est correctement accordée ?",
+   "reponses": [
+    "Des mangues mûr",
+    "Des mangues mûres",
+    "Des mangues mûre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Des détails précis et bien choisis permettent de mieux imaginer le marché. Une accumulation sans ordre rend le texte confus.",
+   "question": "Quelle manière rend la description d'un marché plus claire ?",
+   "reponses": [
+    "Classer les détails et les préciser",
+    "Répéter le même adjectif",
+    "Écrire uniquement des noms"
+   ]
+  }
+ ]
+}

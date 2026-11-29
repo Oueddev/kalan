@@ -1,0 +1,160 @@
+{
+ "id": "ecp-6e-12",
+ "matiere": "ECP",
+ "partie": "L'administration locale",
+ "chapitre": "L'administration locale",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'administration au niveau du village ou du secteur et de la commune",
+ "duree_min": 55,
+ "objectifs": [
+  "Distinguer le village ou le secteur de la commune.",
+  "Identifier les rôles des autorités et des services locaux.",
+  "Expliquer comment un habitant peut participer à la vie communale.",
+  "Adopter un comportement respectueux des règles, des droits et des biens communs."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Chapitre : L'administration locale"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : distinguer le village ou le secteur de la commune ; connaître les rôles des responsables et des services locaux ; comprendre comment les habitants, y compris les enfants, peuvent participer à la vie locale ; adopter des comportements respectueux des règles et des biens communs."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une localité, les habitants ont besoin de services, de règles et de responsables pour organiser la vie collective. L’administration locale contribue à répondre à ces besoins et à appliquer les lois. Elle est proche des populations, mais elle n’agit pas seule : elle travaille dans le cadre fixé par l’État et en lien avec les habitants."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’administration au niveau du village ou du secteur et de la commune désigne l’ensemble des autorités, des services et des structures qui organisent les affaires locales, renseignent la population et contribuent aux services d’intérêt collectif. Elle doit agir dans le respect des lois, de l’intérêt général et des droits de chacun. Elle ne signifie pas que chaque village ou chaque secteur possède les mêmes pouvoirs qu’une commune."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Le village et le secteur : des lieux de proximité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le village est une localité rurale ; le secteur est une partie d’une ville. Ils sont des lieux où les habitants se connaissent, s’informent et expriment leurs besoins. Un village ou un secteur n’est pas, à lui seul, une collectivité territoriale distincte de la commune. La Constitution du Burkina Faso et le Code général des collectivités territoriales reconnaissent notamment la commune et la région comme collectivités territoriales. Le Code général des collectivités territoriales, institué par la loi n° 055-2004/AN du 21 décembre 2004 et modifié depuis, fixe des règles d’organisation et de compétences locales."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un village, le chef de village est une autorité coutumière reconnue par la communauté. Il peut contribuer au dialogue, à la médiation et à la transmission d’informations. Des cadres locaux de concertation et de développement, comme le Conseil villageois de développement lorsqu’il existe, peuvent aider à faire connaître les besoins et à organiser des initiatives. Ils ne remplacent ni la commune ni les services de l’État. En ville, les habitants d’un secteur peuvent s’adresser aux services communaux et aux représentants locaux reconnus. Les fonctions précises de ces représentants dépendent de l’organisation en vigueur : il faut donc se renseigner auprès de la mairie plutôt que leur attribuer des pouvoirs qu’ils n’ont pas."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les responsables et structures de proximité peuvent relayer une demande concernant l’eau, l’assainissement, l’état d’une piste ou la sécurité d’un lieu. Ils encouragent l’entraide et la participation des habitants. Toutefois, ils ne peuvent pas modifier une loi, imposer une sanction sans base légale ou décider seuls de toutes les dépenses publiques. Par exemple, une naissance doit être déclarée auprès du service d’état civil compétent ou d’un centre autorisé, dans les délais prévus par la loi ; le chef de village ne remplace pas l’officier d’état civil."
+  },
+  {
+   "type": "titre",
+   "texte": "3. La commune : l’administration territoriale de proximité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La commune regroupe une population et un territoire comprenant, selon son organisation, des villages ou des secteurs. Le Code général des collectivités territoriales prévoit la gestion des affaires communales dans le cadre de compétences et de ressources définies par les textes. Dans le fonctionnement municipal prévu par le Code, le conseil municipal délibère sur les affaires relevant de la commune et le maire met en œuvre les décisions et dirige l’exécutif communal. Lorsque les textes mettent en place une délégation spéciale, celle-ci exerce provisoirement les fonctions qui lui sont confiées. Il faut donc reconnaître l’autorité compétente dans la situation présente et ne pas confondre les institutions."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La commune participe, selon les compétences que la loi lui attribue et les moyens disponibles, à l’organisation de services et d’équipements utiles : marchés, voies locales, assainissement, espaces publics ou équipements scolaires. Elle peut aussi conduire des actions de développement avec les services de l’État et les habitants. Elle ne remplace pas tous les services nationaux : l’État conserve ses responsabilités, notamment pour faire respecter les lois et assurer les missions qui lui sont réservées. Un représentant de l’État et des services déconcentrés interviennent également dans le territoire selon l’organisation administrative."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les habitants peuvent participer en s’informant, en respectant les décisions prises légalement, en protégeant les équipements communs et en signalant un problème aux responsables compétents. Ils peuvent présenter une demande ou contribuer à une activité collective. Participer ne signifie pas décider à la place des autorités : une demande doit être examinée selon les règles, les priorités et les ressources disponibles. Les filles et les garçons ont aussi le droit d’être protégés, d’aller à l’école et d’exprimer leur avis dans les situations qui les concernent, conformément à la Convention relative aux droits de l’enfant (CDE), notamment ses articles 7, 12 et 28."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Exemples au Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un établissement de Ouagadougou, des élèves remarquent qu’un robinet fuit et que la cour est souvent sale. Ils en parlent d’abord au délégué de classe ou à l’enseignant, sans abîmer le robinet ni accuser un camarade. La direction peut organiser l’entretien de l’école et, si le problème dépasse ses moyens, saisir le service ou l’autorité compétente. Si une solution concerne l’espace public du secteur, la commune peut être sollicitée. Les élèves participent en gardant la cour propre, mais ils ne réparent pas un équipement dangereux sans adulte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un village du Burkina Faso, des habitants constatent qu’un passage est difficile après les pluies. Ils se concertent, exposent le problème à leurs responsables locaux et le transmettent à la mairie ou au service compétent. La commune examine la demande avec les moyens disponibles et peut coordonner une action avec les habitants et les services de l’État. Chacun peut aider de manière volontaire et sûre. Personne ne doit s’approprier l’argent d’une cotisation ni obliger un enfant à participer à un travail dangereux."
+  },
+  {
+   "type": "exemple",
+   "texte": "Le Code de la route du Burkina Faso, loi n° 025-2008/AN du 8 mai 2008, rappelle que la circulation doit respecter des règles de sécurité. Dans un secteur comme dans un village, un élève ne joue pas sur la chaussée, observe les véhicules et traverse avec prudence, si possible à un endroit adapté et accompagné lorsqu’il est jeune. Une difficulté de circulation peut être signalée à un adulte ou à l’autorité compétente ; les habitants ne créent pas eux-mêmes des règles contraires au Code."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Méthode et comportement attendus"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Observer calmement le problème et vérifier les faits, sans rumeur ni injure.",
+    "2. Déterminer s’il concerne l’école, le village, le secteur ou la commune.",
+    "3. En parler à un adulte de confiance ou au responsable compétent, avec des mots respectueux.",
+    "4. Présenter clairement le lieu, le besoin et, si possible, une proposition réaliste.",
+    "5. Respecter la réponse légale, protéger les biens communs et ne pas se mettre en danger."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que le chef de village, un responsable de secteur ou le maire peut tout décider seul. En réalité, chacun agit dans les limites de ses fonctions et des textes. Il ne faut pas non plus confondre la mairie, qui relève de l’administration communale, avec les services de l’État, qui ont leurs missions propres."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le village et le secteur sont des lieux de proximité au sein de la commune ; la commune est une collectivité territoriale. Les autorités locales et les services interviennent selon les compétences prévues par la loi. Les habitants participent, respectent les règles et protègent les biens communs. Les enfants ont des droits et peuvent exprimer leur avis dans les situations qui les concernent."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le village ou le secteur est un lieu de proximité compris dans l’organisation communale ; ce n’est pas, à lui seul, une collectivité territoriale distincte.",
+   "question": "Lequel de ces énoncés est juste ?",
+   "reponses": [
+    "Chaque secteur est une commune indépendante.",
+    "Le village ou le secteur se trouve dans une commune.",
+    "Le village remplace les services de l’État."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Dans le fonctionnement municipal prévu par le Code général des collectivités territoriales, le conseil municipal délibère sur les affaires communales et le maire met en œuvre les décisions. Les situations de délégation spéciale sont prévues par les textes.",
+   "question": "Quel rôle est attribué au conseil municipal dans le fonctionnement municipal ordinaire ?",
+   "reponses": [
+    "Délibérer sur les affaires relevant de la commune.",
+    "Remplacer toutes les autorités de l’État.",
+    "Édicter seul les règles nationales de circulation."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le chef de village peut aider au dialogue et transmettre des informations, mais il ne remplace pas le service d’état civil compétent.",
+   "question": "Où faut-il faire enregistrer une naissance ?",
+   "reponses": [
+    "Uniquement auprès du délégué de classe.",
+    "Auprès de n’importe quel habitant du village.",
+    "Auprès du service d’état civil compétent ou d’un centre autorisé."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La CDE reconnaît notamment à l’enfant le droit d’exprimer son opinion dans les situations qui le concernent, tout en le protégeant et en tenant compte de son âge et de sa maturité.",
+   "question": "Que peut faire un élève face à un problème dans son établissement ?",
+   "reponses": [
+    "Punir lui-même la personne qu’il soupçonne.",
+    "Expliquer le problème à un adulte ou à un responsable compétent.",
+    "Détériorer le matériel pour attirer l’attention."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le Code de la route s’applique à la circulation. L’élève doit éviter de jouer sur la chaussée, traverser prudemment et demander l’aide d’un adulte si nécessaire.",
+   "question": "Quel comportement respecte la sécurité routière ?",
+   "reponses": [
+    "Observer la circulation et traverser avec prudence.",
+    "Jouer sur la chaussée quand il y a peu de véhicules.",
+    "Installer soi-même un panneau sans autorisation."
+   ]
+  }
+ ]
+}

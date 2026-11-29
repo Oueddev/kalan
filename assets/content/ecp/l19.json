@@ -1,0 +1,134 @@
+{
+ "id": "ecp-6e-19",
+ "matiere": "ECP",
+ "partie": "Les problèmes d'environnement",
+ "chapitre": "Les problèmes d'environnement",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les mesures de lutte contre la dégradation de l'environnement",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la dégradation de l’environnement et reconnaître quelques causes et conséquences.",
+  "Citer les responsabilités et textes qui encadrent la protection de l’environnement au Burkina Faso.",
+  "Proposer des gestes adaptés à l’école ou au village et expliquer comment agir sans danger.",
+  "Distinguer une action ponctuelle d’une solution collective durable."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Les problèmes d’environnement. Dans ce chapitre, nous étudions les atteintes à notre cadre de vie et les moyens d’agir pour le préserver. L’environnement comprend les éléments naturels — l’air, l’eau, le sol, les plantes et les animaux — ainsi que les lieux où les personnes vivent, travaillent et apprennent. Le protéger est une responsabilité personnelle et collective."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La dégradation de l’environnement est la détérioration de la qualité de l’air, de l’eau, des sols et des êtres vivants, ou la destruction des ressources naturelles. Elle peut être causée par des phénomènes naturels, mais certaines activités humaines l’aggravent : couper les arbres sans en replanter, jeter les déchets dans la rue ou dans un cours d’eau, brûler des ordures, provoquer un feu de brousse ou gaspiller l’eau. Un milieu dégradé devient moins sain et moins agréable à habiter."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Burkina Faso, les effets sont visibles dans les villes comme dans les villages. Les sachets et autres déchets bouchent les caniveaux ; les eaux stagnantes peuvent favoriser la présence de moustiques. Les fumées des déchets brûlés polluent l’air et peuvent irriter les yeux ou gêner la respiration. Le déboisement, le surpâturage et les feux non maîtrisés fragilisent les sols, qui sont ensuite plus exposés à l’érosion. La sécheresse est aussi un phénomène naturel de notre région : une bonne gestion des sols, des arbres et de l’eau aide toutefois à mieux en limiter les conséquences."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les règles et responsabilités. La Constitution du Burkina Faso reconnaît, à son article 29, le droit à un environnement sain et présente sa protection, sa défense et sa promotion comme un devoir de tous. L’article 30 reconnaît également aux citoyens la possibilité d’agir, notamment par une pétition, contre des actes portant atteinte à l’environnement. Ces principes signifient que l’État, les collectivités, les familles et les élèves ont chacun un rôle ; ils ne signifient pas qu’un élève doit intervenir seul face à un danger."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La loi n° 006-2013/AN du 2 avril 2013 portant Code de l’environnement fixe le cadre général de la protection et de la gestion de l’environnement au Burkina Faso. Le Code général des collectivités territoriales, institué par la loi n° 055-2004/AN du 21 décembre 2004 et modifié depuis, organise les collectivités et leurs responsabilités locales. La commune participe notamment, selon les compétences et les règles applicables, à des services d’assainissement, de gestion des déchets et de protection du cadre de vie. Les habitants peuvent s’informer auprès de leur mairie et respecter les décisions locales."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code de la route burkinabè, issu de la loi n° 025-2008/AN du 6 mai 2008, fixe les règles de circulation et de sécurité routière. Respecter ces règles contribue à des déplacements plus sûrs et à une circulation mieux organisée. Pour éviter les nuisances, chacun doit aussi adopter des gestes responsables : ne pas jeter de déchets depuis un véhicule et veiller à l’entretien de son moyen de transport. Les règles précises sur les nuisances et les déchets peuvent également relever des textes environnementaux et des décisions locales. Enfin, la Convention relative aux droits de l’enfant (CDE), à laquelle le Burkina Faso est partie, demande de tenir compte des dangers de la pollution pour la santé de l’enfant (article 24) et de développer le respect de l’environnement naturel (article 29)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les mesures de lutte sont des gestes et des actions organisés pour prévenir la dégradation, réduire les dommages et réparer ce qui peut l’être. Elles doivent être régulières, adaptées au lieu et menées sans mettre les personnes en danger. Il vaut mieux empêcher un problème avant qu’il ne s’aggrave que nettoyer seulement après coup."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Bien gérer les déchets : déposer les ordures dans les récipients ou lieux prévus, séparer les déchets lorsque cela est organisé, réutiliser ce qui peut l’être et participer aux opérations de nettoyage. Ne pas jeter les déchets dans les caniveaux, les puits ou les cours d’eau. Ne pas brûler les plastiques : la fumée est nuisible.",
+    "Protéger l’eau et l’hygiène : éviter de souiller les points d’eau, utiliser les installations sanitaires disponibles et signaler un robinet qui fuit. Un caniveau n’est pas une poubelle ; il doit rester dégagé pour faciliter l’écoulement des eaux.",
+    "Préserver les arbres et les sols : planter et entretenir des arbres adaptés au milieu, éviter les coupes inutiles, protéger les jeunes plants et limiter les pratiques qui mettent le sol à nu. Les travaux de conservation des eaux et des sols doivent être réalisés avec les adultes et les personnes compétentes.",
+    "Prévenir les feux et protéger les animaux : ne pas allumer de feu près des herbes sèches, ne pas jouer avec des allumettes et avertir rapidement un adulte si un feu se déclare. Respecter les animaux et ne pas détruire leurs abris.",
+    "Agir ensemble : écouter les consignes de l’école, de la mairie et des services compétents, puis participer aux décisions et actions adaptées. Une journée de salubrité ne remplace pas un entretien régulier ni un dispositif convenable de collecte des déchets."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple à l’école. Après la récréation, une classe constate des sachets dans la cour et des feuilles qui bouchent une rigole. Avec l’accord de l’enseignant, les élèves observent les lieux, distinguent les déchets sans danger et préviennent un adulte pour les objets coupants ou inconnus. Ils ramassent seulement ce qu’ils peuvent manipuler sans risque, utilisent les récipients prévus et demandent que la rigole soit dégagée par les personnes chargées de l’entretien. La classe peut ensuite proposer des rappels pour garder la cour propre. Elle ne brûle pas les déchets et ne manipule ni produit chimique ni seringue."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple au village. Des habitants remarquent que des déchets s’accumulent près d’un point d’eau et que des animaux piétinent de jeunes plants. Les élèves en parlent à leurs parents ou à leur enseignant ; ils ne déplacent pas seuls les déchets dangereux et ne s’opposent pas aux adultes. Avec les responsables du village et la commune, la communauté peut convenir d’un lieu de dépôt approprié, organiser une collecte et protéger les plants. À l’approche de la saison sèche, chacun veille à prévenir les feux et à signaler rapidement une fumée suspecte. La solution doit être discutée avec les personnes concernées et suivie dans le temps."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode attendue :",
+   "items": [
+    "Observer calmement le problème : où se trouve-t-il et que voit-on ? Ne pas toucher un produit inconnu, un objet coupant ni un déchet dangereux.",
+    "Informer l’enseignant, un parent ou un autre adulte responsable. Pour un danger important, l’adulte alerte les services compétents ou les responsables locaux.",
+    "Chercher une solution réaliste avec les personnes concernées : qui peut agir, avec quel matériel et à quel moment ? Respecter les consignes d’hygiène et de sécurité.",
+    "Agir sans violence, puis vérifier si le problème revient. Si les déchets réapparaissent, il faut rechercher aussi la cause — par exemple l’absence de collecte ou de récipients — et pas seulement recommencer le nettoyage."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire qu’une action spectaculaire suffit, ou que la protection de l’environnement concerne seulement la mairie. Nettoyer une fois sans empêcher le retour des déchets ne règle pas durablement le problème. À l’inverse, un élève ne doit pas se mettre en danger, accuser publiquement une personne sans preuve ou entreprendre seul une action contre un feu ou un produit toxique. Il observe, adopte de bons gestes et alerte un adulte. Les autorités locales et les services compétents ont leurs responsabilités ; les citoyens peuvent les informer et coopérer dans le respect des règles."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — La dégradation de l’environnement nuit à la santé, aux ressources et au cadre de vie. La Constitution garantit le droit à un environnement sain et fait de sa protection un devoir. Les textes sur l’environnement, les collectivités territoriales et la circulation organisent des règles et des responsabilités. Chacun contribue par des gestes sûrs : ne pas jeter ni brûler les déchets, économiser l’eau, protéger les arbres et prévenir les feux. À l’école ou au village, on observe, on informe un adulte, on agit ensemble et on vérifie le résultat."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La dégradation correspond à la détérioration de la qualité du milieu ou à la destruction de ressources naturelles. Une cour encombrée de déchets en est un exemple.",
+   "question": "Que signifie la dégradation de l’environnement ?",
+   "reponses": [
+    "La transformation d’un lieu en espace toujours plus sain.",
+    "La détérioration du milieu naturel ou du cadre de vie.",
+    "La présence de toute activité humaine."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’article 29 de la Constitution reconnaît le droit à un environnement sain et fait de sa protection un devoir de tous.",
+   "question": "Que dit notamment l’article 29 de la Constitution burkinabè ?",
+   "reponses": [
+    "La protection de l’environnement est un devoir de tous.",
+    "Seuls les élèves doivent protéger l’environnement.",
+    "Les déchets peuvent être déposés dans les caniveaux."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Brûler des plastiques produit une fumée nuisible. Il faut utiliser les moyens de collecte prévus et demander conseil à un adulte si les déchets sont dangereux.",
+   "question": "Que faut-il faire des déchets plastiques ?",
+   "reponses": [
+    "Les brûler dans la cour.",
+    "Les jeter dans le caniveau.",
+    "Les déposer dans le dispositif de collecte prévu."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un élève ne touche pas un objet dangereux et n’intervient pas seul. Il avertit un adulte qui pourra faire appel aux personnes compétentes.",
+   "question": "Que fait un élève qui découvre un produit inconnu ou un objet coupant parmi les déchets ?",
+   "reponses": [
+    "Il le ramasse rapidement à mains nues.",
+    "Il s’en éloigne et prévient un adulte responsable.",
+    "Il le pousse dans une rigole."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une action durable associe les personnes concernées et prévoit un suivi. Il faut aussi chercher pourquoi le problème revient, par exemple si la collecte est insuffisante.",
+   "question": "Pourquoi faut-il vérifier le résultat d’une action de nettoyage ?",
+   "reponses": [
+    "Pour savoir si le problème revient et rechercher une solution durable.",
+    "Pour éviter d’informer les adultes.",
+    "Pour remplacer toutes les règles d’hygiène."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "eps-6e-09",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les lancers : techniques et règles de sécurité",
+ "duree_min": 45,
+ "objectifs": [
+  "Expliquer les règles essentielles et reconnaître un lancer valable ou nul.",
+  "Réaliser un lancer de balle en coordonnant jambes, tronc et bras.",
+  "Appliquer les consignes de sécurité à chaque étape de la pratique.",
+  "Assumer les rôles d’athlète, de juge ou d’arbitre avec impartialité."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L’athlétisme"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le lancer est une activité athlétique dans laquelle un élève projette un engin le plus loin possible, ou vers une cible, en respectant une technique et des règles. En athlétisme officiel, les principaux lancers sont le poids, le disque, le javelot et le marteau. En classe de 6e, on commence généralement avec une balle souple, un ballon léger ou un engin pédagogique. Cette initiation permet d’apprendre les gestes sans utiliser un matériel dangereux. La performance ne dépend pas seulement de la force : elle dépend aussi de l’équilibre, de la coordination, de la direction du lancer et du respect des consignes."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Expliquer les règles essentielles et reconnaître un lancer valable ou nul.",
+    "Réaliser un lancer de balle en coordonnant les jambes, le tronc et le bras.",
+    "Appliquer les consignes de sécurité avant, pendant et après chaque lancer.",
+    "Tenir correctement un rôle d’athlète, de juge ou d’arbitre."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Matériel et organisation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une séance peut se dérouler sur un terrain dégagé, loin des salles de classe, des routes et des habitations. Le professeur délimite une ligne ou une zone de lancer, un secteur de réception et un emplacement d’attente. Avec peu de matériel, on peut employer une balle en mousse, une balle de tennis en bon état ou un petit ballon léger. Des cordes, des traits tracés au sol ou des bouteilles remplies de sable servent de repères, mais jamais de projectiles. On n’utilise pas de pierres, de morceaux de bois pointus, de bouteilles en verre ni d’objets métalliques. Les élèves lancent un par un dans la même direction, sous le contrôle du professeur."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles officielles simplifiées"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une compétition officielle, chaque discipline possède son engin et sa zone réglementaire. Au lancer du poids, l’athlète pousse le poids d’une seule main depuis l’épaule ; il ne le lance pas comme une balle en le tenant derrière la tête. Il reste dans le cercle et ne touche pas le haut de la bordure. Au disque, le lancer se fait également depuis un cercle. Au javelot, l’athlète prend son élan sur une piste et lance derrière une ligne courbe. Pour ces épreuves, l’engin doit tomber dans le secteur de réception prévu. Un lancer qui tombe hors du secteur, ou pour lequel l’athlète franchit la limite de sortie, est nul. Dans les lancers en cercle, l’athlète attend la retombée de l’engin et sort par la moitié arrière du cercle. Au javelot, il ne franchit pas l’arc avant la retombée. La mesure se fait depuis la marque la plus proche laissée par l’engin jusqu’au bord intérieur de la zone de lancement. En classe, le professeur peut adapter la zone et l’engin, mais doit annoncer les mêmes règles à tous. Il ne faut donc pas confondre une activité scolaire avec une compétition officielle."
+  },
+  {
+   "type": "titre",
+   "texte": "Technique de base : lancer une balle au-dessus de l’épaule"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Se placer derrière la ligne, de côté par rapport à la direction du lancer. Pour un droitier, le pied gauche est en avant et le pied droit en arrière ; le gaucher inverse les appuis.",
+    "Tenir la balle dans la main qui lance, sans la serrer excessivement. Garder le regard vers la zone dégagée, et non vers les camarades.",
+    "Plier légèrement les jambes. Reculer le bras lanceur et tourner un peu le tronc, sans perdre l’équilibre. Le bras libre aide à viser.",
+    "Pousser d’abord sur la jambe arrière, avancer le pied opposé au bras lanceur, puis faire tourner le bassin et le tronc vers l’avant.",
+    "Amener le coude en avant et lancer au-dessus de l’épaule. Relâcher la balle vers la direction choisie, sans viser trop haut.",
+    "Accompagner le geste du bras et garder l’équilibre. Ne pas franchir la ligne avant la retombée de la balle."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour le poids, la forme du geste change : l’engin repose près du cou, sous la mâchoire, et la main le pousse vers l’avant. Il ne doit pas être ramené derrière l’épaule ni lancé comme une balle. En 6e, on apprend d’abord cette poussée avec une balle légère, sous la surveillance directe du professeur. On ne pratique pas le javelot véritable sans installation, matériel et encadrement adaptés."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et rôles des élèves"
+  },
+  {
+   "type": "attention",
+   "texte": "La sécurité est une règle obligatoire, pas une option. Avant la séance, le professeur vérifie le terrain, retire les obstacles et désigne le sens des lancers. Les lanceurs attendent derrière la ligne, dans une zone qui ne coupe pas la trajectoire. Personne ne traverse le secteur de réception pendant les lancers. Au signal « Lancer », seul l’élève désigné agit. Au signal « Ramassez », donné seulement lorsque tous les engins sont arrêtés, les élèves avancent en marchant pour récupérer le matériel. Ils rapportent les engins à la main, sans les renvoyer ni les faire rouler vers la ligne. Si un élève ne comprend pas un signal, il reste immobile et demande au professeur."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’athlète écoute le signal, respecte sa zone, réalise son essai et revient par le côté sans gêner le groupe. Le juge observe si l’essai est valable, indique la marque de chute et mesure à partir de la ligne ou du cercle selon l’organisation choisie. L’arbitre, souvent l’enseignant ou un élève désigné, donne les signaux de début et de récupération, vérifie que le secteur est libre et annonce « valable » ou « nul ». Les rôles tournent afin que chacun apprenne à lancer, observer et décider avec impartialité. Un juge ne modifie pas une mesure pour favoriser un camarade."
+  },
+  {
+   "type": "titre",
+   "texte": "Séance pratique possible : environ 45 minutes"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Échauffement, 8 minutes : marche rapide ou petit trot, mouvements des bras, rotations douces du tronc, flexions légères et déplacements sans engin. On rappelle les signaux et les zones.",
+    "Découverte, 7 minutes : par deux, sans lancer, les élèves répètent la position de côté, les appuis décalés et le mouvement du bras. Le partenaire vérifie l’équilibre et le regard vers l’avant.",
+    "Apprentissage, 12 minutes : lancer une balle légère à courte distance vers une zone large. Chaque élève réalise trois essais, récupère seulement au signal et reçoit un conseil précis : avancer le pied opposé, tourner le tronc ou accompagner le bras.",
+    "Défi de précision et de distance, 12 minutes : en équipes, lancer vers une zone cible matérialisée par une corde. On peut compter un point pour une balle qui tombe dans la cible, ou mesurer la meilleure distance avec des pas réguliers. Les équipes changent de rôles à chaque série.",
+    "Retour au calme, 6 minutes : marcher, respirer calmement, ranger le matériel au signal et dire une règle de sécurité ou un point technique appris."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Ces exercices sont aménageables si la classe est nombreuse : plusieurs ateliers peuvent fonctionner, mais chaque atelier doit avoir une seule direction de lancer et un adulte ou un élève responsable clairement désigné. Si l’espace est trop petit, on remplace les lancers par des gestes sans engin ou par des lancers très courts vers un mur dégagé, uniquement si le professeur l’autorise."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "L’erreur fréquente est de lancer seulement avec le bras, pieds côte à côte et corps tourné face à la cible. Le lancer manque alors de coordination et l’élève perd son équilibre. Pour corriger, repartir lentement de la position de côté : pied opposé devant, poussée de la jambe arrière, rotation du bassin, puis action du bras. Une autre erreur dangereuse consiste à courir ramasser la balle avant le signal. L’élève doit alors interrompre immédiatement son action, revenir derrière la ligne et attendre l’autorisation."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Un bon lancer associe appuis, jambes, tronc et bras. L’engin part dans une direction annoncée et tombe dans une zone dégagée. On lance seulement au signal, on attend la retombée de tous les engins et on ne ramasse qu’au signal prévu. En compétition, respecter le cercle ou la ligne, le secteur et les règles propres à l’engin permet de valider l’essai. La sécurité de tous passe avant la distance réalisée."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. Pour un lancer de balle au-dessus de l’épaule, avancer le pied opposé au bras lanceur aide à transférer le poids du corps et à coordonner les jambes, le tronc et le bras.",
+   "question": "Pour un élève droitier qui lance une balle au-dessus de l’épaule, quel pied avance normalement ?",
+   "reponses": [
+    "Le pied droit",
+    "Le pied gauche",
+    "Les deux pieds en même temps"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. Les élèves attendent que tous les engins soient arrêtés et que le signal de récupération soit donné. Courir dans le secteur pendant les lancers expose à une blessure.",
+   "question": "À quel moment les élèves peuvent-ils aller récupérer les balles ?",
+   "reponses": [
+    "Dès qu’un élève a lancé",
+    "Quand ils pensent que le dernier lancer est terminé",
+    "Seulement après le signal de récupération"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A. Au lancer du poids, l’engin est poussé d’une seule main depuis l’épaule. Le tenir derrière la tête et le lancer comme une balle ne respecte pas la technique réglementaire.",
+   "question": "Comment l’athlète doit-il propulser le poids en compétition ?",
+   "reponses": [
+    "Le pousser d’une seule main depuis l’épaule",
+    "Le lancer à deux mains depuis la poitrine",
+    "Le balancer derrière la tête puis le jeter"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. Le juge observe l’essai, signale s’il est valable et peut mesurer la marque selon la consigne. L’arbitre contrôle le déroulement et les signaux. Les élèves doivent être impartiaux et suivre l’organisation annoncée.",
+   "question": "Quel est le rôle principal du juge pendant un atelier de lancer ?",
+   "reponses": [
+    "Lancer à la place de son équipe",
+    "Observer la validité de l’essai et relever la marque",
+    "Donner le signal de départ sans vérifier le secteur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. Un essai officiel doit respecter les limites de la zone de lancement et tomber dans le secteur prévu. Un lancer hors secteur ou avec franchissement d’une limite est nul, même s’il est long.",
+   "question": "Dans un lancer réglementé, qu’est-ce qui peut rendre un essai nul ?",
+   "reponses": [
+    "L’engin tombe loin dans le secteur",
+    "L’athlète attend la retombée avant de sortir",
+    "L’engin tombe hors du secteur de réception"
+   ]
+  }
+ ]
+}

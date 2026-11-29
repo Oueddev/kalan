@@ -1,0 +1,167 @@
+{
+ "id": "svt-6e-12",
+ "matiere": "SVT",
+ "partie": "Le fruit et la graine",
+ "chapitre": "Le fruit et la graine",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Description et différents types de graines",
+ "duree_min": 45,
+ "objectifs": [
+  "Définir le fruit et la graine et expliquer leur origine.",
+  "Décrire les principales parties d’une graine et donner leur rôle.",
+  "Distinguer les graines monocotylédones des graines dicotylédones à partir d’exemples locaux.",
+  "Réaliser une observation simple de graine et relier ses caractères à la germination."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Le fruit et la graine"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une graine est une partie de la plante qui se forme après la fécondation d’un ovule. Elle contient un jeune végétal, appelé embryon, capable de se développer lorsque les conditions sont favorables. Le fruit se forme généralement à partir de l’ovaire de la fleur après la fécondation. Il renferme une ou plusieurs graines et les protège. Ainsi, la graine et le fruit sont liés, mais ils ne désignent pas la même chose : la graine contient l’embryon, tandis que le fruit protège les graines et facilite souvent leur dispersion."
+  },
+  {
+   "type": "titre",
+   "texte": "Description organisée de la graine"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une graine mûre comprend généralement une enveloppe, un embryon et des réserves nutritives. L’enveloppe, souvent appelée tégument, est la peau de la graine. Elle peut être dure, lisse, ridée ou de couleur variable. Elle protège l’embryon contre les chocs, le dessèchement et certaines attaques. À l’intérieur se trouve l’embryon, c’est-à-dire la jeune plante en miniature. Sa radicule donnera la racine ; sa tigelle et sa plumule formeront la tige et les premières feuilles. Les cotylédons sont des parties de l’embryon qui peuvent contenir des réserves. Chez certaines graines, comme le niébé, ces réserves sont surtout dans les cotylédons ; chez les céréales, elles sont principalement dans une partie appelée albumen."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie observée",
+    "Description et rôle"
+   ],
+   "lignes": [
+    [
+     "Tégument",
+     "Enveloppe extérieure qui protège la graine."
+    ],
+    [
+     "Embryon",
+     "Jeune plante comprenant notamment une radicule et une plumule."
+    ],
+    [
+     "Réserves",
+     "Nourriture utilisée par l’embryon au début de son développement."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On distingue aussi les graines selon le nombre de cotylédons. Une graine à un seul cotylédon est dite monocotylédone : c’est le cas du mil et du sorgho. Une graine à deux cotylédons est dite dicotylédone : c’est le cas du niébé, du néré et du karité. Ces différences ne se voient pas toujours à l’extérieur ; il faut parfois ouvrir la graine pour les observer. La forme, la taille et la couleur ne suffisent donc pas à déterminer le type d’une graine."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés et rôles du fruit et de la graine"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La graine permet à la plante de se reproduire : si elle germe, son embryon donne une nouvelle plante.",
+    "Les réserves de la graine nourrissent l’embryon pendant les premiers jours de la germination, avant que la jeune plante ne puisse suffisamment se nourrir elle-même.",
+    "Le fruit protège les graines en développement. Selon sa forme et ses caractéristiques, il peut aussi aider à les disperser : par les animaux, le vent, l’eau ou les activités humaines.",
+    "Une graine mûre peut rester au repos et conserver sa capacité à germer pendant un certain temps. Pour germer, elle doit être vivante et disposer notamment d’eau, d’air et d’une température favorable.",
+    "Les graines ont également une grande importance pour les populations : le mil et le sorgho servent à l’alimentation, tandis que les graines du néré sont utilisées dans la préparation du soumbala. Les graines de karité fournissent une matière grasse utilisée pour fabriquer le beurre de karité."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’observation"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Matériel : quelques graines de niébé ou de néré, une graine de sorgho, de l’eau, une soucoupe et, si possible, une loupe. Faire tremper une graine de niébé ou de néré pendant plusieurs heures afin de ramollir son enveloppe.",
+    "Observer d’abord la graine entière. Noter sa forme, sa couleur, sa taille et l’aspect de son enveloppe. Comparer ces caractères avec ceux du grain de sorgho.",
+    "Avec l’aide de l’enseignant, retirer délicatement l’enveloppe de la graine ramollie. Ne pas utiliser seul un couteau ou un objet pointu.",
+    "Écarter doucement les deux cotylédons du niébé. Repérer le petit embryon et, si possible, distinguer la radicule de la plumule. Observer également les réserves présentes dans les cotylédons.",
+    "Dessiner ce qui a été observé, ajouter un titre et légender les parties reconnues. Pour compléter l’observation, placer d’autres graines sur du coton humide et les suivre chaque jour : l’apparition de la radicule marque le début de la germination."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : le karité"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le karité est un arbre présent dans de nombreuses régions du Burkina Faso. Son fruit est charnu et contient généralement une grosse graine. La graine possède une enveloppe protectrice et un embryon avec deux cotylédons : c’est donc une graine dicotylédone. Elle contient des réserves riches en matière grasse, utilisées pour produire le beurre de karité. Le fruit peut être consommé par les humains ou les animaux ; ceux-ci peuvent contribuer à disperser les graines. Le néré offre un autre exemple local de plante dicotylédone : son fruit est une gousse contenant plusieurs graines."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : le sorgho"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le sorgho est une céréale cultivée dans de nombreuses zones du Burkina Faso. Ce que l’on appelle couramment son grain est très petit et sec. Il contient une graine à un cotylédon, donc monocotylédone, et des réserves riches en amidon. En botanique, le grain de sorgho est un fruit particulier appelé caryopse : l’enveloppe du fruit est étroitement liée à celle de la graine. Il est donc difficile de séparer les deux. Le mil possède lui aussi des grains de type caryopse et des graines monocotylédones."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne pas appeler graine tout ce qui est petit et sec, ni confondre systématiquement le grain d’une céréale avec une graine isolée. Chez le sorgho et le mil, le grain est un fruit entier de type caryopse, dans lequel la graine est étroitement associée à la paroi du fruit. Pour les reconnaître, on observe leur origine, leur organisation et, si nécessaire, leur intérieur."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une graine provient d’un ovule fécondé et contient un embryon, des réserves et une enveloppe protectrice. Un fruit provient généralement de l’ovaire de la fleur et protège une ou plusieurs graines. Le mil et le sorgho ont une graine monocotylédone ; le karité, le néré et le niébé ont une graine dicotylédone. Pour germer, une graine vivante a besoin d’eau, d’air et d’une température favorable."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La graine se forme à partir d’un ovule fécondé et contient l’embryon. Le fruit se forme généralement à partir de l’ovaire et protège une ou plusieurs graines.",
+   "question": "Quelle affirmation distingue correctement la graine du fruit ?",
+   "reponses": [
+    "La graine est l’enveloppe extérieure du fruit.",
+    "La graine contient l’embryon et le fruit protège la ou les graines.",
+    "Le fruit est toujours une graine qui n’a pas germé."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le sorgho est une céréale monocotylédone : sa graine possède un seul cotylédon. Le karité et le néré ont deux cotylédons.",
+   "question": "À quelle catégorie appartient la graine de sorgho ?",
+   "reponses": [
+    "À la catégorie des graines monocotylédones.",
+    "À la catégorie des graines dicotylédones.",
+    "À aucune catégorie, car le sorgho n’a pas de graine."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La radicule est la partie de l’embryon qui donnera la racine. La plumule forme la tige et les premières feuilles.",
+   "question": "Quelle partie de l’embryon donnera la racine ?",
+   "reponses": [
+    "Le tégument.",
+    "L’albumen.",
+    "La radicule."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une graine vivante a besoin d’eau, d’air et d’une température favorable pour germer. L’eau seule ne suffit pas.",
+   "question": "Quelles conditions favorisent la germination d’une graine ?",
+   "reponses": [
+    "Uniquement beaucoup de lumière.",
+    "De l’eau, de l’air et une température favorable.",
+    "Uniquement un sol très riche en engrais."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le grain de sorgho est un caryopse, c’est-à-dire un fruit dans lequel la paroi du fruit est étroitement liée à l’enveloppe de la graine. Le grain entier n’est donc pas une graine isolée au sens botanique.",
+   "question": "Que désigne le grain de sorgho en botanique ?",
+   "reponses": [
+    "Un fruit de type caryopse contenant une graine liée à sa paroi.",
+    "Un fruit charnu contenant toujours plusieurs graines séparées.",
+    "Un embryon sans enveloppe ni réserves."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "eps-6e-04",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La course de vitesse",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la course de vitesse et identifier les principales règles du sprint.",
+  "Réaliser un départ, une accélération et un franchissement de ligne maîtrisés.",
+  "Courir dans un espace organisé en respectant les consignes de sécurité.",
+  "Tenir correctement les rôles d’athlète, de juge et d’arbitre."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L’athlétisme"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La course de vitesse est une course athlétique sur une distance courte, que l’on parcourt le plus rapidement possible, du départ jusqu’à la ligne d’arrivée. Le coureur cherche à accélérer vite, à maintenir sa vitesse et à franchir la ligne sans ralentir trop tôt. En classe de 6ème, on travaille surtout sur des distances adaptées, par exemple 20, 30 ou 40 mètres, mesurées avec des pas ou une corde si l’on ne dispose pas de ruban métrique. La performance dépend de la réaction au signal, de la poussée des jambes, de la coordination des bras et des jambes, et de la maîtrise de l’effort."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement : apprendre à courir vite et en sécurité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La vitesse n’est pas seulement une question de force. Le coureur doit se concentrer, écouter le signal, s’élancer sans hésiter et courir dans son couloir. Pendant une course courte, il ne faut pas chercher à parler ni à regarder les autres. Le regard reste dirigé vers l’avant. Le coureur court jusqu’à la ligne d’arrivée, puis ralentit progressivement après celle-ci. Il ne s’arrête pas brusquement sur la ligne, car un autre élève peut arriver derrière lui."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Courir vite sur une distance courte en respectant un signal de départ.",
+    "Adopter une position de départ et une foulée efficaces.",
+    "Respecter son couloir, la ligne d’arrivée et les consignes de sécurité.",
+    "Assumer les rôles d’athlète, de juge ou d’arbitre avec honnêteté."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles de course expliquées simplement"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une compétition officielle de sprint jusqu’à 400 mètres, le départ se prend accroupi avec des starting-blocks. Les commandements sont « À vos marques », puis « Prêts », suivis du signal de départ. À l’école, en l’absence de matériel ou pour les premiers apprentissages, le professeur peut autoriser un départ debout. Il annonce alors clairement la position attendue et donne un signal net, par exemple un coup de sifflet ou un claquement de mains. Il ne faut jamais partir avant le signal. En compétition officielle, un faux départ entraîne généralement la disqualification de son auteur ; dans une séance d’apprentissage, l’enseignant peut faire recommencer pour corriger le départ."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chaque coureur doit rester dans le couloir qui lui est attribué et ne pas gêner un autre concurrent. La course se termine lorsque le torse franchit le plan vertical de la ligne d’arrivée : la tête, les bras ou les jambes ne déterminent pas le classement. Le juge observe l’ordre d’arrivée et l’arbitre veille au respect des règles. À l’école, on peut retenir les temps au chronomètre, mais les élèves doivent comprendre qu’un temps est une mesure et non une raison de se moquer d’un camarade. Le résultat peut aussi être établi par classement, surtout si le matériel est limité."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L’athlète écoute les consignes, respecte son couloir, fournit son effort et revient en marchant à l’extérieur de la zone de course.",
+    "Le juge de départ vérifie que les coureurs sont prêts, donne le signal convenu et signale un départ anticipé.",
+    "Le juge d’arrivée observe le passage du torse et note l’ordre d’arrivée ou le temps.",
+    "L’arbitre, qui peut être l’enseignant ou un élève désigné, rappelle les règles, vérifie qu’aucun coureur n’est gêné et fait reprendre une course si un incident compromet l’équité ou la sécurité. Les rôles tournent afin que chacun apprenne à courir et à juger."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Technique : du départ à l’arrivée"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Au départ debout, placer un pied devant l’autre, pieds écartés à la largeur du bassin. Plier légèrement les jambes, pencher le buste vers l’avant et garder le regard au sol, quelques mètres devant soi. Les bras sont pliés, l’un devant et l’autre derrière.",
+    "Au signal, pousser fortement sur le pied arrière et projeter le genou de la jambe avant vers l’avant. Les premiers pas sont rapides et puissants. Le buste reste incliné au début, puis se redresse progressivement ; il ne faut pas se relever d’un seul coup.",
+    "Pendant la course, poser le pied sous le bassin, pousser vers l’arrière et avancer avec des foulées dynamiques. Les bras se balancent d’avant en arrière, coudes pliés, sans croiser largement devant la poitrine. Les épaules restent relâchées et le visage détendu.",
+    "À l’approche de l’arrivée, continuer à courir et franchir la ligne sans ralentir. On peut incliner légèrement le torse au dernier moment, mais il ne faut ni sauter ni se jeter trop tôt. Après la ligne, ralentir progressivement en gardant le contrôle."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Les starting-blocks, lorsqu’ils sont disponibles et utilisés sous la surveillance du professeur, permettent un départ accroupi : les mains sont placées derrière la ligne, les pieds appuyés sur les blocs et le bassin relevé au commandement « Prêts ». L’élève pousse sur les deux jambes au signal. Il ne faut pas s’installer sur les blocs sans autorisation ni les déplacer pendant une course."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et organisation pratique"
+  },
+  {
+   "type": "attention",
+   "texte": "Avant la séance, le professeur et les élèves vérifient que le sol est plat, sec et sans pierres, trous ou objets coupants. Les limites des couloirs et la ligne d’arrivée sont tracées à la craie ou matérialisées avec des repères visibles. Il faut prévoir une zone de ralentissement assez longue après l’arrivée et interdire aux élèves de traverser la piste pendant une course. On commence par un échauffement progressif : marche et petit trot, mobilisation des articulations, puis quelques accélérations légères. Les élèves portent des chaussures adaptées, respectent les distances entre les départs et boivent de l’eau pendant les pauses. Si un élève ressent une douleur, il s’arrête et avertit l’enseignant."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples d’exercices d’apprentissage"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Séance réalisable avec peu de matériel : utiliser une craie, quelques cailloux ou bouteilles vides comme repères, et un sifflet ou un claquement de mains comme signal. Après l’échauffement, les élèves se répartissent en groupes. Une séance de 50 à 60 minutes peut suivre cette progression :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Réaction au signal : espacés dans leur couloir, les élèves partent sur un signal sonore et courent 10 à 15 mètres. Faire plusieurs passages en gardant du repos entre les essais.",
+    "Départ et accélération : depuis un départ debout, courir 20 mètres en cherchant à pousser fort lors des premiers appuis, puis revenir en marchant par l’extérieur.",
+    "Coordination : sur 20 à 30 mètres, courir avec des bras actifs et un regard dirigé vers l’avant. Un observateur donne un conseil précis à son partenaire, par exemple « balance les bras vers l’avant et l’arrière ».",
+    "Course complète : organiser des courses de 30 ou 40 mètres par petits groupes, avec un couloir par élève. Un élève donne le départ, un autre juge l’arrivée et un troisième note les résultats ; les rôles changent à chaque passage.",
+    "Retour au calme : marcher, respirer calmement et faire un bilan sur la règle la mieux respectée et le geste à améliorer."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Pour comparer les progrès sans chronomètre, placer une ligne de départ et une ligne d’arrivée, puis observer si l’élève arrive avant son propre repère ou s’il améliore son classement. Si un seul chronomètre est disponible, le juge annonce le temps, tandis que les autres élèves restent derrière la zone de départ. Un chronométrage précis n’est pas nécessaire pour apprendre une bonne technique."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à se redresser immédiatement au départ ou à faire de très grandes foulées en tendant le pied loin devant. Cela freine la course et déséquilibre l’élève. Pour corriger, partir à vitesse modérée sur 10 mètres, garder le buste incliné pendant les premiers pas et pousser le sol vers l’arrière. Une autre erreur est de regarder les autres coureurs : il faut fixer l’espace devant soi et rester dans son couloir. Enfin, ne pas ralentir avant la ligne ; continuer à courir jusqu’à l’avoir franchie."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "items": [
+    "La course de vitesse consiste à parcourir rapidement une distance courte, du départ jusqu’à l’arrivée.",
+    "Au signal seulement, pousser sur les jambes et accélérer progressivement.",
+    "Courir dans son couloir, ne pas gêner les autres et franchir la ligne avec le torse.",
+    "Ralentir après l’arrivée, jamais au milieu de la course, et respecter les consignes de sécurité.",
+    "Être athlète, juge ou arbitre demande de l’attention, de l’équité et du respect."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La course de vitesse consiste à parcourir le plus rapidement possible une courte distance, du départ à l’arrivée. Elle ne consiste pas à courir longtemps à allure régulière.",
+   "question": "Quel est le but principal de la course de vitesse ?",
+   "reponses": [
+    "Courir longtemps sans se fatiguer.",
+    "Parcourir rapidement une distance courte.",
+    "Sauter le plus loin possible."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le coureur doit attendre le signal avant de partir. Un départ anticipé est un faux départ et ne respecte pas la règle ; en séance d’apprentissage, le professeur peut faire recommencer pour corriger le geste.",
+   "question": "À quel moment l’athlète doit-il partir ?",
+   "reponses": [
+    "Dès qu’il voit un autre élève bouger.",
+    "Avant le signal pour prendre de l’avance.",
+    "Après le signal convenu."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les bras pliés et actifs accompagnent le mouvement des jambes. Leur balancement d’avant en arrière aide à garder le rythme et l’équilibre.",
+   "question": "Comment les bras doivent-ils accompagner la course ?",
+   "reponses": [
+    "Ils se balancent d’avant en arrière, coudes pliés.",
+    "Ils restent croisés devant la poitrine.",
+    "Ils sont tendus et immobiles le long du corps."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le classement est déterminé par le passage du torse au plan vertical de la ligne. La tête, les mains et les pieds ne déterminent pas l’arrivée.",
+   "question": "Quelle partie du corps détermine le franchissement de la ligne d’arrivée ?",
+   "reponses": [
+    "La tête.",
+    "Le torse.",
+    "La main tendue vers l’avant."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Après la ligne, il faut ralentir progressivement dans la zone prévue, sans s’arrêter brusquement. Cela limite les risques de collision et permet à chacun de finir sa course en sécurité.",
+   "question": "Que faut-il faire juste après avoir franchi l’arrivée ?",
+   "reponses": [
+    "S’arrêter net sur la ligne.",
+    "Traverser immédiatement les autres couloirs.",
+    "Ralentir progressivement après la ligne."
+   ]
+  }
+ ]
+}

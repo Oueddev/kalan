@@ -1,0 +1,156 @@
+{
+ "id": "technologie-6e-11",
+ "matiere": "Technologie",
+ "partie": "L'information et le numérique",
+ "chapitre": "L'information et le numérique",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Internet et la recherche de l'information",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir une information numérique et distinguer Internet, le Web, un navigateur et un moteur de recherche.",
+  "Formuler une question de recherche et choisir des mots-clés adaptés.",
+  "Analyser la pertinence et la fiabilité d’une source, puis reformuler l’information avec ses propres mots.",
+  "Appliquer des règles simples de sécurité et de respect lors d’une recherche en ligne."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : L'information et le numérique"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une information est un renseignement qui aide une personne à connaître un fait, à comprendre une situation ou à prendre une décision. Pour être utile, elle doit être compréhensible et répondre à un besoin. Par exemple, savoir qu’une lampe solaire doit être placée au soleil pendant la journée peut aider à mieux l’utiliser. Le numérique désigne les techniques qui permettent de créer, traiter, conserver et transmettre des informations à l’aide d’appareils électroniques. Un téléphone peut ainsi afficher un texte, enregistrer une voix, montrer une photo ou envoyer un message."
+  },
+  {
+   "type": "titre",
+   "texte": "Les informations dans le numérique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une information numérique peut prendre plusieurs formes : texte, image, son ou vidéo. Elle est stockée dans un appareil ou sur un service accessible par un réseau. Un fichier peut être gardé dans la mémoire d’un téléphone, sur une clé USB ou sur un ordinateur. Pour retrouver un fichier, il faut lui donner un nom reconnaissable et le ranger dans un dossier adapté. Par exemple, une élève peut créer un dossier intitulé Technologie et y conserver une photo de son travail sur le vélo."
+  },
+  {
+   "type": "exemple",
+   "texte": "Les objets courants peuvent eux aussi être le sujet d’une recherche d’information. On peut chercher comment gonfler correctement un pneu de vélo, pourquoi une moto doit être entretenue, ou comment utiliser un moulin à mil sans se blesser. On peut aussi rechercher les conditions d’utilisation d’une lampe solaire, les fonctions d’un téléphone ou les matériaux employés pour fabriquer une charrette. Dans chaque cas, il faut formuler une question précise et chercher des explications adaptées. Une recherche ne remplace pas les conseils d’un adulte ou d’un réparateur pour une opération dangereuse."
+  },
+  {
+   "type": "titre",
+   "texte": "Internet et la recherche"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Internet est un vaste réseau qui relie des appareils dans de nombreux pays. Il permet notamment d’échanger des messages et d’accéder à des pages et à des services. Le Web est l’un de ces services : on le consulte souvent avec un navigateur, par exemple sur un téléphone ou un ordinateur. Un moteur de recherche aide à repérer des pages du Web à partir des mots saisis. Le navigateur, le moteur de recherche et Internet ne sont donc pas la même chose. Pour se connecter, on peut utiliser, selon ce qui est disponible, les données mobiles ou le Wi-Fi d’une maison, d’une école ou d’un lieu équipé."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour chercher, on commence par transformer son besoin en question. Si l’on veut comprendre comment une lampe solaire produit de la lumière, on peut saisir les mots importants : fonctionnement lampe solaire. Des mots trop nombreux ou une phrase entière peuvent parfois donner des résultats moins utiles. On ouvre ensuite un résultat et on lit la page, au lieu de s’arrêter au titre ou à l’image. Si les résultats ne répondent pas à la question, on reformule les mots ou on ajoute un détail, comme fonctionnement lampe solaire panneau."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine un schéma qui se lit de gauche à droite. À gauche, l’élève écrit sa question. Une flèche mène à un téléphone ou à un ordinateur, où il utilise un navigateur et un moteur de recherche avec une connexion à Internet. Une autre flèche mène vers plusieurs pages, qui représentent différentes sources. Enfin, une flèche revient vers l’élève : il lit, compare les informations et garde seulement celles qui répondent à sa question. Le schéma montre qu’une recherche est un aller-retour entre une question, des sources et une réponse vérifiée."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’une information"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Préciser le besoin. Écrire une question à laquelle on veut répondre, par exemple : à quoi sert le panneau d’une lampe solaire ? Une question précise évite de chercher des informations sans rapport.",
+    "2. Choisir des mots-clés. Garder les mots essentiels et les saisir sans faute si possible. Pour une recherche sur l’entretien d’un vélo, essayer entretien vélo ou vérifier pneu vélo. Si le résultat est trop général, ajouter un mot.",
+    "3. Examiner la source. Repérer qui a publié l’information : une école, un service public, un fabricant, un spécialiste ou une personne inconnue. Vérifier si la page donne une date et si son auteur semble compétent sur le sujet.",
+    "4. Lire et comparer. Chercher dans le texte les éléments qui répondent réellement à la question. Comparer avec une autre source fiable. Si deux pages se contredisent, ne pas choisir au hasard : demander conseil à l’enseignant ou à un adulte.",
+    "5. Reformuler et noter la source. Expliquer avec ses propres mots ce que l’on a compris, sans copier tout le texte. Pour un devoir, noter le nom du site ou du document et, si possible, la date de consultation. Une image trouvée en ligne a également un auteur et ne doit pas être présentée comme la sienne."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Analyser, ce n’est pas seulement trouver une page. Il faut se demander si son contenu est utile, compréhensible et crédible. Une page qui décrit les pièces d’un moulin à mil peut être utile pour un exposé, mais pas forcément adaptée à une question sur son entretien. Il faut aussi distinguer un fait d’une opinion ou d’une publicité. Une annonce qui vante une moto cherche à attirer un acheteur ; elle ne présente pas nécessairement une comparaison neutre. Enfin, on ne peut pas vérifier une information uniquement parce qu’elle est populaire ou placée en premier dans les résultats."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et bon usage"
+  },
+  {
+   "type": "attention",
+   "texte": "Pendant une recherche, protège tes informations personnelles. Ne publie pas ton adresse, ton numéro de téléphone, ton mot de passe, le nom de ton école accompagné de détails privés, ni une photo sans l’accord des personnes concernées. Un mot de passe doit rester secret : ne l’envoie pas dans un message et ne le communique pas à un inconnu. Si un site demande une information personnelle, propose un achat ou affiche un message inquiétant, arrête-toi et demande l’aide d’un adulte. N’ouvre pas les liens ou les fichiers envoyés par une personne inconnue. Sur un appareil partagé, ne laisse pas ton compte ouvert et déconnecte-toi après usage. Respecte aussi les autres : écris poliment et ne transfère pas une rumeur."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire que le premier résultat affiché est toujours le meilleur et qu’il dit forcément vrai. Certains résultats sont des publicités ; d’autres peuvent être anciens, incomplets ou publiés par une source peu fiable. Il faut lire, vérifier l’auteur et comparer avant de réutiliser une information."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Une recherche efficace part d’une question claire, utilise des mots-clés et conduit à des sources que l’on examine. Internet relie des appareils ; un navigateur permet de consulter le Web et un moteur de recherche aide à trouver des pages. Il faut vérifier les informations, les reformuler, citer leur origine et protéger sa vie privée."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte : une information est un renseignement qui aide à comprendre ou à agir. Le téléphone est un appareil qui peut la conserver ou la transmettre, mais ce n’est pas la définition d’une information.",
+   "question": "Qu’est-ce qu’une information ?",
+   "reponses": [
+    "Un appareil électronique utilisé pour appeler.",
+    "Un renseignement qui aide à comprendre une situation ou à décider.",
+    "Uniquement une image enregistrée sur un téléphone."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse A est correcte. Internet relie des appareils en réseau. Le navigateur sert à consulter des pages et le moteur de recherche aide à les repérer.",
+   "question": "Quel énoncé décrit Internet ?",
+   "reponses": [
+    "Un réseau qui relie des appareils et permet des échanges.",
+    "Un appareil qui remplace le téléphone.",
+    "Un document particulier consacré au vélo."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse C est correcte : des mots-clés précis aident à obtenir des résultats liés au besoin. Une phrase vague comme aide-moi peut mener à des pages sans rapport.",
+   "question": "Quels mots-clés conviennent le mieux pour chercher comment fonctionne une lampe solaire ?",
+   "reponses": [
+    "Je veux tout savoir.",
+    "Objet au Burkina.",
+    "Fonctionnement lampe solaire."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte. On vérifie qui a publié la page, sa date et la qualité de son contenu, puis on compare si nécessaire. La première position ne garantit pas la fiabilité.",
+   "question": "Que faire pour vérifier une information trouvée en ligne ?",
+   "reponses": [
+    "La recopier dès qu’elle apparaît en premier.",
+    "Examiner la source et comparer avec une autre source fiable.",
+    "Choisir la page qui contient le plus de photos."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse A est correcte. Les mots de passe et les coordonnées personnelles doivent rester protégés. En cas de demande inquiétante, il faut arrêter et demander l’aide d’un adulte.",
+   "question": "Que faut-il faire si un site inconnu demande ton mot de passe ?",
+   "reponses": [
+    "Ne pas le communiquer et demander conseil à un adulte.",
+    "L’envoyer rapidement pour continuer la recherche.",
+    "Le publier dans un commentaire pour obtenir une réponse."
+   ]
+  }
+ ]
+}

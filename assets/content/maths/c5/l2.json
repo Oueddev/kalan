@@ -1,0 +1,166 @@
+{
+ "id": "maths-6e-c5-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Entiers et décimaux positifs, opérations",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Sens et techniques des opérations",
+ "duree_min": 10,
+ "objectifs": [
+  "Choisir l’opération correspondant à une relation quantitative.",
+  "Connaître et utiliser les propriétés des opérations.",
+  "Calculer avec des entiers et des décimaux positifs.",
+  "Respecter les priorités et contrôler les résultats."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Sens et techniques des opérations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Entiers et décimaux positifs, opérations. Dans ce cours, on apprend à choisir une opération adaptée à une situation, à calculer avec des entiers et des nombres décimaux positifs, puis à contrôler la cohérence du résultat."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Choisir une opération à partir des relations entre les nombres d’un énoncé.",
+    "Utiliser les propriétés des opérations et respecter les priorités de calcul.",
+    "Effectuer correctement des calculs avec des nombres décimaux positifs.",
+    "Vérifier un résultat par estimation ou à l’aide d’une opération inverse."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une opération est un calcul qui, à partir d’un ou de plusieurs nombres appelés opérandes, produit un résultat appelé résultat de l’opération. Le sens d’une opération est la relation quantitative qu’elle représente dans une situation : réunir des quantités, répéter une même quantité, comparer deux valeurs ou répartir une quantité. L’opération choisie doit traduire cette relation, et non seulement reprendre un mot isolé de l’énoncé."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Opération",
+    "Écriture et vocabulaire",
+    "Relation représentée"
+   ],
+   "lignes": [
+    [
+     "Addition",
+     "a + b ; somme, termes",
+     "Réunion de quantités ou augmentation."
+    ],
+    [
+     "Soustraction",
+     "a − b ; différence, termes",
+     "Écart entre deux valeurs ou diminution."
+    ],
+    [
+     "Multiplication",
+     "a × b ; produit, facteurs",
+     "Répétition d’une quantité ou proportionnalité."
+    ],
+    [
+     "Division",
+     "a ÷ b ; quotient, dividende, diviseur",
+     "Partage en parts égales ou recherche d’un nombre de groupes."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés. Pour des nombres positifs, l’addition est commutative : a + b = b + a, et associative : (a + b) + c = a + (b + c). On peut donc changer l’ordre des termes ou les regrouper sans changer la somme. La multiplication possède les mêmes propriétés : a × b = b × a et (a × b) × c = a × (b × c). Zéro est l’élément neutre de l’addition, car a + 0 = a ; un est l’élément neutre de la multiplication, car a × 1 = a.\n\nLa multiplication est distributive par rapport à l’addition : a × (b + c) = a × b + a × c. Cette propriété permet de calculer en décomposant un facteur. Elle s’applique aussi à une différence lorsque la soustraction est possible. En revanche, la soustraction et la division ne sont ni commutatives ni associatives : 9 − 4 n’est pas 4 − 9, et 12 ÷ 3 n’est pas 3 ÷ 12. La division par zéro est interdite. Une soustraction dans les nombres positifs exige que le premier nombre soit supérieur ou égal au second."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Priorités de calcul. Dans une expression sans parenthèses, on effectue d’abord les multiplications et les divisions, puis les additions et les soustractions. À priorité égale, on calcule de gauche à droite. Les parenthèses indiquent les calculs à effectuer en premier. Ainsi, 20 − 4 × 3 vaut 20 − 12, donc 8, et non 16. Il faut distinguer l’ordre dans lequel les opérations sont écrites de la priorité qui leur est accordée."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode générale",
+   "items": [
+    "Lire la situation et repérer les quantités connues ainsi que la quantité recherchée. Identifier la relation entre elles : total, écart, répétition, partage ou nombre de groupes.",
+    "Choisir l’opération qui traduit cette relation, puis écrire le calcul avant de le poser. Si plusieurs opérations interviennent, ajouter des parenthèses lorsque cela clarifie les étapes.",
+    "Estimer le résultat à l’aide de nombres proches. Cette estimation donne un ordre de grandeur et aide à repérer une erreur de virgule ou de calcul.",
+    "Calculer en appliquant les priorités. Pour additionner ou soustraire des décimaux, aligner les virgules et compléter éventuellement avec des zéros. Pour multiplier, calculer d’abord comme avec des entiers, puis placer la virgule en comptant le nombre total de chiffres après les virgules des facteurs.",
+    "Pour diviser par un diviseur décimal, déplacer la virgule du dividende et celle du diviseur du même nombre de rangs afin d’obtenir un diviseur entier. Enfin, vérifier le résultat par estimation, par l’opération inverse ou par le retour à la situation."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Awa dispose de 18,75 F, reçoit 6,8 F, puis dépense 9,45 F. Combien lui reste-t-il ? La somme reçue et possédée avant la dépense est 18,75 + 6,8. On écrit 6,8 sous la forme 6,80 pour aligner les virgules : 18,75 + 6,80 = 25,55. On retranche ensuite la dépense : 25,55 − 9,45 = 16,10 = 16,1. Il lui reste 16,1 F. Le résultat est cohérent : après avoir dépensé une somme inférieure à 25,55 F, le reste est positif et inférieur à cette somme."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Un ruban coûte 3,2 F le mètre. Calculons le prix de 12,4 m. Il faut multiplier le prix d’un mètre par la longueur : 3,2 × 12,4. On retire provisoirement les virgules et on calcule 32 × 124 = 32 × (100 + 20 + 4) = 3 200 + 640 + 128 = 3 968. Les deux facteurs ont au total deux chiffres après leur virgule ; le produit en a donc deux : 39,68. Le ruban coûte 39,68 F. Une estimation confirme ce résultat : environ 3 × 12, soit 36 F."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Calculons A = 18,6 + 7,2 ÷ 2,4 × 3. La division et la multiplication sont prioritaires sur l’addition et se font de gauche à droite. D’abord, 7,2 ÷ 2,4 = 72 ÷ 24 = 3 : on a déplacé les deux virgules d’un rang vers la droite, sans changer le quotient. Ensuite, 3 × 3 = 9. Enfin, A = 18,6 + 9 = 27,6. Contrôle : 24 × 3 = 72, donc 2,4 × 3 = 7,2 ; la division effectuée était bien exacte."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Dans 8,4 + 2,6 × 3, ne calculez pas automatiquement de gauche à droite : la multiplication est prioritaire. On obtient 2,6 × 3 = 7,8, puis 8,4 + 7,8 = 16,2. De même, dans une multiplication décimale, on ne place pas la virgule au hasard : il faut compter les chiffres décimaux des deux facteurs."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Le choix de l’opération dépend de la relation entre les quantités, pas d’un mot repéré seul.",
+    "Addition et multiplication sont commutatives et associatives ; soustraction et division ne le sont pas.",
+    "Pour les décimaux, aligner les virgules en addition et en soustraction ; compter les chiffres décimaux en multiplication.",
+    "Respecter les priorités, ne jamais diviser par zéro et contrôler la cohérence du résultat."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On aligne les virgules : 4,70 + 2,85 = 7,55. La bonne réponse est donc 7,55.",
+   "question": "Calculer 4,7 + 2,85.",
+   "reponses": [
+    "7,12",
+    "7,55",
+    "6,55"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Il y a deux chiffres décimaux au total. Comme 6 × 24 = 144, on place la virgule deux rangs depuis la droite : 1,44.",
+   "question": "Quel est le produit de 0,6 par 2,4 ?",
+   "reponses": [
+    "14,4",
+    "0,144",
+    "1,44"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On déplace les deux virgules d’un rang vers la droite : 12,6 ÷ 0,3 = 126 ÷ 3 = 42. La division est exacte.",
+   "question": "Calculer 12,6 ÷ 0,3.",
+   "reponses": [
+    "42",
+    "4,2",
+    "0,42"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La multiplication est prioritaire : 4 × 3 = 12. Puis 20 − 12 = 8.",
+   "question": "Calculer 20 − 4 × 3.",
+   "reponses": [
+    "48",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La distributivité donne 7 × (20 + 3) = 7 × 20 + 7 × 3 = 140 + 21 = 161.",
+   "question": "Quelle est la valeur de 7 × (20 + 3) ?",
+   "reponses": [
+    "23",
+    "147",
+    "161"
+   ]
+  }
+ ]
+}

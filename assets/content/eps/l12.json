@@ -1,0 +1,136 @@
+{
+ "id": "eps-6e-12",
+ "matiere": "EPS",
+ "partie": "Les sports collectifs",
+ "chapitre": "Les sports collectifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le basket-ball et le volley-ball",
+ "duree_min": 60,
+ "objectifs": [
+  "Connaître les buts et les règles essentielles du basket-ball et du volley-ball.",
+  "Exécuter des passes, des déplacements, des dribbles, des tirs et des renvois simples.",
+  "Coopérer et passer d’un rôle à l’autre : athlète, juge et arbitre.",
+  "Appliquer les consignes de sécurité et respecter les partenaires et adversaires."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les sports collectifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Le basket-ball et le volley-ball sont des sports collectifs d’opposition. Deux équipes cherchent à marquer des points en respectant des règles et en coopérant. Au basket-ball, on fait progresser le ballon avec les mains pour le lancer dans le panier adverse. Au volley-ball, on renvoie le ballon par-dessus un filet afin qu’il touche le sol dans le camp opposé. Dans les deux activités, il faut observer, communiquer, se déplacer et respecter les partenaires, les adversaires et les décisions de l’arbitre."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Identifier le but du jeu et appliquer les principales règles de chaque sport.",
+    "Réaliser des passes, des déplacements et des tirs ou renvois adaptés à la situation.",
+    "Jouer en équipe tout en assumant successivement les rôles d’athlète, de juge et d’arbitre.",
+    "Pratiquer sans danger et respecter les autres."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Développement organisé. Au basket-ball, une équipe officielle compte cinq joueurs sur le terrain. Elle marque deux points pour un tir réussi à l’intérieur de la ligne des trois points, trois points derrière cette ligne et un point par lancer franc réussi. Le ballon est joué avec les mains. Il est interdit de courir en le tenant sans dribbler, de reprendre un dribble après l’avoir arrêté, ou de pousser et retenir un adversaire. Le ballon sorti des limites est remis en jeu par l’autre équipe. Les contacts dangereux et les gestes antisportifs sont sanctionnés. Un match officiel FIBA comporte quatre périodes de dix minutes ; en EPS, le professeur peut réduire la durée et adapter le terrain."
+  },
+  {
+   "type": "tableau",
+   "texte": "Ces règles gardent les principes officiels ; les effectifs, dimensions et durées peuvent être aménagés pour apprendre.",
+   "entetes": [
+    "Sport",
+    "Règles officielles simplifiées",
+    "Adaptation possible en EPS"
+   ],
+   "lignes": [
+    [
+     "Basket-ball",
+     "Le ballon avance par dribble ou par passe. Un joueur ne peut pas dribbler, s’arrêter en tenant le ballon, puis recommencer à dribbler. Il ne doit pas marcher en portant le ballon. Un tir vaut 1, 2 ou 3 points selon la situation.",
+     "Jouer en équipes réduites, par exemple trois contre trois, avec un panier ou une cible sûre. L’enseignant fixe une durée courte et rappelle les limites du terrain."
+    ],
+    [
+     "Volley-ball",
+     "Une équipe officielle compte six joueurs. Elle peut toucher le ballon au plus trois fois pour le renvoyer, sans compter un contact de bloc. Un joueur ne peut normalement pas frapper deux fois de suite, sauf après un bloc. Il est interdit de tenir ou lancer le ballon. Chaque échange donne un point ; un set se joue à 25 points avec deux points d’écart, et le set décisif à 15.",
+     "Faire des équipes de deux à quatre, utiliser une corde bien attachée à la place du filet et autoriser un rebond au début de l’apprentissage. Supprimer ensuite cette aide."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Technique du basket-ball : dribbler, passer et tirer. Pour dribbler, fléchir légèrement les jambes, regarder devant soi, pousser le ballon du bout des doigts vers le sol et le contrôler à côté du corps, sans le frapper avec la paume. Pour faire une passe à deux mains, tenir le ballon devant la poitrine, regarder un partenaire démarqué, avancer un pied et tendre les bras ; les pouces finissent tournés vers le bas. Le receveur présente ses mains et amortit le ballon. Pour un tir proche, placer les pieds face à la cible, tenir le ballon avec une main sous celui-ci et l’autre sur le côté, plier les jambes, puis pousser vers le haut en terminant le bras et le poignet. On vise le panier, pas un adversaire."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Technique du volley-ball : manchette et passe haute. Pour la manchette, se placer derrière la trajectoire, pieds écartés, genoux fléchis et buste légèrement penché. Joindre les mains, tendre les avant-bras et les présenter ensemble. Le ballon rebondit sur les avant-bras ; on accompagne sa direction en poussant surtout avec les jambes, sans balancer fortement les bras. Pour la passe haute, se déplacer sous le ballon, placer les mains au-dessus du front, doigts écartés et coudes fléchis, puis pousser avec les doigts et les jambes vers un partenaire. Ne pas saisir le ballon ni le porter. Au service, lancer ou tenir le ballon et le frapper derrière la ligne de fond pour l’envoyer dans le camp adverse."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rôles et sécurité. L’athlète s’échauffe, applique les consignes, communique et s’arrête au signal. Le juge observe un point précis : ballon sorti, faute de marche, double dribble ou nombre de touches. L’arbitre lance ou reprend le jeu, annonce clairement la décision et veille au respect des règles ; au volley-ball, il peut indiquer l’équipe qui gagne l’échange et le droit de servir. Les élèves changent de rôle à chaque manche. Avant de jouer, vérifier que le sol n’est pas glissant, enlever les objets dangereux, espacer les groupes et contrôler le panier, le filet ou la corde. Ne pas pousser, plonger dans une zone encombrée ni courir sous un tir. Boire et signaler toute douleur."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exercices d’apprentissage réalisables avec peu de matériel. Séance de 45 à 60 minutes : 1) Échauffement de 8 minutes : marche, course légère, changements de direction et mobilisation des épaules, sans ballon, en gardant ses distances. 2) Basket-ball, 12 minutes : par deux, se faire dix passes à courte distance ; reculer d’un pas après cinq réussites. Puis dribbler entre des repères tracés au sol ou des bouteilles vides, sans les renverser. Finir par des tirs proches dans un panier ; s’il n’y en a pas, viser une cible dessinée sur un mur autorisé, à hauteur accessible. 3) Volley-ball, 12 minutes : par deux, lancer doucement le ballon, le réceptionner en manchette puis le renvoyer ; compter les échanges réussis. Ensuite, par-dessus une corde, essayer de faire tomber le ballon dans une zone délimitée. 4) Matchs aménagés de 10 à 15 minutes : petits terrains, équipes réduites, manches courtes et rotation des rôles. 5) Retour au calme : marcher, respirer et nommer une réussite et un point à améliorer."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Au basket-ball, le débutant regarde constamment le ballon en dribblant : il ne voit plus ses partenaires et risque de perdre la balle. Il doit s’entraîner lentement en gardant la tête levée. Au volley-ball, il balance les bras pour frapper la manchette : le ballon monte trop haut ou part de côté. Il faut garder les avant-bras joints et régler la hauteur avec les jambes. Dans les deux sports, une passe envoyée trop fort ou sans regarder son partenaire rend l’échange difficile."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Au basket-ball, on progresse en dribblant ou en passant, sans marcher avec le ballon ni recommencer un dribble arrêté. Au volley-ball, l’équipe renvoie le ballon en trois touches au maximum, sans le tenir. Bien jouer, c’est aussi se démarquer, aider ses partenaires, arbitrer honnêtement et assurer la sécurité de tous. En EPS, l’adaptation du matériel ou du terrain facilite l’apprentissage, mais ne change pas l’esprit des règles."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Au basket-ball, l’arrêt du dribble interdit de recommencer à dribbler. Le joueur doit passer, tirer ou avancer dans le respect de la règle des appuis.",
+   "question": "Que doit faire un joueur de basket-ball qui a arrêté son dribble en tenant le ballon ?",
+   "reponses": [
+    "Recommencer à dribbler immédiatement",
+    "Passer ou tirer, sans reprendre le dribble",
+    "Courir avec le ballon"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une manchette se joue avec les avant-bras joints et tendus. Les jambes aident à orienter le ballon ; on ne le saisit pas.",
+   "question": "Quelle partie du corps sert principalement à réaliser une manchette ?",
+   "reponses": [
+    "Les avant-bras joints",
+    "Les paumes ouvertes qui attrapent le ballon",
+    "La tête"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "En volley-ball, une équipe dispose de trois touches au maximum pour renvoyer le ballon. Un contact de bloc n’est pas compté dans ces trois touches.",
+   "question": "Combien de touches au maximum une équipe peut-elle effectuer avant de renvoyer le ballon ?",
+   "reponses": [
+    "Une",
+    "Deux",
+    "Trois"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le juge observe une règle ou une action précise et signale ce qu’il a vu. L’arbitre conduit le jeu et annonce les décisions.",
+   "question": "Quel rôle consiste à observer, par exemple, si le ballon est sorti ?",
+   "reponses": [
+    "Athlète",
+    "Juge",
+    "Spectateur"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’échauffement prépare le corps à l’effort. Vérifier l’espace, retirer les objets dangereux et respecter les distances limite aussi les blessures.",
+   "question": "Quelle attitude contribue à jouer en sécurité ?",
+   "reponses": [
+    "S’échauffer et vérifier que l’espace de jeu est libre",
+    "Pousser un adversaire pour récupérer le ballon",
+    "Courir sous un tir sans regarder"
+   ]
+  }
+ ]
+}

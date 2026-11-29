@@ -1,0 +1,165 @@
+{
+ "id": "anglais-6e-09",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Cardinal numbers",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître et écrire les nombres cardinaux usuels en anglais.",
+  "Former correctement les nombres composés, les centaines et les milliers.",
+  "Employer les nombres pour donner une quantité.",
+  "Repérer les erreurs fréquentes d’orthographe et de construction."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Cardinal numbers"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Vocabulary"
+  },
+  {
+   "type": "liste",
+   "texte": "Objectifs de la leçon",
+   "items": [
+    "Reconnaître et écrire les nombres cardinaux de 0 à 100, ainsi que les centaines et les milliers.",
+    "Former correctement les nombres composés, notamment de 21 à 99.",
+    "Employer les nombres pour indiquer une quantité ou répondre à une question.",
+    "Éviter les erreurs d’orthographe et de construction fréquentes."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un cardinal number, ou nombre cardinal, indique combien de personnes, d’animaux ou de choses il y a. Il répond principalement à la question How many? (Combien de… ?). Par exemple, three pupils signifie trois élèves. Les nombres cardinaux servent à compter et à donner une quantité. Ils ne disent pas dans quel ordre les éléments se trouvent : pour cela, on emploie les nombres ordinaux, comme first (premier) ou second (deuxième). Dans cette leçon, nous apprenons à reconnaître les formes essentielles et à construire les nombres plus grands."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle : il faut d’abord connaître les petits nombres et les dizaines. Pour former les nombres composés, on associe la dizaine et l’unité. En anglais, on écrit généralement un trait d’union entre les deux mots, comme dans twenty-one. Pour les centaines et les milliers, on indique d’abord le nombre de centaines ou de milliers, puis le reste du nombre. Dans cette leçon, nous suivons la forme britannique couramment enseignée, qui place and entre hundred et les dizaines ou unités."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Nombre",
+    "Forme en anglais",
+    "Traduction française"
+   ],
+   "lignes": [
+    [
+     "0",
+     "zero",
+     "zéro"
+    ],
+    [
+     "1 à 10",
+     "one, two, three, four, five, six, seven, eight, nine, ten",
+     "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix"
+    ],
+    [
+     "11 à 19",
+     "eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen",
+     "onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf"
+    ],
+    [
+     "20 à 90",
+     "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety",
+     "vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix"
+    ],
+    [
+     "100 et 1 000",
+     "one hundred; one thousand",
+     "cent; mille"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Quelques formes doivent être apprises par cœur : eleven (onze) et twelve (douze) ne suivent pas la forme habituelle des nombres en -teen. On écrit thirteen (treize), mais fifteen (quinze), et non fiveteen. La dizaine 40 s’écrit forty, sans u après four. Il faut aussi distinguer les nombres en -teen, comme fourteen (quatorze), des dizaines en -ty, comme forty (quarante). La différence est importante lorsqu’on écoute ou prononce un nombre."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour construire un nombre",
+   "items": [
+    "Pour écrire 21 à 99, choisis la dizaine, puis ajoute l’unité si nécessaire : 24 devient twenty-four. Mets un trait d’union entre les deux mots. Si le nombre est une dizaine exacte, écris seulement la dizaine : 30 devient thirty.",
+    "Pour les centaines, écris le nombre de centaines suivi de hundred : 300 devient three hundred. Quand il y a un reste, ajoute and, puis écris ce reste : 306 devient three hundred and six.",
+    "Pour les milliers, écris le nombre de milliers suivi de thousand, puis ajoute le reste s’il y en a un : 2 006 devient two thousand and six.",
+    "Pour vérifier un nombre, sépare-le en groupes : milliers, centaines, dizaines et unités. Prononce ensuite chaque groupe dans cet ordre. Dans un texte anglais, on peut écrire les chiffres en lettres dans une phrase simple ; dans un calcul, on utilise les chiffres."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : There are twenty-four pupils in my class. Traduction : Il y a vingt-quatre élèves dans ma classe. Commentaire : twenty-four correspond à 24. On écrit d’abord twenty pour vingt, puis four pour quatre, avec un trait d’union. Le nombre indique ici la quantité d’élèves. On pourrait demander How many pupils are there? (Combien y a-t-il d’élèves ?)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Our school has one hundred and twenty-five books. Traduction : Notre école a cent vingt-cinq livres. Commentaire : 125 se décompose en 100 et 25. On écrit one hundred pour cent, puis and, puis twenty-five pour vingt-cinq. Le trait d’union unit twenty et five, mais on ne met pas de trait d’union entre hundred et and."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : The village has two thousand and six inhabitants. Traduction : Le village compte deux mille six habitants. Commentaire : two thousand signifie deux mille. Le nombre 6 est ajouté après and. Attention : on dit two thousand, sans s à thousand, parce qu’il est précédé de two et qu’il exprime un nombre précis."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : écrire twenty three sans trait d’union, écrire fourty au lieu de forty, ou ajouter un s à hundred et thousand dans une quantité précise. Il faut écrire twenty-three, forty, two hundred et three thousand. Le français influence parfois l’ordre ou l’orthographe des mots : ne traduis donc pas lettre par lettre. Apprends les formes anglaises, puis construis le nombre en suivant la méthode. Il existe une expression différente avec of, par exemple hundreds of pupils (des centaines d’élèves), où hundred prend un s ; cette expression ne donne pas un nombre précis."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : les nombres cardinaux répondent à How many? (Combien de… ?). Apprends les formes particulières eleven, twelve, thirteen, fifteen et forty. Entre la dizaine et l’unité, mets un trait d’union : thirty-two (trente-deux). Pour les centaines et les milliers précis, écris one hundred, two hundred, one thousand, two thousand : pas de s à hundred ou thousand. Dans la forme étudiée, and introduit le reste après hundred ou thousand."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est eighteen, qui signifie dix-huit. Eightteen est une orthographe incorrecte : la forme à apprendre est eighteen. Eighty signifie quatre-vingts.",
+   "question": "Comment écrit-on le nombre 18 en anglais ?",
+   "reponses": [
+    "eighteen",
+    "eightteen",
+    "eighty"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est forty. On n’écrit pas fourty : même si le nombre four (quatre) contient un u, forty (quarante) n’en contient pas.",
+   "question": "Quelle est la bonne orthographe du nombre 40 ?",
+   "reponses": [
+    "fourty",
+    "forty",
+    "fourteen"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est twenty-three. Un nombre composé de 21 à 99 prend un trait d’union entre la dizaine et l’unité. Twenty-three signifie vingt-trois.",
+   "question": "Quelle forme correspond à 23 ?",
+   "reponses": [
+    "twenty three",
+    "twenti-three",
+    "twenty-three"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est three hundred and six. Le nombre 306 contient trois centaines et six unités. Dans la forme britannique étudiée, on place and avant le reste après hundred.",
+   "question": "Comment écrit-on 306 en anglais ?",
+   "reponses": [
+    "three hundreds and six",
+    "three hundred and six",
+    "three hundred sixes"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est one hundred and twenty-five, qui signifie cent vingt-cinq. On écrit hundred sans s, puis and et la forme composée twenty-five.",
+   "question": "Quelle réponse donne correctement le nombre 125 ?",
+   "reponses": [
+    "one hundred and twenty-five",
+    "one hundreds and twenty-five",
+    "one hundred twenty five"
+   ]
+  }
+ ]
+}

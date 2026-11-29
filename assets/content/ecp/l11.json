@@ -1,0 +1,144 @@
+{
+ "id": "ecp-6e-11",
+ "matiere": "ECP",
+ "partie": "Les bonnes habitudes et les vertus",
+ "chapitre": "Les bonnes habitudes et les vertus",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'éducation sociale et financière : gérer ses biens",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir un bien et distinguer les biens personnels, prêtés et collectifs.",
+  "Expliquer les bonnes habitudes utiles pour gérer et préserver ses biens.",
+  "Mettre en pratique l’honnêteté, la responsabilité, la prévoyance et la solidarité.",
+  "Relier le respect des biens aux textes burkinabè et à la vie quotidienne."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Chapitre : Les bonnes habitudes et les vertus"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, nous apprenons à bien utiliser et préserver ce que nous possédons, ce qui nous est confié et les biens que nous partageons. Gérer ses biens, c’est faire preuve de responsabilité envers soi-même, sa famille, son établissement et sa communauté."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un bien est une chose utile que l’on possède ou que l’on utilise : argent, vêtements, cahiers, vélo, outils, nourriture ou matériel scolaire. Un bien peut être personnel, familial, prêté ou collectif. Gérer ses biens, c’est les connaître, en prendre soin, les utiliser selon leur utilité, éviter le gaspillage et prévoir les dépenses. Cela suppose de distinguer ce qui nous appartient de ce qui appartient à autrui. Un objet prêté reste la propriété de la personne qui l’a confié. De même, un banc de classe, un forage ou une route est un bien commun : chacun doit en faire un usage respectueux."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Des textes officiels éclairent ces comportements. La Constitution du Burkina Faso, en son article 15, garantit le droit de propriété et encadre les atteintes qui peuvent y être portées. Cela signifie que l’on ne doit pas prendre, cacher ou détériorer le bien d’autrui. La propriété s’exerce aussi dans le respect des autres et de l’intérêt social. La Convention relative aux droits de l’enfant (CDE), ratifiée par le Burkina Faso, demande que l’intérêt supérieur de l’enfant soit une considération primordiale (article 3). Elle reconnaît également son droit à un niveau de vie suffisant pour son développement (article 27) et le protège contre l’exploitation économique et les travaux dangereux ou nuisibles à son éducation (article 32). Un enfant peut apprendre à gérer de petites sommes avec l’accompagnement d’un adulte ; cela ne signifie pas qu’il doit subvenir seul à ses besoins. Le Code général des collectivités territoriales, issu notamment de la loi n° 055-2004/AN du 21 décembre 2004 et de ses modifications, organise les collectivités territoriales et leurs compétences. Il aide à comprendre pourquoi les équipements communaux, comme un marché ou un point d’eau, doivent être respectés. Enfin, le Code de la route burkinabè, loi n° 025-2008/AN du 6 mai 2008, fixe des règles de circulation qui protègent les usagers et leurs biens."
+  },
+  {
+   "type": "titre",
+   "texte": "I. Les bonnes habitudes pour gérer ses biens"
+  },
+  {
+   "type": "liste",
+   "texte": "Ces habitudes s’apprennent progressivement. Avant un achat, on peut se demander : en ai-je vraiment besoin ? Quel est son prix ? Puis-je attendre ou choisir une solution moins coûteuse et de bonne qualité ? Comparer les prix peut éviter une dépense inutile, mais il faut aussi vérifier que l’objet répond au besoin. On ne se moque jamais d’un camarade parce qu’il possède moins de choses : les familles n’ont pas toutes les mêmes ressources.",
+   "items": [
+    "Connaître ce que l’on a : ranger ses cahiers, vérifier son matériel et signaler rapidement une perte ou une casse.",
+    "Prendre soin des objets : couvrir ses livres, fermer correctement un robinet après usage et utiliser les outils comme ils sont prévus.",
+    "Distinguer le nécessaire du souhaitable : un repas, un cahier demandé par l’enseignant ou une réparation urgente passent avant un jouet supplémentaire.",
+    "Prévoir et économiser : si un adulte confie une petite somme, on peut noter ce qui est dépensé et garder le reste pour un besoin convenu. Économiser ne veut pas dire se priver d’un besoin essentiel.",
+    "Être honnête : rendre la monnaie exacte, reconnaître une erreur, demander l’autorisation avant d’emprunter et rapporter l’objet à la date prévue."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "II. Les vertus qui rendent cette gestion juste"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La responsabilité consiste à répondre de ses actes et à réparer, avec l’aide d’un adulte, un dommage que l’on a causé. La prévoyance aide à penser aux besoins de demain. La sobriété invite à éviter le gaspillage, sans confondre économie et avarice. L’honnêteté interdit le vol, la fraude et les mensonges sur l’usage d’une somme. La solidarité, enfin, conduit à partager avec discernement : on peut aider un camarade ou participer à une activité commune, mais on ne donne pas de l’argent sans l’accord de sa famille. Ces vertus s’appliquent aussi aux biens collectifs. Respecter le matériel de l’école et ne pas salir un point d’eau, par exemple, permet à tous d’en bénéficier. Si un équipement est abîmé, on le signale au responsable au lieu de cacher le problème."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemples au Burkina Faso. À l’école, Aïcha reçoit de son parent de quoi acheter un cahier demandé en classe. Elle vérifie le prix, achète le cahier et remet la monnaie avec le reçu ou l’explication de la dépense. Elle n’utilise pas cette somme pour acheter des friandises sans autorisation. Dans un établissement, un élève emprunte une règle à son voisin : il la garde propre et la rend après le cours. S’il la casse, il le dit et cherche avec le propriétaire et l’enseignant une manière juste de réparer. Dans un village, des élèves puisent à un forage communal. Ils attendent leur tour, évitent de laisser couler l’eau et avertissent un adulte si la pompe semble défectueuse. L’entretien relève des responsabilités locales prévues dans le cadre de la décentralisation ; les habitants peuvent contribuer en respectant l’équipement et en informant les responsables."
+  },
+  {
+   "type": "titre",
+   "texte": "III. Méthode à suivre pour prendre une décision"
+  },
+  {
+   "type": "liste",
+   "texte": "Sur la route, cette méthode commence par la sécurité : un élève ne traverse pas en courant pour protéger un objet tombé. Il s’arrête dans un lieu sûr, demande l’aide d’un adulte et respecte les règles de circulation. Le Code de la route concerne les déplacements de tous les usagers ; connaître et respecter ses règles évite les accidents et la détérioration des biens. La gestion responsable consiste donc parfois à renoncer à récupérer seul un objet si cela met une personne en danger.",
+   "items": [
+    "Nommer le bien et préciser à qui il appartient : à moi, à ma famille, à un camarade ou à la collectivité.",
+    "Dire à quoi il sert et quel besoin est prioritaire.",
+    "Demander conseil à un parent, à un enseignant ou au responsable lorsque la somme ou la décision dépasse ce que l’on peut gérer seul.",
+    "Comparer les choix possibles, les prix et leur utilité ; ne pas acheter dans la précipitation.",
+    "Décider honnêtement, conserver l’objet et, pour une dépense, noter ce qui a été reçu et utilisé.",
+    "Après usage, ranger ou rendre le bien ; s’il est endommagé, le signaler et chercher une réparation adaptée."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Penser qu’un bien collectif n’appartient à personne est une erreur : il sert à tous et sa dégradation pénalise la communauté. Une autre erreur est de croire qu’économiser signifie ne jamais dépenser ou refuser toute aide. Bien gérer, c’est choisir avec discernement, selon les besoins et les moyens disponibles, en demandant conseil si nécessaire. Ce n’est ni gaspiller ni culpabiliser une famille qui dispose de peu de ressources."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Je distingue mes biens, les biens prêtés et les biens collectifs.",
+    "Je prends soin des objets et je respecte le droit de propriété d’autrui.",
+    "Je réfléchis avant une dépense et je demande conseil à un adulte.",
+    "Je fais preuve d’honnêteté, de prévoyance, de sobriété et de solidarité.",
+    "Je protège les biens communs et je signale les dégradations."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le cahier demandé pour le travail scolaire répond à un besoin prioritaire. Il faut utiliser l’argent selon sa destination et rendre la monnaie.",
+   "question": "Un parent confie de l’argent à un élève pour acheter un cahier demandé en classe. Que doit-il faire ?",
+   "reponses": [
+    "Acheter d’abord une friandise sans demander.",
+    "Acheter le cahier et rendre la monnaie.",
+    "Garder tout l’argent sans prévenir."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une règle empruntée reste la propriété du camarade. La rendre propre et à temps montre le respect du bien d’autrui.",
+   "question": "Que fait un élève responsable après avoir emprunté une règle ?",
+   "reponses": [
+    "Il la garde parce qu’il en a besoin.",
+    "Il la prête à une autre personne sans demander.",
+    "Il la rend en bon état à son propriétaire."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La CDE, à l’article 32, protège l’enfant contre l’exploitation économique et les travaux dangereux ou nuisibles à son éducation.",
+   "question": "Que prévoit la Convention relative aux droits de l’enfant au sujet du travail ?",
+   "reponses": [
+    "Elle protège l’enfant contre l’exploitation économique et les travaux dangereux.",
+    "Elle demande à chaque enfant de gagner seul l’argent de sa famille.",
+    "Elle autorise tout travail, même s’il empêche d’aller à l’école."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le Code général des collectivités territoriales organise les collectivités et leurs compétences. Respecter un équipement communal contribue à son usage par tous.",
+   "question": "Comment les élèves peuvent-ils respecter un forage communal ?",
+   "reponses": [
+    "Laisser couler l’eau après leur passage.",
+    "Attendre leur tour et signaler une panne à un adulte.",
+    "Démonter la pompe pour voir son fonctionnement."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La sécurité passe avant la récupération d’un objet. Il faut éviter de traverser sans précaution et demander l’aide d’un adulte.",
+   "question": "Un ballon roule sur la route. Quel comportement est le plus prudent ?",
+   "reponses": [
+    "Courir immédiatement derrière le ballon.",
+    "Demander à un autre élève de traverser à sa place.",
+    "Rester dans un lieu sûr et demander l’aide d’un adulte."
+   ]
+  }
+ ]
+}

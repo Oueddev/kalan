@@ -1,0 +1,171 @@
+{
+ "id": "anglais-6e-15",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Formation of the simple future",
+ "duree_min": 15,
+ "objectifs": [
+  "Former des phrases affirmatives au simple future avec will et la base verbale.",
+  "Construire des phrases négatives avec will not ou sa contraction won’t.",
+  "Poser des questions et donner des réponses courtes au futur simple.",
+  "Éviter les erreurs fréquentes concernant do, to et la terminaison -s après will."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Formation of the simple future"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Le futur simple, appelé simple future en anglais, permet de parler d’une action qui aura lieu plus tard. On l’emploie pour annoncer une décision, faire une prédiction ou exprimer une promesse. Il est utile dans les conversations de tous les jours, à l’école comme à la maison. Par exemple, tu peux dire ce que tu feras demain, ce qui arrivera après un match ou ce que tu aideras quelqu’un à faire. Dans cette leçon, tu vas apprendre à construire les phrases affirmatives, négatives et interrogatives."
+  },
+  {
+   "type": "titre",
+   "texte": "1. La règle de formation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour former le futur simple, on utilise l’auxiliaire modal will suivi de la base verbale. La base verbale est le verbe sans to : play, go, eat, help, et non to play, to go, to eat ou to help. L’ordre de base est donc sujet + will + base verbale. Will est identique avec toutes les personnes : I, you, he, she, it, we et they. Il ne prend jamais de s à la troisième personne du singulier. Le verbe qui suit will ne change pas non plus : il reste à la base verbale."
+  },
+  {
+   "type": "formule",
+   "texte": "Sujet + will + base verbale + complément. Pour nier : sujet + will not + base verbale. Pour poser une question : Will + sujet + base verbale ?"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Construction",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Affirmative",
+     "Sujet + will + base verbale",
+     "She will study."
+    ],
+    [
+     "Négative",
+     "Sujet + will not + base verbale",
+     "She will not study."
+    ],
+    [
+     "Interrogative",
+     "Will + sujet + base verbale ?",
+     "Will she study?"
+    ],
+    [
+     "Réponse courte affirmative",
+     "Yes + sujet + will.",
+     "Yes, she will."
+    ],
+    [
+     "Réponse courte négative",
+     "No + sujet + won’t.",
+     "No, she won’t."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une phrase négative, will not peut se contracter en won’t. Les deux formes ont le même sens, mais will not est plus complet et won’t est très courant à l’oral et dans les échanges familiers. À la forme interrogative, will passe devant le sujet : on inverse donc l’ordre habituel du sujet et de l’auxiliaire. Pour répondre brièvement, on répète will ou won’t après le sujet ; on ne répète pas le verbe principal. On ne met pas do ou does pour construire une négation ou une question avec will."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Méthode pour construire une phrase"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Étape 1 : trouve le sujet, c’est-à-dire la personne ou la chose qui fait l’action : I, Awa, the pupils, we, etc.",
+    "Étape 2 : ajoute will après le sujet pour une phrase affirmative. Garde will identique, même avec he, she ou it.",
+    "Étape 3 : écris le verbe principal à la base verbale, sans to et sans terminaison -s, -ed ou -ing.",
+    "Étape 4 : ajoute le complément si nécessaire : l’objet, le lieu ou le moment de l’action.",
+    "Pour une négation, place not après will. Pour une question, place will avant le sujet et termine par un point d’interrogation."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Phrase affirmative : We will visit our grandmother tomorrow. Traduction : Nous rendrons visite à notre grand-mère demain. Commentaire : le sujet est we, puis on place will. Le verbe visit reste à la base verbale ; on ne dit pas visits, même si l’action se situe dans le futur. Tomorrow indique le moment où la visite aura lieu, mais la structure du futur reste la même sans cet adverbe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Phrase négative : Moussa will not play football after school. Traduction : Moussa ne jouera pas au football après l’école. Commentaire : will not exprime la négation et se place avant le verbe play. On peut aussi dire Moussa won’t play football after school. Le verbe play ne prend ni -s ni -ed : il reste à la base verbale après will not ou won’t."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Question : Will the pupils clean the classroom on Friday? Traduction : Les élèves nettoieront-ils la classe vendredi ? Commentaire : pour poser la question, on commence par will, puis on place le sujet the pupils et le verbe clean. La réponse courte peut être Yes, they will. (Oui.) ou No, they won’t. (Non.). La question garde la base verbale clean et se termine par un point d’interrogation."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Quand emploie-t-on ce futur ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le simple future s’emploie notamment pour faire une prédiction : on dit ce que l’on pense qui arrivera. Il sert aussi à exprimer une décision prise au moment où l’on parle ou une promesse. Des expressions de temps comme tomorrow (demain), next week (la semaine prochaine), next year (l’année prochaine) ou later (plus tard) accompagnent souvent le futur. Elles ne sont toutefois pas obligatoires : le contexte peut déjà montrer que l’action est future. Attention, la présence de tomorrow ne suffit pas à former la phrase : il faut toujours respecter la construction avec will et la base verbale."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : écrire She will goes to school tomorrow. Cette forme est incorrecte, car l’élève ajoute la marque -s de la troisième personne comme au présent simple. Après will, tous les verbes restent à la base verbale : il faut écrire She will go to school tomorrow. Autre erreur à éviter : écrire I will to help. On ne met pas to entre will et le verbe. Enfin, pour poser une question, n’ajoute pas do : écris Will you come? et non Do you will come? Entraîne-toi à repérer will avant de choisir la forme du verbe."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le mot essentiel du futur simple est will. À l’affirmatif, il est suivi de la base verbale ; à la forme négative, on ajoute not après will ; à la forme interrogative, on place will avant le sujet. Will ne change jamais selon la personne, et le verbe qui le suit ne prend ni to ni -s. La forme courte won’t signifie will not. Pour vérifier ta phrase, cherche d’abord le sujet, repère will, puis vérifie que le verbe principal est bien à la base verbale."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Après will, le verbe reste à la base verbale. Il faut donc écrire play, sans -s : Awa will play football tomorrow signifie Awa jouera au football demain.",
+   "question": "Choisis la phrase affirmative correctement formée.",
+   "reponses": [
+    "Awa will plays football tomorrow.",
+    "Awa will play football tomorrow.",
+    "Awa plays will football tomorrow."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour nier une action au futur, on place not après will. Won’t est la contraction de will not. La phrase signifie Ils ne viendront pas demain.",
+   "question": "Quelle phrase signifie Ils ne viendront pas demain ?",
+   "reponses": [
+    "They do not will come tomorrow.",
+    "They will to come tomorrow.",
+    "They will not come tomorrow."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Dans une question au futur, will se place avant le sujet : Will + you + help. Le verbe help reste à la base verbale.",
+   "question": "Choisis la question correctement formée : Est-ce que tu aideras ta sœur ?",
+   "reponses": [
+    "Will you help your sister?",
+    "Do you will help your sister?",
+    "Will you helps your sister?"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Avec he, will ne prend pas de s et le verbe arrive à la base verbale. La bonne forme est He will go, qui signifie Il ira.",
+   "question": "Complète : He ____ to the market next week.",
+   "reponses": [
+    "will goes",
+    "will go",
+    "will to go"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse courte affirmative reprend le sujet et will, sans répéter le verbe principal : Yes, we will. On ne répond pas Yes, we will clean.",
+   "question": "Quelle est la réponse courte affirmative à Will you clean the classroom?",
+   "reponses": [
+    "Yes, we do.",
+    "Yes, we clean.",
+    "Yes, we will."
+   ]
+  }
+ ]
+}

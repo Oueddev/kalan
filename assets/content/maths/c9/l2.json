@@ -1,0 +1,130 @@
+{
+ "id": "maths-6e-c9-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Médiatrice",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Propriétés de la médiatrice",
+ "duree_min": 12,
+ "objectifs": [
+  "Énoncer la définition de la médiatrice d’un segment.",
+  "Utiliser la propriété directe et sa réciproque pour comparer des distances.",
+  "Construire la médiatrice d’un segment au compas et à la règle.",
+  "Rédiger une conclusion géométrique à partir de longueurs données."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Propriétés de la médiatrice"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Médiatrice. On étudie ici comment reconnaître et construire la médiatrice d’un segment, puis comment utiliser ses propriétés pour comparer des distances et démontrer qu’un point appartient à une droite."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soient A et B deux points distincts et I le milieu du segment [AB]. La médiatrice de [AB] est la droite perpendiculaire à la droite (AB) et passant par I. Elle partage donc [AB] en deux segments de même longueur et forme un angle droit avec (AB)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une même droite peut aussi être caractérisée par les distances à A et à B : la médiatrice de [AB] est l’ensemble des points qui sont à égale distance de A et de B. Dire que MA = MB signifie que les longueurs des segments [MA] et [MB] sont égales."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés. Première propriété : si un point M appartient à la médiatrice de [AB], alors MA = MB. Autrement dit, tout point de cette droite est équidistant des extrémités A et B du segment."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deuxième propriété, qui est la réciproque : si un point M vérifie MA = MB, alors M appartient à la médiatrice de [AB]. Les deux propriétés donnent une équivalence : M appartient à la médiatrice de [AB] exactement lorsque MA = MB."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces propriétés servent dans les deux sens. Si l’appartenance à la médiatrice est connue, on peut remplacer une distance par l’autre. Si deux distances sont calculées et égales, on peut conclure que le point est sur la médiatrice. La médiatrice coupe le segment [AB] en son milieu I et lui est perpendiculaire en I."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour construire la médiatrice avec un compas et une règle. On choisit une ouverture de compas strictement supérieure à la moitié de AB. Avec le même rayon, on trace un arc de cercle de centre A, puis un arc de centre B. Les deux arcs doivent se couper en deux points C et D, placés de part et d’autre de (AB). On trace enfin la droite (CD) à la règle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pourquoi cette construction donne-t-elle la médiatrice ? Les quatre rayons tracés ont la même longueur : AC = BC et AD = BD. Ainsi, C et D sont chacun à égale distance de A et de B. Par la réciproque de la propriété, C et D appartiennent à la médiatrice de [AB]. Comme ils sont distincts, la droite qui les joint est cette médiatrice."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour vérifier qu’une droite d est la médiatrice de [AB], on peut aussi vérifier directement qu’elle passe par le milieu I de [AB] et qu’elle est perpendiculaire à (AB). Pour prouver qu’un point M appartient à cette médiatrice, on calcule ou on compare MA et MB, en exprimant d’abord les deux longueurs dans la même unité."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire la médiatrice d’un segment [AB] de longueur 6 cm. La moitié de AB vaut 6 ÷ 2 = 3 cm. On prend donc une ouverture supérieure à 3 cm, par exemple 4 cm. Avec cette ouverture, les arcs de centres A et B se coupent en C et D. On a AC = BC = 4 cm et AD = BD = 4 cm. C et D sont donc équidistants de A et de B. La droite (CD) est la médiatrice de [AB]."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. La droite d est la médiatrice de [AB], AB mesure 8,4 cm et P appartient à d. Le milieu I vérifie AI = IB = 8,4 ÷ 2 = 4,2 cm. De plus, la propriété appliquée à P donne PA = PB. Si PA = 5,7 cm, alors PB = 5,7 cm. La distance de P à chaque extrémité du segment est donc la même."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. On veut savoir si K appartient à la médiatrice de [CD]. On mesure KC = 0,063 m et KD = 6,3 cm. Convertissons la première mesure : 0,063 m = 0,063 × 100 cm = 6,3 cm. On obtient KC = KD. D’après la réciproque, K appartient à la médiatrice de [CD]. En revanche, si un point N vérifie NC = 7,1 cm et ND = 6,8 cm, alors NC ≠ ND, car 7,1 − 6,8 = 0,3 cm. N n’appartient donc pas à cette médiatrice."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Un point situé à égale distance de A et de B appartient à la médiatrice, mais cela ne signifie pas qu’il est le milieu de [AB]. Le milieu est un point particulier du segment ; la médiatrice est une droite entière. De même, il ne suffit pas de constater qu’un point est à égale distance de I et de A : il faut comparer ses distances à A et à B."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. La médiatrice de [AB] est la perpendiculaire à (AB) passant par le milieu de [AB]. Pour tout point M de cette droite, MA = MB. Réciproquement, si MA = MB, alors M est sur la médiatrice de [AB]. Pour comparer des longueurs, elles doivent être exprimées dans la même unité."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La médiatrice passe par le milieu du segment et lui est perpendiculaire. C’est la définition géométrique de cette droite.",
+   "question": "Quelle phrase donne la définition de la médiatrice de [AB] ?",
+   "reponses": [
+    "La droite parallèle à (AB) passant par A.",
+    "La droite perpendiculaire à (AB) passant par le milieu de [AB].",
+    "La droite passant par A et B."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La propriété directe affirme que tout point M de la médiatrice est à égale distance de A et de B : MA = MB.",
+   "question": "M appartient à la médiatrice de [AB]. Quelle égalité peut-on conclure ?",
+   "reponses": [
+    "MA = MB.",
+    "MA = AB.",
+    "MB = AB."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "45 mm = 4,5 cm, car 10 mm = 1 cm. Ainsi XA = XB = 4,5 cm et, par la réciproque, X appartient à la médiatrice de [AB].",
+   "question": "On a XA = 4,5 cm et XB = 45 mm. Que peut-on conclure ?",
+   "reponses": [
+    "X est forcément le milieu de [AB].",
+    "X n’appartient pas à la médiatrice, car les unités sont différentes.",
+    "X appartient à la médiatrice de [AB]."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le milieu partage le segment en deux longueurs égales. On calcule AB ÷ 2 = 12,6 ÷ 2 = 6,3 cm ; donc AI = 6,3 cm.",
+   "question": "I est le milieu de [AB] et AB = 12,6 cm. Quelle est la longueur AI ?",
+   "reponses": [
+    "12,6 cm.",
+    "6,3 cm.",
+    "25,2 cm."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il faut prendre un rayon strictement supérieur à la moitié de AB afin que les arcs se coupent en deux points. On garde le même rayon depuis A et depuis B, puis on joint les intersections.",
+   "question": "Quelle procédure permet de construire la médiatrice au compas ?",
+   "reponses": [
+    "Tracer deux arcs de même rayon, supérieur à la moitié de AB, puis joindre leurs intersections.",
+    "Tracer un arc de centre A seulement, puis le segment [AB].",
+    "Prendre deux rayons différents et joindre A au milieu de [AB]."
+   ]
+  }
+ ]
+}

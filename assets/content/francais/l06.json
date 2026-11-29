@@ -1,0 +1,172 @@
+{
+ "id": "francais-6e-06",
+ "matiere": "Français",
+ "partie": "Vocabulaire",
+ "chapitre": "Vocabulaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Vocabulaire des objets et des cadres (lieux)",
+ "duree_min": 25,
+ "objectifs": [
+  "Distinguer un objet d’un lieu dans une phrase ou une situation.",
+  "Classer des objets selon leur fonction et des lieux selon les activités qui s’y déroulent.",
+  "Employer des mots précis pour décrire l’environnement quotidien.",
+  "Utiliser le contexte pour comprendre le sens d’un mot."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Vocabulaire des objets et des cadres (lieux)"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Vocabulaire. Dans la vie quotidienne, nous nommons les objets que nous utilisons et les lieux où nous vivons, travaillons ou nous déplaçons. Pour parler avec précision, il faut choisir le mot juste, distinguer les objets des lieux et savoir les regrouper selon leur nature ou leur fonction. Cette leçon nous apprend à enrichir et à organiser le vocabulaire de notre environnement."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet est une chose concrète que l’on peut généralement voir et toucher. Il peut servir à une activité, comme le pilon pour piler le mil, ou être un meuble, comme le banc de la classe. Un lieu, aussi appelé cadre dans cette leçon, est un espace où se déroule une activité ou un événement : la cour, le marché, l’école, le champ ou le centre de santé. Un même lieu contient de nombreux objets. Par exemple, dans une cuisine, on peut trouver une marmite, une louche, un foyer et un mortier. Il ne faut donc pas confondre le contenant, c’est-à-dire le lieu, avec ce qui s’y trouve, c’est-à-dire les objets."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Cadre ou lieu",
+    "Objets que l’on peut y rencontrer"
+   ],
+   "lignes": [
+    [
+     "La classe",
+     "tableau, craie, cahier, banc"
+    ],
+    [
+     "Le marché",
+     "balance, panier, étal, bassine"
+    ],
+    [
+     "La cuisine",
+     "marmite, louche, pilon, calebasse"
+    ],
+    [
+     "Le champ",
+     "houe, daba, panier, charrette"
+    ],
+    [
+     "Le centre de santé",
+     "lit, thermomètre, tensiomètre, armoire"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles pour organiser le vocabulaire"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour nommer un objet, on choisit un nom précis. Le mot ustensile désigne une catégorie générale ; la louche et la marmite sont des objets particuliers de cette catégorie.",
+    "Les objets peuvent être regroupés selon leur fonction : les outils servent à travailler, les ustensiles servent à préparer ou à servir les aliments, et les meubles servent à aménager une pièce.",
+    "Les lieux peuvent être classés selon les activités qui s’y déroulent : lieux d’habitation, lieux de commerce, lieux d’enseignement, lieux de soin ou lieux de travail.",
+    "Un même objet peut se trouver dans plusieurs lieux. Une bassine peut être utilisée à la maison, au marché ou dans une cour. C’est son emploi dans la situation qui aide à préciser son rôle.",
+    "Un mot général regroupe plusieurs mots précis. Ainsi, outil est un mot général ; houe, daba et marteau sont des mots plus précis. Employer un mot précis rend une description plus claire.",
+    "Les noms d’objets et de lieux sont généralement des noms communs. Ils s’écrivent avec une minuscule, sauf en début de phrase. Leur déterminant permet de reconnaître leur genre et leur nombre : une daba, un panier, des paniers."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour reconnaître et classer les mots"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Étape 1 : Repérer le mot qui désigne une chose ou un espace dans la situation étudiée. Dans « Au marché, Awa pose les tomates dans un panier », marché et panier sont deux noms à examiner.",
+    "Étape 2 : Se demander ce que le mot désigne. Est-ce un espace où l’on peut se rendre, ou une chose que l’on peut déplacer et utiliser ? Marché est un lieu ; panier est un objet.",
+    "Étape 3 : Chercher la fonction ou l’activité associée. On vend et on achète au marché ; on transporte des produits dans un panier. Cette question évite les classements au hasard.",
+    "Étape 4 : Trouver une catégorie adaptée. Le marché appartient aux lieux de commerce ; le panier est un objet qui sert au transport et au rangement.",
+    "Étape 5 : Vérifier le choix dans la phrase et préciser le mot si nécessaire. On peut remplacer « un objet » par panier, mais on ne peut pas remplacer « un lieu » par panier. Le contexte confirme le classement."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples traités"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Dans la classe, Issa efface le tableau avec une éponge. » On relève classe, tableau et éponge. La classe est un espace où se déroule une activité d’enseignement : c’est un lieu. Le tableau est un objet fixe qui sert à écrire ou à afficher une leçon ; l’éponge est un objet que l’on utilise pour effacer. Les deux derniers mots appartiennent au vocabulaire de l’école, mais ils ne désignent pas le même type d’objet. On peut classer tableau et éponge parmi le matériel scolaire. La phrase contient donc un cadre, la classe, et deux objets liés à l’activité scolaire."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Au marché de Koudougou, la vendeuse pèse le riz avec une balance et le met dans un sachet. » Le cadre est le marché de Koudougou : c’est un lieu de commerce. Les objets sont la balance et le sachet. La balance est un instrument de mesure ; elle sert ici à peser le riz. Le sachet est un contenant qui sert à transporter ou à conserver une petite quantité de riz. Le verbe pèse aide à comprendre le rôle de la balance, tandis que l’expression le met dans précise l’usage du sachet. On ne classe donc pas ces objets seulement d’après leur forme, mais aussi d’après leur fonction dans la phrase."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Dans la cour, grand-mère pose la calebasse près du foyer. » La cour est un lieu situé autour de la maison. La calebasse et le foyer sont des objets ou installations de la vie domestique. La calebasse peut contenir de l’eau ou des aliments ; le foyer sert à faire cuire les aliments. La phrase les rapproche parce qu’ils appartiennent à une même situation de cuisine, mais ils ont des fonctions différentes. Pour répondre précisément, on dira que le cadre est la cour et que les objets mentionnés sont la calebasse et le foyer. Selon le contexte, le foyer peut désigner l’endroit aménagé pour le feu, et non la famille."
+  },
+  {
+   "type": "titre",
+   "texte": "Attention à une erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Il arrive qu’on classe ensemble tous les mots d’une phrase parce qu’ils parlent de la même activité. C’est une erreur : dans « À l’école, Fatou ouvre son cahier », école est un lieu, tandis que cahier est un objet. Ils appartiennent au même contexte scolaire, mais pas à la même catégorie. Il faut se poser deux questions séparées : où se passe la scène ? et quelle chose est utilisée ? Attention aussi aux mots qui changent de sens selon le contexte. Le mot foyer peut désigner un appareil ou un endroit où l’on fait le feu, mais aussi le domicile ou la famille."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Un objet est une chose concrète ; un lieu est un espace où se déroule une activité. Pour classer un mot, observe la phrase, demande-toi ce qu’il désigne, puis cherche son rôle. Les objets se regroupent par fonction ou par domaine : outils, ustensiles, meubles, matériel scolaire. Les lieux se regroupent par activité : habitation, commerce, enseignement, soin ou travail. Le contexte permet de choisir le sens juste d’un mot et d’éviter les confusions."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La cour est un espace où se déroule une activité : c’est donc un lieu. La marmite est une chose utilisée pour cuire les aliments : c’est un objet.",
+   "question": "Dans la phrase « Dans la cour, la marmite chauffe sur le foyer », quel mot désigne un lieu ?",
+   "reponses": [
+    "marmite",
+    "cour",
+    "foyer"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le centre de santé est un lieu où l’on reçoit des soins. Le thermomètre et le lit sont des objets que l’on peut trouver dans ce cadre.",
+   "question": "Quel mot appartient à la catégorie des lieux ?",
+   "reponses": [
+    "centre de santé",
+    "thermomètre",
+    "lit"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La daba sert à travailler la terre : c’est un outil. Elle peut être utilisée dans un champ, qui est le lieu de travail agricole.",
+   "question": "Dans « Le cultivateur utilise une daba au champ », quel mot désigne un outil ?",
+   "reponses": [
+    "cultivateur",
+    "champ",
+    "daba"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le marché est un lieu de commerce, car on y achète et on y vend. Le panier et la balance sont des objets associés à cette activité.",
+   "question": "Quel classement convient au mot marché dans la phrase « Nous achetons des mangues au marché » ?",
+   "reponses": [
+    "Objet de cuisine",
+    "Lieu de commerce",
+    "Outil agricole"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le contexte indique que le foyer sert à faire cuire les aliments : il désigne ici l’endroit aménagé pour le feu. Le mot ne désigne pas la famille dans cette phrase.",
+   "question": "Dans « Maman place la marmite sur le foyer », quel est le sens de foyer ?",
+   "reponses": [
+    "Un endroit aménagé pour faire le feu",
+    "La famille qui habite une maison",
+    "Un lieu de vente"
+   ]
+  }
+ ]
+}

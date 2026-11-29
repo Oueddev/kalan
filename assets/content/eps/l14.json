@@ -1,0 +1,179 @@
+{
+ "id": "eps-6e-14",
+ "matiere": "EPS",
+ "partie": "Les valeurs du sport",
+ "chapitre": "Les valeurs du sport",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'échauffement, la récupération et l'hygiène du sportif",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir l’échauffement, la récupération et l’hygiène du sportif.",
+  "Réaliser un échauffement progressif et une récupération adaptée, avec peu de matériel.",
+  "Appliquer les règles simples de sécurité et signaler un malaise ou une douleur.",
+  "Assumer les rôles d’athlète, de juge et d’arbitre dans le respect du fair-play."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les valeurs du sport"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’échauffement est l’ensemble d’exercices progressifs effectués avant une activité physique. Il prépare le corps et l’attention à l’effort. La récupération est le retour progressif au calme après l’exercice : elle aide à retrouver une respiration régulière et à observer son état. L’hygiène du sportif regroupe les habitudes qui protègent la santé avant, pendant et après la pratique : tenue adaptée, hydratation, propreté et respect de ses limites. Ces trois éléments vont ensemble. Ils ne remplacent ni les consignes du professeur ni les soins d’un professionnel en cas de blessure ou de malaise."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. Pourquoi s’échauffer ? Au repos, les muscles et la respiration travaillent à faible intensité. Une mise en mouvement progressive prépare les articulations, les muscles et le cœur à l’activité. Elle permet aussi de vérifier le terrain, de se concentrer et de comprendre la tâche. À l’école, l’échauffement dure souvent une dizaine de minutes, selon l’activité, la météo et les consignes du professeur. Il ne s’agit pas d’épuiser la classe avant le cours. On commence doucement, puis on augmente progressivement la vitesse ou l’amplitude, sans douleur."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Comment organiser l’hygiène ? Avant la séance, l’élève porte une tenue qui permet de bouger et des chaussures attachées, adaptées au sol. Il enlève les objets pouvant blesser, comme les bijoux, et signale au professeur une douleur, une maladie ou une difficulté. Il arrive avec de l’eau potable si cela est autorisé. Pendant l’activité, il boit quelques gorgées aux moments prévus, sans attendre d’être très assoiffé, et ne partage pas sa bouteille. Par forte chaleur, surtout en période chaude au Burkina Faso, le professeur peut réduire l’intensité, proposer des pauses et choisir un espace ombragé. Il faut respecter ces adaptations."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Après l’effort, l’élève marche tranquillement, respire calmement et boit selon les consignes. Il se lave les mains, se change si possible et nettoie ou fait sécher sa tenue. Une serviette personnelle ne se partage pas. Une douleur vive, un vertige, une gêne respiratoire inhabituelle ou un malaise doivent être signalés immédiatement au professeur : on arrête l’exercice et on ne reprend pas sans son accord. On ne se moque jamais d’un camarade qui demande de l’aide."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "3. Les valeurs du sport dans la séance. Respecter l’échauffement, les règles de sécurité et les décisions de l’arbitre, c’est faire preuve de responsabilité et de respect. Encourager un camarade, adapter son allure à ses possibilités et aider à ranger le matériel expriment la solidarité. Accepter un résultat sans tricher, reconnaître une faute et donner un jugement honnête montrent le fair-play. Ces valeurs concernent tous les élèves, quel que soit leur niveau ou leur sexe. Un élève peut réussir en participant avec sérieux, même s’il n’est pas le plus rapide ou le plus fort."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rôle de l’athlète : écouter, vérifier ses lacets, garder une distance suffisante, exécuter les mouvements sans brusquerie et signaler un problème. Rôle du juge : observer un critère annoncé, compter ou noter les résultats avec exactitude, sans favoriser un camarade. Rôle de l’arbitre : rappeler les règles simplifiées, donner le départ ou l’arrêt si le professeur le lui confie, faire respecter la sécurité et expliquer calmement une décision. À l’école, l’enseignant reste responsable de la séance et tranche en cas de doute. Les élèves changent de rôle pour apprendre à pratiquer et à organiser loyalement."
+  },
+  {
+   "type": "titre",
+   "texte": "Technique expliquée : construire un échauffement simple"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avec peu de matériel, un espace plat et dégagé suffit. Le professeur vérifie d’abord qu’il n’y a ni trou, pierre, branche ni objet dangereux. Les élèves se placent à distance, sans se bousculer. La progression peut durer environ dix minutes :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Mise en route, deux à trois minutes : marcher en cercle ou dans un espace délimité, puis trottiner lentement. Garder les yeux ouverts et laisser de l’espace devant soi.",
+    "2. Mobilisation, trois minutes : en marchant, faire de petits mouvements contrôlés des chevilles, des épaules et des bras. Plier et déplier doucement les genoux. Ne pas forcer une articulation et ne pas faire de mouvements brusques.",
+    "3. Préparation à l’activité, trois à quatre minutes : réaliser des pas latéraux, quelques montées de genoux modérées ou des accélérations courtes, selon la séance. Commencer lentement et s’arrêter au signal. Pour un cours de lancer, répéter ensuite le geste sans lancer d’objet, avant d’utiliser le matériel sous contrôle.",
+    "4. Vérification : le professeur demande si chacun se sent prêt. Si une douleur ou un malaise apparaît, l’élève s’arrête et le signale. La classe ne commence l’exercice principal qu’au signal donné."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles officielles simplifiées et sécurité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Il n’existe pas une durée unique d’échauffement imposée pour toutes les activités et toutes les séances scolaires. Le professeur adapte la préparation à l’exercice, à l’âge, au terrain et aux conditions du jour. En revanche, les principes de sécurité s’appliquent à chaque pratique : suivre les consignes, utiliser le matériel seulement au signal, ne pas traverser une zone de course ou de lancer, respecter les distances et arrêter l’activité sur demande. Dans une course, on attend son tour derrière la ligne de départ et on ne pousse personne. Dans un atelier avec ballon, on vérifie qu’un camarade est prêt avant de lui envoyer le ballon. L’arbitre ou le juge applique le critère annoncé à tous de la même façon ; l’enseignant conserve la responsabilité de la sécurité."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La récupération se fait aussi par étapes : ralentir, marcher, puis rester debout ou assis calmement si le professeur le demande. On laisse la respiration revenir sans s’allonger brutalement juste après un effort intense. Les étirements, s’ils sont proposés, restent doux et ne doivent jamais provoquer de douleur. Une récupération n’est pas une compétition : chacun reprend son souffle à son rythme."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples de séances réalisables avec peu de matériel"
+  },
+  {
+   "type": "exemple",
+   "texte": "Séance de course : dans une cour sûre, utiliser des lignes déjà tracées ou des repères visibles. Après l’échauffement, les élèves courent à allure modérée sur une courte durée, par groupes espacés. Un élève chronomètre si un chronomètre est disponible ; sinon, le professeur donne le temps. Les rôles tournent. La classe termine par la marche et une courte observation de la respiration."
+  },
+  {
+   "type": "exemple",
+   "texte": "Séance de jeux de déplacement : délimiter une zone avec des lignes du terrain ou quelques repères sans danger. Les élèves se déplacent en marchant, puis en trottinant, et s’immobilisent au signal. L’arbitre vérifie que chacun garde sa place et ne touche pas les autres. Après plusieurs passages, toute la classe marche lentement pour récupérer. On peut faire ces activités sans ballon ni matériel coûteux."
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices d’apprentissage"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Exercice 1 : par deux, un élève montre une mise en route progressive de trois mouvements, l’autre observe la distance et la maîtrise du geste. Ils échangent ensuite les rôles. Le professeur corrige les mouvements trop brusques."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Exercice 2 : en petits groupes, organiser un départ de course. Un athlète attend derrière la ligne, un arbitre donne le signal et un juge observe si le départ est régulier. Après l’arrivée, chacun marche pour récupérer ; les rôles changent au passage suivant."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Exercice 3 : après un effort modéré, chaque élève marche, puis indique s’il respire encore vite ou s’il retrouve son calme. Il ne compare pas sa récupération à celle des autres et signale tout symptôme inhabituel."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Commencer directement par un sprint ou des sauts intenses parce qu’on se sent en forme est une erreur. Le corps n’a pas encore été préparé et les élèves risquent de se gêner. Une autre erreur consiste à s’arrêter brusquement après un effort, à ignorer une douleur ou à boire dans la bouteille d’un camarade. Il faut progresser, respecter les consignes, récupérer calmement et demander de l’aide si nécessaire."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Un bon sportif se prépare avant l’effort, respecte les règles pendant l’activité et récupère après. L’échauffement est progressif, adapté et sans douleur. La récupération comprend un ralentissement et une observation de son état. La tenue, l’eau, la propreté et le signalement des symptômes protègent la santé. Athlète, juge et arbitre ont des responsabilités différentes, mais tous doivent agir avec respect, honnêteté, solidarité et prudence."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. L’échauffement prépare progressivement le corps et l’attention à l’activité. Il ne doit pas fatiguer les élèves avant le travail principal.",
+   "question": "Quel est le but principal de l’échauffement ?",
+   "reponses": [
+    "Faire un effort maximal avant le cours",
+    "Préparer progressivement le corps et l’attention",
+    "Remplacer les consignes de sécurité"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. On commence par une mise en route douce, puis on augmente graduellement l’intensité. Débuter directement par un sprint ne respecte pas cette progression.",
+   "question": "Comment commencer un échauffement ?",
+   "reponses": [
+    "Par une marche ou un trot lent",
+    "Par une course très rapide",
+    "Par des mouvements brusques et forcés"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. Un vertige ou une douleur vive doit être signalé immédiatement. L’élève arrête l’exercice et suit les indications du professeur.",
+   "question": "Que faire en cas de vertige pendant l’activité ?",
+   "reponses": [
+    "Continuer pour ne pas ralentir le groupe",
+    "Boire dans la bouteille d’un camarade et repartir",
+    "S’arrêter et prévenir le professeur"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Le juge observe un critère annoncé et note ou compte honnêtement. Il ne favorise personne et peut ensuite échanger son rôle avec les autres élèves.",
+   "question": "Quel est le rôle du juge dans un exercice ?",
+   "reponses": [
+    "Modifier les règles pour faire gagner son équipe",
+    "Observer le critère annoncé et rapporter le résultat avec exactitude",
+    "Donner seul les soins en cas de blessure"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Après l’effort, ralentir et marcher aide à revenir progressivement au calme. La récupération ne doit pas devenir une compétition entre élèves.",
+   "question": "Quelle attitude convient après un effort ?",
+   "reponses": [
+    "Ralentir, marcher et signaler tout symptôme inhabituel",
+    "S’arrêter brutalement et repartir aussitôt en sprint",
+    "Se moquer de celui qui récupère plus lentement"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "maths-6e-c12-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Nombres relatifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Introduction aux nombres relatifs",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître les nombres relatifs positifs, négatifs et nuls.",
+  "Représenter des nombres relatifs entiers sur une droite graduée.",
+  "Identifier deux nombres opposés et déterminer l’opposé d’un nombre.",
+  "Comparer et ranger des nombres relatifs en justifiant leur ordre."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Introduction aux nombres relatifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Nombres relatifs. Dans la vie courante, certaines situations se décrivent avec des nombres situés de part et d’autre d’une valeur de référence : une température au-dessous de zéro, une altitude sous le niveau de la mer ou un gain et une dette. Les nombres relatifs permettent de traduire ces situations avec précision. Dans cette leçon, nous étudions les nombres relatifs entiers, leur signe, leur représentation et leur comparaison."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître un nombre relatif positif, négatif ou nul.",
+    "Repérer un nombre relatif sur une droite graduée.",
+    "Déterminer l’opposé d’un nombre relatif.",
+    "Comparer et ranger des nombres relatifs."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un nombre relatif est un nombre muni d’un signe, positif ou négatif, qui indique sa position par rapport à une valeur de référence appelée zéro. Un nombre positif est supérieur à zéro et s’écrit avec le signe +, que l’on peut souvent omettre. Un nombre négatif est inférieur à zéro et s’écrit avec le signe −. Le nombre zéro est nul : il n’est ni positif ni négatif. Ainsi, +5 et 5 désignent le même nombre relatif positif, tandis que −5 désigne un nombre relatif négatif."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Nature du nombre",
+    "Écriture",
+    "Position par rapport à zéro"
+   ],
+   "lignes": [
+    [
+     "Positif",
+     "+6 ou 6",
+     "À droite de zéro"
+    ],
+    [
+     "Négatif",
+     "−6",
+     "À gauche de zéro"
+    ],
+    [
+     "Nul",
+     "0",
+     "À l’origine"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour représenter ces nombres, on utilise une droite graduée. On choisit un point origine, auquel on associe zéro, puis une unité de longueur. Les graduations sont régulièrement espacées. Par convention, les nombres positifs se placent à droite de zéro et les nombres négatifs à gauche. Chaque graduation correspond à un nombre : si l’unité vaut un carreau, −3 se trouve trois carreaux à gauche de zéro et +4 se trouve quatre carreaux à droite. La distance entre un nombre et zéro s’appelle sa distance à zéro."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deux nombres relatifs opposés ont la même distance à zéro, mais se trouvent de part et d’autre de zéro. Ils ont des signes contraires. Par exemple, +7 et −7 sont opposés. L’opposé de zéro est zéro. Un nombre et son opposé ne sont égaux que dans le cas de zéro. Sur une droite graduée, deux nombres opposés sont symétriques par rapport à l’origine."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés de comparaison. Tout nombre négatif est inférieur à zéro et à tout nombre positif. Tout nombre positif est supérieur à zéro et à tout nombre négatif. Parmi deux nombres positifs, le plus éloigné de zéro est le plus grand. Parmi deux nombres négatifs, le plus proche de zéro est le plus grand. Sur une droite graduée, le nombre situé le plus à gauche est toujours le plus petit. Ces propriétés permettent de comparer sans confondre le signe et la distance à zéro."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour comparer deux nombres relatifs :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer le signe de chacun des deux nombres.",
+    "Si l’un est négatif et l’autre positif, le négatif est le plus petit. Si l’un des nombres est zéro, utiliser sa position entre les négatifs et les positifs.",
+    "Si les deux nombres ont le même signe, comparer leurs distances à zéro : pour deux positifs, la plus grande distance donne le plus grand nombre ; pour deux négatifs, la plus petite distance donne le plus grand nombre.",
+    "Écrire la comparaison avec le symbole < ou >, puis vérifier le résultat sur une droite graduée si nécessaire."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Dans une localité, la température est de −4 °C le matin et de +3 °C à midi. Le signe − indique que la température du matin est quatre degrés sous zéro ; le signe + indique que celle de midi est trois degrés au-dessus de zéro. Sur une droite graduée, −4 est à gauche de 0 et +3 à droite de 0. On a donc −4 < 0 < +3. La température de midi est supérieure à celle du matin. Les nombres −4 et +4 seraient opposés, car chacun est à une distance de 4 unités de zéro."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Comparons −8 et −3. Les deux nombres sont négatifs : on ne peut donc pas décider en regardant seulement les distances comme pour deux nombres positifs. La distance de −8 à zéro est 8 unités ; celle de −3 à zéro est 3 unités. Sur la droite graduée, −8 se trouve huit unités à gauche de zéro, tandis que −3 se trouve trois unités à gauche. −8 est donc plus à gauche que −3 et −8 < −3. Le nombre −3 est le plus grand, car il est le plus proche de zéro parmi les deux nombres négatifs."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Rangeons −2, +5, 0, −6 et +1 dans l’ordre croissant. Les nombres négatifs sont à gauche de zéro : parmi eux, −6 est avant −2, donc −6 < −2. Vient ensuite zéro. À droite de zéro, les positifs se rangent du plus proche au plus éloigné : +1 < +5. En réunissant les résultats, on obtient −6 < −2 < 0 < +1 < +5. Cet ordre correspond exactement à la lecture de gauche à droite sur une droite graduée."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente : croire que −8 est supérieur à −3 parce que 8 est supérieur à 3. Le signe négatif change l’ordre : parmi les nombres négatifs, le plus éloigné de zéro est le plus petit. Il faut aussi distinguer le signe d’un nombre de l’écriture d’une opération : dans −6, le signe − fait partie du nombre et indique sa position à gauche de zéro."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un nombre relatif peut être positif, négatif ou nul. Les positifs sont à droite de zéro et les négatifs à gauche. Deux nombres opposés ont la même distance à zéro et des signes contraires. Tout négatif est inférieur à zéro et à tout positif. Pour deux négatifs, le plus proche de zéro est le plus grand. L’ordre croissant se lit de gauche à droite sur la droite graduée."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "−5 est négatif, donc inférieur à zéro. La réponse correcte est −5 < 0.",
+   "question": "Quelle comparaison est correcte ?",
+   "reponses": [
+    "−5 > 0",
+    "−5 < 0",
+    "−5 = 0"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Deux nombres opposés ont la même distance à zéro et des signes contraires. L’opposé de +9 est donc −9.",
+   "question": "Quel est l’opposé de +9 ?",
+   "reponses": [
+    "+9",
+    "0",
+    "−9"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les deux nombres sont négatifs. −2 est plus proche de zéro que −7 ; il est donc le plus grand. On a −7 < −2.",
+   "question": "Quelle relation est vraie ?",
+   "reponses": [
+    "−7 < −2",
+    "−7 > −2",
+    "−7 = −2"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sur une droite graduée, un nombre positif se place à droite de zéro. +4 est donc placé quatre unités à droite de l’origine.",
+   "question": "Où se place le nombre +4 sur une droite graduée ?",
+   "reponses": [
+    "Quatre unités à gauche de zéro",
+    "Quatre unités à droite de zéro",
+    "À l’origine"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour ranger dans l’ordre croissant, on lit de gauche à droite. −3 est à gauche de zéro, puis viennent zéro et +2 : −3 < 0 < +2.",
+   "question": "Quel est le rangement dans l’ordre croissant ?",
+   "reponses": [
+    "+2 < −3 < 0",
+    "0 < −3 < +2",
+    "−3 < 0 < +2"
+   ]
+  }
+ ]
+}

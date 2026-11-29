@@ -1,0 +1,176 @@
+{
+ "id": "maths-6e-c14-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Proportionnalité",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Suites proportionnelles",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître si deux suites de nombres sont proportionnelles.",
+  "Déterminer le coefficient de proportionnalité et préciser son sens.",
+  "Compléter un tableau de proportionnalité en appliquant une méthode adaptée.",
+  "Vérifier la cohérence d’un résultat avec les données et les unités."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Suites proportionnelles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Proportionnalité. Dans de nombreuses situations, deux grandeurs varient ensemble : le prix dépend de la quantité achetée, ou la distance parcourue dépend du nombre de tours effectués. Quand le passage d’une grandeur à l’autre se fait toujours par le même nombre, les valeurs forment des suites proportionnelles. On peut alors organiser les données dans un tableau et calculer des valeurs manquantes."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître si deux suites de nombres sont proportionnelles.",
+    "Déterminer le coefficient de proportionnalité et préciser son sens.",
+    "Compléter un tableau de proportionnalité en appliquant une méthode adaptée.",
+    "Vérifier la cohérence d’un résultat avec les données et les unités."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Deux suites numériques comportant le même nombre de termes sont proportionnelles si l’on obtient chaque terme de la seconde en multipliant le terme correspondant de la première par un même nombre. Ce nombre est appelé coefficient de proportionnalité, dans le sens de la première suite vers la seconde. Dans un tableau, les valeurs d’une même colonne sont dites correspondantes. Pour que le tableau soit proportionnel, la relation doit être vraie dans toutes les colonnes."
+  },
+  {
+   "type": "formule",
+   "texte": "Si les premières valeurs sont a₁, a₂, … et les valeurs correspondantes sont b₁, b₂, …, alors il existe un nombre k tel que b₁ = k × a₁, b₂ = k × a₂, et ainsi de suite. On écrit aussi : deuxième suite = k × première suite. Le coefficient dépend donc de l’ordre choisi. Par exemple, passer des kilogrammes au prix en francs CFA et passer du prix à la masse ne se font pas avec le même coefficient."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Le coefficient de proportionnalité est le même pour toutes les colonnes. Si la première valeur d’une colonne n’est pas nulle, on peut calculer le quotient de la valeur de la deuxième ligne par celle de la première : il doit toujours donner le même nombre k. Une seule colonne ne suffit pas pour prouver qu’un tableau entier est proportionnel.",
+    "Si une valeur de la première ligne est multipliée par un nombre, sa valeur correspondante dans la deuxième ligne est multipliée par ce même nombre. Ainsi, lorsqu’on double une quantité, on double aussi la valeur qui lui est proportionnelle.",
+    "On peut additionner deux colonnes d’un tableau proportionnel : la somme des valeurs de la première ligne correspond à la somme des valeurs de la deuxième. En effet, si les valeurs correspondantes sont a et ka, puis c et kc, leur somme donne a + c et ka + kc, soit k(a + c).",
+    "Une valeur nulle dans une ligne correspond nécessairement à une valeur nulle dans l’autre ligne. En revanche, on ne calcule pas un quotient en divisant par zéro."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour compléter un tableau",
+   "items": [
+    "Lire le tableau et repérer quelle ligne donne la grandeur de départ et quelle ligne donne la grandeur recherchée. Garder le même ordre pendant tout le calcul.",
+    "Si un coefficient est fourni, multiplier chaque valeur de départ par ce coefficient pour obtenir la valeur correspondante. Écrire le calcul, puis placer le résultat dans la bonne colonne.",
+    "Si le coefficient n’est pas fourni, choisir une colonne connue dont la première valeur n’est pas nulle. Diviser la valeur de la deuxième ligne par celle de la première pour trouver k.",
+    "Appliquer le coefficient à la valeur recherchée. Si le calcul mental est plus simple en passant d’abord à l’unité, calculer la valeur pour une unité, puis multiplier par le nombre d’unités demandé.",
+    "Vérifier le résultat : le coefficient doit convenir aux autres valeurs connues, et l’unité obtenue doit correspondre à la grandeur recherchée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Un kilogramme de riz coûte toujours le même prix. Trois kilogrammes coûtent 2 400 F CFA. Quel est le prix de 5 kg ?\nOn passe de la masse au prix. Le coefficient est le prix correspondant à 1 kg : 2 400 ÷ 3 = 800. Le coefficient vaut donc 800 F CFA par kilogramme. Pour 5 kg : 5 × 800 = 4 000 F CFA. On peut aussi vérifier que le tableau est proportionnel en calculant 2 400 ÷ 3 = 800 et 4 000 ÷ 5 = 800. Le même coefficient est obtenu. Réponse : 5 kg de riz coûtent 4 000 F CFA."
+  },
+  {
+   "type": "tableau",
+   "texte": "Tableau correspondant à l’exemple 1",
+   "entetes": [
+    "Masse de riz (kg)",
+    "Prix (F CFA)"
+   ],
+   "lignes": [
+    [
+     "3",
+     "2 400"
+    ],
+    [
+     "5",
+     "4 000"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. On veut savoir si les suites 2 ; 5 ; 8 et 6 ; 15 ; 25 sont proportionnelles. On compare les quotients des termes correspondants : 6 ÷ 2 = 3 ; 15 ÷ 5 = 3 ; 25 ÷ 8 = 3,125. Les deux premiers quotients sont égaux, mais le troisième est différent. Il n’existe donc pas un coefficient unique pour toutes les colonnes. Les deux suites ne sont pas proportionnelles. Il est important de vérifier chaque colonne, et pas seulement les premières valeurs."
+  },
+  {
+   "type": "tableau",
+   "texte": "Données de l’exemple 2",
+   "entetes": [
+    "Première suite",
+    "Deuxième suite"
+   ],
+   "lignes": [
+    [
+     "2",
+     "6"
+    ],
+    [
+     "5",
+     "15"
+    ],
+    [
+     "8",
+     "25"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Neuf cahiers identiques coûtent 2 250 F CFA. Quel est le prix de 14 cahiers ? Le coefficient des cahiers vers le prix est 2 250 ÷ 9 = 250 F CFA par cahier. Pour 14 cahiers, on calcule 14 × 250 = 3 500 F CFA. On peut détailler : 10 × 250 = 2 500 et 4 × 250 = 1 000 ; donc 2 500 + 1 000 = 3 500. Le calcul par l’unité est utile lorsque la quantité demandée n’est pas un multiple simple de la quantité connue. Réponse : 14 cahiers coûtent 3 500 F CFA."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Il arrive qu’on inverse le coefficient : dans l’exemple du riz, 800 permet de passer des kilogrammes aux francs CFA. Pour retrouver la masse à partir du prix, il faut au contraire diviser par 800. Vérifie toujours le sens du passage et les unités. Autre erreur fréquente : conclure trop vite à la proportionnalité après avoir contrôlé une seule colonne. Il faut vérifier que le même coefficient relie toutes les valeurs correspondantes. Si une valeur connue ne respecte pas ce coefficient, le tableau n’est pas proportionnel."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nDeux suites sont proportionnelles quand un même coefficient permet de passer de chaque terme de la première suite au terme correspondant de la seconde. Dans un tableau, on calcule ce coefficient avec une colonne connue, puis on l’applique à la valeur recherchée. Pour vérifier la proportionnalité, on contrôle que le coefficient convient à toutes les colonnes. Il faut toujours préciser le sens du calcul et conserver les unités."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le coefficient du nombre de mètres au prix est 1 750 ÷ 5 = 350 F CFA par mètre. Pour 8 m, on calcule 8 × 350 = 2 800 F CFA. La bonne réponse est donc 2 800 F CFA.",
+   "question": "Cinq mètres de tissu coûtent 1 750 F CFA. Si le prix est proportionnel à la longueur, combien coûtent 8 mètres ?",
+   "reponses": [
+    "2 450 F CFA",
+    "2 800 F CFA",
+    "3 500 F CFA"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les quotients correspondants valent 10 ÷ 2 = 5, 20 ÷ 4 = 5 et 27 ÷ 6 = 4,5. Le coefficient n’est pas le même dans les trois colonnes. Les suites ne sont donc pas proportionnelles.",
+   "question": "Les lignes d’un tableau sont 2 ; 4 ; 6 et 10 ; 20 ; 27. Quelle conclusion faut-il tirer ?",
+   "reponses": [
+    "Elles sont proportionnelles de coefficient 5.",
+    "Elles sont proportionnelles de coefficient 4,5.",
+    "Elles ne sont pas proportionnelles."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On passe de la première ligne à la deuxième. Le coefficient vaut 28 ÷ 4 = 7. Il faut donc multiplier chaque valeur de la première ligne par 7 pour obtenir la valeur correspondante de la deuxième.",
+   "question": "Dans un tableau proportionnel, la valeur 4 de la première ligne correspond à 28 dans la deuxième. Quel est le coefficient de la première ligne vers la deuxième ?",
+   "reponses": [
+    "7",
+    "24",
+    "112"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le prix d’un kilogramme est 1 800 ÷ 3 = 600 F CFA. Pour 7 kg, le prix est 7 × 600 = 4 200 F CFA. Il faut multiplier la masse par le coefficient exprimé en francs CFA par kilogramme.",
+   "question": "Trois kilogrammes de maïs coûtent 1 800 F CFA. Quel est le prix de 7 kg, si les prix sont proportionnels aux masses ?",
+   "reponses": [
+    "3 600 F CFA",
+    "4 200 F CFA",
+    "12 600 F CFA"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans la première colonne, 12 ÷ 3 = 4. Le coefficient de la première ligne vers la deuxième est donc 4. La valeur correspondant à 5 est 5 × 4 = 20. La réponse correcte est 20.",
+   "question": "Dans un tableau proportionnel, 3 correspond à 12. Quelle valeur de la deuxième ligne correspond à 5 dans la première ligne ?",
+   "reponses": [
+    "8",
+    "17",
+    "20"
+   ]
+  }
+ ]
+}

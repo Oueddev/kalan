@@ -1,0 +1,217 @@
+{
+ "id": "eps-6e-06",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les relais et les courses de haies",
+ "duree_min": 60,
+ "objectifs": [
+  "Décrire le rôle du témoin, les zones de transmission et les règles essentielles des relais.",
+  "Réaliser une transmission simple et franchir des obstacles bas avec équilibre.",
+  "Tenir les rôles d’athlète, de juge ou d’arbitre en respectant les règles.",
+  "Installer et pratiquer des exercices adaptés en appliquant les consignes de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : L'athlétisme"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les relais et les courses de haies sont deux formes de course athlétique. Dans un relais, plusieurs coureurs d’une même équipe se succèdent pour parcourir une distance ; le témoin, petit bâton tenu à la main, est transmis d’un relayeur au suivant. Dans une course de haies, chaque athlète court dans un couloir et franchit des obstacles régulièrement disposés. Ces activités développent la vitesse, l’endurance, la coordination, l’attention et l’esprit d’équipe. En 6e, on apprend d’abord à agir avec maîtrise : courir vite ne signifie ni bousculer les autres ni prendre des risques."
+  },
+  {
+   "type": "titre",
+   "texte": "Le relais : transmettre sans ralentir"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un relais 4 × 100 m, quatre coureurs parcourent chacun une portion de 100 m et se transmettent le témoin. Le receveur se place dans la zone de transmission, regarde devant lui et commence à accélérer quand le donneur approche, selon le signal convenu. Le donneur court jusqu’à lui et tend le témoin dans sa main ouverte. La transmission se fait sans lancer le témoin et sans que les deux coureurs s’arrêtent. À l’école, des équipes de deux à quatre élèves peuvent courir sur des distances plus courtes, selon l’espace et le niveau."
+  },
+  {
+   "type": "liste",
+   "texte": "Étapes de la transmission",
+   "items": [
+    "1. Le receveur se place dans sa zone, dans le couloir de l’équipe, et choisit une main pour recevoir.",
+    "2. L’équipe convient d’un signal bref, par exemple « Hop ! ». Le donneur le crie quand il arrive à portée.",
+    "3. Au signal, le receveur accélère progressivement sans se retourner ; le donneur garde sa vitesse et tend le bras.",
+    "4. Le receveur ouvre largement la main, paume orientée vers le haut ou vers l’arrière, doigts serrés.",
+    "5. Le donneur dépose le témoin dans la main, sans le jeter. Le receveur referme les doigts et poursuit sa course.",
+    "6. Après la transmission, le donneur ralentit seulement lorsqu’il ne gêne plus les autres équipes."
+   ]
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Repère",
+    "Règle officielle simplifiée"
+   ],
+   "lignes": [
+    [
+     "Zone de transmission",
+     "En 4 × 100 m, la zone mesure 30 m ; en 4 × 400 m, elle mesure 20 m. Le passage du témoin doit être réalisé dans la zone."
+    ],
+    [
+     "Témoin",
+     "Il reste dans la main pendant la course. S’il tombe, l’athlète qui l’a laissé tomber le ramasse sans gêner les autres ni raccourcir son parcours."
+    ],
+    [
+     "Couloir",
+     "Les coureurs restent dans leur couloir. Un passage en dehors de la zone ou une gêne volontaire peut entraîner la disqualification."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Sur le terrain scolaire, l’enseignant peut tracer des zones adaptées avec des repères au sol. Elles servent à apprendre ; elles ne changent pas les dimensions des compétitions officielles. Les distances et la hauteur des haies officielles dépendent de l’épreuve et de la catégorie d’âge."
+  },
+  {
+   "type": "titre",
+   "texte": "Les haies : franchir en continu"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le but n’est pas de sauter le plus haut possible, mais de franchir chaque haie en perdant le moins de vitesse possible. Pour les premiers apprentissages, l’enseignant choisit des obstacles bas, légers et espacés selon les possibilités des élèves. On peut utiliser de petites haies adaptées ou des lignes tracées au sol ; une corde tendue ou un objet dur ne convient pas. L’élève commence par courir droit, regarde devant lui et garde un rythme régulier."
+  },
+  {
+   "type": "liste",
+   "texte": "Franchissement par étapes",
+   "items": [
+    "1. Prendre un départ maîtrisé et courir vers la haie en regardant au-delà, sans fixer ses pieds.",
+    "2. À l’approche, pousser sur la jambe d’appel et amener vers l’avant le genou de la jambe d’attaque.",
+    "3. Incliner légèrement le buste vers l’avant ; la jambe d’attaque passe au-dessus de l’obstacle sans monter très haut.",
+    "4. Plier la jambe arrière et ouvrir le genou sur le côté pour la ramener rapidement vers l’avant.",
+    "5. Poser le pied après la haie, retrouver sa course et préparer l’obstacle suivant. Les bras équilibrent le mouvement."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une épreuve officielle, les haies sont placées à des distances définies et chaque athlète respecte son couloir. Toucher ou renverser accidentellement une haie n’entraîne pas, à lui seul, une disqualification. En revanche, quitter son couloir ou renverser volontairement une haie peut être sanctionné. Pour apprendre, on ne recherche pas la vitesse maximale : le passage doit rester équilibré et sans collision."
+  },
+  {
+   "type": "titre",
+   "texte": "Apprentissage et organisation d’une séance"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Temps",
+    "Activité",
+    "Organisation avec peu de matériel"
+   ],
+   "lignes": [
+    [
+     "10 min",
+     "Échauffement",
+     "Trottiner, mobiliser chevilles et genoux, puis faire quelques accélérations progressives. Espacer les élèves."
+    ],
+    [
+     "15 min",
+     "Relais",
+     "Par équipes de quatre, transmettre un témoin ou un petit bâton dans une zone marquée par deux lignes. Faire d’abord des passages en marchant, puis en courant."
+    ],
+    [
+     "15 min",
+     "Haies",
+     "Installer 3 ou 4 obstacles bas et légers, ou des lignes au sol. Franchir un par un, en marchant puis en trottinant, avec une file d’attente éloignée."
+    ],
+    [
+     "15 min",
+     "Défi par équipes",
+     "Relier un parcours de course et un relais. Les élèves alternent les rôles ; l’enseignant vérifie l’espace, les zones et les obstacles."
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "Marcher, respirer calmement, ranger le matériel et dire un point réussi et un point à améliorer."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut réaliser ces exercices dans une cour dégagée avec des lignes tracées à la craie, des plots ou des bouteilles en plastique vides posées au sol. Pour le relais, commencer par des transmissions immobiles, puis en marchant, ensuite en courant lentement et enfin plus vite si elles sont maîtrisées. Pour les haies, réduire ou augmenter l’écart entre les obstacles selon la foulée ; ne pas imposer un nombre de pas identique à tous. Chaque élève fait plusieurs essais courts, avec une récupération suffisante."
+  },
+  {
+   "type": "titre",
+   "texte": "Les rôles de l’élève"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Comme athlète, l’élève respecte le signal de départ, son couloir, les consignes et les autres concurrents. Comme juge, il observe un fait précis : le passage du témoin dans la zone, le respect du couloir ou le nombre de haies franchies ; il annonce ce qu’il a vu sans inventer ni favoriser son équipe. Comme arbitre d’une rencontre de classe, un élève ou l’enseignant rappelle les règles, donne le départ, veille à l’équité et écoute les observations. Une décision doit s’appuyer sur une règle connue et sur des faits observés."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité : avant de courir, vérifier que le sol est sec, plat et sans pierres, trous ou objets gênants. Les coureurs partent seulement lorsque le parcours est libre. On ne traverse jamais devant une équipe en course et on ne ramasse pas un témoin ou une haie au milieu d’un passage. Les obstacles doivent être bas, stables, légers et espacés ; l’enseignant les installe et les contrôle. Respecter les temps de repos, boire de l’eau et arrêter l’exercice en cas de douleur ou de malaise. Ne pas pousser, tirer ni se moquer d’un camarade."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En relais, le receveur se retourne souvent pour chercher le témoin : il ralentit et risque de déséquilibrer l’équipe. Il faut s’entraîner au signal, ouvrir la main et garder le regard vers l’avant. En haies, l’erreur courante est de sauter haut, jambes tendues : la course s’interrompt et la réception devient lourde. Il faut abaisser l’obstacle, ralentir si nécessaire, conduire le genou vers l’avant et reprendre aussitôt une course équilibrée. La réussite se mesure d’abord à la maîtrise du geste, pas au classement."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — En relais, le témoin se transmet à la main et dans la zone prévue ; le receveur part au signal convenu. En haies, je regarde devant, je franchis bas et je poursuis ma course. Je respecte mon couloir, les autres élèves et les décisions des juges. Je vérifie le parcours et le matériel avant de commencer."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le passage du témoin doit être réalisé dans la zone de transmission. Le receveur peut accélérer dans cette zone, mais le témoin ne doit pas y être transmis en dehors.",
+   "question": "En 4 × 100 m, où le témoin doit-il être transmis ?",
+   "reponses": [
+    "N’importe où sur la piste",
+    "Dans la zone de transmission",
+    "Après la ligne d’arrivée"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le receveur regarde devant lui et accélère au signal convenu. Se retourner fait perdre de la vitesse et peut perturber la transmission.",
+   "question": "Que fait le receveur du témoin au signal de son coéquipier ?",
+   "reponses": [
+    "Il accélère en regardant devant lui",
+    "Il s’arrête pour recevoir",
+    "Il quitte son couloir pour rejoindre le donneur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une haie scolaire doit être basse, stable et légère afin de limiter les risques. On adapte sa hauteur aux élèves ; on ne cherche pas à sauter haut.",
+   "question": "Quel obstacle convient le mieux à un premier exercice de haies ?",
+   "reponses": [
+    "Une corde dure tendue à hauteur de poitrine",
+    "Un banc lourd placé en travers",
+    "Une haie basse et légère contrôlée par l’enseignant"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le juge observe un fait précis, par exemple si la transmission a lieu dans la zone, puis rapporte ce qu’il a vu. Il ne favorise aucune équipe.",
+   "question": "Quel est le rôle du juge pendant un relais ?",
+   "reponses": [
+    "Courir à la place d’un relayeur",
+    "Observer une règle et rapporter les faits",
+    "Modifier les règles pour son équipe"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le franchissement doit rester contrôlé : regard vers l’avant, passage bas et reprise de la course après la haie. Sauter très haut ralentit et déséquilibre.",
+   "question": "Quel geste aide à franchir une haie sans perdre trop de vitesse ?",
+   "reponses": [
+    "Passer bas et reprendre rapidement sa course",
+    "Sauter le plus haut possible",
+    "S’arrêter avant chaque obstacle"
+   ]
+  }
+ ]
+}

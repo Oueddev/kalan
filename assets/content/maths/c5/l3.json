@@ -1,0 +1,176 @@
+{
+ "id": "maths-6e-c5-l3",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Entiers et décimaux positifs, opérations",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Propriétés des opérations",
+ "duree_min": 15,
+ "objectifs": [
+  "Énoncer et reconnaître les propriétés de l’addition et de la multiplication.",
+  "Utiliser la commutativité et l’associativité pour rendre un calcul plus simple.",
+  "Développer ou factoriser une expression à l’aide de la distributivité.",
+  "Distinguer les opérations commutatives de celles qui ne le sont pas."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Propriétés des opérations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Entiers et décimaux positifs, opérations ». Dans cette leçon, nous étudions les règles qui permettent de transformer une écriture numérique sans changer sa valeur. Elles servent à calculer plus rapidement et à vérifier la justesse d’un calcul. Les nombres utilisés sont des entiers et des décimaux positifs ; zéro intervient lorsque l’opération le permet."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une propriété d’une opération est une égalité qui reste vraie pour tous les nombres concernés par cette opération. Elle autorise à remplacer une expression par une autre de même valeur. Pour l’utiliser correctement, il faut respecter les nombres présents, les parenthèses et les conditions d’existence de l’opération."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Propriétés de l’addition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’addition est commutative : on peut changer l’ordre des termes sans changer la somme. Elle est aussi associative : lorsque plusieurs additions se suivent, on peut modifier le groupement des termes. Le nombre zéro est l’élément neutre de l’addition : l’ajouter à un nombre ne modifie pas ce nombre. Ces règles permettent de regrouper des termes dont la somme est simple."
+  },
+  {
+   "type": "formule",
+   "texte": "a + b = b + a ; (a + b) + c = a + (b + c) ; a + 0 = a"
+  },
+  {
+   "type": "titre",
+   "texte": "2. Propriétés de la multiplication"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La multiplication est commutative et associative : l’ordre des facteurs et leur groupement peuvent être modifiés. Le nombre 1 est l’élément neutre de la multiplication. Le nombre 0 est absorbant : multiplier un nombre par zéro donne zéro. Il faut distinguer ces deux rôles : multiplier par 1 conserve la valeur, tandis que multiplier par 0 l’annule."
+  },
+  {
+   "type": "formule",
+   "texte": "a × b = b × a ; (a × b) × c = a × (b × c) ; a × 1 = a ; a × 0 = 0"
+  },
+  {
+   "type": "titre",
+   "texte": "3. Distributivité de la multiplication"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La multiplication est distributive par rapport à l’addition et à la soustraction. Développer consiste à multiplier chaque terme de la parenthèse par le facteur placé à l’extérieur. À l’inverse, factoriser consiste à mettre en évidence un facteur commun. Pour la soustraction, on utilise la formule lorsque la soustraction a un résultat défini dans le domaine étudié."
+  },
+  {
+   "type": "formule",
+   "texte": "a × (b + c) = a × b + a × c ; a × (b − c) = a × b − a × c ; a × b + a × c = a × (b + c)"
+  },
+  {
+   "type": "titre",
+   "texte": "4. Opérations qui n’ont pas ces propriétés"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La soustraction n’est ni commutative ni associative : changer l’ordre ou les parenthèses peut changer le résultat. La division n’est ni commutative ni associative non plus. Diviser par 1 conserve le nombre ; diviser par zéro est interdit. La division de zéro par un nombre non nul vaut zéro. Ainsi, les propriétés de l’addition et de la multiplication ne peuvent pas être appliquées automatiquement à une soustraction ou à une division."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour simplifier un calcul"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avant de calculer, on repère la propriété qui convient. Le but n’est pas de transformer l’expression au hasard, mais d’obtenir des nombres faciles à calculer sans modifier sa valeur."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer les opérations et les parenthèses. Dans une expression complexe, respecter les priorités : parenthèses d’abord, puis multiplications et divisions, puis additions et soustractions. À priorité égale, calculer de gauche à droite.",
+    "2. Repérer les termes d’une somme ou les facteurs d’un produit. Vérifier qu’on ne déplace que des termes d’addition ou des facteurs de multiplication.",
+    "3. Choisir la propriété utile : permuter ou regrouper des termes, permuter ou regrouper des facteurs, ou utiliser la distributivité.",
+    "4. Réécrire l’expression avec des parenthèses si nécessaire. Chaque terme de la parenthèse doit être multiplié lors d’un développement.",
+    "5. Effectuer les calculs restants, en gardant la virgule décimale à la bonne place, puis vérifier que la transformation n’a oublié aucun terme."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : regrouper des termes dans une somme"
+  },
+  {
+   "type": "exemple",
+   "texte": "Calculer 48,75 + 26,4 + 1,25. Les nombres 48,75 et 1,25 ont une somme facile. La commutativité permet de placer 1,25 après 48,75, puis l’associativité permet de les regrouper :\n48,75 + 26,4 + 1,25 = 48,75 + 1,25 + 26,4\n= (48,75 + 1,25) + 26,4\n= 50 + 26,4\n= 76,4.\nLa somme vaut donc 76,4."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : utiliser la distributivité pour factoriser"
+  },
+  {
+   "type": "exemple",
+   "texte": "Calculer 36 × 2,5 + 36 × 7,5. Le facteur 36 apparaît dans les deux produits. On le met en évidence, puis on calcule la somme dans la parenthèse :\n36 × 2,5 + 36 × 7,5 = 36 × (2,5 + 7,5)\n= 36 × 10\n= 360.\nLe calcul est simplifié parce que 2,5 + 7,5 est égal à 10. La valeur de l’expression initiale est 360."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : utiliser la distributivité par rapport à la soustraction"
+  },
+  {
+   "type": "exemple",
+   "texte": "Calculer 24 × 9,8. On remarque que 9,8 = 10 − 0,2. On remplace donc 9,8 par cette différence et on distribue le facteur 24 :\n24 × 9,8 = 24 × (10 − 0,2)\n= 24 × 10 − 24 × 0,2\n= 240 − 4,8\n= 235,2.\nAinsi, 24 × 9,8 = 235,2. La vérification est cohérente : 9,8 est proche de 10, donc le produit est proche de 24 × 10, soit 240, mais légèrement inférieur."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Dans 5 × (3 + 2), on ne peut pas écrire 5 × 3 + 2 : le facteur 5 doit multiplier chacun des deux termes. La bonne transformation est 5 × (3 + 2) = 5 × 3 + 5 × 2 = 15 + 10 = 25. Autre erreur fréquente : appliquer la commutativité à une soustraction ou à une division. Par exemple, 12 − 5 = 7, alors que 5 − 12 n’est pas égal à 7 ; de même, 12 ÷ 3 = 4, mais 3 ÷ 12 = 0,25."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — L’addition et la multiplication sont commutatives et associatives. Zéro est neutre pour l’addition et absorbant pour la multiplication ; 1 est neutre pour la multiplication. La multiplication se distribue sur l’addition et la soustraction. La soustraction et la division ne sont ni commutatives ni associatives. Toute transformation doit conserver la valeur de l’expression et respecter les conditions de l’opération."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La commutativité et l’associativité de l’addition permettent de placer 18 et 2 ensemble : 18 + 2 = 20, puis 20 + 7,5 = 27,5. L’égalité proposée en réponse 2 conserve donc la valeur de la somme.",
+   "question": "Quelle réécriture de 18 + 7,5 + 2 permet de calculer facilement, sans changer la valeur ?",
+   "reponses": [
+    "(18 + 7,5) − 2",
+    "(18 + 2) + 7,5",
+    "(18 − 2) + 7,5"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Par distributivité, 6 × (4 + 1,5) = 6 × 4 + 6 × 1,5. On obtient 24 + 9 = 33. Dans la réponse 2, le facteur 6 ne multiplie pas le second terme ; la réponse 3 utilise une soustraction qui ne figure pas dans l’expression.",
+   "question": "Quelle égalité correspond à 6 × (4 + 1,5) ?",
+   "reponses": [
+    "6 × 4 + 6 × 1,5",
+    "6 × 4 + 1,5",
+    "6 × 4 − 6 × 1,5"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les deux termes ont le facteur commun 25. On factorise : 25 × 3,2 + 25 × 6,8 = 25 × (3,2 + 6,8) = 25 × 10 = 250. La réponse 1 omet le facteur 25 devant la parenthèse et la réponse 2 change la somme en différence.",
+   "question": "Quelle est la valeur de 25 × 3,2 + 25 × 6,8 ?",
+   "reponses": [
+    "10",
+    "25",
+    "250"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’égalité 9 − 0 = 9 est vraie : zéro est neutre pour l’addition, et le soustraire ne change pas le nombre. En revanche, la soustraction n’est pas commutative et la division n’est pas commutative : on ne peut pas inverser les nombres dans ces opérations.",
+   "question": "Quelle affirmation est juste ?",
+   "reponses": [
+    "9 − 4 = 4 − 9",
+    "9 − 0 = 9",
+    "9 ÷ 3 = 3 ÷ 9"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On écrit 9,9 = 10 − 0,1. Alors 5,2 × 9,9 = 5,2 × 10 − 5,2 × 0,1 = 52 − 0,52 = 51,48. Les autres réponses ne respectent pas la distributivité ou donnent un calcul numérique incorrect.",
+   "question": "En utilisant 9,9 = 10 − 0,1, calcule 5,2 × 9,9.",
+   "reponses": [
+    "51,48",
+    "52,52",
+    "46,8"
+   ]
+  }
+ ]
+}

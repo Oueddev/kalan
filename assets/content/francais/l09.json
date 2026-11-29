@@ -1,0 +1,139 @@
+{
+ "id": "francais-6e-09",
+ "matiere": "Français",
+ "partie": "Vocabulaire",
+ "chapitre": "Vocabulaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'antonymie",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir l’antonymie et reconnaître des mots de sens contraire.",
+  "Respecter la classe grammaticale lorsqu’on cherche un antonyme.",
+  "Choisir un antonyme adapté au sens d’une phrase.",
+  "Employer correctement les antonymes et faire les accords nécessaires."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'antonymie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Vocabulaire. Cette leçon apprend à reconnaître les mots de sens contraire, à trouver l’antonyme d’un mot dans une phrase et à employer ces mots avec précision."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs : à la fin de la leçon, l’élève doit pouvoir définir l’antonymie ; repérer des antonymes dans une phrase ; trouver un antonyme adapté au contexte ; employer les antonymes sans confondre leur classe grammaticale."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deux mots sont antonymes lorsqu’ils ont des sens contraires. La relation entre ces mots s’appelle l’antonymie. Par exemple, grand et petit sont des antonymes : ils expriment des dimensions opposées. Dans la phrase « Le sac est lourd », l’antonyme de lourd peut être léger : « Le sac est léger. » Un antonyme n’est donc pas simplement un mot différent : il doit exprimer une idée contraire."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les antonymes appartiennent généralement à la même classe grammaticale. Un nom s’oppose à un nom, un adjectif à un adjectif, un verbe à un verbe ou un adverbe à un adverbe. On peut ainsi opposer la chaleur à la fraîcheur, chaud à froid, ouvrir à fermer et rapidement à lentement. Cette règle facilite la construction de phrases correctes."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à connaître",
+   "items": [
+    "Certains antonymes désignent des qualités ou des degrés opposés : grand et petit, chaud et froid, près et loin. Entre les deux, il peut exister des situations intermédiaires : un thé peut être tiède, ni vraiment chaud ni froid.",
+    "D’autres antonymes expriment des actions opposées : entrer et sortir, allumer et éteindre, ouvrir et fermer. Le sens de l’un s’oppose à celui de l’autre dans une situation donnée.",
+    "Certains mots sont formés avec un préfixe qui marque le contraire : possible et impossible, responsable et irresponsable, faire et défaire. Les préfixes in-, im-, ir-, dé- ou mal- peuvent participer à cette formation.",
+    "On ne peut toutefois pas ajouter un préfixe au hasard pour fabriquer un antonyme. Il faut vérifier que le mot obtenu existe et qu’il a bien le sens contraire recherché. Par exemple, le contraire de grand n’est pas « ingrand » : c’est petit.",
+    "Le sens d’un mot dépend parfois de la phrase. Un même mot peut avoir plusieurs antonymes selon son emploi. Il faut donc chercher le contraire du sens présent dans la phrase, et non choisir automatiquement le premier mot qui vient à l’esprit."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour trouver un antonyme"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire la phrase entière et repérer le mot dont on cherche le contraire. Il faut comprendre la situation avant de répondre.",
+    "Déterminer la classe grammaticale du mot : nom, verbe, adjectif ou adverbe. Cela aide à choisir un antonyme de même nature.",
+    "Préciser le sens du mot dans cette phrase. Si le mot a plusieurs sens, retenir celui qui correspond au contexte.",
+    "Proposer un mot de sens contraire et vérifier qu’il convient dans la phrase. On peut remplacer le mot initial par son antonyme et relire l’ensemble.",
+    "Faire les accords nécessaires. Si l’antonyme est un adjectif, il s’accorde avec le nom ; si le verbe change, il conserve le temps et la personne de la phrase."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : au marché, Awa achète un panier de mangues. Elle choisit celles qui sont mûres. Quel est l’antonyme de mûres dans cette phrase ? D’abord, mûres est un adjectif qui qualifie les mangues. Ici, le mot signifie « prêtes à être mangées ». Son contraire est vertes, au sens de « pas encore mûres ». On peut écrire : « Elle choisit des mangues vertes. » L’accord reste au féminin pluriel, car mangues est féminin pluriel. Dire que les mangues sont « grandes » ne répondrait pas à la question : ce mot donne une autre information, mais ne signifie pas le contraire de mûres."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : le matin, un vendeur ouvre son kiosque près de l’école. Cherchons l’antonyme de ouvre. Ouvre est un verbe : il faut donc chercher un verbe. Dans cette phrase, ouvrir signifie rendre le kiosque accessible aux clients. Le verbe de sens contraire est fermer. En gardant le présent et la même personne, on obtient : « Le matin, un vendeur ferme son kiosque. » La phrase est grammaticalement correcte, mais elle présente la situation opposée. On pourrait aussi écrire « Le soir, le vendeur ferme son kiosque » si l’on veut exprimer une situation plus habituelle."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : après la réparation d’une pompe à eau dans un village, le mécanicien dit : « Le tuyau est endommagé. » On cherche le contraire de endommagé dans cette phrase. Ce mot est un adjectif et signifie que le tuyau a subi un dommage. On peut lui opposer intact : « Le tuyau est intact. » Les deux mots sont des adjectifs et décrivent l’état du tuyau. Il existe aussi le mot réparé, mais il insiste sur l’action accomplie ; intact signifie surtout que l’objet n’est pas abîmé. Le choix de l’antonyme dépend donc de l’idée que l’on veut opposer."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à l’erreur fréquente : ne confonds pas un antonyme avec un mot qui appartient seulement au même thème. Dans « Le ciel est sombre », l’antonyme de sombre peut être clair. Nuage, pluie ou soleil sont liés au thème du ciel, mais ne sont pas tous des antonymes de sombre. Autre erreur : oublier la classe grammaticale ou les accords. Dans « une route large », l’antonyme doit être un adjectif accordé au féminin : étroite. On ne peut pas écrire « une route étroit »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : des antonymes sont des mots de sens contraire. Pour en trouver un, comprends la phrase, repère la classe grammaticale, choisis le sens convenable, puis vérifie que le mot contraire s’insère correctement et respecte les accords. Les préfixes peuvent former certains antonymes, mais ils ne s’ajoutent pas librement à tous les mots."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse correcte est sale. Propre et sale sont deux adjectifs de sens contraire : « La cour est propre » peut devenir « La cour est sale ». Balayer est un verbe et balayage un nom ; ils ne conviennent pas comme antonymes de propre.",
+   "question": "Quel est l’antonyme de propre dans la phrase « La cour de l’école est propre » ?",
+   "reponses": [
+    "Balayage",
+    "Sale",
+    "Balayer"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse correcte est froid. Dans la phrase, chaud décrit la température du thé. Froid exprime le contraire de chaud. Sucré concerne le goût et plein concerne la quantité : ces mots ne sont donc pas des antonymes de chaud.",
+   "question": "Un élève boit du thé chaud. Quel mot exprime le contraire de chaud ?",
+   "reponses": [
+    "Sucré",
+    "Plein",
+    "Froid"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse correcte est impossible. Possible et impossible sont des adjectifs de sens contraire ; le préfixe im- forme ici le contraire. « Impossible » signifie qu’on ne peut pas réaliser quelque chose.",
+   "question": "Quel mot est formé avec un préfixe et exprime le contraire de possible ?",
+   "reponses": [
+    "Impossible",
+    "Possibilité",
+    "Possiblement"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse correcte est étroite. Large et étroite sont des adjectifs de sens contraire. Comme route est un nom féminin singulier, l’adjectif doit être au féminin singulier : « une route étroite ».",
+   "question": "Complète avec l’antonyme de large : « La route qui mène au champ est … »",
+   "reponses": [
+    "Largement",
+    "Étroite",
+    "Largeur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse correcte est « À midi, le vendeur ouvre sa boutique ». Ouvre et ferme sont des verbes de sens contraire. Les deux autres propositions répètent la même action ou emploient ouvert, un adjectif, et ne donnent donc pas la phrase opposée attendue.",
+   "question": "Quelle phrase exprime l’action contraire de « À midi, le vendeur ferme sa boutique » ?",
+   "reponses": [
+    "À midi, le vendeur ferme sa boutique.",
+    "À midi, la boutique est ouverte.",
+    "À midi, le vendeur ouvre sa boutique."
+   ]
+  }
+ ]
+}

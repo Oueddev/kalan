@@ -1,0 +1,132 @@
+{
+ "id": "maths-6e-c4-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogrammes particuliers et trapèze",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le rectangle",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir un rectangle et nommer ses éléments avec rigueur.",
+  "Énoncer et utiliser les propriétés de ses côtés, de ses angles et de ses diagonales.",
+  "Démontrer qu’un parallélogramme est un rectangle en justifiant le critère utilisé.",
+  "Construire un rectangle et calculer son périmètre et son aire."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le rectangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélogrammes particuliers et trapèze. Dans ce chapitre, on étudie des quadrilatères qui possèdent des propriétés particulières. Le rectangle est l’un d’eux : ses angles droits permettent de le reconnaître, de le construire et de déduire des égalités de longueurs."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un rectangle est un quadrilatère qui a quatre angles droits. Si ABCD est un rectangle, ses sommets sont nommés dans l’ordre autour de la figure et l’on a : angle DAB = angle ABC = angle BCD = angle CDA = 90°. Les côtés AB et BC, par exemple, sont deux côtés consécutifs ; AB et CD sont deux côtés opposés. Les segments AC et BD, qui joignent deux sommets opposés, sont les diagonales du rectangle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Notation et vocabulaire. On peut écrire « ABCD est un rectangle » ou « ABCD est un rectangle en A, B, C et D ». Un angle droit est un angle de 90°. Deux droites perpendiculaires se coupent en formant des angles droits ; deux droites parallèles ne se coupent pas. Dans un rectangle, deux côtés consécutifs sont perpendiculaires."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés du rectangle",
+   "items": [
+    "Un rectangle est un parallélogramme particulier. Ses côtés opposés sont parallèles : AB ∥ CD et BC ∥ AD.",
+    "Ses côtés opposés ont la même longueur : AB = CD et BC = AD. En revanche, deux côtés consécutifs ne sont pas nécessairement de même longueur.",
+    "Ses angles opposés sont égaux et ses angles consécutifs sont supplémentaires. Comme chaque angle vaut 90°, la somme de deux angles consécutifs vaut 180°.",
+    "Ses diagonales ont la même longueur : AC = BD. Elles se coupent en leur milieu. Si O est leur point d’intersection, alors AO = OC et BO = OD.",
+    "Les diagonales ne sont pas nécessairement perpendiculaires. Elles le sont dans le cas particulier du carré."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour démontrer qu’un quadrilatère est un rectangle, on peut utiliser des propriétés réciproques. Si un quadrilatère est déjà reconnu comme un parallélogramme et qu’il possède un angle droit, alors c’est un rectangle. De même, un parallélogramme dont les diagonales ont la même longueur est un rectangle. Il faut donc d’abord vérifier l’hypothèse « parallélogramme » avant d’appliquer l’une de ces propriétés. Quatre côtés de même longueur ne suffisent pas à prouver qu’un quadrilatère est un rectangle : un losange peut ne pas avoir d’angle droit. Tout carré est un rectangle, mais un rectangle n’est pas toujours un carré."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode",
+   "items": [
+    "Pour identifier ou démontrer un rectangle, commencer par relever les informations données : angles droits, parallélisme, longueurs des diagonales ou nature de parallélogramme.",
+    "Si l’on sait que le quadrilatère est un parallélogramme, chercher un angle droit ou l’égalité des diagonales. Citer précisément la propriété réciproque qui convient.",
+    "Si l’on connaît directement les quatre angles droits, appliquer la définition. Pour calculer des côtés inconnus, utiliser l’égalité des côtés opposés.",
+    "Pour construire un rectangle de longueur donnée et de largeur donnée, tracer un côté, puis construire les perpendiculaires nécessaires. Reporter les longueurs avec la règle graduée et le compas, puis fermer la figure.",
+    "Terminer en vérifiant que les sommets sont nommés dans l’ordre, que les angles attendus sont droits et que les résultats sont accompagnés de leurs unités."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Démontrer et utiliser la propriété des angles. ABCD est un parallélogramme. On sait que AB = 6,3 cm, BC = 4,1 cm et que l’angle DAB mesure 90°. Dans un parallélogramme, les angles opposés sont égaux : l’angle BCD = l’angle DAB = 90°. Deux angles consécutifs d’un parallélogramme sont supplémentaires ; ainsi l’angle ABC = 180° − 90° = 90°, puis l’angle CDA = 180° − 90° = 90°. Les quatre angles sont droits : ABCD est un rectangle. Les côtés opposés étant égaux, CD = AB = 6,3 cm et AD = BC = 4,1 cm. Son périmètre vaut 2 × (6,3 + 4,1) = 2 × 10,4 = 20,8 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Utiliser les diagonales. EFGH est un parallélogramme et ses diagonales mesurent EG = 10,8 cm et FH = 10,8 cm. On vérifie qu’elles ont la même longueur : EG = FH. La propriété réciproque des diagonales montre donc que EFGH est un rectangle. Si O est leur point d’intersection, les diagonales d’un parallélogramme se coupent en leur milieu. Par conséquent, EO = OG = 10,8 ÷ 2 = 5,4 cm et FO = OH = 10,8 ÷ 2 = 5,4 cm. L’égalité des diagonales permet de conclure que la figure est un rectangle ; le fait qu’elles se coupent en leur milieu vient de la propriété de parallélogramme."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Construire et calculer. Construisons un rectangle ABCD tel que AB = 7,2 cm et AD = 4,5 cm. Avec la règle, tracer AB = 7,2 cm. À partir de A, construire la perpendiculaire à AB et y placer D à 4,5 cm de A. Par D, tracer la parallèle à AB ; par B, tracer la perpendiculaire à AB. Leur intersection est C. Alors AB et CD sont parallèles, tandis que AD et BC sont perpendiculaires à AB ; la figure obtenue est un rectangle. Ses côtés opposés ont pour longueurs CD = 7,2 cm et BC = 4,5 cm. Son périmètre est P = 2 × (7,2 + 4,5) = 2 × 11,7 = 23,4 cm. Son aire est A = 7,2 × 4,5 = 32,4 cm²."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente : dire qu’un quadrilatère est un rectangle parce que ses diagonales sont égales ne suffit pas, en général. Il faut aussi savoir que ce quadrilatère est un parallélogramme, ou établir d’abord cette propriété. De plus, les diagonales d’un rectangle se coupent en leur milieu, mais elles ne sont pas toujours perpendiculaires. Ne confonds pas les propriétés d’un rectangle avec celles d’un carré."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un rectangle est un quadrilatère qui possède quatre angles droits. C’est un parallélogramme : ses côtés opposés sont parallèles et égaux. Ses diagonales sont égales et se coupent en leur milieu. Pour prouver qu’un parallélogramme est un rectangle, il suffit d’établir qu’il a un angle droit ou que ses diagonales sont égales. Un carré est un rectangle particulier."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La définition exige quatre angles droits. Avoir seulement deux côtés opposés parallèles ne suffit pas à caractériser un rectangle.",
+   "question": "Quelle condition définit un rectangle ?",
+   "reponses": [
+    "Avoir quatre côtés de même longueur",
+    "Avoir quatre angles droits",
+    "Avoir des diagonales perpendiculaires"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un parallélogramme qui possède un angle droit a quatre angles droits ; il est donc un rectangle.",
+   "question": "ABCD est un parallélogramme et l’angle DAB mesure 90°. Que peut-on conclure ?",
+   "reponses": [
+    "ABCD est un rectangle",
+    "ABCD est forcément un carré",
+    "On ne peut pas conclure que c’est un rectangle"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les diagonales d’un rectangle sont égales et se coupent en leur milieu. Elles ne sont pas nécessairement perpendiculaires.",
+   "question": "Quelle propriété est toujours vraie pour les diagonales d’un rectangle ?",
+   "reponses": [
+    "Elles sont perpendiculaires et de longueurs différentes",
+    "Elles ont des longueurs différentes et se coupent en leur milieu",
+    "Elles sont de même longueur et se coupent en leur milieu"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Dans un rectangle, les diagonales ont la même longueur. Donc BD = AC = 12,4 cm.",
+   "question": "ABCD est un rectangle et AC = 12,4 cm. Quelle est la longueur de BD ?",
+   "reponses": [
+    "6,2 cm",
+    "12,4 cm",
+    "24,8 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’aire d’un rectangle est longueur × largeur. On obtient 9 × 4 = 36 cm². Le périmètre, qui est une autre grandeur, vaut 2 × (9 + 4) = 26 cm.",
+   "question": "Un rectangle mesure 9 cm de longueur et 4 cm de largeur. Quelle est son aire ?",
+   "reponses": [
+    "36 cm²",
+    "26 cm",
+    "13 cm²"
+   ]
+  }
+ ]
+}

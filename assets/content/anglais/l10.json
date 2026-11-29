@@ -1,0 +1,193 @@
+{
+ "id": "anglais-6e-10",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Prepositions of place",
+ "duree_min": 10,
+ "objectifs": [
+  "Reconnaître et comprendre les prépositions de lieu courantes.",
+  "Choisir une préposition selon la position d’un objet ou d’une personne.",
+  "Construire des phrases affirmatives avec be et une préposition de lieu.",
+  "Poser et comprendre des questions simples avec where."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les prépositions de lieu servent à indiquer où se trouve une personne, un animal ou une chose. Elles permettent de décrire une salle de classe, une maison, une cour ou un quartier. En anglais, elles se placent généralement après le verbe be et avant le nom qui indique le lieu. Pour les employer correctement, il faut observer la position réelle de l’objet et choisir la préposition qui exprime cette position."
+  },
+  {
+   "type": "titre",
+   "texte": "Règle claire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La structure la plus courante est : sujet + verbe be + préposition de lieu + nom de lieu ou de référence. Le verbe be s’accorde avec le sujet : on emploie is avec une personne ou une chose au singulier, et are avec un sujet pluriel ou avec you. Par exemple, dans « The bag is under the desk. » (« Le sac est sous le bureau. »), the bag est le sujet, is est le verbe, under est la préposition et the desk indique le repère. La préposition exprime la relation entre le sujet et ce repère. Elle ne change pas selon le genre du nom français. Les prépositions de lieu les plus utiles en 6ème sont présentées dans le tableau."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Préposition",
+    "Sens principal",
+    "Exemple en anglais",
+    "Traduction"
+   ],
+   "lignes": [
+    [
+     "in",
+     "dans, à l’intérieur",
+     "The pen is in the bag.",
+     "Le stylo est dans le sac."
+    ],
+    [
+     "on",
+     "sur, en contact avec une surface",
+     "The book is on the table.",
+     "Le livre est sur la table."
+    ],
+    [
+     "under",
+     "sous, en dessous",
+     "The cat is under the chair.",
+     "Le chat est sous la chaise."
+    ],
+    [
+     "next to",
+     "à côté de",
+     "The school is next to the market.",
+     "L’école est à côté du marché."
+    ],
+    [
+     "between",
+     "entre deux personnes ou choses",
+     "The ball is between the boxes.",
+     "Le ballon est entre les boîtes."
+    ],
+    [
+     "behind",
+     "derrière",
+     "The boy is behind the door.",
+     "Le garçon est derrière la porte."
+    ],
+    [
+     "in front of",
+     "devant",
+     "The teacher is in front of the class.",
+     "Le professeur est devant la classe."
+    ],
+    [
+     "near",
+     "près de",
+     "The shop is near the school.",
+     "La boutique est près de l’école."
+    ],
+    [
+     "at",
+     "à, en un lieu précis",
+     "Awa is at school.",
+     "Awa est à l’école."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Il faut distinguer quelques sens importants. In s’emploie quand quelque chose se trouve à l’intérieur d’un espace ou d’un contenant : une boîte, un sac, une pièce. On s’emploie pour une surface ou quand un objet est posé ou fixé sur elle, comme une table ou un mur. Under signifie que l’objet est plus bas et généralement caché en partie par le repère. Next to indique une proximité immédiate, tandis que near signifie simplement « près de » et peut exprimer une distance un peu plus grande. At présente souvent un lieu comme point précis, par exemple at school."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour poser une question, on place le mot interrogatif where (« où ») au début : « Where is the ruler? » signifie « Où est la règle ? ». On répond avec le sujet, be et la préposition : « It is in the box. » (« Elle est dans la boîte. »). Avec un nom pluriel, on demande « Where are the books? » (« Où sont les livres ? ») et l’on répond « They are on the desk. » (« Ils sont sur le bureau. »)."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour choisir et écrire la bonne préposition"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repère l’objet ou la personne dont tu veux parler : ce sera le sujet de la phrase.",
+    "2. Cherche un repère visible : une table, une porte, un arbre, une maison ou une autre personne.",
+    "3. Observe la position : l’objet est-il à l’intérieur, sur une surface, en dessous, derrière ou à côté du repère ?",
+    "4. Choisis la préposition qui correspond à cette position, puis construis la phrase avec le bon verbe be : is au singulier, are au pluriel.",
+    "5. Relis la phrase et vérifie que le nom placé après la préposition nomme bien le repère. Pour une question, commence par where, puis utilise is ou are avant le sujet."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « The chalk is on the desk. » Traduction : « La craie est sur le bureau. » On choisit on parce que la craie repose sur la surface du bureau. On peut remplacer chalk par book, pencil ou exercise book tout en gardant on si l’objet est posé sur le bureau. La phrase suit bien l’ordre sujet + is + préposition + repère."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « The ball is under the chair. » Traduction : « Le ballon est sous la chaise. » Le ballon est placé plus bas que la chaise ; la préposition adaptée est donc under. On ne choisit pas in, car le ballon n’est pas à l’intérieur de la chaise, ni on, car il ne repose pas sur son siège."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Our classroom is next to the library. » Traduction : « Notre salle de classe est à côté de la bibliothèque. » Next to est composé de deux mots, mais il fonctionne comme une seule préposition de lieu. Il indique que les deux lieux sont proches l’un de l’autre. Le sujet our classroom est singulier ; il faut donc employer is, et non are."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire chaque mot directement du français et confondre in et on. On peut dire en français « Le livre est sur la table » ; en anglais, on écrit « The book is on the table. », et non « The book is in the table. ». In donnerait l’idée que le livre est à l’intérieur de la table. Pour choisir, ne te fie pas seulement au mot français : imagine la position et demande-toi si l’objet est dedans ou en contact avec une surface. Une autre erreur consiste à oublier be : on dit « The bags are under the desk. » (« Les sacs sont sous le bureau. »), et non « The bags under the desk. »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : une préposition de lieu précise la position d’un sujet par rapport à un repère. La structure habituelle est sujet + is/are + préposition + lieu. In signifie « dans », on « sur », under « sous », next to « à côté de », between « entre », behind « derrière », in front of « devant » et near « près de ». Observe la position, choisis la préposition, puis vérifie l’accord de is ou are."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "On choisit in parce que le crayon se trouve à l’intérieur de la boîte. La phrase complète est « The pencil is in the box. » (« Le crayon est dans la boîte. »). On signifie sur, et under signifie sous.",
+   "question": "The pencil is ___ the box. Le crayon est à l’intérieur de la boîte.",
+   "reponses": [
+    "in",
+    "on",
+    "under"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On utilise on parce que le cahier est posé sur la surface du bureau. La bonne phrase est « The exercise book is on the desk. » (« Le cahier est sur le bureau. »). In signifierait que le cahier est à l’intérieur du bureau.",
+   "question": "The exercise book is ___ the desk. Le cahier est posé sur le bureau.",
+   "reponses": [
+    "behind",
+    "on",
+    "between"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Between signifie « entre » deux repères. Ici, le sac se trouve entre deux chaises. On écrit « The bag is between two chairs. » (« Le sac est entre deux chaises. »). Near voudrait seulement dire près de.",
+   "question": "The bag is ___ two chairs. Le sac est entre deux chaises.",
+   "reponses": [
+    "near",
+    "under",
+    "between"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Books est pluriel, donc le verbe be doit être are. On demande « Where are the books? » (« Où sont les livres ? »). Is s’emploie avec un sujet singulier.",
+   "question": "Complète la question : Where ___ the books? (« Où sont les livres ? »)",
+   "reponses": [
+    "are",
+    "is",
+    "am"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Next to signifie « à côté de » et convient si le marché est juste à côté de l’école. La phrase est « The market is next to the school. » (« Le marché est à côté de l’école. »). Behind signifie derrière et in signifie dans.",
+   "question": "The market is ___ the school. Le marché est juste à côté de l’école.",
+   "reponses": [
+    "behind",
+    "next to",
+    "in"
+   ]
+  }
+ ]
+}

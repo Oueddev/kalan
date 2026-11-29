@@ -1,0 +1,149 @@
+{
+ "id": "maths-6e-c1-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Éléments de géométrie",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Positions relatives de deux droites",
+ "duree_min": 25,
+ "objectifs": [
+  "Distinguer des droites sécantes, parallèles, perpendiculaires et confondues.",
+  "Utiliser les notations d’intersection, de parallélisme et de perpendicularité.",
+  "Vérifier et construire des droites parallèles ou perpendiculaires à l’aide des instruments.",
+  "Appliquer les propriétés relatives aux droites perpendiculaires ou parallèles à une même droite."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Positions relatives de deux droites"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Éléments de géométrie. Dans le plan, deux droites peuvent se rencontrer, ne pas se rencontrer ou être confondues. Reconnaître leur position permet de décrire une figure avec précision et de réaliser des constructions correctes. On étudie ici des droites, qui se prolongent sans fin dans les deux sens, et non seulement des segments."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deux droites distinctes sont sécantes lorsqu’elles ont exactement un point commun. Elles sont parallèles lorsqu’elles n’ont aucun point commun dans le plan. Deux droites sécantes sont perpendiculaires si elles se coupent en formant un angle droit, c’est-à-dire un angle de 90°. Les droites perpendiculaires constituent donc un cas particulier de droites sécantes. Si deux droites ont tous leurs points en commun, elles sont confondues : elles ne sont ni sécantes en un seul point, ni parallèles au sens retenu dans cette leçon."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour noter que les droites (d) et (e) se coupent en A, on écrit (d) ∩ (e) = {A}. On note (d) // (e) lorsqu’elles sont parallèles et (d) ⟂ (e) lorsqu’elles sont perpendiculaires. Le symbole ⟂ signifie que les droites se rencontrent à angle droit. Dans tous les cas, il faut préciser si les droites sont distinctes lorsque cela évite une ambiguïté."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Deux droites sécantes ont un unique point d’intersection. Même si leur point de rencontre se trouve loin du dessin, elles restent sécantes dès que leurs prolongements se coupent.",
+    "Deux droites perpendiculaires sont sécantes. À leur intersection, les quatre angles sont droits. En effet, deux angles voisins sur une même droite ont une somme de 180° : si l’un mesure 90°, l’autre mesure 180° − 90° = 90°. Les angles opposés par le sommet sont égaux.",
+    "Deux droites distinctes perpendiculaires à une même droite sont parallèles. Deux droites distinctes parallèles à une même droite sont également parallèles.",
+    "Par un point extérieur à une droite, on peut tracer une seule droite parallèle à cette droite et une seule droite perpendiculaire à cette droite. Cette propriété explique pourquoi la position doit être construite avec soin."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour reconnaître ou construire la position"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Étape 1 : repérer les droites complètes. Si le dessin ne montre que des portions de droites, prolonger les traits à la règle. Deux droites peuvent se rencontrer en dehors de la partie représentée.",
+    "Étape 2 : chercher les points communs. Si les deux droites sont distinctes et se coupent en un point A, écrire qu’elles sont sécantes et noter leur intersection. Si elles ne se coupent pas, vérifier qu’il s’agit bien d’une information de l’énoncé ou d’une construction exacte.",
+    "Étape 3 : vérifier la perpendicularité. Utiliser une équerre au point d’intersection, ou mesurer l’angle avec un rapporteur. Un angle droit mesure 90°. Si l’angle n’est pas droit, les droites restent sécantes mais ne sont pas perpendiculaires.",
+    "Étape 4 : construire une perpendiculaire. Placer un côté de l’équerre sur la droite donnée. Faire passer le côté perpendiculaire par le point imposé, puis tracer la droite. Si le point est extérieur, faire glisser l’équerre sans changer son orientation jusqu’à ce que ce côté passe par le point.",
+    "Étape 5 : construire une parallèle par un point extérieur. Aligner un côté de l’équerre sur la droite donnée et maintenir une règle contre un autre côté. Faire glisser l’équerre le long de la règle sans la tourner jusqu’au point demandé, puis tracer le long du premier côté. La droite obtenue garde la même direction que la droite donnée."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : reconnaître des droites sécantes non perpendiculaires"
+  },
+  {
+   "type": "exemple",
+   "texte": "Les droites (d) et (e) se coupent en A. Un des angles formés mesure 64°. On demande leur position. Comme elles ont le point A en commun et sont distinctes, elles sont sécantes. L’angle voisin est sur une ligne droite : sa mesure vaut 180° − 64° = 116°. Les deux angles opposés mesurent respectivement 64° et 116°. Aucun des quatre angles ne mesure 90°. Conclusion : (d) et (e) sont sécantes, mais elles ne sont pas perpendiculaires."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : reconnaître des droites perpendiculaires"
+  },
+  {
+   "type": "exemple",
+   "texte": "Deux droites (a) et (b) se coupent en O. L’équerre montre qu’un angle mesure 90°. L’angle voisin vaut 180° − 90° = 90°. L’angle opposé au premier vaut aussi 90° et le dernier vaut 180° − 90° = 90°. Les quatre angles sont donc droits. Conclusion : (a) ⟂ (b), et O est leur point d’intersection."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : utiliser une propriété pour conclure au parallélisme"
+  },
+  {
+   "type": "exemple",
+   "texte": "Les droites distinctes (d) et (e) sont toutes deux perpendiculaires à la droite (t). Les angles formés avec (t) mesurent donc 90° pour (d) et 90° pour (e) : 90° = 90°. Les deux droites ont la même direction, celle qui est perpendiculaire à (t). D’après la propriété des droites perpendiculaires à une même droite, elles sont parallèles. Conclusion : (d) // (e). On n’a pas besoin de prolonger les traits jusqu’à un éventuel point de rencontre."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : un dessin limité à une feuille ne permet pas, à lui seul, d’affirmer que deux droites sont parallèles parce qu’on ne les voit pas se couper. Elles peuvent se rencontrer après prolongement. Pour conclure au parallélisme, s’appuyer sur une donnée de l’énoncé, une propriété connue ou une construction faite avec les instruments. De même, deux traits qui semblent former un angle droit à l’œil ne sont pas nécessairement perpendiculaires : il faut vérifier avec l’équerre ou une mesure exacte."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : deux droites distinctes qui ont un point commun sont sécantes ; si elles n’ont aucun point commun, elles sont parallèles. Des droites sécantes sont perpendiculaires exactement lorsque l’angle formé mesure 90°. On vérifie une position avec une propriété ou des instruments, jamais par la seule apparence du dessin."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "Les droites ont le point A en commun : elles sont sécantes. Comme 48° n’est pas égal à 90°, elles ne sont pas perpendiculaires.",
+   "question": "Deux droites distinctes se coupent en A et l’un des angles mesure 48°. Quelle est leur position ?",
+   "reponses": [
+    "Elles sont sécantes, mais non perpendiculaires.",
+    "Elles sont parallèles.",
+    "Elles sont perpendiculaires."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans le plan, deux droites distinctes sans point commun sont parallèles. Le fait que le dessin soit petit ne change pas cette conclusion lorsque l’absence de point commun est donnée.",
+   "question": "Deux droites distinctes n’ont aucun point commun dans le plan. Que peut-on affirmer ?",
+   "reponses": [
+    "Elles sont perpendiculaires.",
+    "Elles sont confondues.",
+    "Elles sont parallèles."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La propriété s’applique : deux droites distinctes perpendiculaires à une même droite sont parallèles. Ainsi, (d) // (e).",
+   "question": "Les droites distinctes (d) et (e) sont chacune perpendiculaires à (t). Quelle conclusion est correcte ?",
+   "reponses": [
+    "(d) et (e) sont parallèles.",
+    "(d) et (e) sont sécantes et perpendiculaires.",
+    "(d) et (e) sont confondues."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un angle de 90° est un angle droit. Puisque les droites se coupent en formant cet angle, elles sont perpendiculaires ; elles sont aussi sécantes.",
+   "question": "Deux droites distinctes se coupent en formant un angle de 90°. Quelle affirmation est exacte ?",
+   "reponses": [
+    "Elles sont parallèles.",
+    "Elles sont perpendiculaires.",
+    "Elles sont confondues."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un dessin ne montre qu’une portion des droites. Leurs prolongements peuvent se couper hors de la feuille. Il faut une donnée, une propriété ou une construction exacte pour conclure qu’elles sont parallèles.",
+   "question": "Sur une figure, deux droites tracées ne semblent pas se rencontrer. L’énoncé ne donne aucune autre information. Que faut-il conclure ?",
+   "reponses": [
+    "Elles sont forcément parallèles.",
+    "Elles sont forcément perpendiculaires.",
+    "On ne peut pas déterminer leur position avec certitude."
+   ]
+  }
+ ]
+}

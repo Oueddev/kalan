@@ -1,0 +1,163 @@
+{
+ "id": "geographie-6e-04",
+ "matiere": "Géographie",
+ "partie": "Le milieu naturel du Burkina Faso",
+ "chapitre": "Le milieu naturel du Burkina Faso",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les zones climatiques du Burkina Faso",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir le climat et distinguer le climat du temps qu’il fait.",
+  "Nommer et localiser les trois zones climatiques du Burkina Faso.",
+  "Expliquer la répartition des saisons et des pluies du nord au sud.",
+  "Lire les informations essentielles d’une carte climatique et d’un climatogramme."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les zones climatiques du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Le milieu naturel du Burkina Faso. Le climat est un élément important du milieu naturel : il influence les plantes, les cours d’eau et les activités des habitants. Au Burkina Faso, les pluies sont généralement plus abondantes au sud qu’au nord. Cette différence permet de distinguer trois grandes zones climatiques, qui se succèdent du nord au sud."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Le climat est l’ensemble des conditions habituelles du temps qu’il fait dans une région, observées sur une longue période. On étudie notamment les températures et les précipitations, c’est-à-dire la pluie. Le temps qu’il fait peut changer d’un jour à l’autre ; le climat décrit des tendances qui se répètent au fil des années. Une zone climatique est une partie du territoire où les conditions de température et de pluie présentent des caractéristiques proches."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un pays tropical avec des pluies inégalement réparties. Le Burkina Faso se situe en Afrique de l’Ouest, entre environ 9°20’ et 15°05’ de latitude nord. Il est éloigné de l’océan et s’étend du domaine sahélien, au nord, vers des régions plus humides, au sud. Cette position explique un climat tropical marqué par une saison des pluies et une saison sèche. La quantité de pluie diminue globalement lorsqu’on se déplace du sud vers le nord. Toutefois, les limites entre les zones ne sont pas des frontières nettes : elles sont progressives et les pluies varient d’une année à l’autre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les deux saisons. Dans tout le pays, on distingue une saison des pluies et une saison sèche. Au sud, les pluies commencent généralement vers mai et peuvent se poursuivre jusqu’en octobre. Plus au nord, elles débutent souvent en juin et s’arrêtent vers septembre. La saison des pluies est donc plus longue et plus arrosée au sud. Elle est liée à l’arrivée de vents humides venant du sud-ouest, associés à la mousson. Les averses ne sont pas forcément régulières : une période sans pluie peut interrompre la saison."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La saison sèche dure environ six à huit mois selon les lieux. De novembre à février, l’harmattan, vent sec venant du nord-est, apporte souvent de la poussière et des températures plus fraîches, surtout la nuit et le matin. Vers mars et avril, la chaleur devient forte avant le retour des pluies. Les températures sont élevées pendant une grande partie de l’année, mais elles changent selon les saisons et les moments de la journée. Il ne faut donc pas confondre chaleur et quantité de pluie : une région peut être chaude sans recevoir beaucoup d’eau."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les trois zones climatiques. On les distingue surtout grâce aux précipitations annuelles, c’est-à-dire à la quantité totale de pluie reçue en un an. Les valeurs ci-dessous sont des repères : les mesures varient selon les années et les stations."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Zone climatique",
+    "Pluie annuelle indicative",
+    "Localisation générale",
+    "Caractères dominants"
+   ],
+   "lignes": [
+    [
+     "Zone sahélienne",
+     "Moins de 600 mm",
+     "Nord du pays",
+     "Saison des pluies courte ; végétation souvent clairsemée"
+    ],
+    [
+     "Zone soudano-sahélienne",
+     "Environ 600 à 900 mm",
+     "Partie centrale",
+     "Conditions intermédiaires ; savanes et cultures"
+    ],
+    [
+     "Zone soudanienne",
+     "Plus de 900 mm",
+     "Sud du pays",
+     "Pluies plus abondantes et saison humide plus longue"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Du climat aux paysages. Au nord, les faibles pluies et la longue saison sèche favorisent des herbes, des arbustes et des arbres espacés : les paysages prennent souvent l’aspect de la steppe ou d’une savane peu dense. Dans le centre, les savanes sont plus présentes. Au sud, où les pluies sont généralement plus abondantes, la savane peut être plus boisée et des formations végétales se développent le long de certains cours d’eau. Le climat n’explique pas tout : les sols, les feux, les cultures et le pâturage influencent aussi la végétation. Les pluies alimentent les cours d’eau, mais beaucoup de petits cours d’eau ont un débit saisonnier et baissent fortement pendant la saison sèche."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode : lire une carte des zones climatiques. Commence par lire le titre : il indique le sujet et parfois la période étudiée. Repère ensuite l’orientation, la légende et les couleurs ou figurés correspondant aux zones. Localise le Burkina Faso et ses points cardinaux, puis observe la répartition : la zone sahélienne se trouve au nord, la soudano-sahélienne au centre et la soudanienne au sud. Appuie-toi sur les noms de villes ou de régions pour préciser ta réponse. Si la carte présente des isohyètes, ce sont des lignes qui relient les lieux recevant une quantité de pluie comparable. Une limite climatique peut traverser une région administrative : ne confonds donc pas les zones climatiques avec les régions du pays."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode : lire un climatogramme. Vérifie d’abord le nom de la station, la période, les mois et les unités. Les précipitations mensuelles sont généralement représentées par des barres, en millimètres ; la température apparaît souvent sous forme de courbe, en degrés Celsius. Lis les valeurs mois par mois, puis repère les mois où les barres de pluie sont les plus hautes et ceux où elles sont très basses. Cela permet d’identifier la saison des pluies et la saison sèche. Observe aussi si la période pluvieuse dure davantage qu’au nord ou qu’au sud. La courbe indique les mois les plus chauds et les plus frais. Ne lis pas une barre de pluie comme une température : les deux séries ont des unités et parfois des échelles différentes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour comparer deux climatogrammes, relève les informations de la même manière pour chacun : durée de la saison des pluies, mois les plus arrosés et températures. Une station où la saison humide est plus longue et les précipitations annuelles plus élevées se trouve généralement dans une zone plus humide. Il faut cependant comparer des stations et des périodes comparables. Un climatogramme décrit une station précise ; il ne représente pas automatiquement tout le pays."
+  },
+  {
+   "type": "formule",
+   "texte": "Pluie annuelle = somme des précipitations des douze mois (en mm)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : Dori et le nord sahélien. Dori, chef-lieu de la région du Sahel, se situe dans le nord du Burkina Faso. Les pluies annuelles y sont faibles et irrégulières par comparaison avec le sud ; les ordres de grandeur observés dépendent de la période de mesure, mais se situent autour de quelques centaines de millimètres, souvent environ 400 à 500 mm. La saison humide y est courte, généralement concentrée entre juin et septembre. La longue saison sèche rend l’eau particulièrement importante pour les habitants, l’élevage et les cultures. Sur une carte, Dori est donc un repère utile pour reconnaître la zone sahélienne, sans conclure que chaque localité voisine reçoit exactement la même quantité de pluie."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Bobo-Dioulasso et le sud-ouest. Bobo-Dioulasso, dans la région des Hauts-Bassins, se trouve dans la partie sud-ouest du pays, plus arrosée que le nord. Selon les séries et les périodes retenues, les précipitations annuelles sont souvent de l’ordre de 900 à 1 100 mm. La saison des pluies y commence généralement plus tôt et se prolonge davantage qu’à Dori. Sur un climatogramme de Bobo-Dioulasso, on s’attend donc à observer une période de pluies plus longue. Cette comparaison montre le gradient climatique du pays. Ouagadougou, située au centre, illustre plutôt les conditions intermédiaires de la zone soudano-sahélienne."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Il ne faut pas dire que tout le Burkina Faso a le même climat parce que le pays est chaud. La chaleur concerne les températures, tandis que les zones climatiques se distinguent notamment par la quantité et la répartition des pluies. Il ne faut pas non plus tracer les limites des trois zones comme des frontières parfaitement fixes : ce sont des repères pour comprendre une transition progressive, soumise aux variations annuelles."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Le Burkina Faso connaît un climat tropical avec une saison des pluies et une saison sèche. Les précipitations diminuent globalement du sud vers le nord. On distingue ainsi la zone sahélienne au nord, la zone soudano-sahélienne au centre et la zone soudanienne au sud. Pour les reconnaître, lis la légende d’une carte ou compare les pluies et les températures sur des climatogrammes. Les valeurs de pluie sont des moyennes ou des repères, et non une promesse pour chaque année."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Dori se trouve dans le nord du pays, où les précipitations sont faibles et la saison des pluies courte : c’est la zone sahélienne.",
+   "question": "Dans quelle zone climatique se situe principalement Dori ?",
+   "reponses": [
+    "La zone soudanienne",
+    "La zone sahélienne",
+    "La zone équatoriale"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La zone soudanienne se trouve au sud, où les pluies sont généralement plus abondantes et la saison humide plus longue.",
+   "question": "Quelle zone connaît généralement les précipitations les plus abondantes ?",
+   "reponses": [
+    "La zone sahélienne",
+    "La zone soudano-sahélienne",
+    "La zone soudanienne"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les isohyètes relient les lieux qui reçoivent une quantité de précipitations comparable ; elles figurent parfois sur les cartes climatiques.",
+   "question": "Que relient les isohyètes sur une carte ?",
+   "reponses": [
+    "Les lieux recevant une quantité de pluie comparable",
+    "Les villes ayant la même population",
+    "Les régions ayant la même altitude"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sur un climatogramme, les barres représentent généralement les précipitations et la courbe les températures. Il faut vérifier la légende et les unités.",
+   "question": "Que représentent généralement les barres d’un climatogramme ?",
+   "reponses": [
+    "Les températures mensuelles",
+    "Les précipitations mensuelles",
+    "Les vents dominants"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La quantité de pluie diminue globalement du sud vers le nord, même si les limites sont progressives et que les pluies varient selon les années.",
+   "question": "Quelle affirmation décrit le mieux la répartition des pluies au Burkina Faso ?",
+   "reponses": [
+    "Il pleut toujours autant dans toutes les régions.",
+    "Les pluies augmentent généralement du sud vers le nord.",
+    "Les pluies diminuent généralement du sud vers le nord."
+   ]
+  }
+ ]
+}

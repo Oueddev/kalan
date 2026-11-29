@@ -1,0 +1,163 @@
+{
+ "id": "maths-6e-c15-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Repérage dans le plan",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Repérage dans le plan",
+ "duree_min": 25,
+ "objectifs": [
+  "Identifier les axes, l’origine et les graduations d’un repère orthogonal.",
+  "Lire et écrire les coordonnées d’un point en respectant leur ordre et leur signe.",
+  "Placer un point dans un repère et vérifier son placement par projection.",
+  "Utiliser correctement les échelles de graduation des deux axes."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Repérage dans le plan"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans ce chapitre, nous apprenons à décrire la position d’un point et à le placer avec précision. Pour cela, on utilise un repère formé de deux axes gradués. Savoir lire et écrire des coordonnées permet aussi de communiquer une position sans avoir besoin de dessiner toute la figure."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un repère du plan est constitué de deux axes gradués qui se coupent en un point appelé origine du repère. Dans le repère orthogonal étudié ici, les deux axes sont perpendiculaires. L’axe horizontal est l’axe des abscisses et l’axe vertical est l’axe des ordonnées. Leur point d’intersection, noté O, est l’origine. Chaque axe possède une graduation régulière et un sens positif. On choisit généralement le sens positif vers la droite sur l’axe horizontal et vers le haut sur l’axe vertical. La position d’un point M est donnée par deux nombres rangés dans un ordre précis : son abscisse, puis son ordonnée. On écrit M(x ; y). Les nombres x et y sont les coordonnées de M dans ce repère."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Dans la notation M(x ; y), x est toujours l’abscisse et y est toujours l’ordonnée. L’ordre ne peut pas être inversé : M(2 ; 5) et M(5 ; 2) désignent en général deux points différents.",
+    "L’origine O a pour coordonnées O(0 ; 0). Les deux coordonnées sont nulles parce qu’aucun déplacement n’est effectué à partir de l’origine.",
+    "Une abscisse positive indique un point situé à droite de l’axe des ordonnées ; une abscisse négative indique un point situé à gauche. Une ordonnée positive indique un point au-dessus de l’axe des abscisses ; une ordonnée négative indique un point au-dessous.",
+    "Un point de l’axe des abscisses a une ordonnée égale à zéro. Un point de l’axe des ordonnées a une abscisse égale à zéro. Ainsi, P(−4 ; 0) est sur l’axe horizontal et Q(0 ; 3) sur l’axe vertical.",
+    "Deux points qui ont la même abscisse sont sur une même droite verticale. Deux points qui ont la même ordonnée sont sur une même droite horizontale. Dans un repère donné, un couple de coordonnées détermine un seul point."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Notation à connaître"
+  },
+  {
+   "type": "formule",
+   "texte": "M(x ; y) : x est l’abscisse de M et y est son ordonnée. Le point-virgule sépare les deux coordonnées."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour lire les coordonnées d’un point, repérer d’abord l’origine O et vérifier la valeur d’une graduation sur chacun des axes. Les unités de graduation peuvent être différentes d’un axe à l’autre.",
+    "À partir du point, imaginer ou tracer une droite verticale jusqu’à l’axe des abscisses. Lire sur cet axe la valeur atteinte : c’est l’abscisse. La projection est parallèle à l’axe des ordonnées.",
+    "Imaginer ou tracer ensuite une droite horizontale jusqu’à l’axe des ordonnées. Lire la valeur atteinte : c’est l’ordonnée. La projection est parallèle à l’axe des abscisses.",
+    "Écrire les deux valeurs dans l’ordre (abscisse ; ordonnée), en conservant leur signe. Vérifier que la première valeur a bien été lue sur l’axe horizontal.",
+    "Pour placer un point A(a ; b), partir de O. Se déplacer horizontalement jusqu’à l’abscisse a : vers la droite si a est positif, vers la gauche si a est négatif. Puis se déplacer verticalement jusqu’à l’ordonnée b : vers le haut si b est positif, vers le bas si b est négatif.",
+    "Marquer le point à l’intersection des deux déplacements et écrire son nom. Pour contrôler le placement, projeter le point sur les deux axes et retrouver les coordonnées demandées. Si une graduation vaut plusieurs unités, compter les unités indiquées, et non simplement les intervalles."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 — Lire des coordonnées"
+  },
+  {
+   "type": "exemple",
+   "texte": "Sur un quadrillage où chaque intervalle vaut une unité, le point A est placé trois intervalles à gauche de O et deux intervalles au-dessus de O. Sur l’axe horizontal, le déplacement est négatif : l’abscisse est 0 − 3 = −3. Sur l’axe vertical, le déplacement est positif : l’ordonnée est 0 + 2 = 2. On écrit donc A(−3 ; 2). La première coordonnée se lit bien sur l’axe horizontal, même si le point est au-dessus de l’origine."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 — Placer un point"
+  },
+  {
+   "type": "exemple",
+   "texte": "Plaçons B(4 ; −2) dans un repère où un intervalle représente une unité sur chaque axe. La première coordonnée est 4 : depuis O, on avance de quatre intervalles vers la droite. La deuxième coordonnée est −2 : à partir de la verticale passant par cette position, on descend de deux intervalles. Les calculs des positions sont 0 + 4 = 4 sur l’axe horizontal et 0 − 2 = −2 sur l’axe vertical. B est à l’intersection de ces deux déplacements. On vérifie en projetant B : on retrouve 4 puis −2, donc B(4 ; −2)."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 — Tenir compte de la graduation"
+  },
+  {
+   "type": "exemple",
+   "texte": "Sur l’axe des abscisses, chaque intervalle vaut 2 unités ; sur l’axe des ordonnées, chaque intervalle vaut 1 unité. Le point C est situé deux intervalles à droite de O et trois intervalles au-dessous. Son abscisse vaut 0 + 2 × 2 = 4. Son ordonnée vaut 0 − 3 × 1 = −3. Ainsi, C(4 ; −3). Il serait faux d’écrire C(2 ; −3) : les deux intervalles horizontaux représentent quatre unités, et non deux unités."
+  },
+  {
+   "type": "titre",
+   "texte": "Attention — Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne confonds pas l’abscisse et l’ordonnée : l’abscisse se lit d’abord sur l’axe horizontal, puis l’ordonnée sur l’axe vertical. Par exemple, si un point se trouve deux unités à gauche et quatre unités en haut, ses coordonnées sont (−2 ; 4), et non (4 ; −2). Pense aussi à conserver les signes et à lire la valeur des graduations avant de compter les intervalles."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Un repère orthogonal comporte deux axes perpendiculaires : l’axe des abscisses, horizontal, et l’axe des ordonnées, vertical. Leur intersection est l’origine O(0 ; 0). Les coordonnées d’un point s’écrivent dans l’ordre (abscisse ; ordonnée). Pour lire un point, on projette d’abord sur l’axe horizontal puis sur l’axe vertical. Pour le placer, on part de l’origine, on effectue le déplacement horizontal, puis le déplacement vertical. Les signes et l’échelle de chaque axe doivent toujours être respectés."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La première coordonnée est −3 : on se déplace de trois unités vers la gauche. La seconde est 2 : on monte de deux unités. La bonne réponse est donc la proposition B.",
+   "question": "Dans un repère où chaque graduation vaut une unité, où se trouve le point P(−3 ; 2) par rapport à O ?",
+   "reponses": [
+    "Trois unités à droite et deux en haut",
+    "Trois unités à gauche et deux en haut",
+    "Deux unités à gauche et trois en bas"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les deux intervalles horizontaux valent 2 unités chacun : l’abscisse est 2 × 2 = 4. Un intervalle vertical vaut 1 unité et le déplacement est vers le bas : l’ordonnée est −1. Les coordonnées sont (4 ; −1), soit la réponse C.",
+   "question": "Sur l’axe horizontal, un intervalle vaut 2 unités ; sur l’axe vertical, un intervalle vaut 1 unité. Un point est à deux intervalles à droite et un intervalle en bas de O. Quelles sont ses coordonnées ?",
+   "reponses": [
+    "(2 ; −1)",
+    "(4 ; 1)",
+    "(4 ; −1)"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un point de l’axe des ordonnées a toujours une abscisse nulle. La valeur de son ordonnée peut être positive ou négative ; parmi les propositions, seul (0 ; −5) convient.",
+   "question": "Lequel de ces points appartient à l’axe des ordonnées ?",
+   "reponses": [
+    "(0 ; −5)",
+    "(−5 ; 0)",
+    "(0 ; 0,5)"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Dans A(2 ; −4), le premier nombre est l’abscisse et le second est l’ordonnée. L’abscisse de A est donc 2. Le signe négatif de −4 concerne l’ordonnée.",
+   "question": "Quelle est l’abscisse du point A(2 ; −4) ?",
+   "reponses": [
+    "−4",
+    "2",
+    "6"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Avoir la même ordonnée que B(−1 ; 3) signifie avoir la deuxième coordonnée égale à 3. Le point (5 ; 3) a bien cette ordonnée. Il est aligné horizontalement avec B.",
+   "question": "Quel point a la même ordonnée que B(−1 ; 3) ?",
+   "reponses": [
+    "(3 ; 5)",
+    "(−1 ; −3)",
+    "(5 ; 3)"
+   ]
+  }
+ ]
+}

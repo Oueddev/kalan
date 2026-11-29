@@ -1,0 +1,130 @@
+{
+ "id": "maths-6e-c12-l4",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Nombres relatifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Rangement des nombres relatifs",
+ "duree_min": 15,
+ "objectifs": [
+  "Comparer deux nombres relatifs en tenant compte de leur signe.",
+  "Utiliser la droite graduée pour justifier une comparaison.",
+  "Ranger plusieurs nombres relatifs dans l’ordre croissant ou décroissant.",
+  "Éviter les erreurs de comparaison entre deux nombres négatifs."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Rangement des nombres relatifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Nombres relatifs. Dans cette leçon, nous allons comparer et ranger des nombres relatifs entiers. Savoir les ranger permet de lire correctement une température, une altitude ou un solde, et de repérer leur position sur une droite graduée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Comparer deux nombres relatifs, c’est déterminer lequel est le plus petit, lequel est le plus grand, ou vérifier s’ils sont égaux. Sur une droite graduée, le nombre associé au point situé le plus à gauche est le plus petit. Le nombre associé au point situé le plus à droite est le plus grand. On écrit a < b pour dire que a est inférieur à b, et a > b pour dire que a est supérieur à b. Le signe = indique que les deux nombres sont égaux."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés de comparaison"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Tout nombre négatif est inférieur à zéro, et tout nombre positif est supérieur à zéro. Ainsi, si a < 0 et b > 0, alors a < 0 < b.",
+    "Parmi deux nombres positifs, le plus grand est celui qui est le plus éloigné de zéro. Par exemple, 9 > 4.",
+    "Parmi deux nombres négatifs, le plus grand est celui qui est le plus proche de zéro. Par exemple, −3 > −8, car −3 est situé à droite de −8 sur la droite graduée.",
+    "Deux nombres opposés ont la même distance à zéro, mais des signes contraires. Si n est positif, alors −n < 0 < n.",
+    "Pour deux nombres a et b, une seule des trois relations est vraie : a < b, a = b ou a > b. L’ordre est aussi transitive : si a < b et b < c, alors a < c."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour comparer deux nombres relatifs"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer le signe de chacun des deux nombres : négatif, nul ou positif.",
+    "Si les nombres sont de signes différents, ou si l’un est nul, les placer dans l’ordre autour de zéro : un négatif est inférieur à zéro, qui est inférieur à un positif.",
+    "S’ils sont tous les deux positifs, comparer leurs distances à zéro : le nombre le plus éloigné de zéro est le plus grand.",
+    "S’ils sont tous les deux négatifs, comparer leurs distances à zéro, puis inverser le résultat : le nombre le plus éloigné de zéro est le plus petit.",
+    "Écrire la comparaison avec le bon symbole. Pour ranger plusieurs nombres, les comparer et les placer du plus petit au plus grand, en vérifiant que chaque nombre de la liste est inférieur ou égal au suivant."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Comparer −6 et 2. Le premier nombre est négatif : −6 < 0. Le second est positif : 0 < 2. On obtient donc −6 < 0 < 2, et en particulier −6 < 2. Il n’est pas nécessaire de comparer 6 et 2 pour décider : les signes opposés suffisent."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Comparer −11 et −4. Les deux nombres sont négatifs. Leurs distances à zéro sont respectivement 11 et 4. Comme 11 > 4, −11 est plus éloigné de zéro que −4. Sur la droite graduée, il se trouve donc plus à gauche. On écrit −11 < −4. Attention au sens : parmi les négatifs, le nombre dont la distance à zéro est la plus grande est le plus petit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Ranger −5, 3, 0, −9 et 7 dans l’ordre croissant. Les nombres négatifs viennent avant zéro, et les nombres positifs après zéro. Pour les négatifs, −9 est plus éloigné de zéro que −5 : ainsi −9 < −5. Pour les positifs, 3 < 7. En réunissant ces résultats, on obtient : −9 < −5 < 0 < 3 < 7. La liste rangée dans l’ordre croissant est donc −9 ; −5 ; 0 ; 3 ; 7. Pour vérifier, on constate que chaque nombre est inférieur au suivant."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. On peut croire que −8 est supérieur à −3 parce que 8 est supérieur à 3. C’est une erreur : les deux nombres sont négatifs et −8 est plus éloigné de zéro, donc placé plus à gauche. La comparaison correcte est −8 < −3. Ne comparez pas seulement les chiffres sans tenir compte du signe."
+  },
+  {
+   "type": "attention",
+   "texte": "À RETENIR — Sur une droite graduée, plus on va vers la droite, plus les nombres sont grands. Tout négatif est inférieur à zéro et tout positif lui est supérieur. Pour deux négatifs, le plus proche de zéro est le plus grand. Pour ranger une liste dans l’ordre croissant, on part du plus petit et on termine par le plus grand."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "−4 est négatif et 6 est positif ; tout nombre négatif est inférieur à tout nombre positif. La relation correcte est −4 < 6.",
+   "question": "Quelle comparaison est vraie ?",
+   "reponses": [
+    "−4 > 6",
+    "−4 < 6",
+    "−4 = 6"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "−2 et −7 sont tous les deux négatifs. −2 est plus proche de zéro ; il est donc le plus grand. On a −2 > −7.",
+   "question": "Quelle comparaison est vraie ?",
+   "reponses": [
+    "−7 > −2",
+    "−7 = −2",
+    "−7 < −2"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les nombres négatifs viennent avant zéro, puis viennent les nombres positifs. Entre 1 et 5, on a 1 < 5. L’ordre croissant est donc −3 < 0 < 1 < 5.",
+   "question": "Quel est le rangement dans l’ordre croissant de −3, 5, 0 et 1 ?",
+   "reponses": [
+    "−3 ; 0 ; 1 ; 5",
+    "0 ; −3 ; 1 ; 5",
+    "5 ; 1 ; 0 ; −3"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les deux nombres sont positifs. Comme 8 est plus éloigné de zéro que 3, 8 est le plus grand : 3 < 8.",
+   "question": "Quelle comparaison est correcte ?",
+   "reponses": [
+    "8 < 3",
+    "3 < 8",
+    "3 = 8"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "−10 est le plus éloigné de zéro parmi les deux nombres négatifs ; il est donc le plus petit. Puis −4 < 0. L’ordre croissant est −10 < −4 < 0.",
+   "question": "Quel est le rangement dans l’ordre croissant de 0, −4 et −10 ?",
+   "reponses": [
+    "−4 ; 0 ; −10",
+    "0 ; −10 ; −4",
+    "−10 ; −4 ; 0"
+   ]
+  }
+ ]
+}

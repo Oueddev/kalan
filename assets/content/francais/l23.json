@@ -1,0 +1,128 @@
+{
+ "id": "francais-6e-23",
+ "matiere": "Français",
+ "partie": "Lecture",
+ "chapitre": "Lecture",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Explication de texte : un récit de voyage",
+ "duree_min": 35,
+ "objectifs": [
+  "Identifier le narrateur, les personnages et les lieux d’un récit de voyage.",
+  "Reconstituer le déplacement et les événements dans l’ordre.",
+  "Reconnaître les descriptions et les impressions du narrateur.",
+  "Justifier une explication par des indices précis du texte."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Explication de texte : un récit de voyage"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Lecture. En classe de 6ème, expliquer un récit de voyage consiste à comprendre comment le narrateur raconte un déplacement et ce qu’il découvre en chemin. Il faut observer les lieux, les étapes, les personnages et les impressions, puis justifier ses réponses à l’aide d’indices précis du texte."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un récit de voyage est un texte dans lequel une personne raconte un déplacement effectué dans un ou plusieurs lieux. Le narrateur peut être celui qui a voyagé : il dit alors souvent je ou nous. Il peut aussi raconter le voyage d’un autre personnage. Le récit indique généralement un point de départ, un trajet, des étapes et une arrivée. Il présente des paysages, des rencontres, des activités ou des événements. Il peut rapporter des faits réels ou imaginés. Expliquer ce texte ne signifie donc pas seulement résumer l’itinéraire : il faut aussi comprendre les impressions du narrateur et l’intérêt de ses découvertes."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à appliquer",
+   "items": [
+    "Règle 1 : repère qui raconte. Les pronoms je et nous signalent souvent un narrateur participant au voyage. Ne confonds pas le narrateur avec l’auteur, dont le texte ne donne pas toujours le nom.",
+    "Règle 2 : relève les lieux et les étapes. Les noms de villes, de villages, de routes ou de paysages permettent de reconstituer le trajet. Des expressions comme au départ, ensuite et enfin indiquent la progression.",
+    "Règle 3 : observe le temps et les actions. Les verbes au passé racontent ce qui s’est produit. Les verbes de déplacement, comme partir, traverser, arriver ou s’arrêter, font avancer le récit.",
+    "Règle 4 : distingue les faits et les impressions. Une route poussiéreuse est une information descriptive ; la route nous semblait interminable exprime le ressenti du narrateur. Les adjectifs et les comparaisons aident à les reconnaître.",
+    "Règle 5 : appuie chaque interprétation sur le texte. Pour expliquer une idée, cite un mot ou un court passage, puis dis ce qu’il montre. N’ajoute pas un détail que le texte ne permet pas de vérifier."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode d’explication, étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Lis le texte une première fois sans t’arrêter à chaque mot. Cherche le sujet général : qui voyage, d’où part-il et quel lieu semble être découvert ?",
+    "2. Relis et souligne les indices essentiels : noms de lieux, pronoms du narrateur, verbes de déplacement et marqueurs de temps. Si un mot est difficile, observe la phrase et les mots qui l’entourent.",
+    "3. Présente la situation. Indique le type de texte, le narrateur, les personnages importants et, si le texte le précise, le moment et le motif du voyage.",
+    "4. Reconstitue le trajet dans l’ordre. Note le départ, les étapes, les événements et l’arrivée. Utilise des connecteurs tels que d’abord, puis et enfin pour rendre ton explication claire.",
+    "5. Explique ce que le narrateur découvre. Relève les descriptions d’un paysage, d’une ville, d’un marché ou d’une rencontre. Dis si le narrateur paraît joyeux, étonné, inquiet ou fatigué, et cite l’indice qui le prouve.",
+    "6. Termine par l’intérêt du passage : le texte fait-il découvrir un lieu, raconte-t-il une aventure ou montre-t-il un changement chez le voyageur ? Rédige des phrases complètes et relis-les pour vérifier que chaque idée est exacte."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1. Texte : « Samedi matin, nous avons quitté Koudougou en car pour rejoindre Ouagadougou. À la sortie de la ville, le soleil éclairait les champs. Mon petit frère regardait les vendeuses installées près de la route. Après deux heures, nous sommes arrivés chez notre tante, contents mais un peu fatigués. » Explication : le narrateur emploie nous et raconte un voyage auquel il participe avec son frère. Le départ a lieu à Koudougou, l’arrivée à Ouagadougou, et le déplacement se fait en car. Les expressions samedi matin, après deux heures et à la sortie de la ville donnent des repères temporels et spatiaux. Le texte ne décrit pas seulement le trajet : il montre aussi ce que les voyageurs observent, notamment les champs et les vendeuses. L’expression contents mais un peu fatigués donne leur impression à l’arrivée. On peut conclure que ce court récit fait découvrir un trajet familier et les observations d’une famille pendant le voyage."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2. Texte : « Nous sommes partis de Bobo-Dioulasso avant le lever du soleil. Le car roulait vers Banfora et s’arrêtait parfois pour prendre des passagers. Quand nous avons aperçu les falaises de Sindou, Awa a poussé un cri de joie. Elles se dressaient devant nous comme de grandes murailles. » Explication : le narrateur voyage en groupe, comme le montre nous sommes partis. Le trajet va de Bobo-Dioulasso à Banfora ; les arrêts sont des étapes, et l’apparition des falaises constitue l’événement marquant. La comparaison comme de grandes murailles fait imaginer la hauteur et la forme des falaises. Le cri de joie d’Awa révèle l’émerveillement du groupe devant le paysage. Pour commenter cette impression, il faut donc associer le fait observé, les falaises, à deux indices du texte : la comparaison et le cri. Le récit cherche à faire partager une découverte et l’émotion qu’elle provoque."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3. Texte : « À l’aube, Issa a pris la route de Kaya pour rendre visite à son oncle. Le vent soulevait la poussière et le jeune voyageur avançait sans parler. À l’arrivée, son oncle l’attendait devant la cour. Issa a souri en reconnaissant sa voix. » Explication : le personnage principal, Issa, voyage seul, puisque le texte ne mentionne aucun compagnon. Il se rend à Kaya pour voir son oncle. Les indications à l’aube et à l’arrivée encadrent le déplacement. Le silence d’Issa et la poussière suggèrent un trajet difficile ou fatigant, mais il faut rester prudent : le texte ne dit pas explicitement qu’il est épuisé. En revanche, son sourire et la reconnaissance de la voix montrent clairement sa joie de retrouver son oncle. Cet exemple apprend à séparer une interprétation probable d’une information certaine."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente : raconter tout le passage avec ses propres mots sans expliquer les indices. Une réponse comme Issa a voyagé et il était fatigué peut être incomplète : le texte ne dit pas directement qu’il était fatigué. Il vaut mieux écrire : « Issa avance sans parler et le vent soulève la poussière ; ces éléments peuvent suggérer un trajet pénible. » Ne transforme pas une supposition en certitude. Évite aussi de confondre le lieu de départ et le lieu d’arrivée, ou d’inventer une étape absente du récit."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : pour expliquer un récit de voyage, je repère le narrateur, le départ, le trajet, les étapes et l’arrivée. J’observe ensuite les lieux, les actions, les descriptions et les impressions. Je présente les événements dans leur ordre et je justifie mes idées par des mots du texte. Je distingue ce qui est clairement écrit de ce que je peux seulement déduire."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. Un récit de voyage raconte un déplacement et présente généralement des lieux, des étapes ou des découvertes. Il ne se réduit pas à une liste de noms de villes.",
+   "question": "Quel élément caractérise principalement un récit de voyage ?",
+   "reponses": [
+    "Il donne uniquement des conseils pour voyager.",
+    "Il raconte un déplacement et des découvertes faites pendant le trajet.",
+    "Il décrit toujours un animal sans raconter d’événement."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A. Le pronom nous montre que le narrateur raconte une expérience vécue avec d’autres personnes. Il participe donc au voyage raconté.",
+   "question": "Dans la phrase « Nous sommes partis de Bobo-Dioulasso », que révèle le pronom nous ?",
+   "reponses": [
+    "Le narrateur participe au voyage avec d’autres personnes.",
+    "Le narrateur parle nécessairement de l’auteur du texte.",
+    "Le narrateur ne connaît pas les voyageurs."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. « Après deux heures » donne un repère de temps et permet de situer l’arrivée dans la progression du récit.",
+   "question": "Dans le premier exemple, quel indice annonce le moment de l’arrivée à Ouagadougou ?",
+   "reponses": [
+    "Les champs.",
+    "Les vendeuses.",
+    "Après deux heures."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B. La comparaison avec de grandes murailles aide à imaginer les falaises et exprime l’impression produite par leur aspect.",
+   "question": "Que permet de comprendre la comparaison « comme de grandes murailles » ?",
+   "reponses": [
+    "Les voyageurs ont construit les falaises.",
+    "Les falaises paraissent hautes et imposantes.",
+    "Le car est entré dans une maison."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C. Une explication rigoureuse s’appuie sur des indices précis et distingue une information certaine d’une déduction. Elle ne doit pas inventer de faits.",
+   "question": "Quelle réponse respecte la méthode d’explication ?",
+   "reponses": [
+    "Issa était malade, même si le texte ne le dit pas.",
+    "Issa a pris un car, car tous les voyageurs prennent le car.",
+    "Issa paraît heureux de retrouver son oncle : il sourit en reconnaissant sa voix."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "francais-6e-04",
+ "matiere": "Français",
+ "partie": "Conjugaison",
+ "chapitre": "Conjugaison",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Valeurs et emploi du présent de l'indicatif",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître un verbe conjugué au présent de l'indicatif et repérer son sujet.",
+  "Conjuguer des verbes réguliers au présent et connaître quelques verbes fréquents irréguliers.",
+  "Distinguer les principales valeurs du présent à l'aide du contexte et des repères de temps.",
+  "Justifier l'emploi du présent dans une phrase ou un court récit."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Valeurs et emploi du présent de l'indicatif"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Conjugaison. Dans cette leçon, nous apprenons à reconnaître les valeurs du présent de l'indicatif et à choisir ce temps selon ce que nous voulons exprimer. Un verbe au présent ne parle donc pas toujours d'une action qui se déroule exactement au moment où l'on parle. Pour comprendre sa valeur, il faut observer la phrase entière, notamment les mots qui indiquent le temps et la répétition."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel : conjuguer un verbe, c'est le faire varier selon la personne et le nombre de son sujet. Le présent de l'indicatif présente un fait comme réel. Pour les verbes réguliers du premier groupe, on enlève -er et on ajoute -e, -es, -e, -ons, -ez, -ent : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Pour les verbes réguliers du deuxième groupe, on enlève -ir et on ajoute -is, -is, -it, -issons, -issez, -issent : nous finissons. Les verbes du troisième groupe ont souvent des formes particulières. Il faut apprendre les plus fréquentes : être (je suis), avoir (j'ai), aller (je vais) et faire (je fais)."
+  },
+  {
+   "type": "formule",
+   "texte": "Les valeurs principales du présent"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Valeur",
+    "Ce qu'elle exprime",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Présent d'énonciation",
+     "Une action en cours au moment où l'on parle.",
+     "Le maître écrit la date au tableau."
+    ],
+    [
+     "Présent d'habitude",
+     "Une action qui se répète.",
+     "Chaque matin, Salif balaie la cour."
+    ],
+    [
+     "Présent de vérité générale",
+     "Un fait considéré comme toujours vrai.",
+     "Le soleil se lève à l'est."
+    ],
+    [
+     "Présent de narration",
+     "Un récit passé rendu plus vivant.",
+     "Soudain, le car freine et les voyageurs se lèvent."
+    ],
+    [
+     "Présent à valeur de futur",
+     "Un fait à venir, souvent annoncé par un repère de temps.",
+     "Demain, notre classe visite le musée."
+    ],
+    [
+     "Présent de durée",
+     "Une action commencée auparavant et qui continue.",
+     "Depuis le matin, les vendeuses attendent."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les mots qui accompagnent le verbe aident à reconnaître sa valeur. En ce moment, maintenant ou aujourd'hui peuvent annoncer une action actuelle. Chaque jour, souvent, tous les vendredis ou d'habitude indiquent une habitude. Hier peut introduire un récit au présent de narration ; demain ou bientôt peuvent donner au présent une valeur de futur. Depuis exprime souvent la durée. Ces indices sont utiles, mais ils ne suffisent pas toujours : il faut aussi comprendre le sens de la phrase."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour analyser un présent",
+   "items": [
+    "1. Je repère le verbe conjugué et je trouve son infinitif. Par exemple, « nous chantons » vient de chanter.",
+    "2. Je cherche le sujet. Il m'indique la personne : « nous » est la première personne du pluriel. Je vérifie que la terminaison du verbe convient au sujet.",
+    "3. Je relève les mots qui précisent le temps ou la répétition : « en ce moment », « chaque semaine », « hier », « demain », « depuis lundi ».",
+    "4. Je me demande ce que la phrase exprime : une action actuelle, répétée, toujours vraie, racontée comme présente, à venir ou commencée autrefois et encore en cours.",
+    "5. Je nomme la valeur du présent et je justifie mon choix en citant un indice ou le sens de la phrase."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « En ce moment, Awa prépare le tô à la maison. » Le verbe conjugué est prépare ; son infinitif est préparer. Son sujet, Awa, peut être remplacé par elle : c'est la troisième personne du singulier. Le verbe du premier groupe prend la terminaison -e à cette personne. Le groupe « en ce moment » montre que l'action se déroule au moment où l'on parle. Prépare est donc au présent de l'indicatif, avec une valeur d'énonciation. La phrase décrit une action actuelle, et non une habitude : pour cela, on attendrait un indice comme « chaque soir »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Tous les vendredis, nous allons au marché de Koudougou. » Le verbe est allons, infinitif aller ; son sujet est nous. Aller est irrégulier : à la première personne du pluriel, sa forme est allons. L'expression « tous les vendredis » indique une répétition régulière. Le présent exprime donc une habitude, même si la famille n'est pas nécessairement au marché au moment où elle prononce cette phrase. Le repère de temps permet de ne pas confondre ce présent avec le présent d'énonciation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Hier, pendant la foire, le griot chante, puis les danseurs entrent dans la cour. » Les verbes sont chante et entrent. Leurs sujets sont respectivement le griot et les danseurs ; ils sont à la troisième personne du singulier et du pluriel. Le mot « hier » situe pourtant les événements dans le passé. L'auteur choisit le présent pour faire voir la scène comme si elle se déroulait sous nos yeux. C'est un présent de narration. Les actions se suivent dans l'ordre : le griot chante, puis les danseurs entrent. Le présent rend le récit plus vivant."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à une erreur fréquente : croire que tout présent indique une action actuelle. Dans « Chaque saison des pluies, le fleuve monte », monte est au présent, mais la répétition indiquée par « chaque saison » donne une valeur d'habitude. De même, dans « Demain, les élèves visitent le centre de lecture », visitent est au présent, mais « demain » annonce un fait à venir. Ne choisissez donc pas la valeur en regardant seulement la terminaison du verbe. Observez le sujet, les repères de temps et le sens de la phrase. Attention aussi à l'accord : on écrit « nous finissons », mais « ils finissent »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le présent de l'indicatif varie selon le sujet, mais ses formes ne disent pas à elles seules quand se déroule l'action. Le contexte permet de reconnaître sa valeur : action actuelle, habitude, vérité générale, narration, futur ou durée. Pour justifier une réponse, je cite le verbe, son sujet et l'indice qui m'a guidé."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « présent d'énonciation ». « En ce moment » précise que l'action se déroule au moment où l'on parle. Le verbe ramasse est bien au présent, à la troisième personne du singulier, avec pour sujet Mariam.",
+   "question": "« En ce moment, Mariam ramasse les mangues. » Quelle est la valeur de ramasse ?",
+   "reponses": [
+    "Présent d'habitude",
+    "Présent d'énonciation",
+    "Présent de narration"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « présent d'habitude ». « Chaque matin » annonce une action répétée. Le sujet est nous, et le verbe du premier groupe prend la terminaison -ons : nous transportons.",
+   "question": "« Chaque matin, nous transportons l'eau du forage. » Quelle est la valeur de transportons ?",
+   "reponses": [
+    "Présent d'habitude",
+    "Présent à valeur de futur",
+    "Présent de vérité générale"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est « présent de vérité générale ». La phrase énonce un fait valable de manière générale ; elle ne décrit pas seulement ce qui se passe maintenant dans une situation particulière.",
+   "question": "« Le feu chauffe la marmite. » Dans cette phrase, quelle valeur peut prendre le présent ?",
+   "reponses": [
+    "Présent de narration",
+    "Présent d'énonciation",
+    "Présent de vérité générale"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « présent de narration ». « Hier » situe l'épisode dans le passé, mais les verbes au présent rendent le récit plus vivant. « Le car arrive » est à la troisième personne du singulier ; « les passagers descendent » est à la troisième personne du pluriel.",
+   "question": "« Hier, le car arrive au village et les passagers descendent. » Quelle est la valeur des présents ?",
+   "reponses": [
+    "Présent d'habitude",
+    "Présent de narration",
+    "Présent de durée"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « présent à valeur de futur ». Le repère « demain » annonce une action à venir. Le sujet est la classe, que l'on peut remplacer par elle ; visiter est donc conjugué à la troisième personne du singulier : visite.",
+   "question": "« Demain, la classe visite le musée de Bobo-Dioulasso. » Quelle est la valeur de visite ?",
+   "reponses": [
+    "Présent à valeur de futur",
+    "Présent d'énonciation",
+    "Présent de vérité générale"
+   ]
+  }
+ ]
+}

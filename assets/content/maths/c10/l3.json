@@ -1,0 +1,132 @@
+{
+ "id": "maths-6e-c10-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Symétrie orthogonale",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Axes de symétrie d'une figure",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir un axe de symétrie à l’aide de la symétrie orthogonale.",
+  "Utiliser la propriété de médiatrice pour vérifier des points correspondants.",
+  "Déterminer les axes de figures usuelles en justifiant chaque réponse.",
+  "Repérer les erreurs liées à une simple observation visuelle."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Axes de symétrie d'une figure"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Symétrie orthogonale. Dans cette leçon, nous cherchons les droites qui partagent une figure en deux parties superposables par pliage. Savoir reconnaître ces droites permet de décrire précisément la symétrie d’un triangle, d’un quadrilatère ou d’une autre figure plane."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une droite d est un axe de symétrie d’une figure F si la symétrie orthogonale d’axe d transforme la figure F en elle-même. Autrement dit, après avoir réfléchi la figure par rapport à d, son image se superpose exactement à la figure initiale. Chaque point de F a alors pour image un point de F. Un point situé sur d ne bouge pas ; les autres points sont échangés par paires."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Notations et critère. Si M appartient à la figure et si M′ est son image par la symétrie d’axe d, alors d est la médiatrice du segment [MM′] lorsque M et M′ sont distincts : d est perpendiculaire à (MM′) et passe par le milieu de [MM′]. Pour vérifier un axe, il ne suffit donc pas de constater que deux points se correspondent : il faut vérifier la figure entière."
+  },
+  {
+   "type": "formule",
+   "texte": "s_d(F) = F. Pour deux points symétriques distincts M et M′, d est la médiatrice de [MM′]."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "Tout point situé sur l’axe est invariant : son image est lui-même.",
+    "Les points qui ne sont pas sur l’axe se correspondent deux à deux, de part et d’autre de l’axe, à la même distance de celui-ci.",
+    "La symétrie orthogonale conserve les longueurs et les angles. Des côtés correspondants ont donc la même longueur, et des sommets correspondants restent reliés dans le même ordre.",
+    "Une figure peut avoir zéro, un, plusieurs axes, voire une infinité d’axes. Un triangle quelconque n’a généralement aucun axe ; un cercle en a une infinité : toutes les droites passant par son centre.",
+    "Un rectangle non carré a deux axes, les droites passant par les milieux des côtés opposés. Un carré en a quatre : ces deux droites et ses deux diagonales."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour chercher les axes",
+   "items": [
+    "Observer la figure et proposer une droite candidate. Elle doit partager la figure en deux parties qui pourraient se superposer par pliage.",
+    "Repérer les sommets ou points qui devraient être échangés. Les points qui restent en place doivent appartenir à la droite candidate.",
+    "Pour une paire de points correspondants M et M′, vérifier que la droite candidate est perpendiculaire à (MM′) et passe par le milieu de [MM′]. On peut contrôler ce milieu avec les égalités de longueurs.",
+    "Contrôler toutes les paires utiles, puis les côtés et les contours. Les points réfléchis doivent retomber sur la figure, et pas seulement à proximité de celle-ci.",
+    "Écarter toute droite qui échoue à un contrôle. Quand la figure est tracée, un pliage peut aider à tester une hypothèse, mais la vérification géométrique justifie la réponse."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : axes d’un rectangle. ABCD est un rectangle tel que AB = CD = 8 cm et BC = AD = 5 cm. Soit I le milieu de [AB] et J celui de [CD]. Alors AI = IB = 8 ÷ 2 = 4 cm et CJ = JD = 8 ÷ 2 = 4 cm. La droite (IJ) est perpendiculaire à (AB) et à (CD). La réflexion d’axe (IJ) échange A et B, puis D et C ; les côtés du rectangle se superposent. C’est donc un axe. De même, la droite joignant les milieux de [AD] et [BC] est un axe : elle échange A et D, puis B et C, et partage les côtés de 5 cm en deux segments de 5 ÷ 2 = 2,5 cm. Il y a exactement deux axes. Les diagonales ne sont pas des axes : elles n’échangent pas les sommets avec des côtés de même longueur, puisque 8 cm est différent de 5 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : axe d’un triangle isocèle. Dans le triangle ABC, AB = AC = 6 cm et BC = 8 cm. On appelle I le milieu de [BC] et l’on trace la droite d passant par A et I, perpendiculairement à (BC). Comme I est le milieu, BI = IC = 8 ÷ 2 = 4 cm. La symétrie d’axe d fixe A et I, échange B et C, et conserve les longueurs AB et AC, égales à 6 cm. Le côté [AB] se superpose donc à [AC] et la base [BC] se superpose à elle-même. La droite d est un axe. Il n’y en a pas d’autre : tout axe devrait fixer A ou l’échanger avec un sommet, et la base de 8 cm ne peut pas être échangée avec un côté de 6 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : absence d’axe dans un triangle. Un triangle a pour côtés 4 cm, 5 cm et 7 cm. Un axe qui passerait par un sommet devrait partager le côté opposé en deux parties égales et échanger les deux côtés issus de ce sommet. Or, quel que soit le sommet choisi, les deux côtés issus de lui ont des longueurs différentes : 4 et 5, 4 et 7, ou 5 et 7 cm. Ils ne peuvent donc pas se superposer par réflexion. Le triangle n’a aucun axe de symétrie. L’inégalité des trois côtés suffit ici à écarter les axes possibles."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à une erreur fréquente. Une droite qui passe par le milieu d’un côté n’est pas automatiquement un axe. Pour échanger les extrémités de ce côté, elle doit aussi lui être perpendiculaire ; et il faut encore que les autres parties de la figure se correspondent. Par exemple, une diagonale d’un rectangle n’est pas un axe simplement parce qu’elle relie deux sommets opposés. Il faut contrôler les longueurs des côtés échangés."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un axe de symétrie est une droite par rapport à laquelle la figure se réfléchit sur elle-même. Les points de l’axe restent fixes. Pour deux points qui se correspondent, l’axe est la médiatrice du segment qui les relie. On cherche les axes possibles, puis on vérifie que toutes les parties de la figure se superposent. Une simple ressemblance visuelle ne constitue pas une démonstration."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. L’axe est la médiatrice de [MM′] : il passe par son milieu et lui est perpendiculaire. Une droite seulement parallèle à [MM′] ne réalise pas la symétrie.",
+   "question": "M et M′ sont deux points distincts symétriques par rapport à une droite d. Quelle propriété vérifie d ?",
+   "reponses": [
+    "d est parallèle à (MM′) et passe par M.",
+    "d est la médiatrice de [MM′].",
+    "d passe par M et M′."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Les deux axes d’un rectangle non carré joignent les milieux des côtés opposés. Ses diagonales ne sont pas des axes, sauf dans le cas particulier du carré.",
+   "question": "Combien d’axes de symétrie possède un rectangle non carré ?",
+   "reponses": [
+    "Deux.",
+    "Un seul.",
+    "Quatre."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. L’axe passe par A et par le milieu de [BC], puis il est perpendiculaire à (BC). Ainsi B et C sont échangés et A reste fixe.",
+   "question": "ABC est isocèle en A. Quelle droite est son axe de symétrie ?",
+   "reponses": [
+    "La droite passant par A et parallèle à (BC).",
+    "La droite (BC).",
+    "La perpendiculaire à (BC) passant par A."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Un carré possède quatre axes : ses deux droites joignant les milieux des côtés opposés et ses deux diagonales. Ces quatre droites partagent le carré en parties superposables.",
+   "question": "Lequel de ces nombres donne le nombre d’axes de symétrie d’un carré ?",
+   "reponses": [
+    "Deux.",
+    "Quatre.",
+    "Six."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Les longueurs des deux côtés échangés par l’axe doivent être égales, puisque la symétrie conserve les longueurs. Le triangle n’a donc aucun axe.",
+   "question": "Un triangle a pour côtés 3 cm, 5 cm et 7 cm. Que peut-on conclure ?",
+   "reponses": [
+    "Il n’a aucun axe de symétrie.",
+    "Il a un axe de symétrie.",
+    "Il a trois axes de symétrie."
+   ]
+  }
+ ]
+}

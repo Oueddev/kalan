@@ -1,0 +1,183 @@
+{
+ "id": "technologie-6e-08",
+ "matiere": "Technologie",
+ "partie": "L'évolution des objets techniques",
+ "chapitre": "L'évolution des objets techniques",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'évolution des objets techniques dans le temps",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir un objet technique et expliquer ce que signifie son évolution.",
+  "Décrire des transformations d’objets courants et les relier aux besoins des utilisateurs.",
+  "Comparer des solutions techniques en tenant compte de leurs avantages et de leurs limites.",
+  "Appliquer une méthode d’observation et respecter les consignes de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'évolution des objets techniques"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet technique est un objet fabriqué ou transformé par des personnes pour répondre à un besoin. Un vélo sert à se déplacer, un moulin à mil à écraser les grains et une lampe à éclairer. Au fil du temps, ces objets peuvent changer de forme, de matériaux, d’énergie, de fonctionnement ou de fabrication. L’évolution d’un objet technique est l’ensemble des transformations qu’il connaît au cours du temps. Elle dépend des besoins des utilisateurs, des connaissances disponibles et des ressources accessibles."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé : pourquoi et comment les objets évoluent"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les objets évoluent pour mieux répondre à un besoin ou pour résoudre une difficulté. On peut chercher à réduire l’effort, gagner du temps, transporter davantage de personnes ou de marchandises, éclairer plus longtemps ou rendre un objet plus facile à réparer. De nouvelles connaissances et de nouveaux matériaux permettent aussi d’imaginer d’autres solutions. Le prix, la disponibilité des pièces, l’accès à l’électricité et les habitudes locales comptent également. Une transformation n’est donc pas toujours adoptée partout au même moment."
+  },
+  {
+   "type": "exemple",
+   "texte": "Prenons le moulin à mil. Avant les moulins motorisés, des familles pilaient les grains dans un mortier à l’aide d’un pilon. Cette opération demandait du temps et de l’énergie. Le moulin manuel, puis le moulin entraîné par un moteur, proposent d’autres moyens de broyer le grain. Le résultat recherché reste la farine, mais l’effort, la quantité traitée et la vitesse changent. Au Burkina Faso, ces solutions peuvent coexister : le choix dépend du lieu, des moyens, de la quantité de mil et de la possibilité d’accéder à un moulin."
+  },
+  {
+   "type": "exemple",
+   "texte": "Le vélo et la moto répondent tous deux au besoin de déplacement, mais pas de la même manière. Sur un vélo, le cycliste fournit l’énergie en pédalant ; les matériaux du cadre, les freins, les pneus et parfois les vitesses peuvent varier. La moto utilise un moteur et demande du carburant ou une autre source d’énergie selon son modèle. Au fil des modèles, on peut observer des changements dans le démarrage, l’éclairage ou le freinage. Il faut comparer les objets réellement observés : un modèle récent n’est pas forcément mieux adapté à tous les trajets ni plus facile à réparer."
+  },
+  {
+   "type": "exemple",
+   "texte": "La lampe solaire illustre une évolution des solutions d’éclairage. Une lampe à pétrole ou une bougie fournit de la lumière en consommant un combustible ou une mèche. Une lampe solaire utilise un panneau qui capte l’énergie du soleil et la stocke généralement dans une batterie pour alimenter une ampoule, souvent à DEL. Elle peut réduire le besoin de combustible, mais elle doit être chargée et entretenue. Le téléphone a aussi changé : du téléphone fixe à touches aux téléphones mobiles, puis à certains appareils tactiles, les façons de communiquer et les fonctions disponibles se sont diversifiées. La couverture du réseau et la recharge restent importantes."
+  },
+  {
+   "type": "exemple",
+   "texte": "La charrette sert à transporter des charges, par exemple des récoltes, du bois ou des marchandises. Selon les usages, elle peut être tirée par une personne ou un animal. Sa structure, ses roues et les matériaux employés influencent sa solidité et son déplacement. Une charrette ne remplace pas nécessairement le vélo ou la moto : elle répond à un autre besoin. L’évolution des objets ne signifie donc pas que les solutions anciennes disparaissent."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Objet",
+    "Besoin",
+    "Éléments à comparer"
+   ],
+   "lignes": [
+    [
+     "Moulin à mil",
+     "Broyer les grains",
+     "Énergie, effort, quantité produite"
+    ],
+    [
+     "Vélo ou moto",
+     "Se déplacer",
+     "Énergie, sécurité, entretien"
+    ],
+    [
+     "Lampe ou téléphone",
+     "Éclairer ou communiquer",
+     "Source d’énergie, fonctions, autonomie"
+    ],
+    [
+     "Charrette",
+     "Transporter une charge",
+     "Roues, structure, charge transportée"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut représenter l’évolution ainsi : besoin constaté → recherche d’une solution → fabrication ou choix d’un objet → utilisation → observation des difficultés → modification éventuelle. Par exemple, si une lampe s’éteint trop tôt, on peut rechercher si sa batterie est faible, si le panneau a été mal exposé ou si une autre lampe répondrait mieux au besoin. Les remarques des utilisateurs peuvent donc conduire à modifier l’objet. Ce schéma décrit une démarche possible : les changements ne sont pas toujours réguliers et un objet peut rester longtemps sans modification importante."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet technique"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Identifier l’objet et le besoin : à quoi sert-il et qui l’utilise ?",
+    "2. Observer sans le démonter : relever sa forme, ses pièces, ses matériaux et les signes d’usure.",
+    "3. Comprendre son fonctionnement : repérer l’énergie utilisée et expliquer comment les pièces permettent le service attendu.",
+    "4. Comparer plusieurs versions, si possible : noter ce qui a changé et ce qui est resté identique.",
+    "5. Relier les changements à leurs raisons : effort, rapidité, coût, sécurité, réparabilité ou disponibilité des ressources.",
+    "6. Évaluer les effets : l’objet répond-il mieux au besoin, et quelles limites ou difficultés subsistent ?"
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Appliquons la méthode à une lampe solaire. Son besoin est d’éclairer. On observe le panneau, l’ampoule, les commandes et le boîtier, sans ouvrir l’appareil. Le panneau capte l’énergie solaire ; une batterie la conserve et alimente ensuite l’ampoule. On compare cette lampe à une lampe à pétrole : la source d’énergie et l’entretien diffèrent. On vérifie aussi les limites : la lampe solaire a besoin de lumière pour se recharger et sa batterie peut s’user. Une analyse complète décrit donc les avantages et les contraintes, pas seulement les nouveautés."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "attention",
+   "texte": "Pour étudier un objet, on l’observe et on demande l’autorisation avant de le manipuler. On ne démonte pas une moto, un téléphone, une lampe ou un moulin : des pièces peuvent être coupantes, chaudes, mobiles ou reliées à une batterie. Un moulin motorisé ne doit jamais être approché lorsqu’il fonctionne. On garde les mains et les vêtements loin des pièces en mouvement. Sur la route, le vélo et la moto exigent de la prudence, une bonne visibilité et le respect des règles de circulation ; le port du casque est essentiel à moto. On ne touche pas aux fils dénudés et on signale tout objet abîmé à un adulte."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une erreur fréquente consiste à croire que l’évolution va toujours du mauvais objet vers le meilleur, ou que l’objet le plus récent est forcément le plus utile. En réalité, chaque solution a des avantages et des limites. Une moto va plus vite qu’un vélo, mais elle consomme de l’énergie et demande un entretien différent. Une charrette peut transporter une charge que le téléphone ne transporte évidemment pas : les objets ont des fonctions distinctes. Il faut comparer des objets qui répondent au même besoin, dans un contexte précis, et justifier son avis par des observations."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un objet technique est conçu pour répondre à un besoin. Son évolution peut modifier sa forme, ses matériaux, son énergie ou son fonctionnement. Pour comprendre ces changements, on observe, on compare plusieurs solutions et on cherche les raisons de leurs transformations. Les solutions anciennes et nouvelles peuvent coexister ; chacune présente des avantages et des limites selon l’usage et le contexte."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Un objet technique est fabriqué ou transformé par des personnes pour satisfaire un besoin, comme le moulin qui sert à broyer les grains.",
+   "question": "Quelle proposition définit un objet technique ?",
+   "reponses": [
+    "Un objet qui existe uniquement dans la nature, sans intervention humaine.",
+    "Un objet fabriqué ou transformé pour répondre à un besoin.",
+    "Un objet qui doit obligatoirement fonctionner avec un moteur."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Le mortier-pilon et le moulin motorisé peuvent tous deux servir à broyer le mil, mais ils utilisent des solutions différentes et peuvent coexister.",
+   "question": "Quel changement peut caractériser l’évolution du moulin à mil ?",
+   "reponses": [
+    "Le passage possible du pilage manuel à un broyage mécanique.",
+    "La disparition du besoin de transformer les grains.",
+    "Le remplacement obligatoire de tous les moulins par des téléphones."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. Le panneau capte l’énergie solaire, généralement stockée dans une batterie, qui peut ensuite alimenter l’ampoule.",
+   "question": "Comment une lampe solaire peut-elle éclairer après avoir été chargée ?",
+   "reponses": [
+    "Elle transforme directement le mil en lumière.",
+    "Elle utilise toujours du pétrole caché dans le boîtier.",
+    "Elle utilise l’énergie stockée dans sa batterie pour alimenter l’ampoule."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Il faut observer l’objet sans le démonter, car des pièces peuvent être dangereuses ou fragiles. On peut ensuite relever son fonctionnement et ses matériaux.",
+   "question": "Quelle attitude convient pour analyser un objet technique en classe ?",
+   "reponses": [
+    "Démonter l’objet dès qu’on ne comprend pas son fonctionnement.",
+    "L’observer sans le démonter et demander l’autorisation avant de le manipuler.",
+    "Le faire fonctionner même si ses pièces sont abîmées."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Un objet récent n’est pas automatiquement meilleur pour tous les usages. Il faut comparer les solutions selon le besoin, le contexte, les avantages et les limites.",
+   "question": "Que faut-il penser d’un objet technique récent ?",
+   "reponses": [
+    "Il peut avoir des avantages et des limites selon l’usage.",
+    "Il est forcément le plus utile et remplace toujours les objets anciens.",
+    "Il ne faut jamais le comparer aux objets plus anciens."
+   ]
+  }
+ ]
+}

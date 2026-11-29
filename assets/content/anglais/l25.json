@@ -1,0 +1,233 @@
+{
+ "id": "anglais-6e-25",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The computer",
+ "duree_min": 15,
+ "objectifs": [
+  "Nommer en anglais les principales parties d’un ordinateur et ses accessoires.",
+  "Associer chaque mot anglais à sa traduction et à l’usage de l’objet.",
+  "Employer a, an et the de façon simple devant les noms appris.",
+  "Utiliser le singulier et le pluriel pour décrire un matériel informatique."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The computer"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon de vocabulaire, tu vas apprendre à nommer les principales parties d’un ordinateur et quelques accessoires utilisés à l’école, à la maison ou dans un cybercafé. Apprendre un mot ne consiste pas seulement à mémoriser sa traduction : il faut aussi savoir le prononcer, reconnaître l’objet et employer le mot dans une phrase simple. Les exemples sont en anglais et leur traduction française permet de vérifier le sens."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle : pour parler d’un ordinateur, apprends chaque nom avec son sens et, si possible, avec un article. En anglais, un nom singulier dénombrable est généralement précédé de a ou de an lorsqu’on parle d’un objet quelconque, non encore identifié. On dit a computer, « un ordinateur », et an accessory, « un accessoire ». On choisit a devant un son consonne et an devant un son voyelle. Le mot computer commence par un son consonne : il prend donc a. Pour parler d’un objet précis déjà connu, on emploie souvent the : the computer signifie « l’ordinateur » ou « cet ordinateur ». Dans cette leçon, les mots sont présentés sans article dans le tableau, mais tu peux les réviser avec a ou an."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mot anglais",
+    "Traduction française",
+    "À quoi sert l’objet ?"
+   ],
+   "lignes": [
+    [
+     "computer",
+     "ordinateur",
+     "Ensemble de l’appareil qui traite des informations."
+    ],
+    [
+     "screen / monitor",
+     "écran / moniteur",
+     "Affiche les textes, les images et les vidéos."
+    ],
+    [
+     "keyboard",
+     "clavier",
+     "Permet de taper des lettres et des chiffres."
+    ],
+    [
+     "mouse",
+     "souris",
+     "Permet de déplacer le pointeur et de cliquer."
+    ],
+    [
+     "system unit",
+     "unité centrale",
+     "Boîtier qui contient les composants principaux."
+    ],
+    [
+     "laptop",
+     "ordinateur portable",
+     "Ordinateur que l’on peut transporter."
+    ],
+    [
+     "printer",
+     "imprimante",
+     "Imprime un texte ou une image sur du papier."
+    ],
+    [
+     "speakers",
+     "haut-parleurs",
+     "Diffusent le son de l’ordinateur."
+    ],
+    [
+     "headphones",
+     "casque audio",
+     "Permet d’écouter le son sans déranger les autres."
+    ],
+    [
+     "USB flash drive",
+     "clé USB",
+     "Petit appareil qui conserve et transporte des fichiers."
+    ],
+    [
+     "webcam",
+     "webcam / caméra web",
+     "Enregistre ou transmet une image vidéo."
+    ],
+    [
+     "charger",
+     "chargeur",
+     "Fournit de l’énergie à un appareil portable."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Attention au sens des mots proches. Screen est le mot courant pour désigner l’écran que l’on regarde. Monitor désigne aussi l’écran, souvent comme appareil séparé de l’unité centrale. Keyboard signifie « clavier » et mouse signifie « souris » : ces mots ne se traduisent pas en reprenant leur sens habituel dans une autre situation. Speakers et headphones sont généralement employés au pluriel, même lorsqu’on parle d’un seul ensemble. Pour dire « une clé USB », on peut employer a USB flash drive."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Singulier",
+    "Pluriel",
+    "Sens"
+   ],
+   "lignes": [
+    [
+     "a computer",
+     "two computers",
+     "un ordinateur / deux ordinateurs"
+    ],
+    [
+     "a keyboard",
+     "three keyboards",
+     "un clavier / trois claviers"
+    ],
+    [
+     "a printer",
+     "two printers",
+     "une imprimante / deux imprimantes"
+    ],
+    [
+     "a mouse",
+     "two mice",
+     "une souris / deux souris"
+    ],
+    [
+     "a pair of headphones",
+     "two pairs of headphones",
+     "un casque / deux casques"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour former le pluriel de la plupart des noms, on ajoute s : computer devient computers, printer devient printers. Le mot mouse change de forme et devient mice ; il faut retenir cette exception. Headphones est habituellement au pluriel. Pour compter les casques, on dit a pair of headphones, « un casque », puis two pairs of headphones, « deux casques ». Les nombres aident à comprendre si l’on parle d’un ou de plusieurs objets."
+  },
+  {
+   "type": "formule",
+   "texte": "Phrase utile : This is a/an + nom singulier. It has + nom(s). Exemple de structure : This is a laptop. It has a screen and a keyboard. Traduction : C’est un ordinateur portable. Il a un écran et un clavier. Pour nommer plusieurs objets, on peut dire There is a + nom singulier, « Il y a un/une… », ou There are + nom pluriel, « Il y a des… ». Ces structures permettent de décrire le matériel visible sans construire une phrase compliquée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour mémoriser et utiliser ce vocabulaire :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Observe un ordinateur ou une image et montre une partie à la fois. Dis d’abord le mot anglais, puis sa traduction française.",
+    "Cache la colonne française du tableau et essaie de retrouver le sens. Ensuite, cache les mots anglais et retrouve-les à partir du français.",
+    "Apprends les noms avec leur article : a keyboard, a printer, a mouse. Répète les groupes de mots à voix haute.",
+    "Classe les objets : parties de l’ordinateur, appareils portables et accessoires. Cette organisation t’aide à retrouver les mots.",
+    "Termine en décrivant un appareil avec une phrase complète. Vérifie l’article, le pluriel et le sens de chaque mot."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "This is a computer. It has a screen, a keyboard and a mouse. Traduction : C’est un ordinateur. Il a un écran, un clavier et une souris. Commentaire : This is présente un objet singulier. Computer est accompagné de a. Dans la seconde phrase, has signifie « a » au sens de « possède ». Les trois mots après has nomment des éléments que l’on peut trouver avec l’ordinateur."
+  },
+  {
+   "type": "exemple",
+   "texte": "There are two computers and one printer in the classroom. Traduction : Il y a deux ordinateurs et une imprimante dans la salle de classe. Commentaire : There are s’emploie ici parce qu’il y a plusieurs objets. Computers prend s après le nombre two. Printer est au singulier parce qu’il y en a une seule ; on comprend one, même si l’on peut aussi dire one printer."
+  },
+  {
+   "type": "exemple",
+   "texte": "I save my schoolwork on a USB flash drive and print it with the printer. Traduction : J’enregistre mon travail scolaire sur une clé USB et je l’imprime avec l’imprimante. Commentaire : USB flash drive désigne la clé qui transporte le fichier. Printer désigne l’appareil qui imprime. La phrase aide à associer chaque mot à son usage, au lieu de mémoriser une traduction isolée."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : oublier l’article devant un nom singulier. En français, on peut dire « J’ai ordinateur » dans une prise de notes, mais cette formulation n’est pas correcte en anglais. Il faut dire I have a computer, « J’ai un ordinateur ». Une autre erreur consiste à écrire two computer. Après un nombre supérieur à un, le nom dénombrable prend normalement le pluriel : two computers, « deux ordinateurs ». Enfin, ne traduis pas automatiquement « un ordinateur » par the computer : the indique un objet précis, tandis que a présente un objet non précisé."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : computer signifie « ordinateur » ; screen ou monitor signifie « écran » ; keyboard signifie « clavier » ; mouse signifie « souris ». Devant un nom singulier non précisé, pense à a ou an. Pour la plupart des noms, ajoute s au pluriel ; retiens l’exception mouse / mice. Apprends les mots en les reliant à leur objet et à une phrase utile. Pour décrire un matériel, tu peux commencer par This is a… ou There is/There are…"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est screen. Ce mot désigne l’écran. Keyboard signifie « clavier » et printer signifie « imprimante ».",
+   "question": "Quel mot anglais signifie « écran » ?",
+   "reponses": [
+    "keyboard",
+    "screen",
+    "printer"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est a mouse. Mouse signifie « souris » et, au singulier, on met a devant ce nom. A keyboard signifie « un clavier ».",
+   "question": "Comment dit-on « une souris » en anglais ?",
+   "reponses": [
+    "a screen",
+    "a keyboard",
+    "a mouse"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est two computers. On ajoute généralement s au nom après un nombre supérieur à un. Two computer est incorrect parce que le nom reste au singulier.",
+   "question": "Quelle expression signifie « deux ordinateurs » ?",
+   "reponses": [
+    "two computers",
+    "two computer",
+    "a computers"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est printer. Une printer imprime les textes ou les images sur du papier. Speakers désigne les haut-parleurs et charger désigne le chargeur.",
+   "question": "Quel appareil imprime un document sur du papier ?",
+   "reponses": [
+    "speakers",
+    "printer",
+    "charger"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est a USB flash drive. Cette expression désigne une clé USB. Mouse signifie « souris » et system unit signifie « unité centrale ».",
+   "question": "Quelle expression désigne une clé USB ?",
+   "reponses": [
+    "a mouse",
+    "a system unit",
+    "a USB flash drive"
+   ]
+  }
+ ]
+}

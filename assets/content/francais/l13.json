@@ -1,0 +1,163 @@
+{
+ "id": "francais-6e-13",
+ "matiere": "Français",
+ "partie": "Orthographe",
+ "chapitre": "Orthographe",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'orthographe de « c'est », « ses », « s'est » et « ces »",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître « c’est », « ses », « s’est » et « ces » comme des homophones grammaticaux.",
+  "Choisir la bonne forme en s’appuyant sur le sens de la phrase et la nature des mots voisins.",
+  "Utiliser les remplacements « cela est », « mes/tes » et « ces…-là » pour vérifier son choix.",
+  "Écrire correctement ces formes dans des phrases simples et relire les accords nécessaires."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'orthographe de « c'est », « ses », « s'est » et « ces »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Orthographe. Dans cette leçon, nous apprenons à distinguer quatre mots qui se prononcent de la même façon, mais qui n’ont ni la même orthographe ni le même rôle dans la phrase. Il faut donc les choisir en observant la phrase et en comprenant son sens."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel : des mots qui se prononcent pareil, mais s’écrivent différemment et n’ont pas le même sens, sont des homophones. « C’est », « ses », « s’est » et « ces » sont des homophones grammaticaux. Pour bien les écrire, on ne se fie pas seulement à l’oreille : on repère leur place dans la phrase, le mot qui les suit et l’idée exprimée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles à connaître :"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Nature et emploi",
+    "Vérification utile"
+   ],
+   "lignes": [
+    [
+     "c’est",
+     "« Ce » et le verbe « être » au présent. Sert à présenter, identifier ou décrire.",
+     "Remplacer par « cela est »."
+    ],
+    [
+     "ses",
+     "Déterminant possessif pluriel. Indique que les choses appartiennent à une personne ou à un animal.",
+     "Remplacer par « mes » ou « tes » ; le nom qui suit est au pluriel."
+    ],
+    [
+     "s’est",
+     "Pronom « se » et verbe « être » ; forme d’un verbe pronominal au passé composé.",
+     "Repérer le sujet et le participe passé ; essayer « me suis » avec « je »."
+    ],
+    [
+     "ces",
+     "Déterminant démonstratif pluriel. Sert à désigner des personnes ou des choses.",
+     "Remplacer par « ces …-là » ou montrer les choses désignées."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle de « c’est » : on écrit « c’est » dans « c’est un marché », « c’est intéressant » ou « c’est le car qui part ». Le mot « ce » désigne ce dont on parle, et « est » est le verbe « être ». La substitution « cela est » permet souvent de vérifier : « C’est important » peut devenir « Cela est important ». Au pluriel, on rencontre aussi « ce sont », mais cette forme ne fait pas partie des quatre choix étudiés ici."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle de « ses » : ce mot accompagne toujours un nom au pluriel. Il marque la possession : « ses cahiers » signifie les cahiers de cette personne. Le propriétaire peut être un homme ou une femme : « Paul a ses affaires » et « Aïcha a ses affaires ». On écrit « ses » même si le nom appartient à une seule personne, car ce sont les objets possédés qui sont au pluriel."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle de « s’est » : cette forme apparaît dans un verbe pronominal au passé composé, comme « se lever », « se dépêcher » ou « se préparer ». Elle est généralement suivie d’un participe passé : « il s’est levé », « elle s’est dépêchée ». Le sujet est la personne qui accomplit l’action. Avec « je », on dit « je me suis levé » ; avec « tu », « tu t’es levé » ; avec « il » ou « elle », « il s’est levé », « elle s’est levée »."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La règle de « ces » : ce déterminant accompagne un nom au pluriel et sert à montrer ou à désigner. Par exemple, « ces chèvres » désigne des chèvres précises, dont on parle ou que l’on peut montrer. Au singulier, on emploie « ce », « cet » ou « cette » : « ce vélo », « cet arbre », « cette calebasse ». « Ces » ne marque pas la possession."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode : procéder dans l’ordre évite de choisir au hasard.",
+   "items": [
+    "1. Lis toute la phrase et cherche ce qu’elle veut dire : parle-t-on d’une présentation, d’une possession, d’une action faite par le sujet ou de choses que l’on désigne ?",
+    "2. Repère le mot qui suit le blanc. Si c’est un nom pluriel, pense à « ses » ou à « ces ». Si c’est un participe passé, pense à « s’est ».",
+    "3. Pour choisir entre « ses » et « ces », demande-toi si les choses appartiennent à quelqu’un. Si oui, choisis « ses ». Si l’on montre ou désigne ces choses, choisis « ces ».",
+    "4. Pour choisir entre « c’est » et « s’est », essaie les remplacements. Si « cela est » convient, écris « c’est ». Si le sujet fait une action exprimée par un verbe pronominal, écris « s’est ».",
+    "5. Relis la phrase entière. Vérifie le sens, le sujet, le nom pluriel et, si nécessaire, l’accord du participe passé."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « À Bobo-Dioulasso, c’est le jour du grand marché. » Le mot après le blanc est « le », qui introduit le groupe nominal « le jour du grand marché ». La phrase présente et identifie la journée. Je peux vérifier en remplaçant « c’est » par « cela est » : « À Bobo-Dioulasso, cela est le jour du grand marché. » Le remplacement est possible, même si la phrase est moins naturelle. J’écris donc « c’est », avec une apostrophe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Awa s’est dépêchée pour apporter ses galettes au marché. » Dans « s’est dépêchée », le sujet est « Awa » et le verbe à l’infinitif est « se dépêcher ». Il s’agit d’une action accomplie au passé composé : avec « je », on dirait « je me suis dépêchée ». On écrit donc « s’est ». Le participe passé « dépêchée » prend ici un « e » parce qu’il se rapporte à Awa. Dans « ses galettes », le nom « galettes » est au pluriel et les galettes appartiennent à Awa. Je peux dire « mes galettes » : j’écris « ses »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Regarde ces mangues : c’est la récolte de cette famille. » Dans « ces mangues », on désigne des mangues précises : on peut les montrer du doigt. Le nom « mangues » est au pluriel, et « ces » est un déterminant démonstratif. Dans « c’est la récolte », la phrase présente ce que représentent les mangues ; le remplacement par « cela est la récolte » confirme le choix. Il faut donc écrire « ces », puis « c’est »."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : choisir « ses » dès que le mot suivant est un nom pluriel. Ce n’est pas suffisant, car « ses » et « ces » sont tous deux placés devant un nom pluriel. Compare : « Il ramasse ses tomates » signifie que les tomates sont à lui ; « Il ramasse ces tomates » signifie qu’il ramasse celles que l’on désigne. Le sens décide. Autre erreur : écrire « c’est » devant un participe passé alors que la phrase raconte une action du sujet. Dans « Le garçon s’est assis », le garçon a accompli l’action de s’asseoir : on écrit « s’est »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : « c’est » peut souvent être remplacé par « cela est ». « Ses » indique une possession et accompagne un nom pluriel. « S’est » appartient à un verbe pronominal conjugué au passé composé. « Ces » désigne des personnes ou des choses au pluriel. Comme les quatre formes se prononcent pareil, je vérifie toujours le sens de la phrase et la fonction du mot."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La phrase présente la journée du marché. On peut dire « cela est une journée animée ». Il faut donc écrire « c’est ».",
+   "question": "Au marché de Koudougou, ___ une journée animée.",
+   "reponses": [
+    "ses",
+    "c’est",
+    "s’est"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le sujet est Mariam et le verbe est « se lever », au passé composé. On écrit « s’est ». Le participe passé s’accorde ici au féminin : « levée ».",
+   "question": "Mariam ___ levée avant le soleil.",
+   "reponses": [
+    "ces",
+    "c’est",
+    "s’est"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les outils appartiennent à Issa : c’est une possession. Le nom « outils » est au pluriel. « Ses » convient ; on pourrait dire « mes outils ».",
+   "question": "Issa range ___ outils dans la boîte.",
+   "reponses": [
+    "ses",
+    "ces",
+    "s’est"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La personne qui parle désigne des calebasses précises, comme si elle les montrait. « Calebasses » est au pluriel : on écrit le déterminant démonstratif « ces ».",
+   "question": "Regarde ___ calebasses près du puits !",
+   "reponses": [
+    "ses",
+    "ces",
+    "c’est"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Fati a accompli l’action de se dépêcher : on écrit « s’est dépêchée ». Les cahiers lui appartiennent et le nom est pluriel : on écrit « ses cahiers ». La bonne suite est donc « s’est ; ses ».",
+   "question": "À Ouahigouya, Fati ___ dépêchée ; elle a pris ___ cahiers.",
+   "reponses": [
+    "c’est ; ces",
+    "ses ; s’est",
+    "s’est ; ses"
+   ]
+  }
+ ]
+}

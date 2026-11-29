@@ -1,0 +1,188 @@
+{
+ "id": "maths-6e-c1-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Éléments de géométrie",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Droites, demi-droites et segments",
+ "duree_min": 12,
+ "objectifs": [
+  "Distinguer et noter les trois objets géométriques.",
+  "Tracer une droite, une demi-droite et un segment.",
+  "Calculer des longueurs de segments avec des points alignés.",
+  "Vérifier ses réponses à l’aide des propriétés."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Droites, demi-droites et segments"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Éléments de géométrie. En géométrie, une droite, une demi-droite et un segment sont des objets distincts. Pour les étudier, on utilise des points, une règle graduée et une notation précise. Il faut notamment distinguer le segment lui-même de sa longueur."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Nommer et noter correctement une droite, une demi-droite et un segment.",
+    "Reconnaître leurs extrémités et leurs prolongements.",
+    "Tracer ces objets à la règle et déterminer des longueurs sur une même droite.",
+    "Utiliser la relation d’addition des longueurs lorsque des points sont alignés."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définitions et notations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une droite est un ensemble de points alignés qui se prolonge sans fin dans les deux sens. La droite passant par deux points distincts A et B se note (AB). Elle n’a pas d’extrémité. Deux points distincts déterminent une seule droite.\n\nUne demi-droite est une partie de droite qui possède une origine et se prolonge sans fin dans un seul sens. La demi-droite d’origine A passant par B se note [AB). Le point A est son origine ; le point B indique sa direction. Elle contient A, B et tous les points situés dans le même sens que B à partir de A.\n\nUn segment est la partie d’une droite limitée par deux points. Le segment d’extrémités A et B se note [AB]. Il contient A, B et les points situés entre eux. Sa longueur se note AB, sans crochets. Ainsi, [AB] désigne un objet géométrique, tandis que AB désigne un nombre, exprimé dans une unité de longueur. On a AB = BA."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Les points qui appartiennent à une même droite sont dits alignés. Si A et B sont distincts, ils sont alignés sur la droite unique (AB).",
+    "Une droite n’a aucun point extrémité ; une demi-droite a une origine ; un segment a deux extrémités.",
+    "Les notations dépendent de l’ordre des lettres : [AB) et [BA) ont des origines différentes et ne désignent généralement pas la même demi-droite.",
+    "Le segment [AB] est le même que [BA] : changer l’ordre des extrémités ne change pas le segment ni sa longueur.",
+    "Si C appartient au segment [AB], alors A, C et B sont alignés et AC + CB = AB. Si C est strictement entre A et B, les deux longueurs AC et CB sont positives."
+   ]
+  },
+  {
+   "type": "tableau",
+   "texte": "Les trois écritures se ressemblent, mais les parenthèses et crochets indiquent des objets différents.",
+   "entetes": [
+    "Objet",
+    "Notation",
+    "Repère essentiel"
+   ],
+   "lignes": [
+    [
+     "Droite passant par A et B",
+     "(AB)",
+     "Aucun point extrémité"
+    ],
+    [
+     "Demi-droite d’origine A passant par B",
+     "[AB)",
+     "Origine A, prolongement au-delà de B"
+    ],
+    [
+     "Segment d’extrémités A et B",
+     "[AB]",
+     "Extrémités A et B"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : tracer et mesurer"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour tracer une droite (AB), placer deux points distincts A et B, aligner la règle sur eux, puis prolonger le trait des deux côtés. La droite se représente habituellement par un trait muni de flèches aux deux extrémités.",
+    "Pour tracer [AB), placer A et B, tracer la ligne à partir de A en passant par B, puis prolonger le trait au-delà de B. Une flèche indique que la demi-droite continue dans ce sens ; A reste son origine.",
+    "Pour construire un segment [AB] de longueur donnée, tracer un trait, placer le zéro de la règle en A, repérer la graduation correspondant à la longueur demandée et marquer B. Écrire ensuite [AB] et préciser sa longueur avec l’unité.",
+    "Pour calculer une longueur, vérifier d’abord l’ordre des points. Si C est entre A et B, utiliser AC + CB = AB. Pour trouver une partie manquante, soustraire de la longueur totale la partie connue. Inscrire l’unité dans les résultats."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : calculer une longueur sur un segment"
+  },
+  {
+   "type": "exemple",
+   "texte": "Les points A, B et C sont alignés dans cet ordre : B est entre A et C. On connaît AB = 4,7 cm et BC = 2,8 cm. Calculer AC.\n\nComme B appartient au segment [AC], la propriété d’addition des longueurs donne AC = AB + BC. Donc AC = 4,7 cm + 2,8 cm = 7,5 cm. La longueur du segment [AC] est 7,5 cm.\n\nOn place ensuite D entre A et C et on sait que AD = 5,1 cm. Pour trouver DC, on utilise AC = AD + DC, donc DC = AC − AD. Ainsi DC = 7,5 cm − 5,1 cm = 2,4 cm. La valeur est cohérente : AD + DC = 5,1 cm + 2,4 cm = 7,5 cm."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : construire un segment et son milieu"
+  },
+  {
+   "type": "exemple",
+   "texte": "Construire [EF] de longueur 6,4 cm et placer son milieu I. Le milieu d’un segment est le point de ce segment qui est à égale distance de ses deux extrémités.\n\nOn trace une ligne, on marque E, puis on place la graduation 6,4 cm de la règle à partir de E pour marquer F. On calcule la moitié de la longueur : 6,4 cm ÷ 2 = 3,2 cm. À partir de E, on marque donc I à 3,2 cm. On vérifie : IF = 6,4 cm − 3,2 cm = 3,2 cm. Ainsi EI = IF = 3,2 cm et I appartient à [EF] ; I est bien le milieu de [EF]."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : reconnaître des demi-droites"
+  },
+  {
+   "type": "exemple",
+   "texte": "Sur une droite, les points O, P et Q sont placés dans cet ordre, avec P entre O et Q. On sait que OP = 3,6 cm et PQ = 1,9 cm. Les points P et Q sont du même côté de O : ils indiquent donc la même direction à partir de O. Les demi-droites [OP) et [OQ) sont identiques. En revanche, [PO) a pour origine P et n’est pas la même demi-droite.\n\nPour calculer OQ, P étant entre O et Q, on écrit OQ = OP + PQ. Ainsi OQ = 3,6 cm + 1,9 cm = 5,5 cm. Le segment [OQ] a une longueur finie de 5,5 cm, tandis que la demi-droite [OQ) se prolonge sans fin au-delà de Q."
+  },
+  {
+   "type": "titre",
+   "texte": "Attention : erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne confonds pas [AB] et [AB). Le segment [AB] s’arrête en B ; la demi-droite [AB) continue au-delà de B. De même, la droite (AB) continue des deux côtés. Une autre erreur consiste à écrire [BA) pour désigner la demi-droite d’origine A : dans [BA), l’origine est B. Enfin, une longueur s’écrit sans crochets : AB = 4 cm, et non « [AB] = 4 cm »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : (AB) est une droite sans extrémité ; [AB) est une demi-droite d’origine A passant par B ; [AB] est un segment d’extrémités A et B. La longueur de ce segment se note AB. Si C est entre A et B, alors AC + CB = AB. Avant un calcul, repère toujours l’ordre des points et distingue l’objet géométrique de sa longueur."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "(MN) désigne la droite passant par M et N : elle se prolonge dans les deux sens et n’a pas d’extrémité. [MN] serait le segment, et [MN) la demi-droite d’origine M.",
+   "question": "Quelle notation désigne la droite passant par les deux points distincts M et N ?",
+   "reponses": [
+    "[MN]",
+    "(MN)",
+    "[MN)"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La notation [RS) indique que R est l’origine et que la demi-droite passe par S. Elle contient R et se prolonge au-delà de S dans le même sens.",
+   "question": "Que signifie la notation [RS) ?",
+   "reponses": [
+    "Le segment d’extrémités R et S",
+    "La droite passant par R et S",
+    "La demi-droite d’origine R passant par S"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "C est entre A et B, donc AB = AC + CB. Alors CB = AB − AC = 5,8 cm − 2,1 cm = 3,7 cm.",
+   "question": "A, C et B sont alignés dans cet ordre. Si AB = 5,8 cm et AC = 2,1 cm, quelle est la longueur CB ?",
+   "reponses": [
+    "3,7 cm",
+    "7,9 cm",
+    "3,7"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Par deux points distincts passe une seule droite. On ne peut donc pas tracer deux droites différentes passant toutes deux par A et B.",
+   "question": "Combien de droites passent par deux points distincts A et B ?",
+   "reponses": [
+    "Aucune",
+    "Une seule",
+    "Une infinité"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le milieu partage le segment en deux parties de même longueur. On calcule 8,6 cm ÷ 2 = 4,3 cm ; donc RP = PS = 4,3 cm.",
+   "question": "P est le milieu de [RS] et RS = 8,6 cm. Quelle est la longueur RP ?",
+   "reponses": [
+    "8,6 cm",
+    "17,2 cm",
+    "4,3 cm"
+   ]
+  }
+ ]
+}

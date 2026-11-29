@@ -1,0 +1,192 @@
+{
+ "id": "eps-6e-08",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le saut en hauteur",
+ "duree_min": 55,
+ "objectifs": [
+  "Connaître les principes et les règles simplifiées du saut en hauteur.",
+  "Réaliser les étapes du saut en ciseaux avec un élan adapté.",
+  "Appliquer les consignes de sécurité avant, pendant et après chaque essai.",
+  "Assumer correctement les rôles d’athlète, de juge et d’arbitre."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le saut en hauteur"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L’athlétisme. Niveau : 6e. Le saut en hauteur consiste à franchir une barre placée à une certaine hauteur, sans la faire tomber, après une course d’élan et une impulsion. L’élève cherche à améliorer progressivement sa performance tout en respectant les règles et en protégeant sa santé. À ce niveau, on privilégie le saut en ciseaux, plus simple à apprendre et adapté à un matériel modeste. Le saut dorsal, parfois observé chez les sportifs confirmés, ne doit pas être tenté sans tapis épais, installation sûre et encadrement compétent."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs et organisation de la séance"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Comprendre les règles essentielles et identifier les zones de course, d’impulsion et de réception.",
+    "Réaliser un élan régulier, une impulsion sur un seul pied et un franchissement en ciseaux.",
+    "Tenir un rôle utile d’athlète, de juge ou d’arbitre, en respectant les autres.",
+    "Mesurer ses progrès et s’entraîner sans danger avec du matériel disponible."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Prévoir environ 55 minutes : 10 minutes d’échauffement, 8 minutes d’exercices sans barre, 25 minutes d’ateliers, 7 minutes de petits essais mesurés et 5 minutes de retour au calme et bilan. Avant de commencer, l’enseignant vérifie le terrain, l’espace de course et la réception. Les élèves s’échauffent en marchant puis en trottinant, mobilisent chevilles, genoux et hanches, et font quelques montées de genoux et petits bonds. On ne saute jamais à froid."
+  },
+  {
+   "type": "titre",
+   "texte": "La technique, étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L’élan : l’élève part d’un repère adapté à son niveau et court sur une ligne légèrement oblique par rapport à l’obstacle. Il accélère progressivement, sans sprinter dès le départ ni regarder constamment la barre. Trois à sept foulées maîtrisées suffisent au début. Les derniers appuis restent actifs et équilibrés.",
+    "La préparation : à l’approche de la zone de saut, l’élève garde le regard vers l’avant, le buste droit et les bras prêts à accompagner le mouvement. Il choisit un pied d’appel, c’est-à-dire le pied qui poussera au sol. L’enseignant peut demander de courir quelques mètres et de faire un petit bond naturel pour repérer ce pied.",
+    "L’impulsion : l’élève pose fermement un seul pied près de la barre, sans chercher à la toucher, puis pousse vivement vers le haut. Le genou de l’autre jambe monte vers l’avant et les bras participent à l’élévation. Il ne faut pas prendre appel à deux pieds : cette action ne correspond pas à la règle du saut en hauteur.",
+    "Le franchissement en ciseaux : la jambe qui monte en premier passe au-dessus de l’obstacle ; le corps suit de côté, puis la jambe d’appel, repliée, passe à son tour. Les jambes se succèdent comme les lames d’une paire de ciseaux. L’élève ne se retourne pas brusquement et ne donne pas de coup de pied dans la barre.",
+    "La réception : après avoir franchi l’obstacle, l’élève retombe dans la zone de réception, sur ses pieds ou sur le côté selon le saut réalisé, puis s’éloigne calmement. Avec une barre souple, on commence à faible hauteur et on vérifie que la zone derrière l’obstacle est libre. Une réception sur la tête, la nuque ou les bras tendus est à éviter."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles officielles simplifiées et rôles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En compétition, le sauteur doit prendre son impulsion sur un seul pied. Un essai est manqué si, après le saut, la barre ne reste pas sur ses supports, si l’athlète touche le sol ou la zone de réception au-delà du plan vertical de la barre sans l’avoir franchie, ou s’il prend son appel à deux pieds. Chaque athlète peut choisir de tenter une hauteur ou de passer son tour. Trois échecs consécutifs, à une ou plusieurs hauteurs, éliminent de l’épreuve. La hauteur est normalement augmentée selon les décisions des organisateurs et les règles de l’épreuve. À l’école, l’enseignant adapte les hauteurs, les essais et le matériel : une bande élastique remplace souvent la barre rigide. Cette adaptation pédagogique ne change pas les principes du saut."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Rôle",
+    "Ce que fait l’élève"
+   ],
+   "lignes": [
+    [
+     "Athlète",
+     "Attend son tour, respecte le signal, choisit une hauteur accessible, réalise son essai puis revient par le côté sans traverser la zone de course."
+    ],
+    [
+     "Juge",
+     "Observe l’essai depuis un endroit sûr, annonce « réussi » si la barre reste en place et « manqué » si elle tombe ou si une faute est clairement constatée."
+    ],
+    [
+     "Arbitre",
+     "Organise l’ordre des sauteurs, rappelle les règles, vérifie que la piste et la réception sont libres et fait respecter les décisions de sécurité de l’enseignant."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En classe, le juge ne décide pas seul d’une situation dangereuse ou contestée : il appelle l’enseignant. Les élèves changent de rôle afin que chacun pratique, observe et apprenne à être juste. Les décisions sont annoncées calmement, sans moquerie ni commentaire blessant."
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices d’apprentissage et séances avec peu de matériel"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Atelier",
+    "Consigne et matériel possible",
+    "Critère de réussite"
+   ],
+   "lignes": [
+    [
+     "1. Repérer le pied d’appel",
+     "Courir trois ou quatre foulées puis faire un petit bond vers l’avant. Recommencer plusieurs fois. Aucun obstacle n’est nécessaire.",
+     "Prendre spontanément appel avec le même pied lors de plusieurs essais."
+    ],
+    [
+     "2. Impulser et monter le genou",
+     "Depuis une courte course, pousser sur un pied et lever le genou opposé. Utiliser une ligne tracée au sol ou un repère posé à plat.",
+     "Se grandir au moment de l’impulsion et rester équilibré à la réception."
+    ],
+    [
+     "3. Passer en ciseaux",
+     "Franchir une ligne au sol, puis une corde souple ou un élastique tendu très bas entre deux supports stables. Pratiquer d’abord sans élan.",
+     "Faire passer les jambes l’une après l’autre, sans sauter à deux pieds."
+    ],
+    [
+     "4. Enchaîner un saut complet",
+     "Après vérification de la zone, associer quelques foulées obliques, l’appel, le ciseau et la réception. Un bâton léger ou une corde remplace la barre.",
+     "Garder un élan contrôlé et réussir le franchissement sans mettre en danger un camarade."
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de séance réalisable : tracer une piste dans une cour dégagée avec de la craie ou des repères au sol ; installer une corde souple à faible hauteur entre deux supports solides, sans piquets pointus ; réserver une zone de réception plane et dégagée. Une natte épaisse peut convenir seulement si elle ne glisse pas et si l’enseignant juge la réception sûre. Sans tapis adapté, rester sur des franchissements bas et des exercices de pied d’appel : ne pas improviser une réception élevée. Former de petits groupes : un sauteur, un observateur, un juge et un arbitre, puis faire tourner les rôles. Après chaque passage, l’élève indique un point réussi et un point à améliorer. On peut mesurer la hauteur avec une ficelle graduée ou une règle, mais on ne monte la corde que si tous les sauts sont maîtrisés."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : courir très vite en regardant la barre, puis freiner ou piétiner juste avant l’appel. Cela déséquilibre le sauteur et réduit la qualité de la poussée. Pour corriger cette erreur, marquer une zone d’appel au sol, réduire l’élan à quelques foulées et répéter sans barre jusqu’à obtenir des appuis réguliers. Augmenter ensuite progressivement la difficulté, jamais la hauteur au détriment de la sécurité."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité : un seul élève saute à la fois. Les autres attendent derrière une ligne, jamais devant ou derrière la zone de réception. On ne récupère la corde ou la barre qu’au signal de l’enseignant. Les supports doivent être stables, le sol sec et sans trous, pierres ou objets. On retire immédiatement tout matériel cassé. Les chaussures sont correctement attachées ; les bijoux et objets qui gênent sont rangés. En cas de douleur, de vertige ou de chute, l’élève arrête et prévient l’enseignant."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le saut en hauteur associe un élan maîtrisé, une impulsion sur un seul pied, un franchissement et une réception sûre. Le saut en ciseaux fait passer une jambe puis l’autre au-dessus de l’obstacle. En compétition, trois échecs consécutifs mettent fin aux essais du sauteur. À l’école, on progresse par étapes, on respecte les rôles et on ne saute jamais si la réception ou le matériel ne sont pas sûrs."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La règle impose une impulsion sur un seul pied. L’appel à deux pieds est une faute, même si l’élève franchit l’obstacle.",
+   "question": "Avec combien de pieds l’athlète doit-il prendre son impulsion ?",
+   "reponses": [
+    "Avec les deux pieds en même temps",
+    "Avec un seul pied",
+    "Avec le pied qui touche la barre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Au saut en ciseaux, les jambes passent successivement au-dessus de l’obstacle, comme les lames d’une paire de ciseaux.",
+   "question": "Comment les jambes franchissent-elles l’obstacle en saut en ciseaux ?",
+   "reponses": [
+    "L’une après l’autre",
+    "En restant collées et parallèles",
+    "En frappant la barre"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Trois échecs consécutifs éliminent l’athlète de l’épreuve. À l’école, l’enseignant peut adapter le déroulement, mais cette règle officielle est à connaître.",
+   "question": "Que se passe-t-il après trois échecs consécutifs en compétition ?",
+   "reponses": [
+    "L’athlète gagne automatiquement",
+    "L’athlète recommence à la même hauteur sans limite",
+    "L’athlète est éliminé de l’épreuve"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La zone de réception doit être libre et sûre avant chaque saut. On ne court pas derrière la barre pour la récupérer pendant un essai.",
+   "question": "Que doit vérifier l’arbitre avant de donner le signal ?",
+   "reponses": [
+    "Que tous les élèves courent en même temps",
+    "Que la piste et la réception sont libres",
+    "Que la barre est aussi haute que possible"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Si la réception sûre manque, on ne tente pas de saut élevé. On peut travailler l’élan, le pied d’appel et le franchissement bas sans improviser un tapis dangereux.",
+   "question": "Que faire si la classe ne dispose pas d’une réception adaptée ?",
+   "reponses": [
+    "Rester sur des exercices au sol et des franchissements bas sûrs",
+    "Sauter quand même au-dessus d’une barre haute",
+    "Demander aux camarades de tenir l’athlète à la réception"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "svt-6e-05",
+ "matiere": "SVT",
+ "partie": "L'appareil végétatif",
+ "chapitre": "L'appareil végétatif",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les feuilles : les différents types de feuilles",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir la feuille et nommer ses principales parties.",
+  "Distinguer les feuilles simples et composées.",
+  "Décrire les feuilles du karité, du néré, du mil et du sorgho.",
+  "Expliquer les principaux rôles des feuilles et appliquer une méthode d’observation."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les feuilles : les différents types de feuilles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L'appareil végétatif"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : définir une feuille et reconnaître ses principales parties ; distinguer une feuille simple d’une feuille composée ; décrire les feuilles de quelques plantes du Burkina Faso ; expliquer les principaux rôles des feuilles."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La feuille est un organe végétatif généralement fixé sur la tige ou sur une branche. Elle pousse souvent au niveau d’un nœud, c’est-à-dire à l’endroit où une feuille s’attache à la tige. Une feuille ordinaire comprend une partie large et aplatie, le limbe, qui reçoit la lumière. Le limbe est parcouru par des nervures. Il peut être relié à la tige par un pétiole, sorte de petit support. À la base du pétiole, on peut parfois observer un bourgeon. Chez certaines plantes, comme le mil et le sorgho, la base de la feuille forme une gaine qui entoure une partie de la tige : le pétiole est alors absent ou peu distinct. Toutes les feuilles n’ont donc pas exactement la même organisation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Description organisée des différents types. Pour décrire une feuille, on observe d’abord si le limbe est entier ou divisé, puis sa forme, son bord et la disposition de ses nervures. La couleur seule ne suffit pas pour reconnaître son type. Il faut aussi regarder comment la feuille est attachée à la tige."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Critère observé",
+    "Types ou caractères",
+    "Description"
+   ],
+   "lignes": [
+    [
+     "Division du limbe",
+     "Feuille simple",
+     "Le limbe forme une seule surface, même s’il présente des découpures ou des lobes."
+    ],
+    [
+     "Division du limbe",
+     "Feuille composée",
+     "Le limbe est partagé en petites parties distinctes appelées folioles, fixées sur un axe commun."
+    ],
+    [
+     "Nervures",
+     "Parallèles",
+     "Les nervures principales suivent à peu près la même direction, comme chez le mil et le sorgho."
+    ],
+    [
+     "Nervures",
+     "Ramifiées",
+     "Une nervure principale donne naissance à des nervures secondaires, comme chez le karité."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une feuille simple peut avoir un bord lisse, denté ou découpé en lobes. Si les découpures ne séparent pas le limbe en petites parties indépendantes, la feuille reste simple. Dans une feuille composée, au contraire, les folioles sont séparées les unes des autres et rattachées à un axe appelé rachis. Le rachis peut lui-même porter plusieurs axes secondaires. La feuille du néré est ainsi composée deux fois : elle porte des axes secondaires sur lesquels s’attachent de nombreuses petites folioles. Pour éviter une confusion, on observe également l’insertion : les feuilles peuvent être alternes, une par niveau et alternativement de chaque côté de la tige ; opposées, deux au même niveau ; ou disposées par groupes autour de la tige. Ces caractères complètent la description sans remplacer la distinction entre feuille simple et composée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés et rôles. La feuille est un organe essentiel à la vie de la plante. Dans ses parties vertes, elle fabrique de la matière nutritive grâce à la lumière, à l’eau et au dioxyde de carbone de l’air : c’est la photosynthèse. Cette matière permet à la plante de grandir et de produire de nouveaux organes. La feuille échange aussi des gaz avec l’air, notamment par de petits orifices, souvent situés surtout sous le limbe, appelés stomates. Elle rejette de la vapeur d’eau : cette perte d’eau s’appelle la transpiration. Ces échanges participent à la circulation de l’eau dans la plante. La forme d’une feuille est adaptée à son milieu : un limbe large capte bien la lumière, tandis que les feuilles longues et étroites des céréales sont faciles à reconnaître dans les champs. En saison sèche, certaines plantes perdent leurs feuilles ; cela peut limiter les pertes d’eau, mais les feuilles ne sont pas les seules parties qui assurent la survie de la plante."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode d’observation",
+   "items": [
+    "Choisir une feuille bien visible sur une plante que l’on peut observer sans danger. Ne pas arracher beaucoup de feuilles : une seule feuille tombée ou prélevée avec autorisation suffit.",
+    "Repérer la tige, le nœud d’attache, le pétiole ou la gaine, puis le limbe. Noter si un bourgeon se trouve à la base de la feuille entière.",
+    "Observer le limbe à l’œil nu, puis avec une loupe si elle est disponible. Décrire sa taille, sa forme, son bord et la disposition de ses nervures.",
+    "Vérifier si le limbe est continu ou s’il est divisé en folioles séparées. Pour une feuille composée, chercher l’axe qui porte les folioles.",
+    "Faire un dessin d’observation simple et fidèle, avec un titre et des légendes. Comparer ensuite les observations avec celles d’une autre plante. Ne pas goûter les feuilles et ne pas toucher une plante inconnue."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : karité et néré. La feuille du karité est simple : son limbe est une seule surface, généralement large, portée par un pétiole. On observe une nervure principale et des nervures secondaires ramifiées. Les feuilles sont souvent regroupées vers l’extrémité des branches ; leur bord peut être entier ou ondulé. La feuille du néré, elle, est composée : elle porte de nombreux petits éléments appelés folioles, disposés sur plusieurs axes. Comme les axes secondaires portent eux-mêmes des folioles, on parle de feuille deux fois composée. Pour comparer ces arbres, il faut donc examiner la structure de la feuille entière et ne pas confondre chaque foliole du néré avec une feuille indépendante."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : mil et sorgho. Dans un champ de mil ou de sorgho, les feuilles sont simples, longues et étroites. Leurs nervures sont principalement parallèles. La base forme une gaine qui enveloppe partiellement la tige ; on ne voit donc pas toujours un pétiole comme celui du karité. Même si le limbe peut présenter des plis ou être abîmé, il n’est pas constitué de folioles séparées. Ces caractères permettent de distinguer facilement les feuilles des céréales de la feuille composée du néré. Une observation correcte s’appuie sur plusieurs indices à la fois : forme, nervures, base et division du limbe."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : appeler « feuille composée » toute feuille découpée. Une feuille à lobes reste simple si le limbe demeure continu. Pour reconnaître une feuille composée, il faut trouver des folioles distinctes sur un axe. On vérifie aussi le bourgeon : il est généralement à la base de la feuille entière, et non à la base de chaque foliole."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. La feuille est un organe végétatif fixé à la tige. Elle comporte souvent un limbe, des nervures et un pétiole ; chez le mil et le sorgho, sa base forme une gaine. Une feuille simple possède un limbe non séparé en folioles ; une feuille composée porte des folioles fixées à un axe. Le karité a des feuilles simples, le néré des feuilles deux fois composées, tandis que le mil et le sorgho ont des feuilles simples à nervures parallèles. Les feuilles contribuent notamment à la photosynthèse, aux échanges gazeux et à la transpiration."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une feuille simple possède un limbe qui n’est pas séparé en folioles indépendantes. Il peut être découpé en lobes tout en restant simple.",
+   "question": "Quel caractère permet de reconnaître une feuille composée ?",
+   "reponses": [
+    "Son limbe est toujours très large.",
+    "Elle porte des folioles distinctes fixées sur un axe.",
+    "Ses nervures sont toujours parallèles."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La feuille du karité est simple et présente une nervure principale avec des nervures secondaires ramifiées.",
+   "question": "Quelle description correspond à la feuille du karité ?",
+   "reponses": [
+    "Un limbe simple porté par un pétiole, avec des nervures ramifiées.",
+    "De nombreuses folioles sur plusieurs axes secondaires.",
+    "Un limbe long, étroit et à nervures parallèles."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le néré porte une feuille deux fois composée : plusieurs axes secondaires portent les nombreuses folioles.",
+   "question": "Pourquoi dit-on que la feuille du néré est composée deux fois ?",
+   "reponses": [
+    "Parce qu’elle possède deux limbes indépendants.",
+    "Parce qu’elle est fixée à deux tiges.",
+    "Parce que des axes secondaires portent des folioles."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les feuilles du mil et du sorgho sont simples, longues et étroites, avec des nervures principalement parallèles et une base en gaine.",
+   "question": "Quel caractère est typique des feuilles du mil et du sorgho ?",
+   "reponses": [
+    "Elles sont composées de folioles arrondies.",
+    "Elles ont des nervures principalement parallèles et une base en gaine.",
+    "Elles ont toujours un large limbe et un long pétiole."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La photosynthèse permet à la plante de fabriquer de la matière nutritive grâce à la lumière, à l’eau et au dioxyde de carbone.",
+   "question": "Quel est un rôle important des parties vertes de la feuille ?",
+   "reponses": [
+    "Fabriquer de la matière nutritive par photosynthèse.",
+    "Absorber directement l’eau du sol.",
+    "Fixer la plante dans le sol."
+   ]
+  }
+ ]
+}

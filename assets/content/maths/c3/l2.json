@@ -1,0 +1,136 @@
+{
+ "id": "maths-6e-c3-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogramme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Propriétés du parallélogramme",
+ "duree_min": 10,
+ "objectifs": [
+  "Énoncer les propriétés des côtés, des diagonales et des angles d’un parallélogramme.",
+  "Calculer des longueurs, un périmètre et des angles à l’aide de ces propriétés.",
+  "Justifier qu’un quadrilatère est un parallélogramme en utilisant ses diagonales.",
+  "Présenter un raisonnement géométrique avec des égalités et une conclusion."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Propriétés du parallélogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélogramme. Dans cette leçon, on étudie les propriétés qui permettent de calculer des longueurs et des angles, mais aussi de reconnaître ou de justifier qu’un quadrilatère est un parallélogramme. Les sommets d’un quadrilatère ABCD sont toujours considérés dans l’ordre A, B, C, D ; ses côtés opposés sont donc [AB] et [CD], puis [AD] et [BC]."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un parallélogramme est un quadrilatère dont les côtés opposés sont parallèles deux à deux. Ainsi, dans le parallélogramme ABCD, les droites (AB) et (CD) sont parallèles, et les droites (AD) et (BC) sont parallèles. Les côtés opposés ne se rencontrent donc pas, même si on les prolonge. Un dessin qui semble avoir cette forme ne suffit pas à prouver qu’il s’agit d’un parallélogramme : il faut s’appuyer sur une donnée, une mesure ou une propriété démontrée."
+  },
+  {
+   "type": "formule",
+   "texte": "Notation : si ABCD est un parallélogramme, on peut écrire AB ∥ CD et AD ∥ BC. Le symbole ∥ signifie « est parallèle à ». Les longueurs des segments se notent sans crochets : AB désigne la longueur du segment [AB]."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "Les côtés opposés ont la même longueur : AB = CD et AD = BC. En particulier, pour calculer une longueur inconnue, on la compare au côté opposé.",
+    "Les diagonales [AC] et [BD] se coupent en leur milieu. Si leur point d’intersection est O, alors AO = OC et BO = OD. Chaque diagonale est donc partagée en deux segments de même longueur.",
+    "Les angles opposés ont la même mesure : l’angle A est égal à l’angle C, et l’angle B est égal à l’angle D. Deux angles consécutifs, par exemple A et B, sont supplémentaires : leur somme vaut 180°.",
+    "Le périmètre se calcule en additionnant les quatre côtés. Comme les côtés opposés sont égaux, on peut aussi utiliser P = 2 × (AB + BC)."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Reconnaître un parallélogramme par ses diagonales : si les diagonales d’un quadrilatère se coupent en leur milieu, alors ce quadrilatère est un parallélogramme. Cette propriété permet de conclure à partir de mesures. Il faut toutefois vérifier les deux diagonales : constater seulement que l’une est partagée en deux parties égales ne suffit pas."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode de résolution",
+   "items": [
+    "Étape 1 : relever les informations de l’énoncé et nommer les sommets dans leur ordre. Repérer les côtés opposés et les diagonales.",
+    "Étape 2 : choisir la propriété adaptée. Pour une longueur de côté, utiliser l’égalité des côtés opposés ; pour une longueur de diagonale, utiliser le fait que les diagonales se coupent en leur milieu ; pour un angle, utiliser l’égalité des angles opposés ou la somme de 180° pour deux angles consécutifs.",
+    "Étape 3 : écrire l’égalité qui justifie le calcul avant de remplacer les valeurs. Garder les unités pour les longueurs et le symbole ° pour les angles.",
+    "Étape 4 : si l’on doit prouver qu’un quadrilatère est un parallélogramme, exposer les égalités des deux moitiés de chaque diagonale, puis appliquer la propriété de reconnaissance. Terminer par une phrase de conclusion."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Calculer des côtés et le périmètre. ABCD est un parallélogramme. On donne AB = 6,4 cm et BC = 3,2 cm. Calculons CD, AD et le périmètre. Les côtés opposés ont la même longueur, donc CD = AB = 6,4 cm et AD = BC = 3,2 cm. Le périmètre vaut AB + BC + CD + DA. Ainsi, P = 6,4 + 3,2 + 6,4 + 3,2 = 19,2 cm. On peut vérifier avec la formule P = 2 × (AB + BC) = 2 × (6,4 + 3,2) = 2 × 9,6 = 19,2 cm. Les deux méthodes donnent le même résultat."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Calculer des longueurs sur les diagonales. ABCD est un parallélogramme ; ses diagonales [AC] et [BD] se coupent en O. On donne AO = 4,7 cm et BO = 3,1 cm. Comme les diagonales se coupent en leur milieu, AO = OC et BO = OD. Donc OC = 4,7 cm et OD = 3,1 cm. La longueur AC est AO + OC, soit 4,7 + 4,7 = 9,4 cm. De même, BD = BO + OD = 3,1 + 3,1 = 6,2 cm. Il ne faut pas confondre une demi-diagonale, comme AO, avec la diagonale entière AC."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Justifier qu’un quadrilatère est un parallélogramme. Les diagonales [AC] et [BD] d’un quadrilatère ABCD se coupent en O. On mesure AO = 5 cm, OC = 5 cm, BO = 3 cm et OD = 3 cm. On constate que AO = OC : O est donc le milieu de [AC]. On constate aussi que BO = OD : O est le milieu de [BD]. Les diagonales se coupent ainsi en leur milieu. D’après la propriété de reconnaissance, ABCD est un parallélogramme. La conclusion est justifiée par les deux égalités, et non par la seule apparence du dessin."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — Une erreur fréquente consiste à croire que les diagonales d’un parallélogramme sont toujours égales ou perpendiculaires. Ce n’est pas une propriété générale : un parallélogramme quelconque peut avoir des diagonales de longueurs différentes et non perpendiculaires. Ces propriétés particulières concernent certaines figures, par exemple le rectangle pour l’égalité des diagonales. De même, les quatre côtés d’un parallélogramme ne sont pas nécessairement de même longueur : seuls les côtés opposés sont toujours égaux."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir",
+   "items": [
+    "Dans ABCD, les côtés opposés sont parallèles et de même longueur : AB ∥ CD, AD ∥ BC, AB = CD et AD = BC.",
+    "Les diagonales se coupent en leur milieu : si elles se croisent en O, alors AO = OC et BO = OD.",
+    "Les angles opposés sont égaux ; deux angles consécutifs ont une somme de 180°.",
+    "Pour reconnaître un parallélogramme, on peut vérifier que ses diagonales se coupent en leur milieu."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Dans un parallélogramme, les côtés opposés ont la même longueur. Le côté opposé à [AB] est [CD], donc CD = AB = 7 cm.",
+   "question": "ABCD est un parallélogramme et AB = 7 cm. Quelle est la longueur de CD ?",
+   "reponses": [
+    "14 cm",
+    "7 cm",
+    "On ne peut pas la déterminer"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "O est le milieu de [AC], donc AO = OC = 3,5 cm. La diagonale entière mesure AC = AO + OC = 3,5 + 3,5 = 7 cm.",
+   "question": "Dans un parallélogramme, les diagonales se coupent en O. Si AO = 3,5 cm, que vaut AC ?",
+   "reponses": [
+    "7 cm",
+    "3,5 cm",
+    "1,75 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La propriété de reconnaissance dit que si les diagonales d’un quadrilatère se coupent en leur milieu, alors ce quadrilatère est un parallélogramme. Les deux diagonales doivent donc être partagées en deux segments égaux.",
+   "question": "Quelle information suffit à prouver qu’un quadrilatère est un parallélogramme ?",
+   "reponses": [
+    "Une seule diagonale est partagée en deux segments égaux",
+    "Les diagonales ont la même longueur",
+    "Les diagonales se coupent en leur milieu"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les angles opposés d’un parallélogramme ont la même mesure. L’angle C est opposé à l’angle A, donc C = 68°.",
+   "question": "ABCD est un parallélogramme et l’angle A mesure 68°. Quelle est la mesure de l’angle C ?",
+   "reponses": [
+    "112°",
+    "68°",
+    "180°"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le périmètre vaut 2 × (AB + BC), car chaque longueur de côté apparaît deux fois. Donc P = 2 × (8 + 5) = 2 × 13 = 26 cm.",
+   "question": "Un parallélogramme a deux côtés consécutifs de 8 cm et 5 cm. Quel est son périmètre ?",
+   "reponses": [
+    "26 cm",
+    "13 cm",
+    "40 cm"
+   ]
+  }
+ ]
+}

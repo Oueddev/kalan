@@ -1,0 +1,125 @@
+{
+ "id": "maths-6e-c9-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Médiatrice",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Médiatrice d'un triangle",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir la médiatrice d’un segment et la construire à la règle, à l’équerre ou au compas.",
+  "Utiliser les propriétés directe et réciproque de la médiatrice pour comparer des distances.",
+  "Construire le point de concours des médiatrices d’un triangle et reconnaître le centre de son cercle circonscrit.",
+  "Justifier une conclusion géométrique avec une propriété adaptée."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Médiatrice d'un triangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans le chapitre officiel « Médiatrice », on étudie les médiatrices des côtés d’un triangle et le point où elles se rencontrent. Ces droites servent à comparer les distances d’un point aux sommets et à construire un cercle passant par les trois sommets. On note généralement ABC un triangle et on désigne ses côtés par [AB], [BC] et [CA]."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La médiatrice d’un segment est la droite perpendiculaire à ce segment et qui passe par son milieu. Ainsi, dans le triangle ABC, la médiatrice de [AB] est la droite perpendiculaire à (AB) passant par le milieu de [AB]. On peut la noter dAB. Un triangle possède trois côtés et donc trois médiatrices : celles de [AB], [BC] et [CA]. Il ne faut pas confondre une médiatrice avec une médiane : la médiane passe par un sommet et le milieu du côté opposé, tandis que la médiatrice est perpendiculaire à un côté et passe par son milieu."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour tout point P du plan, P appartient à la médiatrice de [AB] si et seulement si PA = PB. Le symbole PA désigne la longueur du segment [PA]. Cette équivalence comporte deux sens : si P est sur la médiatrice, ses distances à A et B sont égales ; si ses distances à A et B sont égales, P est sur cette médiatrice."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Propriété 1. Tout point de la médiatrice d’un segment est équidistant des extrémités de ce segment. Par exemple, si P appartient à dAB, alors PA = PB.",
+    "Propriété 2, réciproque. Tout point équidistant des extrémités d’un segment appartient à la médiatrice de ce segment. Ainsi, PA = PB permet d’affirmer que P appartient à dAB.",
+    "Propriété 3. Les trois médiatrices d’un triangle se coupent en un même point, noté O. Pour le déterminer, il suffit de tracer deux médiatrices et de repérer leur intersection ; la troisième passe aussi par O.",
+    "Conséquence. Le point O est équidistant des trois sommets : OA = OB = OC. Le cercle de centre O et de rayon OA passe donc par A, B et C. C’est le cercle circonscrit au triangle."
+   ]
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Étape 1. Choisir un côté du triangle, par exemple [AB], et mesurer sa longueur. Repérer son milieu I : si AB = 6 cm, alors AI = IB = 3 cm.",
+    "Étape 2. Construire la médiatrice de [AB]. Avec une règle et une équerre, placer I puis tracer par I la perpendiculaire à (AB). Avec un compas, ouvrir l’écartement à une longueur strictement supérieure à la moitié de AB ; tracer deux arcs de même rayon, l’un de centre A, l’autre de centre B. Leurs intersections déterminent deux points de la médiatrice. Tracer la droite qui les relie.",
+    "Étape 3. Recommencer pour un deuxième côté, par exemple [AC]. Garder un tracé fin et prolonger les droites suffisamment pour repérer leur intersection.",
+    "Étape 4. Nommer O l’intersection des deux médiatrices. Pour vérifier la construction, tracer la médiatrice du troisième côté : elle doit passer par O. Un petit écart peut provenir d’un tracé imprécis.",
+    "Étape 5. Utiliser la propriété adaptée. Pour prouver une égalité de distances, montrer que le point appartient à une médiatrice. Pour prouver qu’un point appartient à une médiatrice, établir d’abord l’égalité des deux distances."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire la médiatrice d’un segment [AB] de longueur 6 cm avec le compas. Le milieu I vérifie AI = IB = 6 ÷ 2 = 3 cm. On ouvre le compas à 4 cm : cette ouverture est supérieure à 3 cm, donc les arcs tracés depuis A et B se coupent en deux points M et N. Comme les arcs ont le même rayon, AM = BM = 4 cm et AN = BN = 4 cm. M et N sont donc équidistants de A et de B ; ils appartiennent à la médiatrice de [AB]. La droite (MN) est cette médiatrice. Elle passe par I et est perpendiculaire à (AB)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. On considère un triangle ABC tel que AB = 5 cm, BC = 6 cm et AC = 7 cm. Pour le construire, tracer [AB] de 5 cm ; les cercles de centre A et de rayon 7 cm, puis de centre B et de rayon 6 cm, se coupent en C. Tracer les médiatrices dAB et dAC et appeler O leur point d’intersection. Comme O appartient à dAB, OA = OB. Comme O appartient à dAC, OA = OC. On obtient donc OB = OA = OC, et en particulier OB = OC. Par la réciproque, O appartient aussi à la médiatrice de [BC]. Les trois médiatrices sont concourantes en O ; le cercle de centre O passant par A a pour rayon OA et passe aussi par B et C."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un point P vérifie PA = 4,5 cm, PB = 4,5 cm et PC = 5,2 cm. La comparaison donne PA = PB ; donc P appartient à la médiatrice de [AB]. En revanche, PC n’est pas égal à PA : 5,2 − 4,5 = 0,7 cm. P n’est donc pas équidistant de A, B et C et ne peut pas être le centre du cercle circonscrit au triangle ABC. Le fait d’être sur une seule médiatrice ne suffit pas pour être le centre recherché."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Une droite qui passe par le milieu d’un côté n’est pas nécessairement sa médiatrice : il faut aussi vérifier qu’elle est perpendiculaire à ce côté. Autre confusion à éviter : si P est sur la médiatrice de [AB], on conclut PA = PB, et non PA = PB = PC. Pour obtenir l’égalité avec les trois sommets, P doit appartenir à deux médiatrices de côtés différents."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. La médiatrice d’un côté est la perpendiculaire à ce côté passant par son milieu. Un point appartient à cette médiatrice exactement lorsque ses distances aux deux extrémités sont égales. Dans un triangle, les trois médiatrices se rencontrent en O et OA = OB = OC. Pour construire O, on trace deux médiatrices ; la troisième permet de vérifier le résultat."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une médiatrice est perpendiculaire au segment et passe par son milieu. Une droite qui passe seulement par le milieu ne suffit pas.",
+   "question": "Quelle phrase définit correctement la médiatrice de [AB] ?",
+   "reponses": [
+    "La droite parallèle à (AB) qui passe par A.",
+    "La droite perpendiculaire à (AB) qui passe par le milieu de [AB].",
+    "La droite qui passe par A et par le milieu de [AB]."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La propriété directe affirme que tout point de la médiatrice de [AB] est équidistant de A et B. On a donc PA = PB.",
+   "question": "Le point P appartient à la médiatrice de [AB]. Quelle égalité peut-on écrire ?",
+   "reponses": [
+    "PA = PB",
+    "PA = AB",
+    "PB = AB"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La moitié de 8 cm vaut 8 ÷ 2 = 4 cm. Pour obtenir deux points d’intersection des arcs, l’ouverture du compas doit être strictement supérieure à 4 cm ; 5,2 cm convient.",
+   "question": "Pour construire au compas la médiatrice d’un segment de 8 cm, quelle ouverture convient ?",
+   "reponses": [
+    "3,5 cm",
+    "4 cm",
+    "5,2 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "O appartient à la médiatrice de [AB], donc OA = OB. Il appartient aussi à celle de [AC], donc OA = OC. Ainsi OA = OB = OC, puis OB = OC : O appartient aussi à la médiatrice de [BC].",
+   "question": "O est l’intersection des médiatrices de [AB] et [AC]. Quelle conclusion est correcte ?",
+   "reponses": [
+    "O est forcément un sommet du triangle.",
+    "OA = OB = OC et O appartient à la médiatrice de [BC].",
+    "AB = AC = BC."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Comme PA = PB, P appartient à la médiatrice de [AB]. Mais PC est différente de PA : P n’est donc pas équidistant des trois sommets et n’est pas le centre du cercle circonscrit.",
+   "question": "On sait que PA = 3 cm, PB = 3 cm et PC = 4 cm. Quelle affirmation est vraie ?",
+   "reponses": [
+    "P appartient aux trois médiatrices.",
+    "P est le centre du cercle circonscrit.",
+    "P appartient à la médiatrice de [AB], mais n’est pas le centre du cercle circonscrit."
+   ]
+  }
+ ]
+}

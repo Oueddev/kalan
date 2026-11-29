@@ -1,0 +1,147 @@
+{
+ "id": "histoire-6e-07",
+ "matiere": "Histoire",
+ "partie": "Les civilisations anciennes",
+ "chapitre": "Les civilisations anciennes",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La civilisation égyptienne : société et organisation politique",
+ "duree_min": 55,
+ "objectifs": [
+  "Situer l’Égypte ancienne en Afrique et reconnaître le rôle du Nil.",
+  "Expliquer le rôle du pharaon et de l’administration.",
+  "Décrire les principaux groupes sociaux et leurs activités.",
+  "Lire une date et interpréter prudemment une source historique."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La civilisation égyptienne : société et organisation politique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Les civilisations anciennes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La civilisation égyptienne est l’ensemble des façons de vivre, de gouverner, de produire, de croire et de créer développées par les populations de l’Égypte ancienne, dans la vallée et le delta du Nil. Elle appartient aux civilisations anciennes d’Afrique. Le Nil, fleuve qui traverse le nord-est du continent, a rendu possible une agriculture abondante dans une région largement désertique. Les Égyptiens appelaient Kemet, la terre noire, les terres fertiles enrichies par les dépôts du fleuve ; ils opposaient ces terres au désert, appelé terre rouge."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Repère chronologique",
+    "Événement ou période"
+   ],
+   "lignes": [
+    [
+     "Vers 3100 av. J.-C.",
+     "Unification de la Haute-Égypte et de la Basse-Égypte ; Narmer est souvent associé à cet événement."
+    ],
+    [
+     "Vers 2700-2200 av. J.-C.",
+     "Ancien Empire : période de grands pouvoirs royaux et de construction de pyramides."
+    ],
+    [
+     "Vers 2055-1650 av. J.-C.",
+     "Moyen Empire : réunification et renforcement de l’État."
+    ],
+    [
+     "Vers 1550-1070 av. J.-C.",
+     "Nouvel Empire : l’Égypte étend son influence et mène des expéditions militaires."
+    ],
+    [
+     "332 av. J.-C. et 30 av. J.-C.",
+     "Alexandre le Grand conquiert l’Égypte, puis celle-ci devient une province romaine."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Repères chronologiques. Ces dates sont approximatives : les historiens peuvent proposer des limites un peu différentes. L’histoire égyptienne s’étend sur plusieurs millénaires et connaît des périodes d’unité, de prospérité, de divisions et de reconquête. Elle ne forme donc pas un royaume toujours aussi puissant. La Haute-Égypte se trouve au sud, dans la vallée, et la Basse-Égypte au nord, dans le delta où le Nil se divise avant de rejoindre la Méditerranée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Développement organisé — 1. Le Nil et la formation de l’État. Chaque année, la crue du Nil déposait sur les champs une couche de limon fertile. Les paysans cultivaient notamment des céréales, des légumes et du lin. Des canaux et des digues aidaient à conduire et à retenir l’eau. Il fallait organiser les travaux, répartir les récoltes et stocker le grain pour les périodes difficiles. La maîtrise de ces tâches a favorisé la formation d’un État unifié, dirigé par un souverain. Les échanges sur le fleuve reliaient les villages, les villes et les régions du royaume."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Le pharaon et l’administration. Le pharaon était le roi d’Égypte et le chef de l’État. Les Égyptiens le considéraient comme un souverain lié aux dieux et chargé de maintenir l’ordre, la justice et l’équilibre du pays. Il décidait des grandes orientations, commandait l’armée, faisait bâtir des temples et organisait les travaux publics. Il ne pouvait cependant pas administrer seul un territoire aussi vaste. Un haut fonctionnaire, le vizir, l’aidait à gouverner. Des scribes enregistraient les récoltes, les impôts, les ordres et les échanges. Le pays était divisé en provinces, souvent appelées nomes, administrées par des responsables locaux. Les impôts étaient fréquemment payés en nature, par exemple avec une part des récoltes. Grâce à ces prélèvements, l’État pouvait nourrir des travailleurs, entretenir les canaux et soutenir l’armée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "3. Une société hiérarchisée. La société égyptienne comprenait des groupes aux fonctions différentes. Au sommet se trouvaient le pharaon et sa famille, puis les grands responsables, les prêtres et les chefs militaires. Les scribes occupaient une place importante, car peu de personnes savaient lire et écrire. Ils préparaient les documents et aidaient les fonctionnaires à administrer le royaume. Les artisans fabriquaient des outils, des bijoux, des poteries et des objets destinés aux temples ou aux tombeaux. Les soldats protégeaient le territoire et participaient aux campagnes. Les paysans, très nombreux, cultivaient la terre et fournissaient une partie des récoltes. Il existait aussi des personnes réduites en esclavage, souvent des prisonniers de guerre. Toutefois, il est inexact de dire que les pyramides ont été bâties uniquement par des esclaves : des équipes de travailleurs organisés, nourris et logés par l’État y ont participé. La place des hommes dominait dans la vie politique, mais les femmes pouvaient posséder des biens et en hériter."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "4. Activités, croyances et écriture. L’agriculture était la principale activité, mais les Égyptiens pratiquaient aussi l’élevage, la pêche, l’artisanat et le commerce. Le Nil servait de voie de transport : on y faisait circuler des céréales, des pierres et des marchandises. La religion occupait une place essentielle. Les Égyptiens honoraient plusieurs dieux et croyaient à une vie après la mort. Les temples étaient des lieux de culte et des centres de richesse. Les tombeaux, les statues et les peintures nous renseignent sur leurs croyances et leur société. Les scribes écrivaient notamment en hiéroglyphes sur les monuments, et sur du papyrus pour les documents. La connaissance de l’écriture facilitait le gouvernement et la transmission des savoirs."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemples africains et burkinabè. L’Égypte n’est pas une civilisation extérieure à l’Afrique : elle s’est développée dans le nord-est du continent. Plus au sud, le royaume de Koush, dans la vallée du Nil, a entretenu des relations avec l’Égypte. Au VIIIe siècle av. J.-C., des souverains koushites ont même gouverné l’Égypte pendant une période, comme pharaons de la XXVe dynastie. Au Burkina Faso, le site de Douroula a livré des traces anciennes de métallurgie du fer, datées autour du VIIIe siècle av. J.-C. Elles témoignent de savoir-faire et d’activités organisées dans cette partie de l’Afrique. Ces vestiges ne prouvent pas une domination ni une influence directe de l’Égypte sur le Burkina Faso. Ils permettent plutôt de comparer des sociétés africaines anciennes, tout en tenant compte de leurs différences et de leurs histoires propres."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode — lire une date et une source. Pour lire vers 3100 av. J.-C., repère d’abord av. J.-C. : cela signifie avant la naissance de Jésus-Christ. Plus le nombre est grand, plus la date est ancienne ; ainsi, 3100 av. J.-C. précède 2000 av. J.-C. Sur une frise, les dates av. J.-C. se rapprochent de zéro en allant vers la droite. Le mot vers signale une date approximative. Pour étudier une source, commence par identifier sa nature : texte, objet, tombeau, inscription ou image. Demande-toi qui l’a produite, à quelle époque, dans quel but et ce qu’elle nous apprend. Un relief représentant le pharaon victorieux renseigne sur le pouvoir royal, mais il peut glorifier le souverain et ne raconte pas toute la réalité. On compare donc plusieurs sources et on distingue ce qu’elles montrent de ce qu’elles ne permettent pas d’affirmer."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Il ne faut pas confondre la civilisation égyptienne avec une civilisation européenne ou asiatique : elle s’est développée en Afrique. Il ne faut pas non plus imaginer que tous les habitants avaient la même place, ni que les pyramides ont été construites exclusivement par des esclaves."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. La civilisation égyptienne s’est développée autour du Nil, dont les crues favorisaient l’agriculture. Le pharaon dirigeait un État organisé avec des fonctionnaires, des scribes et des responsables locaux. La société était hiérarchisée et les activités étaient nombreuses. Les sources écrites et archéologiques permettent de l’étudier, mais doivent être interprétées avec prudence. L’Égypte ancienne est une civilisation africaine, à mettre en relation avec d’autres histoires du continent, notamment celles du royaume de Koush et des sociétés anciennes du Burkina Faso."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est 2000 av. J.-C. Les dates avant notre ère se rapprochent de zéro en avançant dans le temps : 3100 av. J.-C. est donc plus ancien que 2000 av. J.-C.",
+   "question": "Quelle date est la plus récente ?",
+   "reponses": [
+    "3100 av. J.-C.",
+    "2000 av. J.-C.",
+    "4500 av. J.-C."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le pharaon était le roi et le chef de l’État. Le vizir l’aidait à gouverner, mais il n’était pas le souverain.",
+   "question": "Qui dirigeait l’Égypte ancienne ?",
+   "reponses": [
+    "Le pharaon",
+    "Le scribe",
+    "Le paysan"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La crue déposait du limon fertile sur les terres. Elle contribuait donc aux récoltes, même si les habitants devaient aussi organiser l’irrigation et les travaux.",
+   "question": "Quel effet important les crues du Nil avaient-elles sur l’agriculture ?",
+   "reponses": [
+    "Elles empêchaient toute culture dans la vallée.",
+    "Elles remplaçaient le travail des paysans.",
+    "Elles enrichissaient les champs en limon fertile."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une source doit être identifiée et replacée dans son contexte. Une image royale peut informer sur le pouvoir, tout en cherchant à glorifier le pharaon ; il faut donc la comparer à d’autres sources.",
+   "question": "Comment étudier correctement une image représentant un pharaon ?",
+   "reponses": [
+    "La prendre toujours pour une photographie exacte des événements.",
+    "Identifier son origine, son but et ce qu’elle permet réellement d’affirmer.",
+    "La considérer comme inutile si elle représente un roi."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les vestiges de Douroula témoignent notamment d’une ancienne activité métallurgique. Ils ne prouvent pas une domination ou une influence directe de l’Égypte sur le Burkina Faso.",
+   "question": "Que montrent les traces anciennes de métallurgie découvertes à Douroula ?",
+   "reponses": [
+    "Que les pharaons dirigeaient le Burkina Faso.",
+    "Que le royaume de Koush se trouvait au Burkina Faso.",
+    "Qu’il existait des savoir-faire liés au travail du fer dans cette région."
+   ]
+  }
+ ]
+}

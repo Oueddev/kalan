@@ -1,0 +1,135 @@
+{
+ "id": "maths-6e-c12-l5",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Nombres relatifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Addition de deux nombres relatifs",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître le signe et la valeur absolue de chaque terme d’une somme.",
+  "Appliquer correctement la règle d’addition de deux nombres relatifs de même signe ou de signes contraires.",
+  "Justifier le signe et la valeur du résultat obtenu.",
+  "Repérer les termes opposés et utiliser la propriété de l’élément neutre zéro."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Addition de deux nombres relatifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Nombres relatifs. Dans ce chapitre, on utilise des nombres positifs, des nombres négatifs et le nombre zéro. On les rencontre, par exemple, pour décrire une température au-dessus ou au-dessous de zéro, un gain ou une perte, ou encore une altitude située au-dessus ou au-dessous du niveau de la mer. Dans chaque cas, le signe et la valeur du nombre donnent des informations différentes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Pour deux nombres relatifs a et b, la somme de a et de b est le nombre relatif obtenu en réunissant leurs valeurs selon la règle des signes. Elle se note a + b. Les nombres a et b sont les termes de la somme. Dans le calcul (+6) + (−2), par exemple, les termes sont +6 et −2. La valeur absolue d’un nombre relatif est sa distance à zéro : elle est notée avec deux barres, comme |−7| = 7 et |+4| = 4. Elle permet de comparer la grandeur des nombres sans tenir compte de leur signe."
+  },
+  {
+   "type": "formule",
+   "texte": "Règle de calcul : le signe du résultat dépend des signes des termes ; sa valeur absolue se détermine à partir des valeurs absolues des termes."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés de l’addition",
+   "items": [
+    "Si les deux termes ont le même signe et sont non nuls, le résultat garde ce signe. On additionne leurs valeurs absolues. Ainsi, deux termes positifs donnent un résultat positif et deux termes négatifs donnent un résultat négatif.",
+    "Si les deux termes sont de signes contraires, on compare leurs valeurs absolues. Le résultat prend le signe du terme qui a la plus grande valeur absolue. Sa valeur absolue est la différence entre la plus grande et la plus petite valeur absolue.",
+    "Si les deux termes sont opposés, leurs valeurs absolues sont égales et leurs signes contraires. Leur somme est zéro. Par exemple, +9 et −9 sont opposés.",
+    "Le zéro ne change pas le nombre auquel on l’ajoute : a + 0 = a. Le résultat de l’addition de deux nombres relatifs reste un nombre relatif."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’addition est commutative : changer l’ordre des termes ne change pas la somme. Pour tous nombres relatifs a et b, a + b = b + a. Par exemple, (−3) + (+8) donne le même résultat que (+8) + (−3). Cette propriété permet de choisir l’ordre le plus pratique, mais elle ne change pas le signe attaché à chaque nombre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour calculer une somme"
+  },
+  {
+   "type": "liste",
+   "texte": "Applique ces étapes sans confondre le signe du résultat et le calcul des valeurs absolues.",
+   "items": [
+    "Repérer le signe de chacun des deux termes. Il faut lire chaque nombre avec son signe, par exemple −8 et +3.",
+    "Comparer les signes. S’ils sont identiques, appliquer la règle des signes identiques. S’ils sont contraires, comparer les valeurs absolues.",
+    "Déterminer le signe du résultat : signe commun si les signes sont identiques ; signe du terme ayant la plus grande valeur absolue s’ils sont contraires. Si les valeurs absolues sont égales et les signes contraires, écrire zéro.",
+    "Calculer la valeur absolue du résultat : additionner les valeurs absolues dans le cas de signes identiques ; soustraire la plus petite de la plus grande dans le cas de signes contraires.",
+    "Écrire le résultat avec son signe. On peut ne pas écrire le signe + devant un résultat positif, mais on doit toujours conserver le signe − devant un résultat négatif."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : calculer (+7) + (+5). Les deux termes sont positifs : ils ont le même signe. Le résultat sera donc positif. Leurs valeurs absolues sont 7 et 5 ; on les additionne : 7 + 5 = 12. Ainsi, (+7) + (+5) = +(7 + 5) = +12, soit 12. Le signe + peut être omis devant le résultat positif."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : calculer (−6) + (−9). Les deux termes sont négatifs : ils ont le même signe, donc le résultat sera négatif. On additionne leurs valeurs absolues : |−6| + |−9| = 6 + 9 = 15. On garde le signe commun − : (−6) + (−9) = −(6 + 9) = −15. La valeur absolue du résultat est 15, mais le résultat lui-même est −15."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : calculer (−14) + (+8). Les termes sont de signes contraires. On compare leurs valeurs absolues : |−14| = 14 et |+8| = 8. Comme 14 est supérieur à 8, le résultat prend le signe du terme −14. On calcule la différence 14 − 8 = 6. Donc (−14) + (+8) = −6. Dans le cas où les valeurs absolues sont égales, elles se compensent : (−5) + (+5) = 0, car 5 − 5 = 0."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Avec des signes contraires, ne décide pas du signe du résultat avant d’avoir comparé les valeurs absolues. Dans (+4) + (−11), le résultat n’est pas positif parce que le premier terme est positif : 11 est supérieur à 4, donc le résultat prend le signe négatif. On calcule 11 − 4 = 7 et on obtient −7. Autre erreur : pour deux termes négatifs, ne soustrais pas les valeurs absolues. Dans (−4) + (−11), il faut calculer 4 + 11 et garder le signe −."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Même signe : on additionne les valeurs absolues et on garde le signe commun. Signes contraires : on soustrait la plus petite valeur absolue de la plus grande et on garde le signe du terme ayant la plus grande valeur absolue. Termes opposés : la somme vaut zéro. Ajouter zéro ne change pas le nombre. L’ordre des termes peut être changé sans modifier la somme."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "Les deux termes sont négatifs. On additionne les valeurs absolues : 6 + 4 = 10, puis on garde le signe commun négatif. La somme vaut −10.",
+   "question": "Calcule (−6) + (−4).",
+   "reponses": [
+    "−10",
+    "−2",
+    "+10"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les signes sont contraires. Comme 13 est supérieur à 5, le résultat prend le signe positif. La différence des valeurs absolues est 13 − 5 = 8. La somme vaut +8.",
+   "question": "Calcule (+13) + (−5).",
+   "reponses": [
+    "−18",
+    "+8",
+    "−8"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les signes sont contraires. La plus grande valeur absolue est 12, celle du terme négatif. On calcule 12 − 7 = 5 et on garde le signe négatif : la somme vaut −5.",
+   "question": "Calcule (−12) + (+7).",
+   "reponses": [
+    "+5",
+    "−19",
+    "−5"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les deux termes ont des signes contraires et la même valeur absolue. Ils sont opposés et se compensent : (−9) + (+9) = 0.",
+   "question": "Quelle est la somme de (−9) et de (+9) ?",
+   "reponses": [
+    "0",
+    "−18",
+    "+18"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les deux termes sont positifs. On additionne leurs valeurs absolues : 15 + 6 = 21. Le résultat est positif, donc la somme vaut +21, ou simplement 21.",
+   "question": "Calcule (+15) + (+6).",
+   "reponses": [
+    "9",
+    "21",
+    "−21"
+   ]
+  }
+ ]
+}

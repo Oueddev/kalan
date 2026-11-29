@@ -1,0 +1,130 @@
+{
+ "id": "francais-6e-03",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'expansion du groupe nominal",
+ "duree_min": 25,
+ "objectifs": [
+  "Définir le groupe nominal, son nom noyau et ses expansions.",
+  "Distinguer l’adjectif qualificatif, le complément du nom et la proposition relative.",
+  "Analyser un groupe nominal en suivant une méthode ordonnée.",
+  "Accorder correctement l’adjectif avec le nom qu’il précise."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'expansion du groupe nominal"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En grammaire, un groupe nominal (GN) est construit autour d’un nom. Il permet de désigner une personne, un animal, un objet ou une réalité. Dans la vie quotidienne, on peut dire un marché, puis préciser de quel marché il s’agit : le grand marché de Bobo-Dioulasso. Les mots ajoutés donnent des informations sur le nom et rendent le message plus précis. Ces mots ou groupes de mots qui complètent le nom sont appelés des expansions du groupe nominal."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel et définition. Dans le GN le grand marché de Bobo-Dioulasso, le nom marché est le noyau : c’est le mot principal du groupe. Le déterminant le accompagne le nom et indique notamment son genre et son nombre. L’adjectif grand et le complément de Bobo-Dioulasso apportent des précisions sur marché : ce sont des expansions. Un GN peut être court, comme un vélo, ou développé, comme le vieux vélo de mon frère. Le nom noyau reste indispensable pour comprendre de quoi l’on parle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les expansions les plus fréquentes en 6ème sont l’adjectif qualificatif, le complément du nom et la proposition subordonnée relative. Une expansion précise le nom, mais elle ne remplace pas le déterminant. Ainsi, dans ces beaux tissus, ces est le déterminant, tissus est le noyau et beaux est une expansion. Selon la phrase, un même nom peut recevoir une ou plusieurs expansions."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à connaître",
+   "items": [
+    "L’adjectif qualificatif donne une qualité ou une caractéristique au nom. Il peut être placé avant ou après le nom : une belle cour, une cour propre. Il s’accorde en genre et en nombre avec le nom qu’il précise : un champ fertile, des terres fertiles.",
+    "Le complément du nom est généralement un groupe introduit par une préposition, souvent de, à ou en. Il complète un nom : un sac de mil, une porte en bois, la route de Kaya. Le nom noyau est le mot complété ; le complément du nom apporte une précision.",
+    "La proposition subordonnée relative est un groupe de mots organisé autour d’un verbe. Elle complète un nom, appelé son antécédent, et commence par un pronom relatif, par exemple qui, que, où ou dont : le car qui arrive. La relative précise de quel car on parle."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour analyser un GN, il faut procéder dans l’ordre. Ne commence pas par choisir un mot au hasard : repère d’abord le groupe entier, puis son noyau. Ensuite seulement, examine les mots qui le précisent. Voici une méthode à suivre dans une phrase."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode étape par étape",
+   "items": [
+    "Repère le groupe qui s’organise autour d’un nom. Pose-toi la question : de quelle personne, de quel objet ou de quel lieu parle-t-on ?",
+    "Cherche le nom noyau. Demande-toi quel mot désigne la personne, l’objet ou le lieu principal. Vérifie qu’il s’agit bien d’un nom.",
+    "Repère les précisions liées à ce nom. Un adjectif décrit une caractéristique ; un groupe avec une préposition peut être un complément du nom ; une proposition avec un pronom relatif peut être une relative.",
+    "Délimite chaque expansion et indique le nom qu’elle complète. Dans un GN, plusieurs noms peuvent apparaître : il faut donc vérifier les liens entre les mots.",
+    "Vérifie les accords de l’adjectif avec le nom, puis relis le GN sans l’expansion. La phrase doit garder son organisation essentielle, même si elle perd une précision."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Le jeune cultivateur du village récolte le mil. Étape 1 : le GN sujet est Le jeune cultivateur du village ; le groupe verbal est récolte le mil. Étape 2 : cultivateur est le nom noyau, car il désigne la personne qui récolte. Le est son déterminant. Étape 3 : jeune est un adjectif qualificatif qui précise cultivateur. Du village est un complément du nom, introduit par de. Les deux expansions donnent des renseignements différents : l’une décrit le cultivateur, l’autre indique son lien avec un lieu. Si l’on retire les expansions, Le cultivateur récolte le mil reste une phrase correcte, mais moins précise."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Au marché de Koudougou, Awa choisit des mangues mûres. Le GN étudié est des mangues mûres, complément du verbe choisit. Le nom noyau est mangues ; des est le déterminant. Mûres est une expansion : c’est un adjectif qualificatif placé après le nom. Il indique l’état des mangues. Le nom mangues est féminin pluriel ; l’adjectif prend donc lui aussi le féminin et le pluriel, marqués ici par -es. On peut enlever mûres et garder le GN des mangues, mais on ne sait plus quelle sorte de mangues Awa choisit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Les élèves qui viennent de Dori visitent le musée. Le GN sujet est Les élèves qui viennent de Dori. Son noyau est élèves et son déterminant est Les. La proposition qui viennent de Dori est une expansion relative : elle commence par le pronom relatif qui et complète le nom élèves, son antécédent. Elle précise quels élèves visitent le musée. Le groupe verbal de la relative est viennent de Dori. La relative peut être retirée : Les élèves visitent le musée. La phrase reste correcte, mais on ne distingue plus ces élèves des autres."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à une erreur fréquente : confondre le déterminant avec une expansion. Dans les deux calebasses rondes, les est le déterminant de calebasses ; il n’est pas une expansion. Deux indique combien il y en a, tandis que rondes décrit leur forme et complète le nom : c’est l’expansion adjectivale. Il faut aussi éviter de dire que tout groupe placé après un nom complète forcément ce nom. Dans une phrase, on vérifie toujours le lien de sens et de construction : les mots doivent préciser le nom noyau, et non un autre mot."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un GN s’organise autour d’un nom noyau, généralement accompagné d’un déterminant. Une expansion précise ce nom. Elle peut être un adjectif qualificatif, un complément du nom ou une proposition subordonnée relative. Pour analyser, repère le GN, trouve son noyau, identifie les précisions et vérifie leur lien avec ce noyau. L’adjectif s’accorde avec le nom. Le déterminant introduit le GN, mais n’est pas une expansion."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le nom noyau est joueurs : il désigne les personnes qui s’entraînent. Jeunes est un adjectif qui le précise et du quartier est un complément du nom.",
+   "question": "Dans Les jeunes joueurs du quartier s’entraînent, quel est le nom noyau du GN sujet ?",
+   "reponses": [
+    "jeunes",
+    "joueurs",
+    "quartier"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Mangues est féminin pluriel. L’adjectif qui le précise doit donc être féminin pluriel : mûres. L’adjectif s’accorde avec le nom noyau.",
+   "question": "Complète correctement : Awa achète des mangues ___ au marché.",
+   "reponses": [
+    "mûr",
+    "mûres",
+    "mûre"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans un pagne de coton, pagne est le nom noyau et de coton est le complément du nom. Il est introduit par la préposition de. En couleur précise plutôt une caractéristique dans les autres propositions.",
+   "question": "Quel groupe est un complément du nom dans un pagne de coton ?",
+   "reponses": [
+    "un",
+    "pagne",
+    "de coton"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Qui dessert le village est une proposition relative : elle commence par le pronom relatif qui et complète le nom car. Le nom car est son antécédent.",
+   "question": "Dans Le car qui dessert le village arrive à midi, quelle est l’expansion du nom car ?",
+   "reponses": [
+    "qui dessert le village",
+    "à midi",
+    "arrive"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans les deux bols en terre cuite, bols est le nom noyau et en terre cuite est le complément du nom. Les est le déterminant et deux indique le nombre ; aucun de ces deux mots n’est une expansion du nom.",
+   "question": "Dans les deux bols en terre cuite, quelle analyse est juste ?",
+   "reponses": [
+    "Les est une expansion adjectivale.",
+    "Deux est le nom noyau.",
+    "En terre cuite complète le nom bols."
+   ]
+  }
+ ]
+}

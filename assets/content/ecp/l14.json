@@ -1,0 +1,185 @@
+{
+ "id": "ecp-6e-14",
+ "matiere": "ECP",
+ "partie": "Les droits et devoirs des enfants",
+ "chapitre": "Les droits et devoirs des enfants",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les droits de l'enfant",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir les droits et les devoirs de l’enfant.",
+  "Citer des textes burkinabè et internationaux qui protègent l’enfant.",
+  "Identifier des droits fondamentaux et des responsabilités dans la vie quotidienne.",
+  "Adopter un comportement sûr et chercher l’aide d’un adulte de confiance en cas de difficulté."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les droits de l'enfant"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Les droits et devoirs des enfants"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une école ou un village, les enfants n’ont pas tous la même famille, la même langue, la même santé ou les mêmes moyens. Pourtant, chacun doit être protégé, pouvoir apprendre et être traité avec respect. Les droits de l’enfant donnent des garanties à tous les enfants. Les devoirs aident chacun à vivre avec les autres et à préserver les biens communs."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un droit est une liberté ou une protection reconnue à une personne par les règles de la société. Les droits de l’enfant sont les garanties particulières accordées aux personnes de moins de 18 ans, selon la Convention relative aux droits de l’enfant (CDE), sauf si la majorité est atteinte plus tôt selon la loi applicable. Ils permettent à l’enfant de vivre, de grandir, d’apprendre, de s’exprimer et d’être protégé. Ils concernent chaque enfant, sans distinction de sexe, d’origine, de langue, de religion, de handicap ou de situation familiale. Un devoir est une responsabilité à respecter dans la vie collective. Les devoirs de l’enfant ne sont pas le prix à payer pour avoir des droits : même un enfant qui a mal agi conserve ses droits et doit être protégé."
+  },
+  {
+   "type": "titre",
+   "texte": "Les textes qui protègent l’enfant"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Burkina Faso, la Constitution du 2 juin 1991 reconnaît, à son article 18, des droits sociaux et culturels, notamment l’éducation, la santé et la protection de l’enfance. La CDE, adoptée par les Nations unies en 1989 et ratifiée par le Burkina Faso en 1990, précise les droits de l’enfant. Elle demande notamment que l’intérêt supérieur de l’enfant soit une considération primordiale (article 3), protège son droit à la vie et à son développement (article 6) et reconnaît son droit d’exprimer son opinion sur les questions qui le concernent (article 12)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code général des collectivités territoriales, adopté par la loi n° 055-2004/AN, organise l’action des collectivités territoriales. Dans le cadre des compétences transférées, les communes participent notamment à des actions concernant l’éducation, la santé, l’eau et l’assainissement. Cela aide à comprendre pourquoi la mairie et les services locaux peuvent contribuer à des conditions favorables aux enfants. Le Code de la route, lui, fixe des règles de circulation qui protègent tous les usagers, y compris les enfants piétons. Ces textes ont des rôles différents, mais ils participent à la protection de la population."
+  },
+  {
+   "type": "titre",
+   "texte": "Les principaux droits de l’enfant"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les droits sont liés entre eux. Un enfant qui n’est pas en sécurité ou qui est malade peut avoir du mal à apprendre. Parmi les principaux droits, on trouve :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Le droit à une identité : avoir un nom et être enregistré à la naissance. L’article 7 de la CDE reconnaît notamment le droit d’être enregistré dès la naissance, d’avoir un nom et une nationalité.",
+    "Le droit à la santé et au développement : recevoir des soins, bénéficier d’une alimentation suffisante et grandir dans des conditions qui respectent sa dignité. L’article 24 de la CDE traite du droit à la santé.",
+    "Le droit à l’éducation : apprendre dans des conditions sûres, être accueilli sans discrimination et pouvoir progresser. L’article 28 de la CDE reconnaît le droit à l’éducation.",
+    "Le droit à la protection : être protégé contre les coups, les humiliations, les abus, la négligence, la traite et les travaux dangereux ou qui empêchent d’aller à l’école. Les articles 19 et 32 de la CDE concernent notamment la protection contre la violence et l’exploitation économique.",
+    "Le droit de s’exprimer, de se reposer et de jouer : l’enfant peut donner son avis avec respect et selon son âge, participer à la vie qui le concerne et disposer de temps pour le repos, les loisirs et les jeux. Les articles 12 et 31 de la CDE abordent ces droits."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avoir le droit de s’exprimer ne signifie pas que l’enfant décide seul de tout. Cela signifie que les adultes doivent l’écouter sérieusement et tenir compte de son âge et de sa maturité. De même, protéger un enfant ne consiste pas à l’empêcher de participer : il faut l’accompagner et assurer sa sécurité."
+  },
+  {
+   "type": "titre",
+   "texte": "Les devoirs de l’enfant dans la vie collective"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les devoirs aident à faire respecter les droits de tous. Ils s’apprennent progressivement, en famille, à l’école et dans la communauté. Ils ne permettent jamais à un adulte de justifier la violence ou de priver un enfant de soins ou d’instruction. L’enfant doit notamment :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "respecter les autres élèves et les adultes, sans insulter, frapper, exclure ou se moquer d’un camarade ;",
+    "écouter les consignes de sécurité et respecter le règlement de l’établissement, qui organise la vie scolaire ;",
+    "prendre au sérieux sa fréquentation de l’école et le travail demandé, tout en signalant à un adulte les difficultés qui l’empêchent d’apprendre ;",
+    "prendre soin des livres, des tables, des latrines, du point d’eau et des autres biens communs ;",
+    "contribuer à la vie familiale selon son âge et ses capacités, sans travail dangereux, excessif ou qui l’empêche d’étudier, de se reposer et de grandir ;",
+    "respecter les règles de circulation et ne pas mettre en danger les autres usagers de la route."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Qui doit protéger l’enfant ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La protection est une responsabilité partagée. Les parents ou tuteurs prennent soin de l’enfant et veillent à sa sécurité. Les enseignants et le personnel de l’école protègent les élèves dans l’établissement et les aident à apprendre. L’État, les services de santé, les services sociaux et les autorités locales contribuent, selon leurs missions, à la protection et à l’accès aux services. Les enfants, eux aussi, peuvent aider en respectant les autres et en alertant un adulte de confiance lorsqu’une situation les inquiète. Ils ne doivent pas affronter seuls une personne dangereuse."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples au Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une école primaire d’un village, une élève qui ne voit pas bien le tableau doit pouvoir demander de l’aide à l’enseignant. La classe peut veiller à ne pas se moquer d’elle et l’enseignant peut chercher une place où elle voit mieux. L’égalité des droits ne veut pas dire que tous reçoivent exactement la même aide : parfois, une aide adaptée permet à chacun de participer."
+  },
+  {
+   "type": "exemple",
+   "texte": "À proximité d’une école, des élèves doivent traverser une route pour rentrer chez eux. Ils ne jouent pas sur la chaussée, observent la circulation et respectent les feux ou les signaux lorsqu’ils existent. S’il n’y a pas de passage aménagé, ils demandent conseil à un adulte et traversent seulement lorsqu’ils peuvent le faire sans danger. Le Code de la route rappelle que la prudence et le respect des règles protègent les piétons comme les conducteurs."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode et comportement attendu"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Je reconnais le problème : un droit est-il menacé, par exemple la sécurité, la santé ou la possibilité d’apprendre ?",
+    "Je m’éloigne d’un danger immédiat et je ne cherche pas à régler seul une situation de violence.",
+    "J’explique calmement les faits à un adulte de confiance : parent, enseignant, directeur ou autre adulte responsable. Je précise ce qui s’est passé, où et quand.",
+    "Je demande de l’aide à un service compétent si nécessaire. En cas de danger grave, un adulte peut contacter les services sociaux, de santé ou de sécurité.",
+    "Je respecte aussi les droits des autres et je ne diffuse pas de rumeur ni d’image humiliant un camarade."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire qu’un enfant qui n’a pas fait ses devoirs, qui a désobéi ou qui a commis une faute perd ses droits. C’est faux. Il peut être repris selon des règles justes et non violentes, mais il conserve sa dignité, son droit à la protection et son droit à l’éducation. Il est également faux de penser qu’un devoir autorise un travail dangereux ou excessif."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : chaque enfant a des droits, sans discrimination. La Constitution burkinabè et la CDE les reconnaissent et les protègent. Les devoirs permettent de vivre ensemble et de respecter les droits des autres ; ils ne suppriment jamais les droits de l’enfant. En cas de problème, l’enfant doit chercher l’aide d’un adulte de confiance."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse b est correcte : l’article 18 de la Constitution du Burkina Faso reconnaît notamment l’éducation parmi les droits sociaux et culturels. La CDE reconnaît également le droit à l’éducation.",
+   "question": "Quel texte reconnaît, à l’article 18, des droits sociaux et culturels comme l’éducation ?",
+   "reponses": [
+    "Le Code de la route",
+    "La Constitution du Burkina Faso",
+    "Le règlement d’un marché"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse a est correcte : l’article 12 de la CDE reconnaît à l’enfant le droit d’exprimer son opinion sur les questions qui le concernent. Les adultes doivent l’écouter en tenant compte de son âge et de sa maturité.",
+   "question": "Quel droit permet à un enfant de donner son avis sur une question qui le concerne ?",
+   "reponses": [
+    "Le droit de s’exprimer et d’être écouté",
+    "Le droit de décider seul de toutes les règles",
+    "Le droit de ne jamais écouter les autres"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse c est correcte : les droits ne sont pas une récompense. Un enfant qui a commis une faute conserve sa dignité et ses droits ; une sanction ne doit pas être violente ni le priver de protection.",
+   "question": "Un élève a désobéi. Que faut-il comprendre ?",
+   "reponses": [
+    "Il perd tous ses droits jusqu’à ce qu’il obéisse.",
+    "Un adulte peut le frapper pour lui apprendre la règle.",
+    "Il conserve ses droits, même s’il peut être repris de manière juste et non violente."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse b est correcte : les tâches ne doivent pas mettre l’enfant en danger ni l’empêcher d’apprendre, de se reposer et de grandir. La CDE protège l’enfant contre l’exploitation économique et les travaux dangereux.",
+   "question": "Quelle tâche familiale respecte les droits de l’enfant ?",
+   "reponses": [
+    "Un travail dangereux qui l’empêche d’aller à l’école.",
+    "Une aide adaptée à son âge, à ses capacités et à sa sécurité.",
+    "Une journée entière de travail sans repos."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse a est correcte : l’enfant doit respecter les règles de circulation, observer la route et ne traverser que lorsqu’il peut le faire sans danger. Les piétons sont aussi concernés par les règles de sécurité routière.",
+   "question": "Que doit faire un enfant près d’une route fréquentée ?",
+   "reponses": [
+    "Être prudent et respecter les signaux et les règles de circulation.",
+    "Jouer sur la chaussée s’il connaît les conducteurs.",
+    "Courir sans regarder pour traverser plus vite."
+   ]
+  }
+ ]
+}

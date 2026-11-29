@@ -1,0 +1,134 @@
+{
+ "id": "francais-6e-18",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Phrase simple et phrase complexe",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir la phrase simple, la phrase complexe et la proposition.",
+  "Repérer les verbes conjugués sans confondre infinitif et temps composé.",
+  "Distinguer juxtaposition, coordination et subordination dans une phrase complexe.",
+  "Classer une phrase et justifier son analyse par des indices précis."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Phrase simple et phrase complexe"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Grammaire. Dans cette leçon, nous allons apprendre à reconnaître et à distinguer la phrase simple et la phrase complexe. Cette distinction repose sur le nombre de propositions que contient la phrase. Elle aide à mieux comprendre comment les idées sont organisées dans un texte."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel et définitions. Une phrase est un ensemble de mots organisé pour exprimer une idée complète. Elle commence généralement par une majuscule et se termine par un signe de ponctuation forte : le point, le point d’interrogation ou le point d’exclamation. Une proposition est un groupe de mots organisé autour d’un verbe conjugué. Elle exprime une idée, même si elle peut être liée à une autre proposition dans la même phrase. Le sujet du verbe est souvent écrit, mais il peut être sous-entendu, notamment dans une phrase à l’impératif."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La phrase simple contient une seule proposition. Elle comporte donc, en général, un seul verbe conjugué. La phrase complexe contient au moins deux propositions : elle comporte donc au moins deux verbes conjugués. Ces propositions peuvent être réunies de différentes manières."
+  },
+  {
+   "type": "formule",
+   "texte": "Phrase simple : 1 proposition, généralement 1 verbe conjugué. Phrase complexe : 2 propositions ou plus, généralement 2 verbes conjugués ou plus."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Règle 1. Pour distinguer les deux types de phrases, il faut compter les verbes conjugués, et non tous les mots qui indiquent une action. Un verbe à l’infinitif, comme vendre ou partir, ne se compte pas comme un verbe conjugué.",
+    "Règle 2. Un temps composé, comme a vendu ou sont arrivés, forme un seul groupe verbal conjugué. L’auxiliaire est conjugué et le participe passé l’accompagne : on ne compte donc pas deux verbes.",
+    "Règle 3. Dans une phrase complexe, les propositions peuvent être séparées par une virgule ou un point-virgule : on parle alors de juxtaposition. Elles peuvent aussi être reliées par un mot de coordination comme et, mais, ou, donc, car.",
+    "Règle 4. Une proposition peut dépendre d’une autre. Elle est alors introduite par un mot comme quand, lorsque, parce que ou si, ou par un pronom relatif comme qui, que ou où. On parle de subordination.",
+    "Règle 5. Le sujet n’est pas toujours répété devant chaque verbe. Il faut donc chercher les verbes conjugués même lorsque le sujet est commun ou sous-entendu."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour analyser une phrase. Procède dans l’ordre et vérifie chaque étape avant de conclure. Ne te fie pas seulement à la longueur de la phrase : une phrase longue peut être simple, et une phrase courte peut être complexe."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Lis la phrase entière et repère ses limites grâce à la majuscule et au signe de ponctuation final.",
+    "2. Cherche les mots qui sont des verbes et indique lesquels sont conjugués. Vérifie leur forme et le temps employé. Ne compte pas les infinitifs.",
+    "3. Regroupe les formes qui appartiennent à un même temps composé : a préparé, par exemple, constitue un seul groupe verbal conjugué.",
+    "4. Relie chaque verbe conjugué à sa proposition. Repère le sujet, même s’il n’est pas répété, puis observe les mots ou les signes qui relient les propositions.",
+    "5. Compte les propositions. S’il n’y en a qu’une, la phrase est simple. S’il y en a au moins deux, la phrase est complexe. Enfin, justifie ta réponse en citant les verbes conjugués et le lien entre les propositions."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Awa achète des tomates au marché de Koudougou. » Le verbe achète est conjugué au présent. Il a pour sujet Awa. Il n’y a pas d’autre verbe conjugué : des tomates est un groupe nominal, et au marché de Koudougou indique le lieu. La phrase contient donc une seule proposition, organisée autour de achète. C’est une phrase simple."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Le marché s’anime et les clients choisissent leurs légumes. » On repère deux verbes conjugués : s’anime et choisissent. Le premier a pour sujet le marché ; le second a pour sujet les clients. On distingue ainsi deux propositions : « Le marché s’anime » et « les clients choisissent leurs légumes ». Le mot et les relie par coordination. La phrase contient deux propositions : c’est une phrase complexe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Quand le car arrive à Bobo-Dioulasso, les voyageurs descendent. » Les verbes conjugués sont arrive et descendent. La première proposition, « Quand le car arrive à Bobo-Dioulasso », indique le moment ; elle commence par quand et dépend de la seconde. La proposition « les voyageurs descendent » peut fonctionner seule : elle porte l’idée principale. Les deux propositions sont liées par subordination. La phrase est donc complexe. La virgule sépare ici la proposition placée en premier du reste de la phrase."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Ne confonds pas le nombre de mots et le nombre de propositions. Dans « Issa veut acheter du pain au kiosque », il y a deux formes verbales : veut et acheter. Cependant, veut est conjugué et acheter est à l’infinitif. Pour appliquer la règle de cette leçon, on compte un seul verbe conjugué : la phrase contient une seule proposition et elle est simple. Autre piège : dans « Mariam a préparé le tô », a préparé est un seul groupe verbal au passé composé, et non deux verbes conjugués. En revanche, « Mariam a préparé le tô et elle sert la sauce » est complexe, car on trouve deux propositions et deux groupes verbaux conjugués : a préparé et sert."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une phrase simple contient une seule proposition. Une phrase complexe en contient au moins deux. Pour les distinguer, repère les verbes conjugués, regroupe correctement les temps composés et compte les propositions. Dans une phrase complexe, les propositions peuvent être juxtaposées, coordonnées ou subordonnées. Justifie toujours ta réponse en donnant les verbes repérés et la façon dont les propositions sont liées."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La phrase est simple : elle contient un seul verbe conjugué, rangent, et donc une seule proposition. Après le cours ne contient pas de verbe conjugué.",
+   "question": "Quelle est la nature de la phrase « Les élèves rangent leurs cahiers après le cours. » ?",
+   "reponses": [
+    "C’est une phrase simple.",
+    "C’est une phrase complexe.",
+    "Elle ne contient aucune proposition."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La phrase est complexe. Vend et prépare sont deux verbes conjugués, avec deux sujets différents. Ils forment deux propositions reliées par et, qui est un mot de coordination.",
+   "question": "Comment classer la phrase « Le marchand vend des mangues et sa sœur prépare le jus. » ?",
+   "reponses": [
+    "Phrase simple, car elle parle du marché.",
+    "Phrase complexe, car elle contient deux propositions.",
+    "Phrase simple, car elle contient le mot et."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Sonne et entrent sont deux verbes conjugués : la phrase contient donc deux propositions. La proposition introduite par quand dépend de l’autre. C’est une phrase complexe.",
+   "question": "Quelle réponse convient à « Quand la cloche sonne, les élèves entrent en classe. » ?",
+   "reponses": [
+    "Une phrase simple avec un seul verbe conjugué.",
+    "Une phrase simple parce qu’elle contient une virgule.",
+    "Une phrase complexe avec deux propositions."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Veut est le seul verbe conjugué. Acheter est un infinitif : il ne se compte pas comme un verbe conjugué dans cette méthode. La phrase A est simple. Les phrases B et C contiennent chacune deux verbes conjugués.",
+   "question": "Quelle phrase est simple ?",
+   "reponses": [
+    "Issa veut acheter du pain au kiosque.",
+    "Le car part et les passagers s’installent.",
+    "Quand la pluie cesse, les enfants sortent."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La phrase est complexe : a préparé est un groupe verbal au passé composé, et sert est un autre verbe conjugué. Ces deux groupes organisent deux propositions reliées par et. On ne compte pas a et préparé séparément.",
+   "question": "Dans « Mariam a préparé le tô et elle sert la sauce », quelle analyse est correcte ?",
+   "reponses": [
+    "La phrase est simple parce que a préparé compte comme deux verbes.",
+    "La phrase est complexe parce qu’elle contient deux propositions.",
+    "La phrase est simple parce que le sujet est répété."
+   ]
+  }
+ ]
+}

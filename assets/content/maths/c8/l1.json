@@ -1,0 +1,136 @@
+{
+ "id": "maths-6e-c8-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Cercle et disque",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Construction du cercle et du disque",
+ "duree_min": 30,
+ "objectifs": [
+  "Distinguer un cercle d’un disque à partir de leurs définitions.",
+  "Utiliser le compas pour construire un cercle de centre et de rayon donnés.",
+  "Construire un cercle à partir d’un diamètre en déterminant son centre et son rayon.",
+  "Déterminer si un point est sur le cercle, dans le disque ou à l’extérieur en comparant des distances."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Construction du cercle et du disque"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Cercle et disque. Pour construire une figure correcte, il faut distinguer le cercle, qui est son contour, du disque, qui comprend le contour et toute la surface intérieure. On utilise principalement une règle graduée et un compas. Le compas permet de conserver une longueur et de tracer une ligne courbe à distance constante d’un point."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soit O un point du plan et r un nombre strictement positif. Le cercle de centre O et de rayon r est l’ensemble des points M du plan tels que la distance OM soit égale à r. On peut le noter C(O ; r). Le disque de centre O et de rayon r est l’ensemble des points M tels que OM soit inférieure ou égale à r ; on peut le noter D(O ; r). Ainsi, les points situés exactement à r de O appartiennent au cercle, tandis que les points situés à une distance inférieure à r sont à l’intérieur du disque."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Tous les rayons d’un même cercle ont la même longueur. Si A appartient au cercle C(O ; r), alors OA = r.",
+    "Le centre O n’appartient pas au cercle lorsque le rayon est strictement positif ; il appartient au disque.",
+    "Un diamètre est une corde qui passe par le centre : ses extrémités sont sur le cercle et le centre est le milieu du diamètre.",
+    "La longueur d’un diamètre est le double de celle d’un rayon. Inversement, le rayon est la moitié du diamètre.",
+    "Un point P est dans le disque si OP ≤ r ; il est sur le cercle si OP = r et à l’extérieur si OP > r."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Si r est le rayon et d le diamètre : d = 2 × r et r = d ÷ 2."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode de construction. Avant de tracer, repère les données : le centre et le rayon, ou bien les extrémités d’un diamètre. Le compas doit garder la même ouverture pendant le tracé : si elle change, les points tracés ne sont plus tous à la distance demandée du centre."
+  },
+  {
+   "type": "liste",
+   "texte": "Étapes de construction",
+   "items": [
+    "Si le centre O et une longueur de rayon r sont donnés, mesure r avec la règle graduée et règle l’ouverture du compas sur cette longueur. Si un segment rayon est fourni, place directement les pointes du compas sur ses extrémités pour prendre sa longueur.",
+    "Pose la pointe sèche du compas sur O. Sans déplacer cette pointe, fais tourner l’autre branche autour de O pour tracer une ligne fermée. Repasse légèrement sur le trait si nécessaire, sans modifier l’ouverture.",
+    "Nomme le centre et, si utile, un point A du cercle. Vérifie que OA correspond bien au rayon demandé. Une fois le tracé terminé, le cercle est la ligne seule.",
+    "Pour représenter le disque, conserve le contour du cercle et indique clairement sa surface intérieure, par exemple par un coloriage léger ou des hachures. Le coloriage ne doit pas masquer le contour.",
+    "Si les extrémités A et B d’un diamètre sont données, détermine d’abord son milieu O, puis calcule le rayon en divisant AB par 2. Trace ensuite le cercle de centre O avec cette ouverture de compas."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire le cercle de centre O et de rayon 3,2 cm. On mesure 3,2 cm sur la règle, puis on règle l’ouverture du compas à cette longueur. On place la pointe sèche en O et on fait tourner le compas sans déplacer la pointe. Le trait obtenu est le cercle C(O ; 3,2 cm). Pour vérifier le tracé, on peut choisir un point A sur le trait : la mesure doit donner OA = 3,2 cm. Si on veut représenter le disque associé, on garde le même contour et on hachure légèrement l’intérieur."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Construire le cercle ayant pour diamètre [AB], avec AB = 7,4 cm. Le centre du cercle est le milieu du diamètre. On place donc O sur [AB] de manière que AO = OB. Le calcul du rayon donne : r = 7,4 ÷ 2 = 3,7 cm. On ouvre le compas à 3,7 cm, on pose sa pointe en O et on trace le cercle. Les points A et B sont bien sur le cercle, car OA = OB = 3,7 cm ; le segment [AB] passe par le centre et mesure deux fois le rayon."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Construire le disque de centre O et de rayon OA = 4 cm, puis situer trois points. On prend au compas la longueur OA, qui vaut 4 cm, et on trace le cercle de centre O. On hachure ensuite l’intérieur pour représenter le disque. Soit P un point tel que OP = 4 cm : comme OP est égal au rayon, P est sur le cercle. Si OQ = 2,7 cm, alors 2,7 < 4 : Q est à l’intérieur du disque, mais pas sur le cercle. Si OR = 4,6 cm, alors 4,6 > 4 : R est à l’extérieur du disque. Les comparaisons de distances permettent de distinguer les trois situations."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à une erreur fréquente : confondre le cercle et le disque. Dire qu’un point est dans le disque ne signifie pas qu’il est sur le cercle. Pour être sur le cercle, sa distance au centre doit être exactement égale au rayon. Autre erreur : lorsqu’un diamètre est donné, l’utiliser comme ouverture du compas. Il faut d’abord trouver le centre et prendre la moitié du diamètre."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le cercle est le contour ; le disque est le contour et toute la région intérieure. Pour construire un cercle, on fixe la pointe du compas au centre et on conserve l’ouverture correspondant au rayon. Quand on connaît un diamètre, on place son milieu au centre et on calcule r = d ÷ 2. Enfin, pour décider de la position d’un point, on compare sa distance au centre avec le rayon."
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un point du cercle est à une distance du centre égale au rayon. Ici, OA doit donc mesurer 2,8 cm.",
+   "question": "Le cercle C(O ; 2,8 cm) est construit. Quelle est la distance OA si A est sur ce cercle ?",
+   "reponses": [
+    "OA = 5,6 cm",
+    "OA = 2,8 cm",
+    "OA = 1,4 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le rayon est la moitié du diamètre : r = 9,2 ÷ 2 = 4,6 cm. L’ouverture du compas doit mesurer 4,6 cm.",
+   "question": "Un cercle a un diamètre de 9,2 cm. Quelle ouverture faut-il régler sur le compas pour le tracer ?",
+   "reponses": [
+    "9,2 cm",
+    "4,6 cm",
+    "18,4 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Comme OM = 3,5 cm et que cette longueur est exactement le rayon, M appartient au cercle. Une distance plus petite placerait le point à l’intérieur du disque.",
+   "question": "Le rayon d’un cercle de centre O mesure 3,5 cm. Quelle condition prouve que M est sur le cercle ?",
+   "reponses": [
+    "OM = 3,5 cm",
+    "OM < 3,5 cm",
+    "OM > 3,5 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On compare OP au rayon : 2,9 < 3,2. P est donc à l’intérieur du disque, mais il n’est pas sur le cercle, car la distance n’est pas égale au rayon.",
+   "question": "Un disque a pour rayon 3,2 cm et OP = 2,9 cm. Où se trouve P ?",
+   "reponses": [
+    "Sur le cercle",
+    "À l’extérieur du disque",
+    "À l’intérieur du disque, sans être sur le cercle"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La pointe sèche doit rester en O et l’ouverture doit être celle du rayon. Si l’on déplace la pointe ou si l’ouverture change, le tracé ne respecte plus la distance constante au centre.",
+   "question": "Quelle manière de faire permet de tracer correctement un cercle de centre O et de rayon 4 cm ?",
+   "reponses": [
+    "Placer la pointe en O, puis changer l’ouverture pendant le tracé",
+    "Régler le compas à 4 cm, garder la pointe en O et faire tourner le compas",
+    "Placer la pointe hors de O et tracer une ligne fermée"
+   ]
+  }
+ ]
+}

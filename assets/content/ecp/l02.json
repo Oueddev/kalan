@@ -1,0 +1,138 @@
+{
+ "id": "ecp-6e-02",
+ "matiere": "ECP",
+ "partie": "La sécurité routière",
+ "chapitre": "La sécurité routière",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La signalisation routière",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la signalisation routière et reconnaître ses principales formes.",
+  "Comprendre quelques signaux courants et leur rôle dans la prévention des accidents.",
+  "Appliquer les règles de prudence comme piéton ou passager.",
+  "Respecter les consignes des agents et contribuer à la sécurité dans son milieu."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La signalisation routière"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : La sécurité routière. Niveau : 6ème. La leçon aide l’élève à comprendre les signaux de la route et à adopter des comportements qui protègent sa vie et celle des autres."
+  },
+  {
+   "type": "liste",
+   "texte": "Objectifs d’apprentissage",
+   "items": [
+    "Définir la signalisation routière et reconnaître ses principales formes.",
+    "Comprendre quelques signaux courants et leur rôle dans la prévention des accidents.",
+    "Appliquer les règles de prudence comme piéton ou passager.",
+    "Respecter les consignes des agents et contribuer à la sécurité dans son milieu."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La signalisation routière est l’ensemble des indications données aux usagers pour organiser la circulation, avertir d’un danger, interdire ou autoriser une action et guider chacun sur la voie publique. Elle comprend les panneaux, les feux lumineux, les marques tracées sur la chaussée et les gestes des agents chargés de la circulation. Les usagers sont les conducteurs, les motocyclistes, les cyclistes, les piétons et les passagers. La signalisation sert à prévenir les collisions et à rendre les déplacements plus sûrs. Elle ne remplace jamais la prudence : un usager doit observer la route, tenir compte des autres et adapter son comportement à la situation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Fondements civiques et textes. Au Burkina Faso, la loi n°025-2008/AN du 8 mai 2008 portant Code de la route fixe le cadre des règles de circulation et de la signalisation. Respecter un panneau ou un feu n’est donc pas une simple habitude : c’est une obligation liée à la sécurité de tous. La Constitution burkinabè reconnaît le droit à la santé, notamment à son article 26, et le droit à un environnement sain à son article 29. La prévention des accidents contribue à protéger la santé et la vie. Le Code général des collectivités territoriales organise la décentralisation et les compétences locales : dans les limites prévues par les textes, les collectivités interviennent dans l’aménagement et la gestion des voies relevant de leur compétence, en lien avec les services concernés. La Convention relative aux droits de l’enfant (CDE), à laquelle le Burkina Faso est partie, affirme à l’article 6 le droit de l’enfant à la vie, à la survie et au développement, et à l’article 3 la priorité de son intérêt supérieur. Adultes, pouvoirs publics et communautés ont donc un rôle de protection des enfants sur la route."
+  },
+  {
+   "type": "liste",
+   "texte": "Les principales formes de signalisation",
+   "items": [
+    "Les panneaux de danger avertissent d’un risque : par exemple un virage, un passage d’enfants ou un croisement. Ils invitent à redoubler d’attention et, pour un conducteur, à ralentir.",
+    "Les panneaux d’interdiction indiquent ce qu’il ne faut pas faire, comme dépasser ou entrer dans une voie interdite. Les panneaux d’obligation prescrivent une conduite, par exemple suivre une direction indiquée.",
+    "Les panneaux d’indication renseignent ou orientent : ils peuvent signaler un passage pour piétons, un lieu ou un service. La forme et la couleur aident à comprendre, mais il faut aussi lire le symbole ou l’inscription.",
+    "Les feux règlent le passage : rouge signifie arrêt, vert autorise à avancer si la voie est dégagée, et orange annonce le changement. À l’orange, on s’arrête si cela peut se faire sans danger ; on ne fonce pas pour passer.",
+    "Les marques au sol, comme une ligne d’arrêt ou un passage pour piétons, complètent les panneaux. Les signaux temporaires, souvent installés lors de travaux, doivent eux aussi être respectés. Les indications d’un agent de circulation doivent être suivies."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour comprendre un signal, l’usager repère d’abord sa forme, sa couleur et son emplacement, puis identifie le symbole et le message. Il se demande ensuite à qui le signal s’adresse et quelle action est attendue. Un panneau de limitation s’adresse surtout aux conducteurs : un piéton ne doit pas croire qu’il lui donne automatiquement le droit de traverser. Un panneau peut être masqué, abîmé ou accompagné de travaux ; cela n’autorise pas à l’ignorer. Il faut alors redoubler de prudence et demander conseil à un adulte ou à un agent, sans déplacer le panneau."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple dans un établissement. À la sortie d’une école de Koudougou, des élèves se dirigent vers la route pendant que des motos et des véhicules circulent. Un panneau annonçant un passage d’enfants avertit les conducteurs, mais il ne garantit pas que les véhicules s’arrêtent. Les élèves attendent sur le trottoir ou à distance du bord, choisissent un endroit où ils voient et sont vus, regardent des deux côtés et écoutent. Ils traversent seulement lorsque la voie est libre, de préférence au passage indiqué, sans courir ni jouer. Le délégué de classe peut rappeler ces consignes, mais il ne remplace pas un adulte ni un agent pour arrêter la circulation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple dans un village. Près du marché ou d’une école située au bord d’une voie, des piétons, des vélos, des motos, des véhicules et parfois des animaux se partagent l’espace. Un panneau de danger ou un ralentisseur invite les conducteurs à réduire leur vitesse ; une ligne au sol peut indiquer un endroit de traversée. Un enfant qui accompagne un adulte attend avant de traverser et ne sort pas brusquement entre deux véhicules stationnés. S’il n’y a ni trottoir ni passage marqué, il reste près de l’adulte et choisit avec lui un endroit offrant une bonne visibilité. Chacun évite d’occuper inutilement la chaussée."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode et comportements attendus",
+   "items": [
+    "Avant de se déplacer, repérer la chaussée, les autres usagers, les panneaux, les feux et les marques au sol.",
+    "À l’approche d’un carrefour, d’une école ou d’un marché, ralentir si l’on conduit et être particulièrement attentif aux enfants et aux personnes vulnérables.",
+    "Comme piéton, utiliser un trottoir lorsqu’il existe. Pour traverser, s’arrêter au bord, regarder des deux côtés, écouter et vérifier que les véhicules sont suffisamment éloignés ou se sont arrêtés. Traverser sans courir et continuer à surveiller la circulation.",
+    "Ne pas jouer sur la chaussée, ne pas courir derrière un véhicule et ne pas traverser en regardant un téléphone. En groupe, marcher sans se pousser et suivre les consignes de l’adulte accompagnateur.",
+    "Comme passager, ne pas gêner le conducteur ; lorsqu’on est transporté à moto, porter un casque correctement attaché. Signaler à un adulte un panneau renversé ou un danger, sans tenter de régler soi-même la circulation."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Certains élèves pensent qu’un passage pour piétons permet de traverser sans regarder, ou que le feu vert signifie que l’on peut avancer sans vérifier la chaussée. C’est faux : un conducteur peut ne pas voir le piéton, et un véhicule peut encore être en mouvement. Le signal indique une règle, mais l’usager doit aussi s’assurer que le passage est réellement sûr. Autre erreur : suivre les autres sans comprendre le signal. Chacun doit observer et agir avec prudence."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — La signalisation routière informe, avertit, interdit, oblige ou guide. Le Code de la route impose son respect. Les panneaux, feux, marques au sol et gestes des agents protègent tous les usagers. Un signal ne dispense jamais de regarder et de rester prudent. Pour traverser, je m’arrête, j’observe des deux côtés, j’écoute et je ne m’engage que si la voie est sûre."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La signalisation rassemble les indications qui organisent et sécurisent les déplacements : panneaux, feux, marques au sol et gestes des agents.",
+   "question": "Que désigne la signalisation routière ?",
+   "reponses": [
+    "Uniquement les panneaux publicitaires au bord des routes.",
+    "Les panneaux, les feux, les marques au sol et les signaux des agents.",
+    "Seulement les règles réservées aux conducteurs de voitures."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le rouge commande l’arrêt. Il faut s’arrêter avant de s’engager et attendre le signal qui autorise le passage.",
+   "question": "Que signifie un feu rouge pour l’usager auquel il s’adresse ?",
+   "reponses": [
+    "Accélérer pour libérer rapidement la route.",
+    "S’arrêter et attendre.",
+    "Passer si aucun agent n’est présent."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un panneau de danger avertit d’un risque. Il appelle à l’attention et à l’adaptation de la conduite ; il n’est pas une décoration.",
+   "question": "Quel est le rôle principal d’un panneau de danger ?",
+   "reponses": [
+    "Avertir d’un risque à venir.",
+    "Donner toujours la priorité au piéton.",
+    "Indiquer que la route est fermée."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Même sur un passage marqué, il faut regarder, écouter et vérifier que les véhicules se sont arrêtés ou sont assez éloignés. Le passage ne rend pas la traversée automatiquement sûre.",
+   "question": "Que doit faire un élève avant de traverser sur un passage pour piétons ?",
+   "reponses": [
+    "Courir sans regarder parce que le passage le protège.",
+    "Suivre le premier passant sans observer la circulation.",
+    "S’arrêter, regarder des deux côtés, écouter et traverser lorsque la voie est sûre."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le Code de la route fixe les règles de circulation et de signalisation. Les respecter protège sa vie et celle des autres usagers.",
+   "question": "Quel texte burkinabè fixe le cadre des règles de circulation routière ?",
+   "reponses": [
+    "Le règlement intérieur de chaque école uniquement.",
+    "La loi portant Code de la route au Burkina Faso.",
+    "La Convention relative aux droits de l’enfant uniquement."
+   ]
+  }
+ ]
+}

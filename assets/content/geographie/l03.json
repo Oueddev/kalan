@@ -1,0 +1,126 @@
+{
+ "id": "geographie-6e-03",
+ "matiere": "Géographie",
+ "partie": "Le milieu naturel du Burkina Faso",
+ "chapitre": "Le milieu naturel du Burkina Faso",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les types de reliefs et de sols du Burkina Faso",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir le relief et le sol et les distinguer.",
+  "Décrire les principales formes de relief du Burkina Faso et les localiser.",
+  "Reconnaître quelques types de sols et expliquer leur répartition.",
+  "Lire une carte de relief ou de sols et interpréter un climatogramme."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les types de reliefs et de sols du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Le milieu naturel du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Le relief désigne l’ensemble des formes de la surface terrestre : plateaux, plaines, collines, vallées et escarpements. Le sol est la couche supérieure de la terre, où poussent les plantes et où vivent de nombreux organismes. Il se forme lentement à partir des roches transformées par l’eau, l’air, la chaleur et les êtres vivants. Relief et sol sont donc deux éléments différents du milieu naturel, mais ils influencent les activités humaines et les paysages."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un pays de plateaux et de plaines. Le Burkina Faso couvre environ 274 200 km². Son relief est généralement peu élevé : l’altitude moyenne est proche de 400 mètres. Une grande partie du territoire est un vaste plateau ancien, légèrement incliné et ondulé. Il est formé en grande partie de roches très anciennes, souvent recouvertes par des matériaux issus de leur dégradation. Dans la région centrale, autour de Ouagadougou, le paysage présente surtout de larges surfaces peu accidentées, des ondulations et des collines isolées. Il ne s’agit donc pas d’un pays entièrement plat : les pentes sont souvent douces, mais elles existent."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les reliefs plus marqués. À l’ouest et au sud-ouest, des roches résistantes forment des hauteurs, des falaises et des reliefs rocheux. Les escarpements de Banfora et les pics de Sindou sont des exemples remarquables. Le mont Ténakourou, dans le sud-ouest, atteint environ 747 mètres : c’est le point culminant du Burkina Faso. À l’est, les falaises de Gobnangou dominent par endroits les plaines environnantes. Ces reliefs ne forment pas une chaîne continue de hautes montagnes ; ce sont plutôt des ensembles localisés. Ils offrent des paysages particuliers et peuvent rendre les déplacements plus difficiles sur certaines pentes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les vallées des cours d’eau. Plusieurs rivières, notamment le Mouhoun, le Nakambé, le Nazinon et la Comoé, traversent le pays. Elles creusent des vallées et alimentent des plaines alluviales, c’est-à-dire des terrains formés par les dépôts laissés par les eaux. Pendant la saison des pluies, certains bas-fonds et bords de rivières peuvent être inondés. Ces terrains sont importants pour les cultures, l’élevage et parfois l’irrigation. Le relief, les cours d’eau et les pluies contribuent ainsi à créer des milieux différents d’une région à l’autre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Des sols variés. Les sols ferrugineux tropicaux sont très répandus. Leur couleur rougeâtre ou ocre est liée notamment à la présence de fer. Dans beaucoup de secteurs, ils sont anciens, assez pauvres en matière organique et parfois peu épais. La pluie peut entraîner une partie des éléments nutritifs, tandis que le ruissellement emporte la terre exposée. Les sols sableux sont fréquents dans certaines zones du nord, où ils retiennent moins facilement l’eau. Sur les pentes rocheuses, on rencontre aussi des sols peu profonds et caillouteux. Dans les bas-fonds et près des rivières, les sols hydromorphes restent longtemps humides ; les dépôts d’alluvions peuvent y rendre certaines terres fertiles. Les sols argileux, parfois appelés vertisols, retiennent bien l’eau, mais peuvent devenir très durs pendant la saison sèche et difficiles à travailler. Aucun type de sol ne se répartit partout de la même manière."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les sols dépendent de plusieurs facteurs : la roche sous-jacente, la pente, le climat, la végétation et l’action des habitants. Dans le nord, les pluies sont généralement moins abondantes que dans le sud. À l’échelle du pays, les précipitations annuelles varient largement, d’environ 300 millimètres dans les secteurs les plus secs à plus de 1 000 millimètres dans certaines zones méridionales, avec des variations d’une année à l’autre. Une végétation qui couvre le sol limite le ruissellement. Au contraire, le déboisement, les feux mal maîtrisés et les cultures sur des pentes sans protection favorisent l’érosion. Les cordons pierreux, les haies, les bandes enherbées et le zaï aident à ralentir l’eau et à conserver la terre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode : lire une carte de relief ou de sols. Commence par lire le titre pour connaître le sujet et l’espace représenté. Repère ensuite l’orientation, l’échelle et la légende. La légende explique les couleurs, les hachures et les symboles : une couleur ne signifie une altitude ou un type de sol que si elle est indiquée. Sur une carte de relief, compare les zones selon les altitudes inscrites ou les teintes expliquées. Si des courbes de niveau sont présentes, des courbes rapprochées indiquent une pente forte ; des courbes espacées signalent une pente plus douce. Repère les villes, les cours d’eau et les régions nommées pour localiser les formes observées. Sur une carte des sols, identifie d’abord les plages de couleur et leur signification dans la légende, puis compare leur répartition. Termine par une phrase qui cite le lieu et ce que montre la carte."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode : lire un climatogramme. Un climatogramme présente généralement, mois par mois, les précipitations et les températures d’un lieu. Lis le titre et la station étudiée, puis vérifie la légende et les unités. Les précipitations sont souvent représentées par des barres en millimètres et les températures par une courbe en degrés Celsius : il faut bien distinguer les deux échelles. Lis les valeurs de chaque mois. Les mois où les barres sont importantes correspondent à la période la plus pluvieuse ; ceux où elles sont faibles indiquent la saison sèche. Pour connaître la pluie annuelle, additionne les précipitations des douze mois si le document ne donne pas déjà le total. Compare ensuite les températures et les pluies. Un climatogramme renseigne sur le climat, pas directement sur le type de sol : il aide à comprendre pourquoi un sol peut être humide, sec ou exposé à l’érosion."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Dans la région des Cascades, autour de Banfora et de Sindou, les falaises et les formations rocheuses se détachent des surfaces plus basses. Le mont Ténakourou, plus au sud-ouest, est le point culminant du pays avec environ 747 mètres. Sur les pentes rocheuses, les sols sont souvent minces et caillouteux. Dans les bas-fonds, en revanche, l’eau et les dépôts peuvent favoriser des sols plus profonds. Un même secteur peut donc associer un relief marqué et plusieurs sortes de sols."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Dans la vallée du Sourou, à l’ouest du Burkina Faso, les terrains bas proches du cours d’eau reçoivent des dépôts et peuvent rester humides pendant une partie de l’année. On y rencontre des sols hydromorphes ou alluviaux, utilisés notamment pour des cultures adaptées à la disponibilité de l’eau. Leur intérêt agricole dépend toutefois de la maîtrise de l’eau : une inondation ou une longue période sèche peut gêner les activités. Il faut donc relier la nature du sol à la position dans le relief et à la présence du cours d’eau."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Dire que le Burkina Faso est « plat » ne signifie pas qu’il n’a aucun relief. Le pays possède surtout des plateaux peu élevés, mais aussi des vallées, des escarpements et des collines. Il est également faux d’affirmer que tous ses sols sont identiques ou fertiles : leur qualité varie selon les lieux et dépend aussi des pratiques agricoles et de la conservation de la terre."
+  },
+  {
+   "type": "attention",
+   "texte": "Encadré À retenir. Le Burkina Faso est dominé par un plateau ancien, peu élevé et ondulé. Les reliefs les plus marqués se trouvent notamment à l’ouest, au sud-ouest et à l’est ; le mont Ténakourou culmine à environ 747 mètres. Les sols sont variés : ferrugineux, sableux, caillouteux, argileux ou hydromorphes. Pour les étudier, on lit soigneusement le titre, la légende et les unités des documents. La protection du couvert végétal et des sols limite l’érosion."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le Burkina Faso est surtout constitué d’un plateau ancien, peu élevé et ondulé. Il possède aussi des vallées et des reliefs plus marqués dans certaines régions.",
+   "question": "Quelle forme de relief domine au Burkina Faso ?",
+   "reponses": [
+    "Une chaîne continue de très hautes montagnes",
+    "Un vaste plateau ancien, peu élevé et ondulé",
+    "Une plaine entièrement plate et sans vallées"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le mont Ténakourou, dans le sud-ouest, atteint environ 747 mètres et constitue le point culminant du pays.",
+   "question": "Quel est le point culminant du Burkina Faso ?",
+   "reponses": [
+    "Les falaises de Gobnangou",
+    "Les pics de Sindou",
+    "Le mont Ténakourou"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les sols hydromorphes se trouvent dans des lieux longtemps humides, notamment dans les bas-fonds et près des cours d’eau.",
+   "question": "Où trouve-t-on souvent des sols hydromorphes ?",
+   "reponses": [
+    "Dans les bas-fonds et près des rivières",
+    "Uniquement sur les sommets rocheux",
+    "Seulement dans les zones urbaines"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La légende permet de comprendre ce que représentent les couleurs, les signes et les hachures d’une carte.",
+   "question": "Que faut-il consulter pour comprendre les couleurs d’une carte ?",
+   "reponses": [
+    "La date de naissance du cartographe",
+    "La légende",
+    "La liste des mois de l’année"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un climatogramme présente généralement les précipitations et les températures au fil des mois. Il ne donne pas directement le type de sol.",
+   "question": "Que permet principalement d’étudier un climatogramme ?",
+   "reponses": [
+    "La profondeur des sols de chaque région",
+    "L’altitude des montagnes",
+    "Les températures et les précipitations d’un lieu"
+   ]
+  }
+ ]
+}

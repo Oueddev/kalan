@@ -1,0 +1,172 @@
+{
+ "id": "geographie-6e-05",
+ "matiere": "Géographie",
+ "partie": "Le milieu naturel du Burkina Faso",
+ "chapitre": "Le milieu naturel du Burkina Faso",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les types de végétation du Burkina Faso",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la végétation et distinguer les principales formations végétales.",
+  "Situer les savanes et les steppes du Burkina Faso et expliquer leur répartition.",
+  "Relier les précipitations, les saisons et la végétation.",
+  "Lire une carte de végétation et interpréter un climatogramme."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les types de végétation du Burkina Faso"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : Le milieu naturel du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La végétation est l’ensemble des plantes qui couvrent un espace : herbes, arbustes et arbres. On appelle type de végétation une formation végétale qui se reconnaît à ses plantes dominantes, à leur taille et à leur densité. La végétation naturelle pousse sans être plantée par les habitants, même si elle peut être modifiée par leurs activités. Il faut donc la distinguer des champs, des vergers et des plantations. Au Burkina Faso, on rencontre surtout des savanes et des steppes, ainsi que des formations boisées plus denses dans certains lieux."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Une végétation qui varie du sud au nord"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso est un pays enclavé d’Afrique de l’Ouest, situé dans la zone tropicale. Il s’étend sur environ 274 200 km². Son climat comporte une saison des pluies et une saison sèche. En général, les pluies sont plus abondantes et la saison humide plus longue dans le sud que dans le nord. Cette différence aide à expliquer la répartition des plantes : les végétaux ont davantage d’eau pour pousser dans le sud, tandis que les plantes du nord doivent supporter une longue période sèche. Les limites entre les zones ne sont pas des lignes parfaitement nettes : elles varient selon les années et les lieux."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Zone du pays",
+    "Pluie annuelle indicative",
+    "Végétation dominante",
+    "Aspect général"
+   ],
+   "lignes": [
+    [
+     "Sud",
+     "Souvent plus de 900 mm",
+     "Savane soudanienne, formations boisées",
+     "Herbes hautes en saison des pluies, arbres et arbustes plus nombreux"
+    ],
+    [
+     "Centre",
+     "Environ 600 à 900 mm",
+     "Savane nord-soudanienne",
+     "Arbres dispersés ou assez nombreux au-dessus d’un tapis d’herbes"
+    ],
+    [
+     "Nord",
+     "Souvent moins de 600 mm",
+     "Steppe sahélienne",
+     "Herbes basses, buissons et arbres clairsemés"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces chiffres sont des repères généraux, et non des mesures identiques chaque année dans toutes les localités. Dans le sud, les savanes peuvent être boisées : les arbres y sont assez rapprochés, sans former partout une forêt fermée. On y trouve notamment le karité, le néré et des espèces de boisements secs. Dans le centre, les arbres sont généralement plus espacés. Dans le nord, les herbes sont souvent courtes et disparaissent ou sèchent pendant la longue saison sèche ; des arbustes épineux et des arbres résistants à la sécheresse subsistent. Près des cours d’eau, une végétation plus dense peut se développer grâce à l’humidité du sol : on parle de forêt-galerie lorsqu’elle forme une bande boisée le long de l’eau."
+  },
+  {
+   "type": "liste",
+   "texte": "Pour expliquer l’aspect d’un paysage, on doit tenir compte de plusieurs facteurs :",
+   "items": [
+    "La quantité et la durée des pluies, ainsi que la longueur de la saison sèche.",
+    "La nature et la profondeur des sols, le relief et la proximité d’un cours d’eau.",
+    "Les activités humaines : cultures, pâturage, coupe du bois, feux et aménagements."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La végétation observée aujourd’hui n’est donc pas seulement déterminée par le climat. Le défrichement peut remplacer une savane par des champs ; le pâturage et les feux répétés peuvent empêcher certains jeunes arbres de grandir. À l’inverse, la protection d’une forêt classée, la mise en défens ou la plantation d’arbres favorisent le maintien ou le retour du couvert végétal. Les plantes ne se répartissent pas partout de la même manière : une vallée humide peut porter une végétation plus dense que les terrains secs qui l’entourent."
+  },
+  {
+   "type": "formule",
+   "texte": "Repère essentiel : en allant du sud vers le nord, les pluies diminuent généralement, la saison sèche s’allonge et la végétation devient plus ouverte et plus basse."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Méthode : lire une carte de végétation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Commence par lire le titre : il indique le sujet et parfois la date de la carte. Repère ensuite le nord, puis étudie la légende : associe chaque couleur ou figuré au type de végétation qu’il représente. Localise les zones par rapport aux régions, aux villes ou aux cours d’eau. Utilise l’échelle pour estimer les distances si nécessaire. Enfin, décris la répartition avec des phrases comme « au nord de… », « autour de… » ou « le long de… ». Ne confonds pas une couleur conventionnelle avec la couleur réelle du paysage et vérifie la date : une carte ancienne peut ne pas montrer les changements récents."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme présente généralement les mois de l’année, les précipitations et les températures d’une localité. Lis d’abord le nom du lieu, les axes et la légende : les précipitations sont souvent représentées par des barres et les températures par une courbe, mais il faut toujours vérifier les conventions du document. Repère les mois les plus pluvieux, les mois secs et les périodes chaudes. Puis relie ces informations à la végétation : une saison des pluies courte et de faibles précipitations favorisent des plantes adaptées à la sécheresse. Compare, par exemple, un lieu du nord et un lieu du sud. Le climatogramme renseigne sur le climat, pas directement sur toutes les plantes ; les sols, les cours d’eau et les activités humaines comptent aussi."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — La forêt classée de Dindéresso, près de Bobo-Dioulasso, dans la région des Hauts-Bassins, se trouve dans le sud-ouest du pays. Le climat y est plus humide que dans le nord. On y observe des formations boisées et des savanes soudaniennes, ainsi que des végétaux plus denses dans les secteurs humides. Cet espace protégé montre que la végétation peut être conservée lorsque les activités y sont encadrées."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Autour de Dori, dans la région du Sahel, la végétation est généralement plus ouverte. Les longues périodes sans pluie favorisent des herbes basses, des arbustes et des arbres résistants à la sécheresse, souvent espacés. Après les pluies, les herbes repoussent et servent de pâturage, puis elles sèchent pendant la saison sèche. Ce paysage illustre la steppe sahélienne ; il ne signifie pas que tout le nord du Burkina Faso est entièrement dépourvu d’arbres."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : dire que le nord est un désert sans végétation et que tout le sud est couvert de forêt. En réalité, le nord possède des herbes, des buissons et des arbres adaptés à la sécheresse ; le sud est surtout constitué de savanes et de formations boisées, pas d’une forêt dense continue."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le Burkina Faso présente principalement trois grands ensembles : les savanes soudaniennes du sud, les savanes nord-soudaniennes du centre et les steppes sahéliennes du nord. La baisse générale des pluies du sud au nord explique une partie de cette diversité. La végétation dépend aussi des sols, de l’eau disponible et des actions humaines. Pour étudier un paysage, il faut savoir lire la légende d’une carte et interpréter les pluies et les températures d’un climatogramme."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La végétation désigne l’ensemble des plantes d’un espace : herbes, arbustes et arbres. Elle ne se limite pas aux forêts.",
+   "question": "Que désigne le mot végétation ?",
+   "reponses": [
+    "Uniquement les arbres d’une forêt.",
+    "L’ensemble des plantes qui couvrent un espace.",
+    "Les champs cultivés seulement."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les pluies diminuent généralement du sud vers le nord. La saison sèche s’allonge et la végétation tend à être plus basse et plus ouverte.",
+   "question": "Quelle évolution générale observe-t-on de la végétation du sud vers le nord du Burkina Faso ?",
+   "reponses": [
+    "Elle devient généralement plus ouverte et plus basse.",
+    "Elle devient partout plus dense et plus humide.",
+    "Elle ne change jamais."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La steppe sahélienne domine dans le nord. Elle comporte des herbes, des buissons et des arbres clairsemés adaptés aux faibles pluies.",
+   "question": "Quel type de végétation caractérise surtout le nord du pays ?",
+   "reponses": [
+    "Une forêt équatoriale dense.",
+    "Une prairie sans aucun arbuste.",
+    "Une steppe sahélienne."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Il faut lire les mois, les axes et la légende, puis repérer les périodes pluvieuses et sèches. La température seule ne permet pas de déterminer les mois de pluie.",
+   "question": "Que faut-il faire en premier pour interpréter les pluies sur un climatogramme ?",
+   "reponses": [
+    "Regarder seulement la courbe des températures.",
+    "Lire les mois, l’axe des précipitations et la légende.",
+    "Choisir la barre la plus haute sans regarder son mois."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les coupes, les cultures, les feux et le pâturage peuvent modifier le couvert végétal. La végétation observée dépend donc du climat, mais aussi des activités humaines.",
+   "question": "Quelle activité humaine peut modifier la végétation ?",
+   "reponses": [
+    "La coupe du bois.",
+    "La direction du nord sur une carte.",
+    "La légende d’un climatogramme."
+   ]
+  }
+ ]
+}

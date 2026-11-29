@@ -1,0 +1,150 @@
+{
+ "id": "maths-6e-c7-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Triangle",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Droites particulières du triangle",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir et distinguer médiane, hauteur, médiatrice et bissectrice.",
+  "Construire ces droites à l’aide des instruments adaptés.",
+  "Utiliser leurs propriétés pour déterminer des longueurs, des angles ou des points particuliers.",
+  "Reconnaître les points de concours des quatre familles de droites."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Droites particulières du triangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Triangle. Dans un triangle, certaines droites sont construites à partir d’un sommet, d’un côté ou d’un angle. Elles ont des définitions précises et des propriétés qui permettent de les reconnaître, de les tracer et de résoudre des problèmes géométriques. Les quatre droites étudiées ici sont la médiane, la hauteur, la médiatrice et la bissectrice."
+  },
+  {
+   "type": "titre",
+   "texte": "Définitions"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un triangle ABC, la médiane issue de A est le segment [AM], où M est le milieu du côté [BC]. Elle relie donc un sommet au milieu du côté opposé. La hauteur issue de A est la droite passant par A et perpendiculaire à la droite (BC). Son point d’intersection H avec (BC) est appelé pied de la hauteur. H peut se trouver sur le segment [BC] ou sur son prolongement. La médiatrice du côté [BC] est la droite perpendiculaire à (BC) passant par son milieu. Enfin, la bissectrice de l’angle BAC est la demi-droite issue de A qui partage cet angle en deux angles de même mesure. Dans le triangle, elle rencontre [BC] en un point D ; le segment [AD] est alors la bissectrice issue de A."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés à connaître"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Dans un triangle, les trois médianes se coupent en un même point, appelé centre de gravité. Ce point est à l’intérieur du triangle.",
+    "Les trois hauteurs se coupent en un même point, appelé orthocentre. Selon la forme du triangle, ce point peut être à l’intérieur ou à l’extérieur.",
+    "Les médiatrices des trois côtés se coupent en un même point O. Celui-ci est à égale distance des trois sommets : OA = OB = OC. Il est le centre du cercle passant par A, B et C.",
+    "Les bissectrices des trois angles se coupent en un même point I, situé à l’intérieur du triangle. I est à égale distance des trois côtés, les distances étant mesurées perpendiculairement aux côtés."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une médiane ne doit pas être confondue avec une hauteur : elle passe par le milieu du côté opposé, tandis que la hauteur forme un angle droit avec la droite portant ce côté. Une médiane n’est donc pas forcément perpendiculaire au côté, et une hauteur ne passe pas forcément par son milieu. De même, la médiatrice d’un côté ne part pas nécessairement d’un sommet."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de construction"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour construire ces droites, on utilise une règle, une équerre, un compas ou un rapporteur, selon la construction demandée. Il faut nommer les points et vérifier la propriété qui définit la droite tracée."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour une médiane issue de A, construis le milieu M de [BC] : vérifie que BM = MC. Trace ensuite la droite (AM), ou le segment [AM] dans le triangle.",
+    "Pour une hauteur issue de A, place un côté de l’équerre le long de (BC), puis fais-la glisser jusqu’à ce que l’autre côté passe par A. Trace la perpendiculaire et nomme H son intersection avec (BC). Prolonge (BC) si nécessaire.",
+    "Pour la médiatrice de [BC], repère son milieu M, puis trace par M la perpendiculaire à (BC). Avec le compas, on peut aussi tracer deux arcs de même rayon, centrés en B et C, puis relier leurs intersections.",
+    "Pour la bissectrice de l’angle BAC, mesure l’angle au rapporteur et partage sa mesure en deux. Depuis A, trace la demi-droite correspondante ; elle coupe [BC] en D."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Construire une médiane et calculer les longueurs obtenues. Dans le triangle ABC, BC = 8,6 cm. On cherche la médiane issue de A. On place M au milieu de [BC]. Comme M est le milieu, BM = MC. On calcule : BM = MC = 8,6 ÷ 2 = 4,3 cm. On trace alors [AM]. La vérification est BM = MC = 4,3 cm. Le segment [AM] est bien une médiane, même si sa longueur n’est pas égale à 4,3 cm : 4,3 cm est la moitié de BC, pas la longueur de la médiane."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Déterminer les angles formés par une bissectrice. Dans le triangle ABC, l’angle BAC mesure 74°. La bissectrice issue de A rencontre [BC] en D. Par définition, les angles BAD et DAC ont la même mesure. On calcule : 74° ÷ 2 = 37°. Ainsi, l’angle BAD mesure 37° et l’angle DAC mesure 37°. Vérification : 37° + 37° = 74°, la mesure de l’angle initial."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Construire une hauteur et une médiatrice. Dans le triangle ABC, l’angle ABC mesure 90°, AB = 5 cm et BC = 12 cm. Comme (AB) est perpendiculaire à (BC), la hauteur issue de A sur (BC) est la droite (AB) elle-même. Son pied est B ; en le nommant H, on a H = B et AH = AB = 5 cm. Pour la médiatrice de [BC], on calcule la longueur de chaque moitié : 12 ÷ 2 = 6 cm. On place donc M sur [BC] avec BM = MC = 6 cm, puis on trace par M la perpendiculaire à (BC). Tout point P de cette médiatrice vérifie PB = PC."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent — Pour tracer une hauteur, ne cherche pas automatiquement le milieu du côté opposé : c’est la définition de la médiane, pas de la hauteur. Dans un triangle obtus, le pied d’une hauteur peut être en dehors du triangle. Il faut alors prolonger la droite portant le côté et garder la perpendicularité."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir",
+   "items": [
+    "Médiane : sommet et milieu du côté opposé.",
+    "Hauteur : sommet et perpendiculaire au côté opposé ou à son prolongement.",
+    "Médiatrice : perpendiculaire à un côté en son milieu ; ses points sont à égale distance des extrémités de ce côté.",
+    "Bissectrice : partage un angle en deux angles de même mesure."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Réponse B. Une médiane passe par le milieu de [BC]. Si BC = 10 cm, alors BM = MC = 10 ÷ 2 = 5 cm.",
+   "question": "Dans un triangle ABC, BC = 10 cm et M est le milieu de [BC]. Quelle égalité est vraie ?",
+   "reponses": [
+    "BM = 10 cm",
+    "BM = MC = 5 cm",
+    "AM = 5 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Réponse C. Une hauteur est perpendiculaire à la droite portant le côté opposé. Dans un triangle obtus, cette droite peut couper le prolongement du côté.",
+   "question": "Dans un triangle obtus, où peut se trouver le pied d’une hauteur ?",
+   "reponses": [
+    "Toujours au milieu d’un côté",
+    "Toujours sur un sommet",
+    "Sur le côté opposé ou sur son prolongement"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Réponse A. La médiatrice de [BC] est perpendiculaire à (BC) en son milieu. Chaque point P de cette droite vérifie PB = PC.",
+   "question": "Le point P appartient à la médiatrice de [BC]. Quelle égalité peut-on affirmer ?",
+   "reponses": [
+    "PB = PC",
+    "PB = BC",
+    "PC = BC"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Réponse B. Une bissectrice partage l’angle en deux angles égaux. Chaque angle mesure 96° ÷ 2 = 48°.",
+   "question": "Un angle mesure 96°. Quelle est la mesure de chacun des deux angles formés par sa bissectrice ?",
+   "reponses": [
+    "96°",
+    "48°",
+    "24°"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Réponse C. Les trois médianes d’un triangle sont concourantes au centre de gravité. Le point d’intersection des hauteurs est, lui, l’orthocentre.",
+   "question": "Comment appelle-t-on le point d’intersection des trois médianes ?",
+   "reponses": [
+    "Le centre du cercle circonscrit",
+    "L’orthocentre",
+    "Le centre de gravité"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "maths-6e-c13-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Relations et fonctions",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Notions de relation et de fonction",
+ "duree_min": 12,
+ "objectifs": [
+  "Définir une relation entre deux ensembles et reconnaître ses représentations par des couples ou un tableau.",
+  "Distinguer une relation quelconque d’une fonction en vérifiant l’unicité de l’image pour chaque élément de départ.",
+  "Déterminer l’image d’un élément et rechercher un antécédent à partir d’une relation ou d’une règle de calcul.",
+  "Calculer les images d’une fonction définie sur un ensemble donné et en dresser l’ensemble des images."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Notions de relation et de fonction"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans le chapitre « Relations et fonctions », on étudie comment des éléments d’un ensemble peuvent être associés à des éléments d’un autre ensemble. Une relation permet de décrire ces associations. Une fonction est une relation particulière, soumise à une règle précise : chaque élément de départ doit avoir une seule image. Ces notions servent à organiser des données, à calculer des images et à retrouver des antécédents."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soient deux ensembles A et B. Une relation R de A vers B est une association entre certains éléments de A et des éléments de B. On peut la décrire par des couples (x ; y), où x appartient à A et y appartient à B. Dire que x est associé à y signifie que le couple (x ; y) appartient à la relation. Une relation peut associer un élément de A à aucun élément de B, à un seul élément ou à plusieurs éléments."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une fonction f de A vers B est une relation particulière : à chaque élément x de A, elle associe un et un seul élément de B, appelé l’image de x. On note f : A → B et, pour l’image de x, f(x). L’ensemble A est l’ensemble de départ. Si f(x)=y, alors x est un antécédent de y. Un élément de B peut n’avoir aucun antécédent, ou en avoir plusieurs."
+  },
+  {
+   "type": "formule",
+   "texte": "Les notations f : A → B et x ↦ f(x) se lisent respectivement « f est une fonction de A vers B » et « à x, f associe f(x) ». Le couple correspondant est (x ; f(x))."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut représenter une relation ou une fonction par une liste de couples, un tableau ou un diagramme avec des flèches. Dans un tableau, la première ligne donne les éléments de départ et la deuxième leurs éléments associés. Il faut toujours préciser l’ensemble de départ : une association peut être une fonction pour un ensemble A et ne pas l’être si l’on ajoute un élément à A sans lui attribuer d’image."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître :",
+   "items": [
+    "Pour être une fonction de A vers B, chaque élément de A doit avoir une image dans B.",
+    "Cette image doit être unique : un même élément de A ne peut pas être associé à deux éléments différents de B.",
+    "Deux éléments différents de A peuvent avoir la même image. Cela ne remet pas en cause la définition d’une fonction.",
+    "Tous les éléments de B ne sont pas nécessairement des images. L’ensemble des images est constitué des éléments de B effectivement obtenus."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour étudier une association :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer les ensembles de départ A et d’arrivée B, s’ils sont indiqués.",
+    "2. Pour chaque élément x de A, chercher le ou les éléments y associés. Avec une règle de calcul, remplacer x par sa valeur et effectuer les calculs dans l’ordre.",
+    "3. Écrire les couples (x ; y), ou compléter le tableau en plaçant chaque résultat sous son élément de départ.",
+    "4. Vérifier la fonction : chaque élément de A doit apparaître comme départ d’un couple, et il doit apparaître avec une seule valeur d’arrivée. Un départ répété avec deux valeurs différentes interdit de parler de fonction.",
+    "5. Pour donner une image, lire la valeur associée à l’élément demandé. Pour trouver un antécédent, chercher le ou les éléments de départ associés à la valeur demandée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Soient A={0 ; 1 ; 2 ; 3} et B={1 ; 3 ; 5 ; 7}. On associe à chaque x de A le nombre 2x+1. Pour x=0, 2×0+1=1 ; pour x=1, 2×1+1=3 ; pour x=2, 2×2+1=5 ; pour x=3, 2×3+1=7. La relation est donc {(0 ; 1), (1 ; 3), (2 ; 5), (3 ; 7)}. Chaque élément de A a une seule image dans B : cette relation définit une fonction. L’image de 2 est 5. L’antécédent de 5 est 2, car le couple (2 ; 5) figure dans la liste."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Prenons A={0 ; 1 ; 2}, B={2 ; 4 ; 5} et la relation R={(0 ; 2), (1 ; 4), (1 ; 5), (2 ; 5)}. L’élément 0 est associé à 2 et l’élément 2 à 5. Mais 1 est associé à la fois à 4 et à 5. Comme un même élément de A possède deux images différentes, R n’est pas une fonction de A vers B. Le fait que 4 et 5 appartiennent bien à B ne suffit donc pas à en faire une fonction."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Soit A={−1 ; 0 ; 2} et la fonction f définie par f(x)=3x−1, avec des images dans les nombres entiers. Calculons les images : f(−1)=3×(−1)−1=−3−1=−4 ; f(0)=3×0−1=−1 ; f(2)=3×2−1=6−1=5. L’ensemble des images de A est donc {−4 ; −1 ; 5}. Pour trouver un antécédent de −1, on cherche x tel que 3x−1=−1. En ajoutant 1 aux deux membres, on obtient 3x=0, donc x=0. Comme 0 appartient à A et f(0)=−1, 0 est bien un antécédent de −1."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à l’erreur fréquente : croire que deux éléments de départ ne peuvent pas avoir la même image. C’est faux. Par exemple, dans une fonction, f(1)=4 et f(2)=4 sont possibles : chaque départ a bien une image unique. En revanche, si f(1)=4 et f(1)=5, alors l’association n’est pas une fonction. Il ne faut pas confondre « chaque élément de A a une image » avec « chaque élément de B est atteint ». Seule la première condition est obligatoire."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une relation est une association décrite entre les éléments de deux ensembles. Une fonction de A vers B associe à chaque élément de A une unique image dans B. Pour vérifier qu’une relation est une fonction, contrôler tous les éléments de A : aucun ne doit être oublié ni avoir deux images différentes. Pour lire un antécédent, on part de l’image et on cherche l’élément associé."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une fonction exige que chaque élément de départ ait exactement une image. Un élément peut être associé à deux images différentes dans une relation, mais celle-ci n’est alors pas une fonction.",
+   "question": "Quelle condition permet de reconnaître une fonction de A vers B ?",
+   "reponses": [
+    "Chaque élément de B doit avoir un antécédent.",
+    "Chaque élément de A doit avoir exactement une image dans B.",
+    "Deux éléments de A ne peuvent jamais avoir la même image."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On remplace x par 1 : f(1)=1+3=4. L’image de 1 est donc 4.",
+   "question": "Soit A={0 ; 1 ; 2} et f(x)=x+3. Quelle est l’image de 1 ?",
+   "reponses": [
+    "3",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le départ 1 apparaît dans deux couples avec deux arrivées différentes, 2 et 3. La relation ne définit donc pas une fonction.",
+   "question": "La relation {(0 ; 1), (1 ; 2), (1 ; 3)} est-elle une fonction de {0 ; 1} vers {1 ; 2 ; 3} ?",
+   "reponses": [
+    "Non, car 1 a deux images.",
+    "Oui, car tous les nombres utilisés sont dans les ensembles indiqués.",
+    "Oui, car chaque élément de départ apparaît au moins une fois."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une fonction autorise deux départs différents à avoir la même image. Ici, chaque départ a une seule image : la condition est respectée.",
+   "question": "Une fonction peut-elle associer 1 à 4 et 2 à 4 ?",
+   "reponses": [
+    "Non, une image ne peut être utilisée qu’une fois.",
+    "Oui, car chaque élément de départ garde une image unique.",
+    "Non, car 4 doit avoir un seul antécédent."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On cherche x tel que 2x+1=7. On soustrait 1 : 2x=6. On divise par 2 : x=3. L’antécédent de 7 est 3.",
+   "question": "Pour f(x)=2x+1, quel est l’antécédent de 7 ?",
+   "reponses": [
+    "2",
+    "4",
+    "3"
+   ]
+  }
+ ]
+}

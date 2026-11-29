@@ -1,0 +1,140 @@
+{
+ "id": "svt-6e-08",
+ "matiere": "SVT",
+ "partie": "La fleur",
+ "chapitre": "La fleur",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les différents types de fleurs",
+ "duree_min": 45,
+ "objectifs": [
+  "Nommer les principales parties d’une fleur et indiquer leurs rôles.",
+  "Distinguer une fleur complète ou incomplète d’une fleur bisexuée ou unisexuée.",
+  "Réaliser une observation et un dessin légendé d’une fleur ou d’une inflorescence.",
+  "Relier la fleur à la pollinisation, à la formation des graines et à celle des fruits."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les différents types de fleurs"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : La fleur"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une fleur est un organe de reproduction que portent les plantes à fleurs, comme le karité, le néré, le mil et le sorgho. Elle est souvent fixée à une tige ou à une branche par un petit axe appelé pédoncule. À son extrémité se trouve le réceptacle, sur lequel sont attachées les différentes parties de la fleur. Une fleur peut être grande et colorée, ou très petite et peu visible. Chez certaines plantes, les fleurs sont isolées ; chez d’autres, elles sont regroupées en un ensemble appelé inflorescence."
+  },
+  {
+   "type": "titre",
+   "texte": "Description organisée de la fleur"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire une fleur ordinaire, on observe ses parties de l’extérieur vers l’intérieur. Les pièces florales sont disposées en cercles, même si elles ne sont pas toujours faciles à distinguer à l’œil nu.\n\nLes sépales, souvent verts, forment le calice. Ils protègent la fleur lorsqu’elle est encore en bouton. Les pétales constituent la corolle. Ils peuvent être colorés ou parfumés et favorisent parfois la venue des insectes. Certaines fleurs ont des pétales très petits ou peu visibles.\n\nLes étamines sont les organes reproducteurs mâles. Chacune comprend généralement un filet qui porte une anthère. L’anthère produit de petits grains appelés grains de pollen. Le pistil est l’organe reproducteur femelle. Sa partie supérieure, le stigmate, reçoit le pollen ; le style le relie à l’ovaire, situé à la base. L’ovaire contient des ovules. Après la fécondation, certains ovules deviennent des graines et l’ovaire peut se transformer en fruit."
+  },
+  {
+   "type": "liste",
+   "texte": "Les principaux types de fleurs",
+   "items": [
+    "Une fleur complète possède les quatre ensembles décrits : sépales, pétales, étamines et pistil. Une fleur incomplète ne possède pas un ou plusieurs de ces ensembles.",
+    "Une fleur bisexuée, aussi appelée hermaphrodite, porte à la fois des étamines et un pistil. Une fleur unisexuée ne porte que des étamines : elle est mâle ; ou ne porte qu’un pistil : elle est femelle.",
+    "Ces classements sont différents : « complète ou incomplète » concerne la présence des parties, tandis que « bisexuée ou unisexuée » concerne les organes reproducteurs."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les fleurs ont pour rôle principal d’assurer la reproduction de la plante. La pollinisation est le transport du pollen d’une anthère jusqu’au stigmate. Ce transport peut être réalisé par le vent ou par des animaux, notamment des insectes. Lorsque le pollen atteint un stigmate compatible, il peut participer à la fécondation des ovules. La formation de graines permet ensuite à la plante de se multiplier. Chez de nombreuses plantes, l’ovaire se développe en fruit, qui protège les graines et peut contribuer à leur dispersion.\n\nToutes les fleurs ne donnent pas forcément un fruit. Il peut ne pas y avoir de pollinisation ou de fécondation, ou les conditions peuvent être défavorables. Les fleurs et leurs périodes d’apparition sont aussi importantes pour les êtres vivants : elles peuvent fournir du nectar ou du pollen à certains insectes."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’observation"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Choisir une fleur fraîche et l’observer d’abord sans la détacher. Respecter les plantes : ne pas abîmer un arbre, une culture ou une espèce protégée. Demander l’autorisation avant de prélever une fleur.",
+    "Regarder la fleur de face puis de côté. Repérer le pédoncule et le réceptacle, puis observer les sépales, les pétales et les organes situés au centre. Une loupe aide à voir les petites étamines et le pistil.",
+    "Si le prélèvement est autorisé, séparer délicatement quelques pièces florales, de l’extérieur vers l’intérieur. Ne pas confondre le pollen avec les ovules : les premiers se trouvent dans les anthères, les seconds dans l’ovaire.",
+    "Faire un dessin d’observation simple, assez grand et fidèle à ce qui est vu. Ajouter un titre et des légendes bien placées. Noter le lieu, la date et si la fleur était seule ou regroupée avec d’autres."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : le karité et le néré"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, le karité porte généralement de petites fleurs jaunâtres ou verdâtres, regroupées sur les branches. En les observant avec une loupe, on peut rechercher leurs étamines et leur pistil. Elles sont discrètes, mais elles jouent le même rôle de reproduction que les fleurs plus voyantes. Après la pollinisation et la fécondation, certaines peuvent donner les fruits du karité.\n\nLe néré porte, lui aussi, des fleurs regroupées. Elles forment des têtes rondes suspendues à de longs pédoncules. Ce que l’on voit de loin comme une grosse fleur est en réalité une inflorescence composée de nombreuses petites fleurs. C’est une observation importante : pour décrire les parties florales, il faut si possible examiner une petite fleur à l’intérieur de la tête, et non considérer toute la tête comme une seule fleur."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : les fleurs du mil et du sorgho"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le mil et le sorgho sont des céréales cultivées dans de nombreuses régions du pays. Leurs fleurs sont minuscules et réunies dans des inflorescences visibles au sommet des tiges : celle du mil est souvent serrée et allongée, tandis que celle du sorgho est une panicule dont les branches portent de petits groupes de fleurs. Chaque petite unité florale est difficile à examiner sans loupe. Chez les fleurs fertiles, on trouve les organes nécessaires à la reproduction ; le pollen est principalement transporté par le vent. Après fécondation, les graines se forment et sont récoltées comme grains de mil ou de sorgho. Ces exemples montrent que les fleurs ne sont pas toujours colorées ni faciles à isoler."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que toute inflorescence est une fleur unique, ou que toute fleur possède de grands pétales colorés. Chez le néré, une tête ronde rassemble de nombreuses fleurs ; chez les céréales, les fleurs sont minuscules. Il faut donc chercher les unités florales avant de conclure sur leur type."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : une fleur est un organe de reproduction. On peut la décrire par ses sépales, ses pétales, ses étamines et son pistil. Elle est complète ou incomplète selon les parties présentes, et bisexuée ou unisexuée selon ses organes reproducteurs. Les fleurs peuvent être regroupées en inflorescences."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Les étamines sont les organes reproducteurs mâles. Leurs anthères produisent les grains de pollen.",
+   "question": "Quelle partie de la fleur produit les grains de pollen ?",
+   "reponses": [
+    "Le stigmate",
+    "L’anthère",
+    "L’ovaire"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une fleur complète possède les sépales, les pétales, les étamines et le pistil. Si un de ces ensembles manque, la fleur est incomplète.",
+   "question": "Quand dit-on qu’une fleur est complète ?",
+   "reponses": [
+    "Lorsqu’elle possède les quatre ensembles de pièces florales",
+    "Lorsqu’elle est grande et parfumée",
+    "Lorsqu’elle donne toujours un fruit"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une fleur bisexuée porte à la fois les organes mâles, les étamines, et l’organe femelle, le pistil.",
+   "question": "Une fleur qui porte des étamines et un pistil est dite :",
+   "reponses": [
+    "Incomplète",
+    "Unisexuée",
+    "Bisexuée"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La pollinisation correspond au transport du pollen d’une anthère jusqu’au stigmate. Elle précède la fécondation.",
+   "question": "Que désigne la pollinisation ?",
+   "reponses": [
+    "La transformation de l’ovaire en fruit",
+    "Le transport du pollen jusqu’au stigmate",
+    "La formation des sépales"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La tête ronde du néré est une inflorescence : elle rassemble de nombreuses petites fleurs. Il faut examiner une fleur de cette tête pour en décrire les parties.",
+   "question": "Que faut-il comprendre en observant la tête ronde du néré ?",
+   "reponses": [
+    "Elle regroupe de nombreuses fleurs",
+    "Elle est toujours une fleur unique",
+    "Elle est constituée uniquement de pétales"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "maths-6e-c16-l4",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélépipède rectangle et cube",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Construction de patrons",
+ "duree_min": 25,
+ "objectifs": [
+  "Déterminer les dimensions et le nombre des faces d’un parallélépipède rectangle et d’un cube.",
+  "Construire un patron en respectant les longueurs et une éventuelle échelle.",
+  "Vérifier si une disposition de faces peut être pliée pour former le solide."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Construction de patrons"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Parallélépipède rectangle et cube. Construire un patron permet de représenter un solide sur une feuille avant de le reconstituer par pliage. Pour réussir, il faut connaître les dimensions de ses faces, les placer correctement et vérifier que le pliage ne provoque ni chevauchement ni espace."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition — Un patron d’un solide est une figure plane constituée de toutes les faces de ce solide, accolées par certains côtés. En découpant le contour de la figure puis en pliant le long des côtés communs, on doit pouvoir reconstituer le solide sans superposer des faces. Les côtés communs du patron sont les lignes de pliage ; ils correspondent à des arêtes du solide. Les languettes éventuellement ajoutées pour coller un modèle en papier ne font pas partie du patron proprement dit."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés — Un parallélépipède rectangle, aussi appelé pavé droit, possède six faces rectangulaires. Si ses dimensions sont L, l et h, ses faces se répartissent en trois paires de rectangles identiques : deux faces L × l, deux faces L × h et deux faces l × h. Il a douze arêtes : quatre de longueur L, quatre de longueur l et quatre de longueur h, ainsi que huit sommets. Un cube est un cas particulier : ses six faces sont des carrés de même côté. Un patron valide contient chaque face une seule fois ; les côtés assemblés doivent avoir la même longueur et le pliage doit fermer le solide sans chevauchement."
+  },
+  {
+   "type": "formule",
+   "texte": "À l’échelle 1:n, chaque longueur dessinée est la longueur réelle divisée par n. Ainsi, à l’échelle 1:2, 8 cm dans la réalité deviennent 8 ÷ 2 = 4 cm sur le dessin. Toutes les dimensions doivent être réduites dans la même proportion."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer les trois dimensions du solide et choisir une échelle adaptée à la feuille. Convertir chaque dimension si le dessin n’est pas à l’échelle 1:1.",
+    "2. Dessiner une première face, généralement un rectangle L × l, avec la règle et l’équerre. Inscrire ou vérifier ses dimensions avant d’ajouter les autres faces.",
+    "3. Sur chacun des deux côtés de longueur L, construire un rectangle L × h. Sur chacun des deux côtés de longueur l, construire un rectangle l × h. Les quatre faces latérales entourent ainsi la première face.",
+    "4. Sur le côté libre de longueur L d’un rectangle L × h, ajouter la deuxième face L × l. On obtient six faces au total.",
+    "5. Contrôler les dimensions des côtés communs : chaque rectangle doit être joint à un côté de même longueur. Vérifier également que les six faces sont présentes et qu’elles ne se recouvrent pas sur le dessin.",
+    "6. Découper mentalement le patron et imaginer le pliage, ou réaliser un modèle en papier. Chaque face doit prendre sa place et le solide doit se fermer."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Construire un patron d’un parallélépipède rectangle de dimensions 8 cm, 5 cm et 3 cm, à l’échelle 1:2. Les longueurs dessinées sont : 8 ÷ 2 = 4 cm, 5 ÷ 2 = 2,5 cm et 3 ÷ 2 = 1,5 cm. On trace d’abord un rectangle de 4 cm sur 2,5 cm. Sur ses deux côtés de 4 cm, on construit deux rectangles de 4 cm sur 1,5 cm. Sur ses deux côtés de 2,5 cm, on construit deux rectangles de 2,5 cm sur 1,5 cm. Enfin, on attache un deuxième rectangle de 4 cm sur 2,5 cm au côté libre de 4 cm de l’un des rectangles latéraux de 4 cm sur 1,5 cm. Vérification : il y a 2 + 2 + 2 = 6 faces, et les côtés assemblés ont des longueurs égales. Le patron peut être plié en pavé droit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Construire un patron d’un cube d’arête 6 cm à l’échelle 1:3. Le côté de chaque carré sur le dessin mesure 6 ÷ 3 = 2 cm. On trace quatre carrés de 2 cm de côté alignés en une bande. On ajoute un carré au-dessus du deuxième carré de la bande et un autre au-dessous de ce même carré. Le patron comprend bien 4 + 1 + 1 = 6 carrés identiques. La bande mesure 4 × 2 = 8 cm de long ; l’ensemble s’étend sur 2 + 2 + 2 = 6 cm en hauteur. Au pliage, les quatre carrés de la bande forment les faces autour du cube et les deux autres ferment le haut et le bas."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Vérifier une proposition pour un pavé droit de dimensions 6 cm, 4 cm et 2 cm. Un élève dessine deux rectangles 6 × 4 et quatre rectangles 6 × 2. Il a dessiné six rectangles, mais la proposition est fausse : les faces attendues sont deux rectangles 6 × 4, deux rectangles 6 × 2 et deux rectangles 4 × 2. Il manque donc les deux faces 4 × 2 et il y a deux faces 6 × 2 en trop. Compter six formes ne suffit pas : leurs dimensions doivent aussi correspondre aux six faces du solide."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent — Dessiner les six faces avec les bonnes dimensions ne garantit pas à lui seul un patron. Si deux faces sont placées du même côté d’une face centrale, elles peuvent se recouvrir au pliage. De plus, on ne peut pas joindre un côté de 4 cm à un côté de 3 cm : les longueurs doivent coïncider. Avant de découper, il faut donc contrôler les côtés communs et imaginer le pliage de chaque face."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un pavé droit a trois paires de faces rectangulaires identiques ; un cube a six faces carrées identiques. Un patron comporte les six faces, avec des côtés communs de même longueur. Pour le construire, on respecte les dimensions, on choisit une échelle si nécessaire, puis on vérifie le pliage sans chevauchement."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un cube possède six faces carrées identiques. La bonne réponse est donc 6.",
+   "question": "Combien de faces compte le patron d’un cube ?",
+   "reponses": [
+    "4 faces",
+    "6 faces",
+    "8 faces"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les trois paires de faces mesurent respectivement 7 × 4, 7 × 2 et 4 × 2. La réponse correcte est la troisième.",
+   "question": "Quelles sont les dimensions des faces d’un pavé droit de dimensions 7 cm, 4 cm et 2 cm ?",
+   "reponses": [
+    "Six rectangles de 7 × 4 cm",
+    "Deux rectangles de 7 × 4 cm et quatre de 7 × 2 cm",
+    "Deux rectangles de 7 × 4 cm, deux de 7 × 2 cm et deux de 4 × 2 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "À l’échelle 1:2, on divise chaque longueur réelle par 2 : 10 ÷ 2 = 5, 5 ÷ 2 = 2,5 et 4 ÷ 2 = 2. La première réponse est exacte.",
+   "question": "Un pavé droit de dimensions 10 cm, 5 cm et 4 cm est dessiné à l’échelle 1:2. Quelles dimensions utilise-t-on sur le dessin ?",
+   "reponses": [
+    "5 cm, 2,5 cm et 2 cm",
+    "20 cm, 10 cm et 8 cm",
+    "10 cm, 2,5 cm et 4 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Deux faces ne peuvent être jointes que par des côtés de même longueur. Le côté de 5 cm doit donc être relié à un côté de 5 cm.",
+   "question": "Sur un patron, un côté de 5 cm doit être assemblé à quel côté ?",
+   "reponses": [
+    "À un côté de 3 cm",
+    "À un côté de 5 cm",
+    "À n’importe quel côté"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le nombre de faces et leurs dimensions sont nécessaires, mais il faut aussi vérifier le pliage. Un patron doit se refermer sans espace ni chevauchement : la troisième réponse énonce ce contrôle complet.",
+   "question": "Quel contrôle permet de vérifier qu’une disposition de six faces est un patron valide ?",
+   "reponses": [
+    "Vérifier seulement que le dessin tient sur la feuille",
+    "Compter les six faces sans examiner leurs côtés",
+    "Vérifier les côtés assemblés et imaginer un pliage sans chevauchement"
+   ]
+  }
+ ]
+}

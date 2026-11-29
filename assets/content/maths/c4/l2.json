@@ -1,0 +1,132 @@
+{
+ "id": "maths-6e-c4-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogrammes particuliers et trapèze",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le carré",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir le carré et énoncer ses propriétés.",
+  "Utiliser les critères de reconnaissance du carré.",
+  "Rédiger une démonstration simple et justifiée.",
+  "Calculer le périmètre d’un carré et construire un carré à partir d’un côté."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le carré"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélogrammes particuliers et trapèze. Le carré est un quadrilatère particulier : il réunit les propriétés du rectangle et celles du losange. Pour l’étudier, on distingue sa définition, ses propriétés et les critères qui permettent de le reconnaître ou de le construire."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un carré est un quadrilatère qui possède quatre côtés de même longueur et quatre angles droits. On nomme généralement ses sommets dans l’ordre A, B, C, D. Ses côtés sont alors [AB], [BC], [CD] et [DA], et ses diagonales sont [AC] et [BD]. Ainsi, pour établir directement qu’un quadrilatère est un carré, il faut vérifier l’égalité de ses quatre côtés et la présence de quatre angles droits. Les deux conditions font partie de la définition."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés du carré ABCD"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Les quatre côtés sont égaux : AB = BC = CD = DA. Les côtés opposés sont parallèles : (AB) // (CD) et (BC) // (AD). Les quatre angles sont droits.",
+    "Les diagonales ont la même longueur : AC = BD. Elles se coupent en leur milieu. Si O est leur point d’intersection, alors AO = OC et BO = OD.",
+    "Les diagonales sont perpendiculaires : (AC) ⟂ (BD). Elles partagent aussi les angles du carré en deux angles de même mesure.",
+    "Un carré est à la fois un rectangle et un losange. Il possède donc les propriétés de ces deux quadrilatères particuliers."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Critères de reconnaissance. Il n’est pas toujours nécessaire de contrôler séparément les quatre côtés et les quatre angles. Si l’on sait déjà qu’un quadrilatère est un rectangle, il suffit de vérifier que deux côtés consécutifs ont la même longueur pour conclure que c’est un carré. En effet, les angles du rectangle sont droits et ses côtés opposés sont égaux : l’égalité de deux côtés voisins entraîne alors l’égalité des quatre côtés. Si l’on sait qu’un quadrilatère est un losange, il suffit de vérifier qu’il possède un angle droit : ses côtés sont déjà égaux et ses angles sont alors droits. Enfin, pour un parallélogramme, on peut établir que ses diagonales sont à la fois égales et perpendiculaires : il est alors rectangle et losange, donc carré."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour démontrer qu’un quadrilatère est un carré"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer la nature connue de la figure : quadrilatère quelconque, rectangle, losange ou parallélogramme. Ne pas utiliser une propriété avant d’avoir établi que la figure correspondante possède bien cette nature.",
+    "Choisir le critère le plus court. Pour un rectangle, rechercher l’égalité de deux côtés consécutifs ; pour un losange, rechercher un angle droit ; pour un parallélogramme, examiner les deux diagonales.",
+    "Écrire les données utiles avec des notations précises, par exemple AB = BC ou AC = BD, et nommer le ou les angles droits.",
+    "Appliquer le critère, puis rédiger une conclusion explicite : « Donc ABCD est un carré. » Pour une construction, tracer d’abord un côté, construire les perpendiculaires nécessaires, reporter la longueur du côté au compas, puis relier les sommets."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. On donne un quadrilatère ABCD tel que AB = BC = CD = DA = 4,5 cm et que l’angle DAB mesure 90°. Montrer que ABCD est un carré, puis calculer son périmètre. Les quatre côtés étant égaux, ABCD est un losange. Ce losange possède un angle droit ; c’est donc aussi un rectangle. Il est ainsi à la fois losange et rectangle, donc ABCD est un carré. Son périmètre vaut 4 × 4,5 = 18 cm. On peut aussi additionner les quatre côtés : 4,5 + 4,5 + 4,5 + 4,5 = 18 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. EFGH est un rectangle tel que EF = 6,2 cm et FG = 6,2 cm. Démontrer qu’il est carré et calculer son périmètre. Comme EFGH est un rectangle, ses quatre angles sont droits et ses côtés opposés sont égaux : EF = GH et FG = EH. Or EF = FG = 6,2 cm. On obtient donc EF = FG = GH = EH = 6,2 cm. EFGH a quatre côtés égaux et quatre angles droits : c’est un carré. Son périmètre est 4 × 6,2 = 24,8 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. KLMN est un parallélogramme. Ses diagonales [KM] et [LN] se coupent en O ; on sait que KM = LN = 8 cm et que (KM) ⟂ (LN). Montrer que KLMN est un carré. Dans un parallélogramme, les diagonales se coupent en leur milieu : KO = OM = 8 ÷ 2 = 4 cm et LO = ON = 8 ÷ 2 = 4 cm. De plus, les diagonales sont égales et perpendiculaires. Un parallélogramme dont les diagonales sont égales est un rectangle ; un parallélogramme dont les diagonales sont perpendiculaires est un losange. KLMN est donc à la fois rectangle et losange : c’est un carré."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Des diagonales égales ne suffisent pas, à elles seules, à prouver qu’un quadrilatère est un carré. Un rectangle de côtés 6 cm et 4 cm a des diagonales égales, mais ses côtés consécutifs ne sont pas égaux : ce n’est pas un carré. Il faut toujours utiliser le critère complet et vérifier la nature de départ de la figure."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un carré a quatre côtés égaux et quatre angles droits. Ses côtés opposés sont parallèles ; ses diagonales sont égales, perpendiculaires et se coupent en leur milieu. Pour reconnaître un carré, on peut partir d’un rectangle, d’un losange ou d’un parallélogramme, à condition d’appliquer le critère adapté. Le périmètre d’un carré de côté c est P = 4 × c."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse b est correcte : la définition exige quatre côtés de même longueur et quatre angles droits. Une seule de ces conditions ne suffit pas.",
+   "question": "Quelle condition définit un carré ?",
+   "reponses": [
+    "Il a seulement quatre côtés égaux.",
+    "Il a quatre côtés égaux et quatre angles droits.",
+    "Il a seulement quatre angles droits."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse a est correcte. Un rectangle possède déjà quatre angles droits et des côtés opposés égaux. Si deux côtés consécutifs sont égaux, ses quatre côtés sont égaux : c’est donc un carré.",
+   "question": "ABCD est un rectangle et AB = BC. Que peut-on conclure ?",
+   "reponses": [
+    "ABCD est un carré.",
+    "ABCD est nécessairement un losange non carré.",
+    "On ne peut rien conclure, même sur ses angles."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse c est correcte : les diagonales d’un carré se coupent en leur milieu. Avec O comme point d’intersection, on a AO = OC et BO = OD.",
+   "question": "Si O est l’intersection des diagonales d’un carré ABCD, quelle égalité est toujours vraie ?",
+   "reponses": [
+    "AO = BO uniquement.",
+    "AC est plus longue que BD.",
+    "AO = OC et BO = OD."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse b est correcte. Les diagonales égales caractérisent ici un rectangle si le quadrilatère est déjà un parallélogramme, mais ne prouvent pas que ses côtés consécutifs sont égaux. Le rectangle de côtés 6 cm et 4 cm est un contre-exemple.",
+   "question": "Un rectangle a des diagonales égales. Cela suffit-il pour affirmer qu’il est carré ?",
+   "reponses": [
+    "Oui, car tout rectangle est un carré.",
+    "Non, il faut aussi établir l’égalité de deux côtés consécutifs.",
+    "Oui, car les diagonales égales sont toujours perpendiculaires."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse a est correcte. Dans un parallélogramme, des diagonales égales permettent de conclure qu’il est rectangle, et des diagonales perpendiculaires qu’il est losange. Il est alors les deux à la fois, donc carré.",
+   "question": "Un parallélogramme a des diagonales égales et perpendiculaires. Quelle est sa nature ?",
+   "reponses": [
+    "C’est un carré.",
+    "C’est seulement un rectangle.",
+    "C’est nécessairement un trapèze non parallélogramme."
+   ]
+  }
+ ]
+}

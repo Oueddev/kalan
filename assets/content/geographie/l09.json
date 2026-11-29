@@ -1,0 +1,166 @@
+{
+ "id": "geographie-6e-09",
+ "matiere": "Géographie",
+ "partie": "La Terre et son repérage",
+ "chapitre": "La Terre et son repérage",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les mouvements de la Terre et leurs conséquences",
+ "duree_min": 55,
+ "objectifs": [
+  "Décrire la rotation et la révolution de la Terre et expliquer leurs principales conséquences.",
+  "Utiliser l’équateur, les parallèles et les méridiens pour comprendre les coordonnées géographiques.",
+  "Localiser le Burkina Faso et quelques villes à l’aide de coordonnées et d’une carte.",
+  "Lire un climatogramme en distinguant températures, précipitations et saisons."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La Terre et son repérage"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre est une planète presque sphérique qui se déplace dans l’espace. Elle effectue deux mouvements principaux : elle tourne sur elle-même, c’est la rotation, et elle tourne autour du Soleil, c’est la révolution. Ces mouvements, associés à l’inclinaison de son axe, expliquent l’alternance du jour et de la nuit et une partie des variations saisonnières. Pour étudier ces phénomènes et situer les lieux, les géographes utilisent le globe, les cartes et les coordonnées géographiques."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Se repérer sur la Terre"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le globe terrestre est une représentation réduite de la Terre. Son axe imaginaire traverse le pôle Nord et le pôle Sud. L’équateur partage le globe en deux hémisphères : Nord et Sud. Les parallèles sont des cercles imaginaires parallèles à l’équateur ; ils servent à mesurer la latitude, exprimée en degrés au nord ou au sud de l’équateur. Les méridiens relient les deux pôles ; ils servent à mesurer la longitude, en degrés à l’est ou à l’ouest du méridien de Greenwich, choisi comme origine."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La latitude et la longitude d’un lieu forment ses coordonnées géographiques. Elles se lisent dans cet ordre : latitude, puis longitude. Elles permettent de retrouver une position précise sur un globe ou une carte quadrillée. Le Burkina Faso se situe en Afrique de l’Ouest, entre environ 9°20′ et 15°05′ de latitude Nord, et 5°30′ de longitude Ouest et 2°20′ de longitude Est. Il est donc entièrement au nord de l’équateur et dans la zone intertropicale. Ouagadougou, la capitale, se trouve vers 12°22′ Nord et 1°32′ Ouest."
+  },
+  {
+   "type": "titre",
+   "texte": "2. La rotation de la Terre"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre tourne sur elle-même d’ouest en est autour de son axe. Elle accomplit un tour en environ 24 heures. À tout moment, la moitié de la Terre éclairée par le Soleil connaît le jour ; l’autre moitié connaît la nuit. Comme notre région tourne vers la lumière, le Soleil paraît se lever à l’est et se coucher à l’ouest. Ce déplacement apparent du Soleil ne signifie donc pas que celui-ci tourne chaque jour autour de la Terre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La rotation explique aussi les différences d’heure d’un endroit à l’autre : les lieux situés plus à l’est voient le Soleil arriver plus tôt que ceux situés à l’ouest. En théorie, 15° de longitude correspondent à environ une heure de décalage solaire. Le Burkina Faso adopte l’heure UTC, sans changement d’heure saisonnier. Les écarts de longitude à l’intérieur du pays peuvent produire une petite différence d’heure solaire, mais les habitants suivent la même heure officielle sur tout le territoire."
+  },
+  {
+   "type": "titre",
+   "texte": "3. La révolution et les saisons"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre accomplit une révolution autour du Soleil en environ 365 jours et 6 heures, soit une année. Les heures supplémentaires s’accumulent ; on ajoute généralement un jour au mois de février tous les quatre ans : c’est l’année bissextile. Pendant cette révolution, l’axe terrestre reste incliné d’environ 23,5° par rapport à la verticale du plan de l’orbite. Chaque hémisphère reçoit ainsi, au cours de l’année, des rayons plus ou moins directs et connaît des durées d’éclairement différentes. Cette combinaison produit les saisons dans les régions tempérées. Les saisons sont inversées entre les deux hémisphères."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso est proche de l’équateur et se trouve entre l’équateur et le tropique du Cancer. On n’y distingue pas quatre saisons tempérées nettement marquées. On parle surtout d’une saison sèche et d’une saison des pluies, dont les dates et la durée varient selon les régions et les années. La saison des pluies est généralement plus longue et les précipitations plus abondantes dans le Sud-Ouest que dans le Nord. À Ouagadougou, elle s’étend souvent de mai à octobre ; dans le Nord, son début est fréquemment plus tardif et sa durée plus courte. Les pluies sont liées notamment au déplacement saisonnier de la zone de convergence intertropicale et aux vents humides venant du golfe de Guinée."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une carte"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une carte, procédez dans l’ordre. Repérez d’abord son titre pour connaître le sujet et l’espace représenté. Consultez ensuite la légende : elle explique les couleurs, les signes et les figurés. Vérifiez l’orientation ; si le nord n’est pas indiqué autrement, il se trouve en haut de la carte. Utilisez enfin l’échelle pour estimer les distances. Pour localiser un lieu, repérez ses coordonnées : cherchez d’abord son parallèle de latitude, puis son méridien de longitude. Sur une carte du Burkina Faso, on peut ainsi situer Ouagadougou au centre du pays et Bobo-Dioulasso plus au sud-ouest."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme présente, mois par mois, les précipitations et les températures moyennes d’une station. Lisez son titre et vérifiez le nom du lieu et la période étudiée. Les précipitations sont souvent représentées par des barres, en millimètres, et les températures par une courbe, en degrés Celsius ; contrôlez les unités et les axes avant de lire les valeurs. Repérez les mois les plus pluvieux et les plus secs, puis les mois les plus chauds et les plus frais. Pour calculer le total annuel de pluie, additionnez les précipitations mensuelles. Pour connaître l’amplitude thermique annuelle, soustrayez la température moyenne du mois le plus frais de celle du mois le plus chaud. Ne confondez pas une température élevée avec une forte quantité de pluie."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple localisé 1 — Ouagadougou"
+  },
+  {
+   "type": "exemple",
+   "texte": "Sur une carte de l’Afrique, les coordonnées approximatives de Ouagadougou (12°22′ N, 1°32′ O) la placent au Burkina Faso, au nord de l’équateur et légèrement à l’ouest du méridien de Greenwich. Un climatogramme de la station montre habituellement une longue période sèche, approximativement de novembre à avril, puis des pluies concentrées surtout entre mai et octobre, avec un maximum en saison humide. Les normales climatiques varient selon la période retenue ; les précipitations annuelles sont de l’ordre de 800 mm. La courbe des températures indique généralement des mois plus chauds avant les pluies et des températures plus modérées en décembre et janvier."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple localisé 2 — Bobo-Dioulasso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Bobo-Dioulasso se situe vers 11°11′ N et 4°18′ O, au sud-ouest du Burkina Faso. En comparant son climatogramme à celui de Ouagadougou, on observe généralement une saison des pluies plus abondante et un total annuel de précipitations souvent proche de 1 000 mm. Ces valeurs sont des ordres de grandeur : elles changent avec les années et les normales utilisées. Cet exemple montre qu’un même pays peut présenter des différences climatiques régionales, notamment entre le Sud-Ouest plus arrosé et le Nord plus sec."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Il est faux d’expliquer les saisons par un rapprochement de la Terre avec le Soleil. Elles sont dues principalement à l’inclinaison de l’axe terrestre pendant la révolution. Au Burkina Faso, l’alternance saison sèche-saison des pluies dépend aussi fortement de la circulation des vents et du déplacement de la zone de convergence intertropicale. Autre confusion à éviter : la latitude se mesure depuis l’équateur, tandis que la longitude se mesure depuis Greenwich."
+  },
+  {
+   "type": "attention",
+   "texte": "Encadré À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "La rotation de la Terre sur elle-même, en environ 24 heures, provoque l’alternance du jour et de la nuit et contribue aux différences d’heure. La révolution autour du Soleil dure environ 365 jours et 6 heures. Avec l’inclinaison de l’axe terrestre, elle explique les saisons. Un lieu se repère grâce à sa latitude et à sa longitude. Le Burkina Faso est situé en Afrique de l’Ouest, dans l’hémisphère Nord et la zone intertropicale ; son climat connaît principalement une saison sèche et une saison des pluies."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La latitude se mesure à partir de l’équateur, au nord ou au sud. La longitude se mesure à partir du méridien de Greenwich.",
+   "question": "Quelle coordonnée indique la distance d’un lieu au nord ou au sud de l’équateur ?",
+   "reponses": [
+    "La longitude",
+    "La latitude",
+    "L’échelle"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La rotation est le mouvement de la Terre sur elle-même. Elle dure environ 24 heures et provoque l’alternance du jour et de la nuit.",
+   "question": "Quel mouvement de la Terre explique l’alternance du jour et de la nuit ?",
+   "reponses": [
+    "La révolution autour du Soleil",
+    "Le déplacement des saisons",
+    "La rotation sur son axe"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le Burkina Faso est entièrement au nord de l’équateur et se trouve dans la zone intertropicale, entre l’équateur et le tropique du Cancer.",
+   "question": "Dans quelle zone se trouve le Burkina Faso ?",
+   "reponses": [
+    "Dans la zone intertropicale, au nord de l’équateur",
+    "Dans l’hémisphère Sud",
+    "Dans la zone polaire Nord"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sur un climatogramme, les précipitations sont généralement en millimètres et les températures en degrés Celsius. Il faut vérifier les axes et les unités.",
+   "question": "Que faut-il faire avant de lire une valeur sur un climatogramme ?",
+   "reponses": [
+    "Additionner les températures de tous les mois",
+    "Vérifier les axes et les unités",
+    "Lire seulement le titre"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "L’inclinaison de l’axe terrestre combinée à la révolution autour du Soleil explique les saisons ; elles ne sont pas causées par la distance seule.",
+   "question": "Quelle explication des saisons est correcte ?",
+   "reponses": [
+    "La Terre est toujours plus proche du Soleil en été",
+    "La rotation de la Terre les provoque seule",
+    "L’inclinaison de l’axe et la révolution autour du Soleil les expliquent"
+   ]
+  }
+ ]
+}

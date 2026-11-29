@@ -1,0 +1,160 @@
+{
+ "id": "svt-6e-01",
+ "matiere": "SVT",
+ "partie": "L'appareil végétatif",
+ "chapitre": "L'appareil végétatif",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Définition et description de l'appareil végétatif",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir l’appareil végétatif.",
+  "Identifier la racine, la tige et les feuilles.",
+  "Expliquer les rôles principaux de ces organes.",
+  "Observer et décrire une plante du milieu burkinabè."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Définition et description de l'appareil végétatif"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : L'appareil végétatif"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : définir l’appareil végétatif ; reconnaître et décrire ses principaux organes ; expliquer leurs rôles essentiels ; observer une plante en utilisant une méthode simple et rigoureuse."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une plante est généralement constituée de plusieurs organes qui n’ont pas tous la même forme ni le même rôle. L’appareil végétatif est l’ensemble des organes qui assurent principalement la vie et la croissance de la plante. Chez les plantes à fleurs que nous étudions, il comprend la racine, la tige et les feuilles. Ces organes permettent notamment à la plante de se fixer dans son milieu, de se nourrir et de grandir. Ils sont présents chez le karité, le néré, le mil et le sorgho, même si leur aspect diffère."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les fleurs, les fruits et les graines ne font pas partie de l’appareil végétatif. Ils appartiennent à l’appareil reproducteur, car ils interviennent dans la reproduction et la formation de nouvelles plantes. Ainsi, sur un plant de mil, les racines, la tige et les feuilles forment l’appareil végétatif ; l’épi et les grains participent à la reproduction."
+  },
+  {
+   "type": "titre",
+   "texte": "Description organisée des organes"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La racine est généralement la partie souterraine de la plante. Elle se développe dans le sol et porte parfois de petites ramifications. On distingue, selon les plantes, une racine principale bien visible, appelée racine pivotante, et un ensemble de racines fines de taille voisine, appelé système fasciculé. Les racines sont souvent dépourvues de feuilles et de bourgeons. Leur extrémité est fragile ; de petites zones absorbantes, parfois munies de poils très fins, permettent des échanges avec le sol.",
+    "La tige porte les feuilles et, lorsqu’il y en a, les fleurs et les fruits. Elle peut être molle et verte, comme chez le jeune mil, ou dure et ligneuse, comme le tronc du karité. Sur une tige, les points où s’attachent les feuilles sont les nœuds ; les portions entre deux nœuds sont les entre-nœuds. Une tige peut être dressée, rampante ou ramifiée. Les branches sont des prolongements de la tige.",
+    "La feuille est généralement attachée à la tige par un pétiole. Sa partie élargie et aplatie est le limbe. Des nervures, visibles sur le limbe, le parcourent et se rejoignent selon une disposition qui varie d’une plante à l’autre. Certaines feuilles sont larges, d’autres longues et étroites. Une feuille peut être simple, avec un seul limbe, ou composée de plusieurs petites parties appelées folioles."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les plantes n’ont pas toutes des appareils végétatifs identiques. La taille, la forme et la dureté des organes changent selon l’espèce et l’âge de la plante. Un arbre possède une tige principale épaisse et durable, alors qu’une céréale annuelle a une tige plus fine qui sèche après son cycle de développement. Il ne faut donc pas reconnaître un organe uniquement par sa taille ou sa couleur : sa position et ses caractères comptent aussi."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés et rôles de l’appareil végétatif"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Les racines fixent la plante dans le sol. Elles prélèvent dans le sol l’eau et les sels minéraux nécessaires à la croissance. Certaines racines peuvent aussi stocker des réserves, mais cette fonction ne se remarque pas chez toutes les plantes.",
+    "La tige soutient les feuilles et les place souvent à la lumière. Elle relie les différentes parties de la plante. À l’intérieur, des conduits transportent l’eau et les sels minéraux des racines vers les feuilles, ainsi que des substances fabriquées par les feuilles vers d’autres organes.",
+    "Les feuilles captent la lumière et participent à la fabrication de matière nécessaire à la croissance. Cette fabrication, appelée photosynthèse, se déroule principalement dans les parties vertes de la feuille. Les feuilles permettent aussi des échanges gazeux avec l’air et la perte d’une partie de l’eau sous forme de vapeur."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces rôles sont liés les uns aux autres : une racine qui prélève l’eau aide à alimenter la tige et les feuilles ; la tige soutient ces feuilles ; les feuilles produisent des substances utiles à la plante. Une plante a besoin d’eau, d’air, de lumière et de sels minéraux pour bien se développer. Elle peut cependant survivre quelque temps avec certains organes abîmés, mais une atteinte grave ou prolongée à ses racines, sa tige ou ses feuilles peut ralentir sa croissance ou la faire mourir."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’observation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire correctement une plante, il faut observer les organes sans les confondre. On peut utiliser une plante entière déjà arrachée, une jeune plante cultivée ou une plante observée dans son milieu. Il faut éviter d’abîmer inutilement les plantes, surtout les arbres et les cultures. Pour une jeune plante, demander l’autorisation avant de la prélever et choisir un spécimen qui ne compromet pas une récolte."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Observer d’abord la plante entière : est-elle petite ou grande, herbacée ou ligneuse, dressée ou ramifiée ? Noter le milieu où elle pousse, par exemple un champ, un jardin ou une savane.",
+    "Repérer la tige et les feuilles au-dessus du sol, puis la ou les racines sous le sol. Si une jeune plante est déterrée, dégager la terre doucement afin de conserver les racines. Les rincer avec précaution si nécessaire.",
+    "Examiner séparément chaque organe. Pour une racine, noter sa forme et ses ramifications ; pour la tige, sa consistance, ses nœuds et ses branches ; pour une feuille, la forme du limbe, le pétiole et les nervures.",
+    "Dessiner la plante en entier et légender les organes observés. Ajouter des détails si nécessaire. Le dessin doit respecter les proportions principales et distinguer les parties réellement vues des parties supposées.",
+    "Comparer les observations entre plantes et noter les ressemblances et les différences. Ne pas conclure qu’un organe manque simplement parce qu’il est caché : les racines, par exemple, sont souvent sous la terre."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Deux exemples décrits"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : le karité. Le karité est un arbre des savanes et des régions soudaniennes du Burkina Faso. Son appareil végétatif comprend des racines fixées dans le sol, un tronc ligneux et des branches portant des feuilles. Le tronc est épais et dur, contrairement à la tige souple d’une jeune céréale. Les feuilles sont portées par les branches et leur limbe est plus large que celui des feuilles de mil. La partie souterraine ancre l’arbre et absorbe l’eau et les sels minéraux ; le tronc soutient la ramure. Le karité peut perdre une partie de ses feuilles pendant la saison sèche : cette observation ne signifie pas que ses branches ou son tronc sont des racines. Les feuilles, les fleurs et les fruits sont des organes différents, même s’ils se trouvent sur les branches."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : le mil. Le mil est une céréale cultivée dans de nombreuses régions du Burkina Faso. Ses racines sont nombreuses et fines, généralement disposées en système fasciculé. Sa tige dressée est appelée chaume ; elle porte des feuilles longues et étroites, souvent attachées aux nœuds. Les nervures de ces feuilles sont surtout parallèles. Les racines puisent l’eau et les sels minéraux dans le sol, tandis que la tige soutient les feuilles et l’épi. Le sorgho présente aussi une tige dressée et des feuilles allongées ; il peut être plus haut et plus robuste selon la variété et les conditions de culture. Chez ces deux céréales, la tige n’est pas le grain : le grain se forme dans l’épi ou la panicule et appartient à la partie reproductrice."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que tout ce qui est vert est une feuille et que tout ce qui est au-dessus du sol est une tige. Une tige peut être verte, et une feuille se reconnaît notamment à son limbe et à son insertion sur la tige. Autre confusion à éviter : les racines ne sont pas les fruits ni les graines. Pour identifier un organe, on examine sa forme, sa position et son attache à la plante."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : l’appareil végétatif comprend la racine, la tige et les feuilles. Les racines fixent la plante et prélèvent l’eau et les sels minéraux ; la tige soutient les organes et participe au transport ; les feuilles captent la lumière et fabriquent des substances utiles. La forme de ces organes varie selon les plantes : le karité possède un tronc ligneux, tandis que le mil et le sorgho ont des tiges dressées et des feuilles allongées. Les fleurs, les fruits et les graines appartiennent à l’appareil reproducteur."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La racine, la tige et les feuilles constituent l’appareil végétatif ; fleurs, fruits et graines participent à la reproduction.",
+   "question": "Quels organes forment principalement l’appareil végétatif d’une plante à fleurs ?",
+   "reponses": [
+    "Les fleurs, les fruits et les graines",
+    "La racine, la tige et les feuilles",
+    "Les graines, les racines et les fleurs"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les racines fixent la plante dans le sol et absorbent l’eau et les sels minéraux.",
+   "question": "Quel est l’un des rôles essentiels des racines ?",
+   "reponses": [
+    "Fixer la plante et prélever l’eau du sol",
+    "Fabriquer les graines dans les feuilles",
+    "Attirer les insectes avec leurs couleurs"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le limbe est la partie élargie et aplatie de la feuille ; les nervures le parcourent.",
+   "question": "Comment appelle-t-on la partie élargie et aplatie d’une feuille ?",
+   "reponses": [
+    "Le nœud",
+    "L’entre-nœud",
+    "Le limbe"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le karité est un arbre ligneux : son tronc dur soutient les branches et les feuilles.",
+   "question": "Quel organe forme le tronc du karité ?",
+   "reponses": [
+    "Une racine aérienne",
+    "Une tige ligneuse",
+    "Une feuille élargie"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Chez le mil, les feuilles sont longues et étroites, tandis que les racines sont nombreuses et fines.",
+   "question": "Quelle description correspond aux feuilles du mil ?",
+   "reponses": [
+    "Elles sont longues et étroites",
+    "Elles forment le tronc ligneux",
+    "Elles sont toutes souterraines"
+   ]
+  }
+ ]
+}

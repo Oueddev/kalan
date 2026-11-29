@@ -1,0 +1,131 @@
+{
+ "id": "maths-6e-c2-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Angles",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Vocabulaire des angles",
+ "duree_min": 15,
+ "objectifs": [
+  "Identifier le sommet et les côtés d’un angle.",
+  "Nommer correctement un angle à l’aide de trois lettres.",
+  "Classer des angles à partir de leur mesure en degrés.",
+  "Utiliser la propriété des angles adjacents qui forment un angle plat."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Vocabulaire des angles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Angles. Pour décrire une figure, il faut savoir nommer un angle, reconnaître ses éléments et employer correctement le vocabulaire de sa mesure. La longueur des traits dessinés ne suffit pas à déterminer un angle : c’est l’ouverture entre ses côtés qui compte."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un angle est une figure formée par deux demi-droites de même origine. Cette origine est le sommet de l’angle ; les deux demi-droites en sont les côtés. L’ouverture comprise entre les côtés caractérise l’angle. Par exemple, si les demi-droites [OA) et [OB) ont la même origine O, elles forment un angle de sommet O et de côtés [OA) et [OB)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour nommer un angle à l’aide de trois points, la lettre du sommet s’écrit toujours au milieu. L’angle formé par [OA) et [OB) se note ∠AOB ou ∠BOA : dans les deux écritures, le sommet est O. On peut aussi le désigner par la lettre de son sommet, ∠O, si aucun autre angle de sommet O ne risque d’être confondu avec lui. Dans une figure où plusieurs angles ont le même sommet, la notation à trois lettres est préférable."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Mesure et classement. La mesure d’un angle s’exprime en degrés, dont le symbole est °. On écrit, par exemple, m(∠AOB) = 42°. Un angle nul mesure 0° ; un angle aigu vérifie 0° < m < 90° ; un angle droit mesure 90° ; un angle obtus vérifie 90° < m < 180° ; un angle plat mesure 180°. Un angle rentrant a une mesure supérieure à 180° et inférieure à 360°. Un tour complet mesure 360°. Les signes < et > indiquent ici une comparaison stricte : 90° n’est donc ni aigu ni obtus, mais droit."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "Deux angles ont le même sommet lorsque leurs sommets sont le même point. Ils ne sont pas nécessairement égaux : leurs côtés peuvent former des ouvertures différentes.",
+    "La mesure d’un angle ne dépend pas de la longueur dessinée de ses côtés. Si l’on prolonge un côté sans changer son origine ni sa direction, l’ouverture et la mesure de l’angle restent les mêmes.",
+    "Deux angles sont adjacents s’ils ont le même sommet, un côté commun et des intérieurs qui ne se recouvrent pas. Le côté commun les sépare.",
+    "Lorsque deux angles adjacents forment ensemble un angle plat, la somme de leurs mesures vaut 180°. Cette propriété permet de calculer la mesure manquante.",
+    "Des côtés opposés sont deux demi-droites de même origine qui sont situées sur une même droite et vont dans des directions contraires. Elles délimitent un angle plat de 180°."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode : nommer, classer ou déterminer un angle",
+   "items": [
+    "Repérer les deux demi-droites qui forment l’angle et leur origine commune. Cette origine est son sommet.",
+    "Lire les lettres indiquées sur les côtés. Pour écrire le nom avec trois lettres, placer au milieu celle du sommet, puis placer les deux autres dans l’ordre des côtés.",
+    "Pour classer l’angle, relever sa mesure en degrés, puis la comparer aux limites 90°, 180° et 360°.",
+    "Pour trouver une mesure manquante sur une ligne droite, vérifier que les angles concernés sont adjacents et forment bien un angle plat, puis utiliser la somme de 180°."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Les demi-droites [BA) et [BC) ont pour origine commune B. Le sommet de l’angle est donc B ; ses côtés sont [BA) et [BC). En mettant B au milieu, on le nomme ∠ABC. En parcourant les côtés dans l’ordre inverse, on peut aussi écrire ∠CBA. Écrire ∠BAC serait incorrect pour désigner cet angle, car cette notation indique A comme sommet."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. On sait que m(∠RST) = 134°. On compare cette mesure à celles d’un angle droit et d’un angle plat : 90° < 134° < 180°. L’angle est donc obtus. La lettre du milieu dans ∠RST est S : son sommet est S. Sa mesure ne changerait pas si les côtés étaient dessinés plus longs ou plus courts, tant que leur direction reste la même."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Les points A, O et B sont alignés, et la demi-droite [OC) partage l’angle plat ∠AOB en deux angles adjacents. On connaît m(∠AOC) = 68°. Comme l’angle plat mesure 180°, on calcule la mesure de l’autre angle : 180° − 68° = 112°. Ainsi, m(∠COB) = 112°. Vérification : 68° + 112° = 180°. L’angle ∠COB est obtus, car 90° < 112° < 180°."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — Erreurs fréquentes. Dans ∠XYZ, le sommet est Y, et non X ou Z : la lettre du sommet est toujours au milieu. Ne confonds pas la longueur des côtés dessinés avec la mesure de l’angle. Un angle dont un côté est très long n’est pas nécessairement grand. Enfin, 90° est la mesure exacte d’un angle droit ; un angle de 89° est aigu et un angle de 91° est obtus."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un angle est formé de deux demi-droites de même origine. L’origine est le sommet ; les demi-droites sont les côtés. Dans une notation à trois lettres, le sommet est au milieu. La mesure s’exprime en degrés. Aigu : entre 0° et 90° ; droit : 90° ; obtus : entre 90° et 180° ; plat : 180°. Deux angles adjacents qui forment un angle plat ont des mesures dont la somme est 180°."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Dans ∠MNP, la lettre du milieu est N. Le sommet est donc N ; M et P désignent les points portés par les côtés.",
+   "question": "Quel est le sommet de l’angle ∠MNP ?",
+   "reponses": [
+    "M",
+    "N",
+    "P"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La mesure est exactement 90°. D’après la définition, un angle qui mesure 90° est un angle droit.",
+   "question": "Comment classe-t-on un angle de mesure 90° ?",
+   "reponses": [
+    "Angle droit",
+    "Angle aigu",
+    "Angle obtus"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On a 90° < 146° < 180°. La mesure est supérieure à celle d’un angle droit et inférieure à celle d’un angle plat : l’angle est obtus.",
+   "question": "Un angle mesure 146°. Quelle est sa nature ?",
+   "reponses": [
+    "Aigu",
+    "Droit",
+    "Obtus"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Deux angles adjacents ont le même sommet, un côté commun et des intérieurs qui ne se recouvrent pas. Le seul côté commun ne suffit donc pas à établir qu’ils sont adjacents.",
+   "question": "Quelle condition est nécessaire pour que deux angles soient adjacents ?",
+   "reponses": [
+    "Ils ont des sommets différents.",
+    "Ils ont le même sommet, un côté commun et des intérieurs sans recouvrement.",
+    "Ils ont la même mesure."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les deux angles forment ensemble l’angle plat, donc leurs mesures ont pour somme 180°. On calcule 180° − 58° = 122°. L’angle manquant mesure 122°.",
+   "question": "Deux angles adjacents forment un angle plat. L’un mesure 58°. Combien mesure l’autre ?",
+   "reponses": [
+    "122°",
+    "58°",
+    "180°"
+   ]
+  }
+ ]
+}

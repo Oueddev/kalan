@@ -1,0 +1,241 @@
+{
+ "id": "anglais-6e-18",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The simple past: different forms",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître le simple past et les expressions qui indiquent un temps passé terminé.",
+  "Former le passé des verbes réguliers et utiliser des verbes irréguliers courants.",
+  "Construire les formes affirmative, négative et interrogative avec des verbes d’action.",
+  "Employer correctement was et were avec le verbe be."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The simple past: different forms"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Dans cette leçon, nous apprenons à parler en anglais d’actions et de situations qui ont eu lieu et qui sont terminées dans le passé. Nous étudierons les formes affirmative, négative et interrogative du simple past, ainsi que les formes particulières du verbe be."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître une action terminée dans le passé et repérer quelques marqueurs de temps.",
+    "Former le simple past des verbes réguliers et connaître quelques verbes irréguliers courants.",
+    "Construire des phrases affirmatives, négatives et interrogatives avec did ou avec was et were.",
+    "Éviter de mettre le verbe au passé après did ou didn’t."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Quand utilise-t-on le simple past ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On emploie le simple past pour raconter une action passée et terminée. Le moment où elle s’est produite peut être précisé ou compris dans le contexte. On rencontre souvent les expressions yesterday (hier), last week (la semaine dernière), last year (l’année dernière), two days ago (il y a deux jours) ou in 2022 (en 2022). Ces expressions indiquent un temps passé terminé. En français, on traduit souvent le simple past par le passé composé ou l’imparfait selon le contexte ; il ne faut donc pas chercher une traduction française unique pour chaque forme anglaise."
+  },
+  {
+   "type": "titre",
+   "texte": "2. La règle : trois formes principales"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avec la plupart des verbes d’action, la phrase affirmative utilise le verbe au passé. Les verbes réguliers prennent généralement -ed. Les verbes irréguliers changent de forme : il faut apprendre leur forme passée. Pour former une négation ou une question, on utilise l’auxiliaire did, qui porte déjà l’indication du passé. Le verbe principal revient alors à sa forme de base, c’est-à-dire la forme du dictionnaire, sans to."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Construction",
+    "Exemple",
+    "Traduction"
+   ],
+   "lignes": [
+    [
+     "Affirmative",
+     "Sujet + verbe au passé",
+     "We played football.",
+     "Nous avons joué au football."
+    ],
+    [
+     "Négative",
+     "Sujet + did not / didn’t + verbe de base",
+     "We didn’t play football.",
+     "Nous n’avons pas joué au football."
+    ],
+    [
+     "Interrogative",
+     "Did + sujet + verbe de base ?",
+     "Did you play football?",
+     "As-tu joué au football ?"
+    ],
+    [
+     "Question avec mot interrogatif",
+     "Mot interrogatif + did + sujet + verbe de base ?",
+     "Where did they play?",
+     "Où ont-ils joué ?"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Former le passé des verbes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour un verbe régulier, on ajoute généralement -ed : work devient worked (travailler, a travaillé) et visit devient visited (visiter, a visité). Si le verbe se termine déjà par e, on ajoute seulement -d : live devient lived. Quand un verbe se termine par consonne + y, le y devient i avant -ed : study devient studied. Ces règles d’écriture aident à former le passé, mais il faut aussi s’entraîner à lire et à écrire les formes correctement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les verbes irréguliers ne prennent pas tous -ed. Leur forme passée doit être mémorisée. Voici quelques formes utiles : go devient went (aller, est allé), come devient came (venir, est venu), see devient saw (voir, a vu), eat devient ate (manger, a mangé), have devient had (avoir, a eu) et do devient did (faire, a fait). Dans une phrase affirmative, on écrit la forme passée. Dans une question avec did ou dans une négation avec didn’t, on revient à la forme de base : Did she go? et non Did she went?"
+  },
+  {
+   "type": "titre",
+   "texte": "4. Le cas particulier du verbe be"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le verbe be (être) ne se construit pas avec did dans ses formes négative et interrogative. Au passé, il a deux formes : was avec I, he, she et it ; were avec you, we et they. Pour nier, on ajoute not à was ou were. Pour poser une question, on place was ou were avant le sujet."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Construction",
+    "Exemple",
+    "Traduction"
+   ],
+   "lignes": [
+    [
+     "Affirmative",
+     "Sujet + was / were",
+     "She was at school.",
+     "Elle était à l’école."
+    ],
+    [
+     "Négative",
+     "Sujet + was not / were not",
+     "They were not tired.",
+     "Ils n’étaient pas fatigués."
+    ],
+    [
+     "Interrogative",
+     "Was / Were + sujet ?",
+     "Were you at home?",
+     "Étais-tu à la maison ?"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Was not peut se contracter en wasn’t et were not en weren’t. Les réponses courtes sont aussi fréquentes : Yes, I was. (Oui.) ; No, I wasn’t. (Non.) ; Yes, they were. (Oui.) ; No, they weren’t. (Non.) Pour une question avec un verbe d’action, on répond avec did ou didn’t : Yes, I did. ou No, I didn’t."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Méthode pour construire une phrase"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère le moment passé : yesterday, last Monday, two years ago, ou le contexte du récit.",
+    "Choisis le sujet, puis vérifie si le verbe est un verbe d’action ou le verbe be.",
+    "Pour une phrase affirmative avec un verbe d’action, écris sa forme passée : régulière en -ed ou forme irrégulière.",
+    "Pour une négation, écris sujet + didn’t + verbe de base. Pour une question, écris Did + sujet + verbe de base ?",
+    "Si le verbe est be, choisis was ou were selon le sujet ; n’ajoute pas did."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Observe aussi la différence entre une question fermée, à laquelle on peut répondre par yes ou no, et une question ouverte qui commence par un mot comme where (où), when (quand), what (quoi) ou why (pourquoi). Dans les deux cas, avec un verbe d’action, did est suivi du sujet puis du verbe de base. Dans une question avec be, was ou were se place directement avant le sujet."
+  },
+  {
+   "type": "titre",
+   "texte": "6. Trois exemples commentés"
+  },
+  {
+   "type": "exemple",
+   "texte": "English: Awa visited her grandmother last Sunday. Traduction : Awa a rendu visite à sa grand-mère dimanche dernier. Commentaire : visited est le passé régulier de visit ; on ajoute -ed. L’expression last Sunday précise que l’action est terminée et située dans le passé."
+  },
+  {
+   "type": "exemple",
+   "texte": "English: The children didn’t eat breakfast yesterday. Traduction : Les enfants n’ont pas pris de petit-déjeuner hier. Commentaire : eat est irrégulier et devient ate dans une phrase affirmative. Mais après didn’t, on emploie eat, sa forme de base, et non ate. Didn’t est la forme contractée de did not."
+  },
+  {
+   "type": "exemple",
+   "texte": "English: Were your parents at the market? Traduction : Tes parents étaient-ils au marché ? Commentaire : parents correspond à they, donc on choisit were. Comme le verbe est be, on place were avant le sujet et on n’utilise pas did."
+  },
+  {
+   "type": "titre",
+   "texte": "7. Erreur fréquente d’un élève francophone"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à marquer le passé deux fois : une fois avec did et une seconde fois en mettant le verbe au passé. On peut vouloir écrire Did you went to school? en se souvenant de went, mais cette phrase est incorrecte. Did indique déjà le passé ; le verbe qui suit doit donc rester à la forme de base. La correction est Did you go to school? De même, on écrit She didn’t see him, et non She didn’t saw him. Attention également à ne pas construire Did you be happy? Pour le verbe be, on demande Were you happy?"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : dans une phrase affirmative avec un verbe d’action, utilise sa forme passée. Dans une négation ou une question, utilise did ou didn’t et garde le verbe principal à la forme de base. Avec be, choisis was ou were : ce verbe forme seul ses négations et ses questions. Les marqueurs comme yesterday et last week aident à reconnaître le passé, mais c’est la construction de la phrase qui permet de choisir la bonne forme."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La réponse correcte est walked. Dans une phrase affirmative au simple past, le verbe régulier walk prend -ed. Yesterday montre que l’action est passée et terminée. Walk et did walked ne conviennent pas ici.",
+   "question": "Choisis la phrase correcte : We ___ to school yesterday.",
+   "reponses": [
+    "walked",
+    "walk",
+    "did walked"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Après did not, on utilise la forme de base du verbe : do. La phrase correcte est Amina did not do her homework. Did indique déjà le passé ; il ne faut pas ajouter une deuxième marque du passé au verbe principal.",
+   "question": "Complète : Amina did not ___ her homework.",
+   "reponses": [
+    "do",
+    "did",
+    "done"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Were est la forme passée de be utilisée avec you, we et they. La question correcte est Were your friends at home yesterday? On ne met pas did avec le verbe be.",
+   "question": "Choisis le bon mot : ___ your friends at home yesterday?",
+   "reponses": [
+    "Was",
+    "Were",
+    "Did"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Après Did he, le verbe doit être à la forme de base : eat. Ate est la forme irrégulière du passé, qu’on emploierait dans une phrase affirmative, par exemple He ate a mango.",
+   "question": "Complète la question : Did he ___ a mango?",
+   "reponses": [
+    "ate",
+    "eat",
+    "eats"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "They correspond à were. À la forme négative du verbe be, on ajoute not : They were not tired, ou They weren’t tired. Didn’t be est incorrect et wasn’t ne s’emploie pas avec they.",
+   "question": "Choisis la forme correcte : They ___ tired last night.",
+   "reponses": [
+    "weren’t",
+    "didn’t be",
+    "wasn’t"
+   ]
+  }
+ ]
+}

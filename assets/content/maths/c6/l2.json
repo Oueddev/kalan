@@ -1,0 +1,137 @@
+{
+ "id": "maths-6e-c6-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Comparaison et rangement",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Approximation décimale et ordre de grandeur",
+ "duree_min": 15,
+ "objectifs": [
+  "Calculer des approximations décimales à un rang donné.",
+  "Distinguer les approximations par défaut, par excès et par arrondi.",
+  "Utiliser un encadrement pour comparer des nombres.",
+  "Estimer un calcul et vérifier la cohérence de son résultat."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Approximation décimale et ordre de grandeur"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Comparaison et rangement. Dans de nombreux calculs, la valeur exacte est difficile à obtenir ou inutile pour répondre à la question. On peut alors remplacer un nombre par une valeur décimale proche, ou estimer le résultat à l’aide de nombres faciles à utiliser. Il faut toutefois préciser le rang choisi et savoir si l’approximation est par défaut, par excès ou au plus proche."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Déterminer une approximation décimale par défaut, par excès ou au plus proche à un rang donné.",
+    "Encadrer un nombre et utiliser cet encadrement avec précision.",
+    "Évaluer un calcul par un ordre de grandeur et vérifier si le résultat est cohérent.",
+    "Éviter de confondre une valeur approchée avec une valeur exacte."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Pour un nombre décimal positif x et un rang décimal donné, l’unité de ce rang est une puissance de 10 : 1 à l’unité, 0,1 au dixième, 0,01 au centième, 0,001 au millième. Une approximation décimale de x à ce rang est un nombre décimal écrit jusqu’à ce rang et proche de x. L’approximation par défaut est le plus grand multiple de cette unité qui ne dépasse pas x. L’approximation par excès est le plus petit multiple de cette unité qui est supérieur ou égal à x. L’arrondi au rang est le multiple de l’unité le plus proche de x."
+  },
+  {
+   "type": "formule",
+   "texte": "Au centième, l’unité de rang vaut 0,01. Par exemple, les nombres possibles à ce rang sont 5,23 ; 5,24 ; 5,25 ; etc. Pour un nombre x, on note parfois d son approximation par défaut et e son approximation par excès : d ≤ x ≤ e."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Si x est exactement un multiple de l’unité du rang, ses approximations par défaut et par excès sont toutes deux égales à x.",
+    "Sinon, l’approximation par défaut est inférieure à x et l’approximation par excès lui est supérieure. Leur écart vaut une unité du rang.",
+    "La différence entre x et chacune de ses approximations par défaut ou par excès est inférieure à une unité du rang.",
+    "Pour arrondir au plus proche, on regarde le chiffre situé juste après le rang demandé : s’il est inférieur à 5, on conserve le chiffre du rang ; s’il est égal ou supérieur à 5, on augmente ce chiffre d’une unité.",
+    "Un encadrement peut aider à comparer deux nombres : si la borne supérieure de l’un est inférieure à la borne inférieure de l’autre, leur ordre est établi. Si les encadrements se chevauchent, il faut comparer les nombres avec davantage de chiffres ou les comparer exactement."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode",
+   "items": [
+    "1. Lire attentivement la question et repérer le rang demandé : unité, dixième, centième, etc. Écrire l’unité correspondante.",
+    "2. Pour une approximation par défaut ou par excès, garder les chiffres jusqu’au rang demandé, puis choisir le multiple de l’unité immédiatement inférieur ou supérieur au nombre.",
+    "3. Pour un arrondi, garder les chiffres jusqu’au rang demandé et examiner le chiffre suivant. Appliquer la règle de 5, en tenant compte d’une éventuelle retenue : par exemple, 2,998 arrondi au centième donne 3,00.",
+    "4. Pour un ordre de grandeur, remplacer les nombres du calcul par des nombres proches et plus faciles à calculer. Effectuer le calcul simplifié, puis utiliser le résultat pour prévoir l’ampleur du résultat exact.",
+    "5. Contrôler la cohérence : le résultat exact doit être proche de l’estimation. Une approximation sert à vérifier ou à estimer ; elle ne remplace pas le calcul exact quand celui-ci est demandé."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Déterminons les approximations de 37,486 au centième. L’unité du centième est 0,01. Le plus grand centième qui ne dépasse pas le nombre est 37,48 : l’approximation par défaut est donc 37,48. Le centième immédiatement supérieur est 37,49 : c’est l’approximation par excès. On obtient l’encadrement 37,48 < 37,486 < 37,49. Pour arrondir au centième, on regarde le chiffre des millièmes, qui est 6. Comme 6 est supérieur ou égal à 5, on augmente le chiffre des centièmes : l’arrondi est 37,49. Les écarts sont 37,486 − 37,48 = 0,006 et 37,49 − 37,486 = 0,004."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Estimons puis calculons 24,8 × 3,96. Pour l’ordre de grandeur, on remplace 24,8 par 25 et 3,96 par 4 : 25 × 4 = 100. Le résultat exact devrait donc être proche de 100. Calculons : 24,8 × 3,96 = (248 × 396) / 1 000. Or 248 × 396 = 248 × (200 + 40 + 8) = 49 600 + 9 920 + 1 984 = 98 208. Ainsi, 24,8 × 3,96 = 98,208. Ce résultat est cohérent avec l’ordre de grandeur 100."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Estimons puis encadrons le quotient 61,4 ÷ 5,1. On choisit des nombres proches et faciles : 61,4 est proche de 60 et 5,1 de 5. L’ordre de grandeur du quotient est donc 60 ÷ 5 = 12. Pour vérifier et encadrer le quotient, on compare 61,4 à des produits par 5,1 : 5,1 × 12 = 61,2 et 5,1 × 12,1 = 61,71. Comme 61,2 < 61,4 < 61,71 et que 5,1 est positif, on a 12 < 61,4 ÷ 5,1 < 12,1. En effet, 61,4 ÷ 5,1 = 614 ÷ 51 = 12 + 2/51, soit environ 12,039. L’estimation 12 est bien adaptée."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à la confusion entre troncature et arrondi. Pour 8,749 au centième, conserver seulement les deux premiers chiffres après la virgule donne 8,74 : c’est l’approximation par défaut, pas l’arrondi au centième. Pour l’arrondi, le chiffre suivant est 9, donc on augmente le chiffre des centièmes : on obtient 8,75. Il ne faut pas non plus écrire une approximation avec le signe égal comme si elle était exacte. On écrit, par exemple, 8,749 ≈ 8,75, et non 8,749 = 8,75."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. L’approximation par défaut reste inférieure ou égale au nombre ; celle par excès reste supérieure ou égale au nombre. Pour arrondir, le chiffre suivant le rang demandé décide si le dernier chiffre conservé reste identique ou augmente. Un ordre de grandeur s’obtient en remplaçant les données par des valeurs proches et faciles à calculer. Il permet de prévoir l’ampleur d’un résultat et d’en contrôler la cohérence, mais il ne constitue pas une valeur exacte."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "L’unité du centième est 0,01. Le plus grand centième inférieur ou égal à 6,278 est 6,27. L’approximation par défaut est donc 6,27.",
+   "question": "Quelle est l’approximation par défaut de 6,278 au centième ?",
+   "reponses": [
+    "6,28",
+    "6,27",
+    "6,2"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Au dixième, on conserve le chiffre 4. Le chiffre suivant est 9, donc on augmente le chiffre des dixièmes : 13,4 devient 13,5.",
+   "question": "Quel est l’arrondi de 13,496 au dixième ?",
+   "reponses": [
+    "13,4",
+    "13,49",
+    "13,5"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On remplace 19,8 par 20 et 5,1 par 5. Le produit estimé est 20 × 5 = 100. Un ordre de grandeur convenable est donc 100.",
+   "question": "Quel ordre de grandeur convient pour 19,8 × 5,1 ?",
+   "reponses": [
+    "100",
+    "10",
+    "1 000"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le nombre est strictement compris entre 4,36 et 4,37. Au centième, le centième inférieur est 4,36 et le centième supérieur est 4,37 : ce sont les approximations par défaut et par excès.",
+   "question": "Si 4,36 < x < 4,37, quelles sont les approximations de x par défaut et par excès au centième ?",
+   "reponses": [
+    "4,30 et 4,40",
+    "4,36 et 4,37",
+    "4,37 et 4,38"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour estimer le quotient, on choisit 79,3 proche de 80 et 8,1 proche de 8. On obtient 80 ÷ 8 = 10. L’ordre de grandeur est donc 10 ; le quotient exact est proche de cette valeur.",
+   "question": "Quel ordre de grandeur convient pour 79,3 ÷ 8,1 ?",
+   "reponses": [
+    "100",
+    "1",
+    "10"
+   ]
+  }
+ ]
+}

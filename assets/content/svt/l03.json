@@ -1,0 +1,179 @@
+{
+ "id": "svt-6e-03",
+ "matiere": "SVT",
+ "partie": "L'appareil végétatif",
+ "chapitre": "L'appareil végétatif",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les tiges",
+ "duree_min": 45,
+ "objectifs": [
+  "Définir une tige et la distinguer d’une racine.",
+  "Repérer les nœuds, les entre-nœuds, les feuilles et les bourgeons.",
+  "Expliquer les principaux rôles de la tige.",
+  "Observer des tiges de plantes du milieu burkinabè."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les tiges"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L'appareil végétatif. Dans cette leçon, nous allons reconnaître les tiges, observer leurs différentes parties et comprendre leurs rôles chez les plantes qui vivent au Burkina Faso."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Définir une tige et la distinguer d’une racine.",
+    "Repérer sur une tige les nœuds, les entre-nœuds, les feuilles et les bourgeons.",
+    "Expliquer les principaux rôles de la tige dans la vie de la plante.",
+    "Observer et décrire des tiges de plantes du milieu burkinabè."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La tige est généralement la partie aérienne de la plante qui porte les feuilles, les bourgeons, les fleurs et les fruits. Elle relie les racines aux organes situés au-dessus du sol. Elle grandit souvent vers le haut, mais il existe aussi des tiges qui rampent ou qui poussent sous la terre. Une plante peut avoir une tige principale, qui porte des tiges secondaires appelées rameaux ou branches. Chez un arbre comme le karité ou le néré, la tige principale, épaisse et dure, est appelée tronc. Chez le mil et le sorgho, la tige est plus fine, dressée et souple."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Description organisée d’une tige"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire une tige, on observe sa forme, sa position, sa consistance et les organes qu’elle porte. Une tige peut être dressée, comme celle du sorgho, couchée sur le sol ou grimpante. Elle peut être herbacée, donc verte et généralement souple, ou ligneuse, c’est-à-dire dure et renforcée par du bois. Les tiges des jeunes plantes sont souvent vertes et tendres. En grandissant, certaines s’épaississent et deviennent ligneuses. Chez les arbres, l’écorce recouvre le tronc et le protège."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Le nœud est l’endroit de la tige où une feuille ou un rameau est attaché. Il est parfois visible comme un léger renflement.",
+    "L’entre-nœud est la portion de tige située entre deux nœuds successifs. Sa longueur varie d’une plante à l’autre.",
+    "Le bourgeon est un petit organe qui peut donner une nouvelle tige, des feuilles ou parfois une fleur. Le bourgeon terminal se trouve au sommet de la tige. Des bourgeons latéraux se trouvent près des feuilles.",
+    "Les feuilles sont attachées à la tige, souvent au niveau des nœuds. Les rameaux portent eux-mêmes des feuilles et peuvent se ramifier à leur tour."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les tiges ne se ressemblent pas toutes. Le tronc du karité est robuste et porte des branches qui s’étendent au-dessus du sol. Les tiges des céréales ont des nœuds bien visibles. Chez le mil et le sorgho, la tige porte les feuilles allongées et soutient, à son sommet, l’inflorescence, appelée épi chez le mil et panicule chez le sorgho. Selon la plante et la partie observée, la tige peut être pleine ou présenter une partie creuse : il faut donc décrire ce que l’on voit sans généraliser."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Propriétés et rôles de la tige"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La tige soutient les feuilles et les place souvent dans une position favorable à la réception de la lumière. Elle porte aussi les fleurs et les fruits : ceux-ci peuvent ainsi se développer et être exposés à l’air, aux animaux ou aux insectes qui participent à la pollinisation et à la dispersion des graines."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La tige assure la circulation de l’eau et des sels minéraux absorbés par les racines vers les feuilles et les autres organes.",
+    "Elle transporte aussi les matières nutritives fabriquées dans les feuilles vers les parties qui en ont besoin.",
+    "Chez certaines plantes, elle stocke des réserves. Certaines tiges vertes peuvent également fabriquer des matières nutritives grâce à la lumière.",
+    "Elle permet la croissance de la plante : les bourgeons peuvent produire de nouvelles feuilles ou de nouveaux rameaux."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La tige est donc un organe de soutien, de circulation et parfois de réserve ou de fabrication de nourriture. Si elle est abîmée, les échanges entre les racines et les feuilles peuvent être perturbés. Une tige droite aide aussi certaines plantes à résister au poids des feuilles, des fleurs et des fruits, ainsi qu’au vent."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode d’observation"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Choisir une plante que l’on peut observer sans danger et sans la détruire. On peut examiner une jeune plante de mil ou de sorgho dans un champ avec l’accord de l’agriculteur, ou une branche tombée d’un arbre.",
+    "Observer d’abord la tige entière : est-elle dressée, couchée ou grimpante ? Est-elle fine ou épaisse, verte ou recouverte d’écorce, souple ou dure ?",
+    "Repérer les endroits où les feuilles s’attachent. Ces endroits sont les nœuds. Observer ensuite la longueur de tige entre deux nœuds : c’est un entre-nœud.",
+    "Rechercher les bourgeons au sommet et près des feuilles. Regarder si la tige porte des branches, des fleurs ou des fruits.",
+    "Faire un dessin d’observation simple et légendé. Ajouter un titre et indiquer les éléments réellement visibles, sans inventer les parties cachées."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Si l’on dispose d’un morceau de tige déjà coupé, on peut observer sa coupe avec une loupe. Il ne faut pas goûter une plante inconnue ni couper l’écorce d’un arbre vivant. Pour comparer deux tiges, employer les mêmes critères : taille, forme, couleur, consistance, présence de nœuds, de feuilles et de bourgeons."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Deux exemples de tiges du Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le karité est un arbre fréquent dans de nombreuses régions du Burkina Faso. Sa tige principale forme un tronc ligneux, épais et recouvert d’une écorce. Le tronc se ramifie pour porter les branches, les feuilles et les fruits. En observant une jeune branche, on peut repérer les points d’attache des feuilles et les bourgeons. Le tronc soutient la couronne de l’arbre et conduit l’eau et les matières nutritives entre les racines et les branches. Il ne faut pas retirer l’écorce pour observer la tige, car cela peut blesser l’arbre."
+  },
+  {
+   "type": "exemple",
+   "texte": "Le sorgho est une céréale cultivée dans plusieurs régions du pays. Sa tige est dressée et herbacée, mais elle est assez solide pour porter les longues feuilles et la panicule qui contient les graines. On observe des nœuds successifs et des entre-nœuds. Les feuilles s’insèrent aux nœuds. La longueur et l’épaisseur de la tige peuvent varier selon la variété, l’âge de la plante et les conditions de culture. Le mil possède également une tige dressée avec des nœuds, qui porte ses feuilles et son épi."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : on confond parfois la tige avec la racine parce qu’elles sont reliées et peuvent être épaisses. Pour les distinguer, regardons leur position et leurs caractères. La tige porte généralement des feuilles, des bourgeons, des fleurs ou des fruits et présente des nœuds. La racine se trouve le plus souvent dans le sol, porte des poils absorbants et ne porte normalement ni feuilles ni bourgeons. Attention : une tige peut pousser sous la terre ; sa position souterraine ne suffit donc pas à en faire une racine. Il faut aussi observer sa structure et les organes qu’elle porte."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la tige est un organe de l’appareil végétatif qui relie les racines aux organes aériens. Elle porte les feuilles, les bourgeons, les fleurs et les fruits. Elle comprend des nœuds et des entre-nœuds. Elle soutient la plante et permet la circulation de l’eau, des sels minéraux et des matières nutritives. Elle peut être herbacée ou ligneuse, dressée, couchée ou grimpante. Le karité possède un tronc ligneux ; le mil et le sorgho ont des tiges dressées portant des nœuds."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La tige porte les feuilles et les bourgeons et relie les racines aux organes situés au-dessus du sol.",
+   "question": "Quel organe porte généralement les feuilles et les bourgeons ?",
+   "reponses": [
+    "La racine",
+    "La tige",
+    "Le poil absorbant"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un nœud est le point d’attache d’une feuille ou d’un rameau sur la tige.",
+   "question": "Comment appelle-t-on l’endroit où une feuille s’attache à la tige ?",
+   "reponses": [
+    "Un nœud",
+    "Un entre-nœud",
+    "Une racine"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le tronc du karité est une tige ligneuse : il est dur et renforcé par du bois.",
+   "question": "Quelle description correspond à la tige principale du karité ?",
+   "reponses": [
+    "Une racine fine et verte",
+    "Une tige toujours couchée",
+    "Un tronc ligneux et épais"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La tige conduit l’eau et les sels minéraux des racines vers les autres organes de la plante.",
+   "question": "Quel est un rôle de la tige ?",
+   "reponses": [
+    "Absorber seule toute l’eau du sol",
+    "Conduire l’eau et soutenir les organes",
+    "Fabriquer les graines dans le sol"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le sorgho a une tige dressée portant des nœuds, des feuilles et une panicule au sommet.",
+   "question": "Quel organe se trouve généralement au sommet de la tige du sorgho ?",
+   "reponses": [
+    "La panicule",
+    "Les poils absorbants",
+    "La racine principale"
+   ]
+  }
+ ]
+}

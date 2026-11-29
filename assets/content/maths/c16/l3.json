@@ -1,0 +1,162 @@
+{
+ "id": "maths-6e-c16-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélépipède rectangle et cube",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Formules de volumes",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître les dimensions d’un parallélépipède rectangle et d’un cube.",
+  "Appliquer la formule de volume adaptée à chaque solide.",
+  "Convertir les dimensions dans une même unité avant le calcul.",
+  "Exprimer un volume avec une unité cubique correcte."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Formules de volumes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Parallélépipède rectangle et cube. Dans cette leçon, nous apprenons à calculer le volume de deux solides usuels : le parallélépipède rectangle et le cube. La formule ne donne un résultat correct que si les dimensions sont bien repérées, exprimées dans la même unité et accompagnées de l’unité de volume correspondante."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : reconnaître les dimensions utiles d’un parallélépipède rectangle et d’un cube ; calculer leur volume à l’aide d’une formule ; choisir une unité adaptée et convertir les mesures avant le calcul ; présenter un résultat avec une unité de volume correcte."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Le volume d’un solide est la mesure de l’espace qu’il occupe. Pour mesurer un volume, on le compare à un volume-unité, celui d’un cube dont les arêtes ont une unité de longueur. Par exemple, un centimètre cube, noté cm³, est le volume d’un cube d’arête 1 cm. Le volume s’exprime donc en unités cubiques : mm³, cm³, dm³, m³, etc."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Un parallélépipède rectangle est un solide dont les six faces sont des rectangles. Ses faces opposées sont égales et parallèles, et ses arêtes se rencontrent à angle droit.",
+    "Ses trois dimensions sont la longueur L, la largeur l et la hauteur h. Elles correspondent aux trois arêtes de longueurs différentes que l’on mesure depuis un même sommet.",
+    "Un cube est un parallélépipède rectangle particulier dont les six faces sont des carrés. Toutes ses arêtes ont la même longueur, notée a.",
+    "Le volume ne change pas lorsque l’on pose le solide sur une autre face : son orientation ne modifie pas les dimensions ni le volume."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Volume d’un parallélépipède rectangle : V = L × l × h. Il faut multiplier la longueur par la largeur, puis par la hauteur. Si les trois dimensions sont exprimées en centimètres, le volume obtenu est en centimètres cubes."
+  },
+  {
+   "type": "formule",
+   "texte": "Volume d’un cube : V = a × a × a = a³. On multiplie la longueur de l’arête par elle-même trois fois. L’exposant 3 indique les trois facteurs égaux ; il ne signifie pas que l’on multiplie l’arête par 3."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les unités de volume suivent les unités de longueur, mais chaque changement d’unité cubique correspond à un facteur 1 000 : 1 m³ = 1 000 dm³ et 1 dm³ = 1 000 cm³. En effet, dans chaque direction, l’unité de longueur est multipliée par 10 ; le volume est donc multiplié par 10 × 10 × 10. Les liens avec les capacités sont utiles : 1 dm³ = 1 L et 1 cm³ = 1 mL."
+  },
+  {
+   "type": "tableau",
+   "texte": "Quelques équivalences à connaître",
+   "entetes": [
+    "Unité de volume",
+    "Équivalence"
+   ],
+   "lignes": [
+    [
+     "1 m³",
+     "1 000 dm³"
+    ],
+    [
+     "1 dm³",
+     "1 000 cm³ = 1 L"
+    ],
+    [
+     "1 cm³",
+     "1 000 mm³ = 1 mL"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode de calcul",
+   "items": [
+    "1. Repérer la forme du solide : s’agit-il d’un parallélépipède rectangle ou d’un cube ? Pour un cube, toutes les arêtes ont la même longueur.",
+    "2. Relever les dimensions utiles. Pour le parallélépipède rectangle, noter L, l et h ; pour le cube, noter la longueur a de son arête.",
+    "3. Vérifier l’unité de chaque dimension. Si elles ne sont pas identiques, les convertir dans une même unité avant de les multiplier.",
+    "4. Choisir la formule correspondant au solide et remplacer les lettres par les mesures données.",
+    "5. Effectuer le calcul en conservant les étapes utiles, puis écrire le résultat avec l’unité cubique associée à l’unité choisie.",
+    "6. Vérifier la cohérence : un volume est positif et s’exprime en unités au cube. Si nécessaire, convertir le résultat dans l’unité demandée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Une caisse a une longueur de 12 cm, une largeur de 8 cm et une hauteur de 5 cm. Calculons son volume. Les trois mesures sont déjà dans la même unité. On utilise V = L × l × h. Ainsi, V = 12 × 8 × 5 = 96 × 5 = 480. Le volume de la caisse est donc 480 cm³. L’unité est cubique parce que les dimensions ont été données en centimètres."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Un cube a une arête de 6 cm. Pour un cube, V = a³. On remplace a par 6 cm : V = 6 × 6 × 6 = 36 × 6 = 216. Le volume du cube est 216 cm³. On ne calcule pas 6 × 3 : l’arête intervient trois fois dans le produit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un récipient parallélépipédique mesure 2 m de longueur, 80 cm de largeur et 5 dm de hauteur. On veut son volume en dm³. Les mesures sont différentes : convertissons-les en décimètres. Comme 1 m = 10 dm, 2 m = 20 dm. Comme 1 dm = 10 cm, 80 cm = 8 dm. La hauteur reste 5 dm. Alors V = 20 × 8 × 5 = 160 × 5 = 800 dm³. Puisque 1 dm³ = 1 L, le récipient a une capacité de 800 L."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention : une erreur fréquente consiste à additionner les trois dimensions, par exemple à calculer L + l + h. Cette somme donne une longueur, pas un volume. Une autre erreur est de multiplier des mesures exprimées dans des unités différentes sans les convertir : le nombre obtenu n’a alors pas l’unité attendue. Enfin, cm² est une unité d’aire ; pour un volume calculé à partir de mesures en centimètres, il faut écrire cm³."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Pour un parallélépipède rectangle, V = L × l × h. Pour un cube, V = a³. Avant le calcul, toutes les dimensions doivent être dans la même unité. Le résultat s’exprime dans l’unité de volume correspondante : cm³ si les longueurs sont en cm, dm³ si elles sont en dm, m³ si elles sont en m. Pour passer d’une unité cubique à l’unité immédiatement plus petite, on multiplie par 1 000."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "On applique V = L × l × h : 9 × 4 × 3 = 36 × 3 = 108. Les dimensions sont en centimètres, donc le volume est 108 cm³.",
+   "question": "Un parallélépipède rectangle mesure 9 cm de longueur, 4 cm de largeur et 3 cm de hauteur. Quel est son volume ?",
+   "reponses": [
+    "108 cm³",
+    "16 cm³",
+    "108 cm²"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour un cube, on multiplie l’arête par elle-même trois fois : 5 × 5 × 5 = 25 × 5 = 125. Le volume est donc 125 dm³, et non 25 dm³.",
+   "question": "Quelle est le volume d’un cube dont l’arête mesure 5 dm ?",
+   "reponses": [
+    "15 dm³",
+    "25 dm³",
+    "125 dm³"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Convertissons d’abord toutes les mesures en dm : 1 m = 10 dm et 40 cm = 4 dm. On calcule alors 10 × 4 × 2 = 80. Le volume est 80 dm³.",
+   "question": "Une boîte mesure 1 m de longueur, 40 cm de largeur et 2 dm de hauteur. Quel est son volume en dm³ ?",
+   "reponses": [
+    "16 dm³",
+    "80 dm³",
+    "8 000 dm³"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un décimètre cube vaut 1 000 centimètres cubes. Donc 3 dm³ = 3 × 1 000 = 3 000 cm³.",
+   "question": "À combien de centimètres cubes correspondent 3 dm³ ?",
+   "reponses": [
+    "300 cm³",
+    "3 000 cm³",
+    "30 cm³"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On utilise V = L × l × h. Ainsi, 7 × 4 × 2 = 28 × 2 = 56. Le volume du parallélépipède rectangle est 56 cm³.",
+   "question": "Un parallélépipède rectangle mesure 7 cm, 4 cm et 2 cm dans ses trois dimensions. Quel calcul donne son volume ?",
+   "reponses": [
+    "7 + 4 + 2 = 13 cm³",
+    "7 × 4 = 28 cm³",
+    "7 × 4 × 2 = 56 cm³"
+   ]
+  }
+ ]
+}

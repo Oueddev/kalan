@@ -1,0 +1,148 @@
+{
+ "id": "maths-6e-c2-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Angles",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Bissectrice d'un angle",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir la bissectrice d’un angle et reconnaître la demi-droite qui la représente.",
+  "Utiliser l’égalité des deux angles formés pour calculer une mesure inconnue.",
+  "Construire une bissectrice au compas et à la règle ou au rapporteur.",
+  "Vérifier une construction ou un calcul à l’aide des mesures des angles."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Bissectrice d'un angle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Angles. Dans cette leçon, nous apprenons à reconnaître, calculer et construire la bissectrice d’un angle. Pour décrire un angle, on nomme généralement son sommet par une lettre majuscule et ses côtés par des demi-droites."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Soit l’angle xOy, de sommet O. Sa bissectrice est la demi-droite issue de O, située à l’intérieur de l’angle et qui le partage en deux angles de même mesure. Si [Oz) est cette bissectrice, les deux angles obtenus sont xOz et zOy. La bissectrice est une demi-droite : elle a donc une origine, O, et se prolonge dans un seul sens. Elle ne se confond pas avec l’un des côtés de l’angle."
+  },
+  {
+   "type": "formule",
+   "texte": "On peut écrire : [Oz) est la bissectrice de l’angle xOy si et seulement si [Oz) est intérieure à l’angle xOy et m(xOz) = m(zOy)."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La bissectrice partage l’angle en deux angles adjacents de même mesure. Les deux parties ont le même sommet et un côté commun, la bissectrice.",
+    "La mesure de chacune des deux parties est la moitié de la mesure de l’angle entier : on divise donc la mesure de l’angle par 2.",
+    "La mesure de l’angle entier est le double de celle d’une partie. Elle est aussi égale à la somme des mesures des deux parties.",
+    "Réciproquement, si une demi-droite intérieure à un angle forme avec ses côtés deux angles de même mesure, alors cette demi-droite est la bissectrice. Dans un angle, la bissectrice intérieure est unique."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour construire une bissectrice au compas et à la règle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On considère un angle xOy déjà tracé. La construction au compas permet d’obtenir une demi-droite qui partage l’angle en deux parties égales. Il faut travailler à l’intérieur de l’angle et garder la même ouverture du compas lorsque cela est demandé."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Place la pointe du compas en O. Trace un arc qui coupe les deux côtés de l’angle en A et en B.",
+    "Sans changer l’ouverture du compas, place successivement la pointe en A puis en B. Trace deux arcs à l’intérieur de l’angle ; ils se coupent en un point C.",
+    "À la règle, trace la demi-droite [OC). Elle part du sommet et passe par l’intersection des deux arcs.",
+    "Vérifie au rapporteur que les mesures de xOC et de COy sont égales, ou très proches si le tracé n’est pas parfaitement précis."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut aussi construire la bissectrice au rapporteur. Place le centre du rapporteur sur O et sa ligne de base sur un côté. Lis la mesure de l’angle en choisissant la graduation qui commence à 0° sur ce côté. Divise cette mesure par 2, repère cette moitié à l’intérieur de l’angle, puis trace depuis O la demi-droite passant par la marque. Relis ensuite les deux angles formés pour contrôler la construction."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples rédigés"
+  },
+  {
+   "type": "exemple",
+   "texte": "1. L’angle aOb mesure 76°. [Oc) est sa bissectrice. Les deux angles aOc et cOb ont la même mesure. On calcule : 76° ÷ 2 = 38°. Ainsi, m(aOc) = 38° et m(cOb) = 38°. Contrôle : 38° + 38° = 76°, ce qui correspond bien à la mesure de l’angle entier."
+  },
+  {
+   "type": "exemple",
+   "texte": "2. L’angle pOq mesure 124°. La demi-droite [Or), intérieure à cet angle, forme un angle pOr de 62°. Peut-on conclure que [Or) est la bissectrice ? Calculons l’autre partie : m(rOq) = 124° − 62° = 62°. Les deux mesures sont égales : m(pOr) = m(rOq) = 62°. La demi-droite [Or) est donc bien la bissectrice de pOq. La vérification porte à la fois sur l’égalité des mesures et sur la position intérieure de la demi-droite."
+  },
+  {
+   "type": "exemple",
+   "texte": "3. L’angle mOn mesure 93°. Quelle mesure obtient-on de chaque côté de sa bissectrice ? On partage 93° en deux parts égales : 93° ÷ 2 = 46,5°. Chaque angle formé mesure 46,5°, c’est-à-dire 46° 30′. Pour le construire au rapporteur, on repère 46,5° depuis l’un des côtés et on trace la demi-droite issue de O passant par cette marque. Contrôle : 46,5° + 46,5° = 93°."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — erreur fréquente : ne pas confondre « partager en deux angles égaux » et « enlever 2° ». Pour trouver la mesure d’une partie, on divise la mesure de l’angle entier par 2. Il faut aussi vérifier que la demi-droite est à l’intérieur de l’angle. Une demi-droite extérieure qui forme des angles égaux avec les côtés ne répond pas à la définition de la bissectrice de l’angle considéré."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — La bissectrice est une demi-droite intérieure issue du sommet. Elle forme deux angles de même mesure. Si l’angle entier mesure A degrés, chaque moitié mesure A ÷ 2 degrés. Inversement, si une moitié mesure h degrés, l’angle entier mesure 2 × h degrés. Pour vérifier une réponse, on peut additionner les mesures des deux parties : leur somme doit retrouver celle de l’angle entier."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bissectrice partage l’angle en deux parts égales. On calcule 84° ÷ 2 = 42°. Chaque angle formé mesure donc 42°.",
+   "question": "Un angle mesure 84°. Quelle est la mesure de chacun des deux angles formés par sa bissectrice ?",
+   "reponses": [
+    "21°",
+    "42°",
+    "82°"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Comme la demi-droite est intérieure, on calcule l’autre partie : 130° − 65° = 65°. Les deux angles formés sont égaux ; la demi-droite est donc la bissectrice.",
+   "question": "L’angle AOB mesure 130°. La demi-droite [OC), intérieure à l’angle, forme un angle AOC de 65°. Que peut-on conclure ?",
+   "reponses": [
+    "[OC) est la bissectrice de AOB.",
+    "[OC) n’est pas la bissectrice, car 65° est trop petit.",
+    "L’angle COB mesure 130°."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Après avoir tracé l’arc de centre O qui coupe les côtés en A et B, on garde la même ouverture du compas. On trace alors deux arcs, de centres A et B, qui se coupent à l’intérieur de l’angle.",
+   "question": "Dans la construction au compas, après avoir repéré A et B sur les côtés de l’angle, quelle est l’étape suivante ?",
+   "reponses": [
+    "Changer l’ouverture du compas et tracer un cercle de centre O.",
+    "Tracer une droite passant par A et B.",
+    "Avec la même ouverture, tracer des arcs de centres A et B qui se coupent à l’intérieur de l’angle."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Si chaque partie mesure 47°, alors l’angle entier mesure 47° + 47° = 94°. La bissectrice partage bien l’angle en deux mesures égales.",
+   "question": "La bissectrice d’un angle forme deux angles de 47°. Quelle est la mesure de l’angle entier ?",
+   "reponses": [
+    "23,5°",
+    "94°",
+    "47°"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On divise la mesure de l’angle par 2 : 105° ÷ 2 = 52,5°. Les deux angles formés mesurent chacun 52,5°.",
+   "question": "Un angle mesure 105°. Quelle mesure obtient-on de chaque côté de sa bissectrice ?",
+   "reponses": [
+    "52,5°",
+    "210°",
+    "105°"
+   ]
+  }
+ ]
+}

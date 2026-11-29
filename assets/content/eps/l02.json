@@ -1,0 +1,158 @@
+{
+ "id": "eps-6e-02",
+ "matiere": "EPS",
+ "partie": "L'EPS et ses activités",
+ "chapitre": "L'EPS et ses activités",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'association sportive et l'USSU-BF",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir l'association sportive scolaire et situer le rôle de l'USSU-BF.",
+  "Respecter des règles de jeu et comprendre que le règlement d'une compétition peut préciser les modalités.",
+  "Réaliser une passe contrôlée et participer à des situations de jeu réduit.",
+  "Tenir successivement les rôles d'athlète, de juge et d'arbitre en respectant les autres et les consignes de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'association sportive et l'USSU-BF"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : L'EPS et ses activités"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Durée indicative : 60 minutes. En EPS, apprendre à pratiquer une activité, c'est aussi apprendre à s'organiser, à respecter des règles et à aider les autres. L'association sportive de l'établissement et les rencontres de l'USSU-BF permettent de prolonger les apprentissages au-delà du cours. Elles offrent à chaque élève la possibilité de jouer, de progresser ou de participer à l'organisation, sans que la victoire soit le seul objectif."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une association sportive scolaire est un groupe organisé au sein de l'établissement pour pratiquer des activités physiques et sportives en complément des cours d'EPS. Elle fonctionne avec l'accord et sous la responsabilité des adultes de l'établissement. Les élèves peuvent proposer des activités, s'entraîner, participer à des rencontres et prendre des responsabilités. Elle n'est pas réservée aux meilleurs joueurs : débutants, filles et garçons doivent pouvoir y trouver une place, selon les activités et les possibilités de l'école."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le sigle USSU-BF désigne l'Union des Sports Scolaires et Universitaires du Burkina Faso. Elle contribue à organiser et à encadrer des activités et compétitions scolaires et universitaires, en lien avec les structures éducatives et sportives concernées. Une association sportive d'établissement peut préparer ses élèves à ces rencontres lorsque celles-ci sont organisées. Les catégories, conditions de participation, calendriers et formats peuvent varier selon l'année et la compétition : l'enseignant et les responsables vérifient toujours les consignes officielles en vigueur."
+  },
+  {
+   "type": "tableau",
+   "texte": "Les deux cadres se complètent : l'association prépare et fait vivre la pratique ; la compétition permet de se mesurer à d'autres équipes dans des conditions organisées.",
+   "entetes": [
+    "Association sportive de l'établissement",
+    "Rencontre USSU-BF"
+   ],
+   "lignes": [
+    [
+     "Pratique régulière et apprentissage, selon les moyens disponibles.",
+     "Rencontre organisée à une date, dans une activité et selon un règlement annoncés."
+    ],
+    [
+     "Les élèves peuvent proposer, s'entraîner et aider à installer le matériel.",
+     "Les participants respectent les conditions d'inscription et les décisions des officiels."
+    ],
+    [
+     "On progresse à son rythme et on respecte les camarades.",
+     "On représente son établissement avec discipline, y compris après une défaite."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles et responsabilités. Les compétitions s'appuient sur les règles de la discipline concernée et sur le règlement particulier de l'organisateur. En football, par exemple, les Lois du Jeu prévoient normalement onze joueurs au maximum par équipe sur le terrain, gardien compris. La durée habituelle d'un match adulte est de deux périodes de 45 minutes, mais les rencontres scolaires peuvent avoir une durée différente si le règlement de la catégorie le prévoit. Le format annoncé avant le match fait foi : on ne décide pas soi-même de changer le nombre de joueurs ou la durée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un match de football, le ballon entièrement sorti par une ligne de touche est remis en jeu par l'équipe adverse à celle du dernier joueur qui l'a touché. La remise en touche officielle se fait avec les deux mains, depuis l'endroit où le ballon est sorti, en le lançant depuis derrière et au-dessus de la tête, les pieds correctement placés selon les Lois du Jeu. Le gardien peut jouer le ballon avec les mains dans sa propre surface de réparation, mais pas partout sur le terrain. Pousser, faire trébucher ou jouer dangereusement expose à une faute ; l'arbitre peut arrêter le jeu et accorder la reprise prévue par les règles. Les élèves ne contestent pas en entourant l'arbitre : le capitaine peut demander calmement une explication."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les rôles changent selon les besoins. L'athlète écoute la consigne, s'échauffe, joue loyalement et signale une douleur. Le juge observe un fait précis, comme le franchissement d'une ligne ou l'ordre d'arrivée, puis annonce un résultat sans favoriser un camarade. L'arbitre fait appliquer les règles, se place pour bien voir, siffle ou annonce clairement sa décision et reprend le jeu de façon cohérente. Dans une activité scolaire, les élèves peuvent exercer ces rôles sous la surveillance de l'enseignant ; ils ne remplacent pas les officiels qualifiés lors d'une compétition officielle."
+  },
+  {
+   "type": "exemple",
+   "texte": "Séance pratique réalisable avec peu de matériel : prévoir un ballon, des bouteilles ou cailloux visibles pour marquer des limites, et des chasubles si disponibles. Avant de commencer, l'enseignant vérifie le terrain, enlève les objets dangereux et répartit les rôles. Si le ballon manque, une activité de course-relais ou de passes avec un ballon fabriqué et adapté peut être proposée seulement si l'enseignant juge le matériel sans danger."
+  },
+  {
+   "type": "liste",
+   "texte": "Déroulement possible",
+   "items": [
+    "1. Rassemblement et échauffement, 10 minutes : marche puis course lente, mobilisation des chevilles, genoux et épaules, et petits déplacements sans contact. L'élève s'arrête s'il ressent une douleur inhabituelle.",
+    "2. Atelier de passes, 15 minutes : par groupes de trois, deux élèves se passent le ballon à courte distance tandis que le troisième observe. Après cinq passes, ils changent de rôle. L'observateur vérifie que le partenaire est prêt et que la passe reste contrôlée.",
+    "3. Jeu réduit, 20 minutes : deux équipes de trois ou quatre jouent dans un espace délimité par des repères. On réduit la taille du terrain, on interdit les contacts dangereux et on peut demander trois passes avant de tirer. Un élève arbitre, un autre juge les sorties ; ils changent à chaque manche.",
+    "4. Retour au calme et bilan, 10 minutes : marche, respiration calme, rangement collectif et échange sur les décisions d'arbitrage et la coopération."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Technique de la passe intérieure du pied, étape par étape : 1. Je regarde où se trouve mon partenaire et je vérifie qu'il est prêt. 2. Je m'approche du ballon et pose le pied d'appui à côté, orienté vers lui. 3. Je tourne légèrement la pointe du pied qui frappe vers l'extérieur et je présente l'intérieur du pied. 4. Je frappe le milieu du ballon sans forcer, puis j'accompagne le geste vers la cible. 5. Je me replace pour recevoir le retour. On commence à courte distance, puis on l'augmente quand les passes arrivent au partenaire. Une passe réussie est précise et adaptée à la force nécessaire, pas simplement puissante."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Exercices d'apprentissage. Seul, conduire doucement le ballon entre trois repères puis l'arrêter sous la semelle avant de repartir. À deux, réaliser dix passes à quatre mètres en contrôlant le ballon avant de le renvoyer ; compter les passes reçues sans qu'il s'échappe. À trois, jouer deux contre un dans un petit carré : le troisième élève observe si les partenaires se rendent disponibles, puis les rôles tournent. Enfin, simuler une remise en touche sans adversaire, puis avec un juge qui contrôle le geste. Le but est d'apprendre avant de chercher à gagner."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité et respect. Porter des vêtements adaptés, retirer les bijoux, attacher les cheveux longs et boire aux moments autorisés. Ne pas jouer sur un sol glissant, près d'une route, d'un mur ou d'un objet coupant. Garder une distance suffisante, éviter les tacles et les bousculades dans les jeux d'apprentissage. L'enseignant adapte l'effort à la chaleur et aux capacités des élèves, prévoit des pauses et arrête l'activité en cas de danger. Chacun respecte les différences, encourage sans insulter et accepte la décision arbitrale ; une blessure doit être signalée immédiatement à l'adulte."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : vouloir frapper très fort à chaque passe. Le ballon s'éloigne alors du partenaire et le jeu devient difficile. Il faut d'abord viser, doser la force et regarder avant d'agir. Autre erreur à éviter : l'élève arbitre qui change sa décision sous la pression. Il doit rester calme, expliquer brièvement la règle et solliciter l'enseignant s'il n'est pas sûr."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : l'association sportive fait pratiquer et progresser dans l'établissement ; l'USSU-BF encadre des activités et rencontres scolaires et universitaires. Les règles précises d'une compétition sont celles annoncées par son règlement officiel. En EPS, chacun apprend à jouer, juger et arbitrer, en toute sécurité et dans le respect des autres."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "L'association sportive complète les cours d'EPS par une pratique organisée au sein de l'établissement. Elle n'est pas réservée aux seuls élèves déjà performants.",
+   "question": "Quel est le rôle principal d'une association sportive scolaire ?",
+   "reponses": [
+    "Remplacer tous les cours d'EPS par des compétitions.",
+    "Permettre une pratique sportive organisée en complément des cours.",
+    "Sélectionner uniquement les meilleurs joueurs."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les conditions de participation et les formats peuvent changer selon la catégorie et l'année. Il faut vérifier le règlement et les consignes de l'organisateur.",
+   "question": "Avant une rencontre USSU-BF, que faut-il faire concernant les règles de participation ?",
+   "reponses": [
+    "Vérifier les consignes officielles en vigueur.",
+    "Choisir soi-même la durée et le nombre de joueurs.",
+    "Appliquer les règles d'une autre compétition sans vérifier."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le juge observe un fait précis et annonce le résultat impartialement. L'arbitre, lui, fait appliquer les règles pendant le jeu.",
+   "question": "Quel comportement correspond au rôle de juge ?",
+   "reponses": [
+    "Modifier le résultat pour aider son équipe.",
+    "Donner des consignes tactiques aux joueurs pendant tout le match.",
+    "Observer un fait défini et annoncer le résultat sans favoriser un élève."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Pour une passe intérieure du pied, le pied d'appui se place près du ballon et s'oriente vers le partenaire ; le geste est dosé et accompagné vers la cible.",
+   "question": "Comment réussir une passe intérieure du pied précise ?",
+   "reponses": [
+    "Fermer les yeux et frapper le plus fort possible.",
+    "Regarder la cible, placer le pied d'appui à côté du ballon et accompagner la passe.",
+    "Frapper uniquement avec la pointe du pied en courant très vite."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Retirer les bijoux, vérifier l'espace de jeu et signaler une douleur à l'adulte réduisent les risques. La sécurité passe avant la poursuite du jeu.",
+   "question": "Quelle conduite contribue à la sécurité pendant une séance ?",
+   "reponses": [
+    "Signaler une douleur et arrêter si l'enseignant le demande.",
+    "Continuer malgré une douleur pour ne pas décevoir l'équipe.",
+    "Jouer près d'un mur pour empêcher le ballon de sortir."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "technologie-6e-13",
+ "matiere": "Technologie",
+ "partie": "La réalisation",
+ "chapitre": "La réalisation",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Concevoir et réaliser un objet technique : la démarche de projet",
+ "duree_min": 55,
+ "objectifs": [
+  "Expliquer ce que comprend la réalisation d’un objet technique dans un projet.",
+  "Préparer et suivre des étapes de fabrication et d’assemblage adaptées au plan.",
+  "Observer un objet ou un essai à l’aide de critères précis et proposer une correction.",
+  "Appliquer les consignes de sécurité pendant une activité de réalisation."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : La réalisation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. La réalisation est l’étape d’un projet où l’on transforme une idée et un plan en un objet concret. Elle comprend la préparation du travail, le choix des matériaux et des outils, la fabrication des pièces, leur assemblage, puis les essais et les corrections. Réaliser ne signifie donc pas seulement « construire ». Il faut aussi vérifier que l’objet répond au besoin prévu, qu’il fonctionne et qu’il peut être utilisé sans danger. En classe, on réalise souvent un modèle réduit ou un prototype, c’est-à-dire une première version de l’objet qui permet de vérifier une idée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La réalisation dans la démarche de projet. Avant de commencer, l’équipe doit comprendre le besoin auquel l’objet répond. Une charrette sert, par exemple, à transporter des charges ; une lampe solaire permet de s’éclairer sans être relié au réseau électrique. Le plan ou le croquis indique les formes, les dimensions et la disposition des pièces. Les critères de réussite précisent ce que l’objet doit accomplir : une petite charrette scolaire doit tenir debout, porter une charge légère et rouler sans que ses roues se bloquent. Ces critères guideront les essais."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. Préparer le travail. L’équipe relit le plan et partage les tâches : mesurer, tracer, découper, assembler ou noter les observations. Elle prépare seulement les matériaux nécessaires et vérifie leur état. Pour un modèle de charrette, on peut récupérer du carton solide, des bouchons propres, de petites tiges et de la ficelle. On choisit des matériaux adaptés : le carton est léger et facile à travailler, mais il résiste mal à l’eau ; une tige peut servir d’axe, mais elle doit être assez droite. Il faut aussi choisir des outils simples et adaptés, comme une règle, un crayon et des ciseaux. La quantité disponible, le coût et la possibilité de réutiliser les matériaux comptent également."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Fabriquer les pièces. On suit le plan dans un ordre logique. On mesure avant de tracer, puis on vérifie le tracé avant de découper. Il vaut mieux fabriquer les éléments principaux séparément : le plateau, les côtés et les roues du modèle de charrette, par exemple. Chaque pièce doit être suffisamment régulière pour s’assembler aux autres. Si une mesure semble incorrecte, on la contrôle avant de poursuivre. On ne force pas une pièce qui ne s’ajuste pas : on recherche la cause et on corrige avec méthode. Une fabrication soignée facilite l’assemblage et évite de gaspiller les matériaux."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "3. Assembler et contrôler. Les pièces sont réunies selon le plan, par collage, ligature, emboîtement ou vissage, selon les matériaux et le projet. On vérifie que les liaisons sont assez solides et que les pièces mobiles peuvent bouger. Sur un modèle roulant, les deux roues d’un même axe doivent être alignées et ne pas frotter contre le plateau. Après l’assemblage, on observe l’objet sous différents angles. On le compare au croquis et aux critères de réussite. Les finitions — bords réguliers, éléments bien fixés, identification de l’objet — améliorent son utilisation, mais ne remplacent pas son bon fonctionnement."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de réalisation : une mini-charrette. Une équipe veut fabriquer un modèle qui transporte quelques petits objets sur une table. Elle dessine un plateau rectangulaire et prévoit deux axes avec quatre roues. Elle découpe le plateau et les côtés dans du carton, puis perce ou prépare soigneusement les emplacements des axes avec l’aide de l’enseignant. Les bouchons, fixés aux tiges, servent de roues. L’équipe vérifie que les axes restent parallèles, que les roues tournent et que le plateau ne penche pas. Elle pose ensuite une petite charge et pousse doucement le modèle sur une surface plane. Si la charrette dévie, elle examine l’alignement des roues et des axes avant de modifier son montage. Ce prototype ne transporte pas une personne ni une lourde charge : il sert à apprendre et à tester un principe. Une vraie charrette est beaucoup plus solide et nécessite des matériaux et des assemblages adaptés."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Schéma décrit en mots. Imaginez une suite de cases reliées par des flèches. La première case indique le besoin et les critères ; la deuxième, le plan et les matériaux ; la troisième, la fabrication des pièces ; la quatrième, l’assemblage ; la cinquième, les essais. Une flèche part des essais et revient vers la fabrication ou l’assemblage lorsqu’une correction est nécessaire. Quand les critères sont satisfaits, la dernière case indique l’objet vérifié et prêt à être présenté. Le retour en arrière est normal : la réalisation comporte souvent des ajustements."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode d’analyse de l’objet réalisé. Après un essai, ne dites pas seulement « ça marche » ou « ça ne marche pas ». Observez et répondez à des questions précises :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Quel besoin l’objet doit-il satisfaire et quels critères avions-nous fixés ?",
+    "Quelles pièces le composent et quels matériaux ont été utilisés ?",
+    "Comment les pièces sont-elles liées ? Y a-t-il des parties mobiles, comme les roues d’un vélo ou d’une charrette ?",
+    "Que se passe-t-il pendant l’essai ? Notez un fait observable : la roue tourne, la charge glisse, la lampe s’allume ou ne s’allume pas.",
+    "Quel défaut précis empêche d’atteindre un critère ? Quelle modification peut-on essayer, puis comment vérifier son effet ?"
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut aussi analyser un objet courant pour comprendre sa réalisation. Un vélo comporte un cadre, des roues, une chaîne, des freins et un guidon ; ces éléments sont assemblés pour permettre le déplacement et le contrôle. Un moulin à mil transforme les grains en farine grâce à des pièces qui agissent sur eux. Une lampe solaire associe notamment un panneau, une batterie, une commande et une source lumineuse. Un téléphone réunit des composants très petits et fragiles. Dans chaque cas, observer les pièces, leurs liaisons, les matériaux et la fonction aide à comprendre les choix de conception et de fabrication."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité. Avant la séance, dégagez la table, attachez les vêtements amples et rangez les sacs pour éviter les chutes. Utilisez chaque outil seulement pour son usage et avec l’accord de l’enseignant. Orientez les ciseaux ou les outils de coupe à l’écart du corps et des camarades ; ne les laissez pas ouverts au bord de la table. Ne portez pas à la bouche les petits éléments, les colles ou les matériaux. Nettoyez immédiatement un déversement et signalez une blessure ou un outil abîmé. Les essais doivent être réalisés dans une zone dégagée, sans lancer l’objet vers quelqu’un. On n’ouvre pas un téléphone, une batterie de lampe solaire, une moto ou un moulin à mil : leurs composants, l’électricité ou les parties en mouvement peuvent être dangereux. Toute réparation de ce type appartient à un adulte qualifié."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Erreur fréquente. Vouloir terminer vite et décorer l’objet avant d’avoir vérifié qu’il fonctionne est une erreur. Une charrette joliment coloriée mais dont les roues frottent ne répond pas au besoin. Il faut d’abord contrôler les mesures, les assemblages et le fonctionnement. On peut ensuite améliorer l’apparence. Une autre erreur est de modifier plusieurs pièces à la fois : on ne sait alors pas quelle modification a corrigé le problème. Changez un élément, refaites l’essai et notez le résultat."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Réaliser un objet, c’est préparer, fabriquer, assembler, essayer et corriger. On travaille à partir d’un plan et de critères de réussite, avec des matériaux et des outils adaptés. Un essai doit être observé avec précision ; une correction se vérifie par un nouvel essai. La sécurité des personnes passe avant la rapidité et l’apparence de l’objet."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réalisation transforme le plan en objet concret et comprend aussi l’assemblage, les essais et les corrections. Elle ne se limite donc pas à fabriquer les pièces.",
+   "question": "Que signifie réaliser un objet technique dans un projet ?",
+   "reponses": [
+    "Le décorer sans vérifier son fonctionnement",
+    "Le fabriquer, l’assembler, l’essayer et le corriger si nécessaire",
+    "Dessiner uniquement son apparence"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On vérifie d’abord que les axes sont parallèles et que les roues ne frottent pas. Ces observations permettent de corriger le montage de façon précise.",
+   "question": "Le modèle de charrette dévie pendant l’essai. Que faut-il examiner en premier ?",
+   "reponses": [
+    "La couleur du plateau",
+    "La charge la plus lourde possible",
+    "L’alignement des roues et des axes"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un critère de réussite décrit ce que l’objet doit accomplir. Il permet de juger le résultat par un essai, par exemple vérifier que les roues tournent.",
+   "question": "À quoi servent les critères de réussite ?",
+   "reponses": [
+    "À vérifier si l’objet répond au besoin",
+    "À choisir la décoration avant le montage",
+    "À éviter de faire des essais"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les outils de coupe s’utilisent avec l’accord de l’enseignant et en les orientant à l’écart du corps et des autres élèves.",
+   "question": "Quelle pratique est sûre pendant la fabrication ?",
+   "reponses": [
+    "Laisser les ciseaux ouverts au bord de la table",
+    "Utiliser les outils selon leur usage et les consignes de l’enseignant",
+    "Lancer les pièces pour tester leur solidité"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour comprendre l’effet d’une correction, on change un élément à la fois puis on refait l’essai. On peut ainsi relier le résultat à la modification effectuée.",
+   "question": "Comment corriger efficacement un défaut observé ?",
+   "reponses": [
+    "Changer toutes les pièces en même temps",
+    "Ajouter immédiatement une décoration",
+    "Modifier un élément, refaire l’essai et noter le résultat"
+   ]
+  }
+ ]
+}

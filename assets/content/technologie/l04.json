@@ -1,0 +1,185 @@
+{
+ "id": "technologie-6e-04",
+ "matiere": "Technologie",
+ "partie": "Les matériaux",
+ "chapitre": "Les matériaux",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les familles de matériaux",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir un matériau et distinguer un objet, ses pièces et les matières qui les composent.",
+  "Reconnaître les principales familles de matériaux et quelques-unes de leurs propriétés.",
+  "Analyser un objet courant en reliant ses matériaux aux fonctions de ses pièces.",
+  "Observer des objets techniques en respectant les règles de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les matériaux"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un matériau est une matière que l’on choisit et que l’on transforme pour fabriquer un objet. Le bois, le fer, l’aluminium, le plastique, le verre et le caoutchouc sont des matériaux. Un objet technique est souvent constitué de plusieurs pièces, et chaque pièce peut être faite d’un matériau différent. Par exemple, un vélo n’est pas entièrement en métal : son cadre peut être en acier, ses poignées en caoutchouc, sa selle recouverte de matière plastique et ses pneus en caoutchouc. Il faut donc distinguer l’objet, ses différentes pièces et les matériaux de ces pièces."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé : les principales familles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On classe les matériaux en familles selon leur origine, leur composition et leurs propriétés. Une propriété est une caractéristique qui aide à choisir un matériau pour un usage précis : sa dureté, sa souplesse, sa résistance, sa masse, sa transparence ou sa capacité à conduire la chaleur et l’électricité. Aucun matériau n’est le meilleur pour tous les usages. Le choix dépend de la pièce à fabriquer, de son rôle, du coût et des conditions d’utilisation."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Famille",
+    "Propriétés fréquentes",
+    "Exemples et usages"
+   ],
+   "lignes": [
+    [
+     "Matériaux métalliques",
+     "Souvent solides, résistants et capables de conduire la chaleur et l’électricité. Certains peuvent rouiller.",
+     "Acier du cadre d’un vélo ou d’une charrette ; aluminium de certaines pièces de moto."
+    ],
+    [
+     "Matériaux organiques",
+     "Le bois est souvent léger et facile à travailler. Les plastiques sont généralement légers et ne rouillent pas.",
+     "Bois de certaines charrettes ; plastique du boîtier d’une lampe solaire ou d’un téléphone."
+    ],
+    [
+     "Matériaux minéraux et céramiques",
+     "Souvent durs, résistants à la chaleur, mais parfois cassants. Le verre peut être transparent.",
+     "Verre de certains écrans ; pierre ou céramique de pièces de broyage selon le moulin à mil."
+    ],
+    [
+     "Caoutchoucs et textiles",
+     "Le caoutchouc est souple et adhérent ; les textiles sont souples et peuvent absorber l’humidité.",
+     "Pneus et poignées de vélo ou de moto ; tissu d’une selle ou d’un sac."
+    ],
+    [
+     "Matériaux composites",
+     "Ils associent plusieurs matériaux pour réunir certaines de leurs propriétés.",
+     "Un pneu associe notamment du caoutchouc et des renforts ; les panneaux solaires comprennent plusieurs couches."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les métaux peuvent être mis en forme en plaques, barres ou fils. L’acier, fabriqué principalement à partir de fer, est fréquent dans les cadres, les chaînes et les outils. S’il reste humide et sans protection, le fer peut rouiller. L’aluminium est souvent choisi lorsqu’on recherche une pièce métallique plus légère. Le cuivre est utilisé dans des fils électriques parce qu’il conduit bien l’électricité. Attention : tous les métaux ne se comportent pas exactement de la même manière et un objet métallique peut associer plusieurs métaux."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le bois est issu des arbres. On peut le scier, le clouer ou le façonner, mais il peut se fendre, brûler ou se dégrader s’il est mal protégé. On le rencontre dans des meubles, des manches d’outils et certaines charrettes. Les plastiques sont fabriqués par transformation de matières premières industrielles. Ils sont souvent faciles à mouler et résistent à l’eau, mais certains se déforment avec la chaleur. Il faut éviter de les brûler : la fumée peut être dangereuse et polluer l’air."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les matériaux minéraux sont tirés de la terre ou fabriqués à partir de matières minérales. La terre cuite sert, par exemple, à fabriquer des briques. Le verre est transparent mais peut se briser en morceaux coupants. Les céramiques sont dures et supportent souvent la chaleur, mais elles peuvent casser lors d’un choc. Le caoutchouc, naturel ou fabriqué, est apprécié pour sa souplesse. Ces matériaux ont donc des qualités, mais aussi des limites qu’il faut prendre en compte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans les objets courants, plusieurs familles sont réunies. Une moto possède généralement un cadre métallique, des pièces en plastique, des pneus en caoutchouc et des fils conducteurs. Un moulin à mil peut comporter une structure métallique, un moteur avec des fils de cuivre et des meules en métal ou en pierre selon le modèle. Une lampe solaire associe souvent un panneau photovoltaïque, une batterie, des fils, des composants électroniques et un boîtier en plastique. Un téléphone contient notamment des métaux, des plastiques, du verre et une batterie. Cette diversité permet à chaque pièce de remplir sa fonction."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine le dessin d’une charrette vu de côté. Au centre, dessine le plateau et indique « bois ou métal, selon le modèle ». Sous le plateau, trace un essieu et écris « métal : supporte la charge et permet la rotation ». À chaque extrémité de l’essieu, dessine une roue ; indique « métal ou bois pour la partie rigide » et « caoutchouc si la roue possède un pneu ». À l’avant, ajoute les brancards, souvent en bois ou en métal, que l’on tient pour tirer la charrette. Des flèches relient chaque pièce à son matériau. Le schéma montre qu’un même objet réunit plusieurs matériaux choisis selon les fonctions des pièces."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet"
+  },
+  {
+   "type": "liste",
+   "texte": "Pour analyser une lampe solaire, on peut observer le boîtier, le panneau, la lampe LED et les commandes. Le boîtier protège les éléments ; le panneau capte la lumière ; la LED produit l’éclairage. On explique ainsi le choix des matériaux par leur rôle, sans ouvrir l’appareil. La même démarche peut être menée en groupe avec un téléphone éteint, un vélo à l’arrêt ou une charrette immobile.",
+   "items": [
+    "1. Nommer l’objet et préciser son usage : transporter une personne, moudre du mil, éclairer ou communiquer.",
+    "2. Repérer ses principales pièces sans démonter l’objet. Sur un vélo, on peut observer le cadre, les roues, la chaîne, la selle et les poignées.",
+    "3. Pour chaque pièce, proposer le matériau probable en s’appuyant sur son apparence et son toucher, si l’objet est froid, propre et sans danger. Dire « probable » lorsque l’on n’est pas certain.",
+    "4. Relier le matériau à la fonction. Le cadre doit être solide ; le pneu doit adhérer à la route ; le fil doit conduire l’électricité et sa gaine doit protéger.",
+    "5. Comparer les avantages et les limites. Un métal solide peut être lourd ou rouiller ; un plastique léger peut se déformer ; le verre laisse passer la lumière mais casse facilement.",
+    "6. Présenter ses observations dans un tableau : pièce, matériau supposé, propriété utile, limite ou précaution. Ne pas conclure uniquement à partir de la couleur."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "attention",
+   "texte": "Pendant l’observation, ne démonte jamais une moto, un moulin électrique, un téléphone ou une lampe solaire : une batterie ou une pièce électrique peut être dangereuse, même si l’appareil semble éteint. Ne touche pas un moteur chaud, une chaîne en mouvement, une lame ou une meule. N’approche pas les doigts des rayons d’une roue en rotation. Pour étudier un objet, demande l’autorisation d’un adulte, pose-le dans un endroit stable et observe-le sans le mettre en marche. Ne casse pas le verre et ne brûle aucun matériau. Après l’activité, range les outils et lave-toi les mains si tu as manipulé des objets poussiéreux."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une erreur fréquente consiste à croire qu’un objet appartient à une seule famille parce qu’il paraît principalement métallique ou plastique. Un vélo peut sembler être « en fer », mais ses pneus sont en caoutchouc et ses poignées peuvent être en plastique. Une autre erreur est d’identifier un matériau seulement par sa couleur : une pièce grise peut être en acier, en aluminium ou dans un autre matériau. Il faut observer plusieurs indices et relier chaque pièce à sa fonction."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un matériau est la matière qui compose une pièce d’un objet. Les matériaux se répartissent en familles, notamment les métaux, les matériaux organiques, les minéraux, les céramiques, les caoutchoucs et les composites. Chaque famille présente des propriétés utiles et des limites. Un objet courant, comme une moto, une charrette ou une lampe solaire, associe souvent plusieurs matériaux. Pour les reconnaître, on observe les pièces sans danger et on explique le choix du matériau par la fonction qu’il remplit."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le matériau est la matière utilisée pour fabriquer une pièce. Le vélo est l’objet complet ; son cadre, ses pneus et ses poignées peuvent être faits de matériaux différents.",
+   "question": "Que désigne le mot matériau ?",
+   "reponses": [
+    "Un objet complet prêt à être utilisé",
+    "Une matière utilisée pour fabriquer une pièce",
+    "Une personne qui répare les objets"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le cuivre conduit bien l’électricité. C’est pourquoi on l’utilise souvent dans les fils électriques, tandis que la gaine en plastique sert à protéger.",
+   "question": "Quel matériau est fréquemment utilisé dans les fils électriques pour conduire l’électricité ?",
+   "reponses": [
+    "Le cuivre",
+    "Le bois",
+    "La terre cuite"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un pneu doit être souple et adhérer à la route. Le caoutchouc convient à cet usage, tandis que le verre est cassant et le bois est rigide.",
+   "question": "Quel matériau convient souvent à un pneu de vélo ?",
+   "reponses": [
+    "Le verre",
+    "La céramique",
+    "Le caoutchouc"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Pour analyser un objet, il faut repérer ses pièces et relier le matériau probable à la fonction de chacune. La couleur seule ne permet pas de conclure.",
+   "question": "Quelle démarche aide à comprendre le choix des matériaux d’un objet ?",
+   "reponses": [
+    "Choisir une matière au hasard",
+    "Repérer les pièces et relier leurs matériaux à leur fonction",
+    "Se fier uniquement à la couleur de l’objet"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il ne faut pas ouvrir une lampe solaire ou un téléphone pour observer leurs matériaux : la batterie et les composants peuvent être dangereux. On les étudie de l’extérieur, avec l’autorisation d’un adulte.",
+   "question": "Comment observer sans danger une lampe solaire ?",
+   "reponses": [
+    "L’observer de l’extérieur sans la démonter",
+    "Ouvrir la batterie avec un outil",
+    "La mettre en marche et toucher les fils"
+   ]
+  }
+ ]
+}

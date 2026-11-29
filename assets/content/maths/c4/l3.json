@@ -1,0 +1,135 @@
+{
+ "id": "maths-6e-c4-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogrammes particuliers et trapèze",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le losange",
+ "duree_min": 8,
+ "objectifs": [
+  "Définir un losange et le reconnaître à partir des longueurs de ses côtés.",
+  "Utiliser les propriétés des angles et des diagonales d’un losange.",
+  "Calculer le périmètre d’un losange et déterminer une longueur de côté.",
+  "Rédiger une justification géométrique claire à partir des propriétés du parallélogramme."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le losange"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Parallélogrammes particuliers et trapèze ». Dans ce cours, nous allons reconnaître un losange, utiliser ses propriétés et calculer son périmètre. On désigne les sommets d’un quadrilatère dans l’ordre où ils se suivent : ABCD."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un losange est un quadrilatère convexe dont les quatre côtés ont la même longueur. C’est un parallélogramme particulier. Si ABCD est un losange, alors AB = BC = CD = DA. Cette égalité porte sur les longueurs des côtés, et non sur les angles. Un losange n’a donc pas nécessairement quatre angles droits. Le carré est un losange particulier : il possède quatre côtés égaux et quatre angles droits."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés du losange",
+   "items": [
+    "Les côtés opposés sont parallèles : AB // CD et BC // AD. Les côtés opposés ont aussi la même longueur. Ces propriétés sont celles de tout parallélogramme.",
+    "Les angles opposés sont égaux : l’angle A est égal à l’angle C, et l’angle B est égal à l’angle D.",
+    "Deux angles consécutifs sont supplémentaires : leur somme vaut 180°. Ainsi, si l’angle A mesure 70°, l’angle B mesure 180° − 70° = 110°.",
+    "Les diagonales sont perpendiculaires. Si AC et BD se coupent en O, alors AC ⟂ BD.",
+    "Les diagonales se coupent en leur milieu : AO = OC et BO = OD. En revanche, elles n’ont pas nécessairement la même longueur.",
+    "Chaque diagonale partage en deux angles égaux les angles situés à ses extrémités. Par exemple, AC partage l’angle A en deux angles de même mesure."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour reconnaître et étudier un losange",
+   "items": [
+    "Étape 1 : relever les informations données. Vérifier si le quadrilatère est déjà annoncé comme un parallélogramme ou si les longueurs de ses côtés sont connues.",
+    "Étape 2 : choisir une propriété adaptée. Si les quatre côtés ont la même longueur, on applique directement la définition. Si l’on sait que le quadrilatère est un parallélogramme, il suffit de vérifier que deux côtés consécutifs sont de même longueur.",
+    "Étape 3 : justifier la conclusion. Dans un parallélogramme ABCD, les côtés opposés sont de même longueur : AB = CD et BC = AD. Si AB = BC, alors AB, BC, CD et DA sont tous égaux ; ABCD est donc un losange.",
+    "Étape 4 : pour exploiter les diagonales, noter leur point d’intersection O, puis appliquer les égalités AO = OC et BO = OD, ainsi que la perpendicularité des diagonales.",
+    "Étape 5 : rédiger une phrase de conclusion en nommant précisément la figure ou la longueur recherchée."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Périmètre. Le périmètre est la somme des longueurs des quatre côtés. Comme ces côtés sont égaux, si un côté mesure c, alors P = 4 × c. Le périmètre et la longueur du côté doivent être exprimés dans la même unité. Par exemple, pour un côté de 3 cm, P = 4 × 3 cm = 12 cm. Si le périmètre est connu, la longueur d’un côté se calcule par c = P ÷ 4."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. ABCD est un parallélogramme et AB = 4,8 cm, BC = 4,8 cm. Montrons que c’est un losange et calculons son périmètre. Dans un parallélogramme, les côtés opposés sont égaux : AB = CD et BC = AD. Donc CD = 4,8 cm et AD = 4,8 cm. Comme AB = BC = CD = DA = 4,8 cm, les quatre côtés ont la même longueur : ABCD est un losange. Son périmètre vaut P = 4 × 4,8 cm = 19,2 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. PQRS est un losange de côté PQ = 6,25 cm. L’angle P mesure 64°. Déterminons les côtés et les angles. Par définition, PQ = QR = RS = SP = 6,25 cm. Le périmètre vaut P = 4 × 6,25 cm = 25 cm. Les angles opposés sont égaux, donc l’angle R mesure 64°. L’angle Q est consécutif à l’angle P : ils sont supplémentaires. Ainsi, angle Q = 180° − 64° = 116°. L’angle S, opposé à Q, mesure également 116°."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Dans le losange ABCD, les diagonales AC et BD se coupent en O. On donne AC = 9,6 cm et BD = 7,2 cm. Calculons les longueurs des demi-diagonales. Comme O est le milieu de AC, AO = OC = 9,6 ÷ 2 = 4,8 cm. Comme O est aussi le milieu de BD, BO = OD = 7,2 ÷ 2 = 3,6 cm. De plus, AC ⟂ BD : les quatre angles formés en O sont des angles droits. Ces égalités ne signifient pas que les deux diagonales ont la même longueur : ici, 9,6 cm est différent de 7,2 cm."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Ne pas confondre « les diagonales se coupent en leur milieu » et « les diagonales ont la même longueur ». Dans un losange, elles se coupent bien en leur milieu et sont perpendiculaires, mais elles ne sont pas forcément égales. Elles le sont dans le cas particulier du carré. De même, l’égalité des quatre côtés ne permet pas d’affirmer que les angles sont droits."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Un losange a quatre côtés de même longueur et c’est un parallélogramme particulier.",
+    "Ses côtés opposés sont parallèles ; ses angles opposés sont égaux et deux angles consécutifs ont une somme de 180°.",
+    "Ses diagonales sont perpendiculaires et se coupent en leur milieu ; elles ne sont pas nécessairement égales.",
+    "Si un côté mesure c, le périmètre est P = 4 × c."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un losange a quatre côtés égaux, donc P = 4 × 3,7 = 14,8 cm. La réponse correcte est 14,8 cm.",
+   "question": "Un losange a un côté de 3,7 cm. Quel est son périmètre ?",
+   "reponses": [
+    "7,4 cm",
+    "14,8 cm",
+    "11,1 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans le parallélogramme, AB = CD et BC = AD. Comme AB = BC, les quatre côtés sont égaux. ABCD est donc un losange.",
+   "question": "ABCD est un parallélogramme avec AB = 5 cm et BC = 5 cm. Que peut-on conclure ?",
+   "reponses": [
+    "ABCD est nécessairement un rectangle.",
+    "ABCD n’est pas un parallélogramme.",
+    "ABCD est un losange."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les diagonales d’un losange se coupent en leur milieu. Donc AO = AC ÷ 2 = 14 ÷ 2 = 7 cm.",
+   "question": "Les diagonales d’un losange se coupent en O et AC = 14 cm. Quelle est la longueur AO ?",
+   "reponses": [
+    "7 cm",
+    "14 cm",
+    "28 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les angles opposés sont égaux : C = 72°. Les angles consécutifs sont supplémentaires : B = 180° − 72° = 108°. L’angle D, opposé à B, mesure aussi 108°.",
+   "question": "Dans un losange, l’angle A mesure 72°. Quelles sont les mesures des angles C et B ?",
+   "reponses": [
+    "C = 108° et B = 72°",
+    "C = 72° et B = 108°",
+    "C = 72° et B = 72°"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les diagonales d’un losange sont perpendiculaires et se coupent en leur milieu, mais elles ne sont pas toujours égales. Des diagonales égales caractérisent ici le cas particulier du carré.",
+   "question": "Quelle affirmation est fausse pour un losange quelconque ?",
+   "reponses": [
+    "Ses diagonales se coupent en leur milieu.",
+    "Ses diagonales ont toujours la même longueur.",
+    "Ses diagonales sont perpendiculaires."
+   ]
+  }
+ ]
+}

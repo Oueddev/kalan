@@ -1,0 +1,215 @@
+{
+ "id": "ecp-6e-01",
+ "matiere": "ECP",
+ "partie": "La sécurité routière",
+ "chapitre": "La sécurité routière",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La sécurité routière : définition, types de routes et parties de la route",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir la sécurité routière et expliquer son utilité pour les usagers.",
+  "Distinguer des types de routes selon leur rôle, leur situation ou leur revêtement.",
+  "Nommer les principales parties de la route et indiquer leur fonction.",
+  "Appliquer une conduite prudente de piéton dans un établissement ou un village."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : La sécurité routière. Niveau : 6ᵉ. Durée indicative : 50 minutes. Pour vivre et se déplacer sans danger, chacun doit connaître les routes, savoir où circuler et respecter les règles de prudence."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La sécurité routière est l’ensemble des règles, des aménagements et des comportements qui permettent d’éviter les accidents de la circulation ou d’en réduire les conséquences. Elle concerne tous les usagers : piétons, cyclistes, conducteurs de motos, de voitures, de charrettes et de véhicules de transport, ainsi que leurs passagers. Être prudent ne signifie pas seulement éviter soi-même le danger : il faut aussi protéger les autres, particulièrement les enfants, les personnes âgées et les personnes handicapées. La route est un espace partagé, mais tous les usagers n’y circulent pas de la même manière ni au même endroit."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Burkina Faso, cette éducation s’appuie sur des textes réels. La Constitution du 2 juin 1991, révisée, protège notamment la vie et l’intégrité physique (article 2) et reconnaît le droit à la santé (article 26). La Convention relative aux droits de l’enfant, ratifiée par le Burkina Faso, demande que l’intérêt supérieur de l’enfant soit pris en compte (article 3), protège sa vie et son développement (article 6) et reconnaît son droit à la santé (article 24). Ces textes rappellent pourquoi les enfants doivent être protégés dans la circulation. Les règles concrètes de circulation relèvent notamment de la loi n° 025-2008/AN du 8 mai 2008 portant Code de la route au Burkina Faso. Le Code général des collectivités territoriales, issu de la loi n° 055-2004/AN du 21 décembre 2004 et de ses modifications, organise les collectivités territoriales et leurs responsabilités de développement local. Il ne remplace pas le Code de la route : les panneaux et les règles de circulation doivent être respectés par tous."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement : les types de routes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut distinguer les routes selon leur rôle, leur situation ou leur revêtement. Le classement administratif peut notamment faire apparaître des routes nationales, régionales et départementales, ainsi que des voies locales ou rurales. Une route nationale relie des lieux importants du pays ou assure de grands échanges ; une route régionale relie des localités d’une région ; une voie locale dessert notamment des quartiers ou des villages. Les appellations précises d’un axe dépendent de son classement officiel."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Type observé",
+    "Caractéristique",
+    "Exemple ou remarque"
+   ],
+   "lignes": [
+    [
+     "Route nationale, régionale ou départementale",
+     "Catégorie liée à son rôle et à son classement.",
+     "Elle peut relier des villes, des communes ou des localités."
+    ],
+    [
+     "Voie urbaine",
+     "Route située dans une ville ou un quartier habité.",
+     "Elle peut comporter trottoirs, carrefours et passages piétons."
+    ],
+    [
+     "Voie rurale ou piste",
+     "Voie qui dessert des villages, des champs ou des zones d’habitation.",
+     "Elle peut être étroite et sans trottoir."
+    ],
+    [
+     "Route bitumée ou en terre",
+     "Désignation selon le revêtement.",
+     "Une route en terre peut devenir glissante ou poussiéreuse."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces critères ne doivent pas être confondus. « Nationale » indique un classement et un rôle, tandis que « bitumée » décrit le revêtement. Une route bitumée n’est pas automatiquement sans danger : elle peut être fréquentée, avoir des virages ou être traversée par des piétons. Sur une piste, la poussière, les trous, le sable ou les animaux peuvent gêner la visibilité et le déplacement."
+  },
+  {
+   "type": "titre",
+   "texte": "Les principales parties de la route"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie ou aménagement",
+    "Rôle et précaution"
+   ],
+   "lignes": [
+    [
+     "Chaussée",
+     "Partie aménagée pour la circulation des véhicules. Le piéton ne doit pas y marcher lorsqu’un passage plus sûr existe."
+    ],
+    [
+     "Voie de circulation",
+     "Partie de la chaussée où circule une file de véhicules. Il faut suivre les indications et le marquage lorsqu’ils existent."
+    ],
+    [
+     "Accotement",
+     "Bord de la chaussée, parfois en terre. Il peut être étroit, irrégulier ou occupé : ce n’est pas toujours un endroit sûr."
+    ],
+    [
+     "Trottoir",
+     "Espace réservé aux piétons lorsqu’il existe. On y marche sans descendre sur la chaussée sans nécessité."
+    ],
+    [
+     "Piste cyclable",
+     "Aménagement réservé aux cyclistes lorsqu’il est présent et signalé."
+    ],
+    [
+     "Fossé ou caniveau",
+     "Évacue l’eau de pluie. Il peut être profond ou caché par des herbes : on ne s’y déplace pas."
+    ],
+    [
+     "Terre-plein central",
+     "Sépare parfois les deux sens de circulation. Il ne sert pas de lieu d’attente pour jouer ou s’asseoir."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Toutes les routes ne possèdent pas ces parties. Sur une voie de village, il peut n’y avoir ni trottoir, ni marquage, ni piste cyclable. Un passage piéton, un feu ou un panneau est un aménagement de sécurité ou de signalisation, pas une permission de traverser sans regarder. Le carrefour est le lieu où plusieurs voies se rencontrent ; il demande une attention particulière parce que les trajectoires se croisent."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples dans un établissement ou un village du Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "À la sortie d’un collège de Ouagadougou, des élèves peuvent rejoindre une avenue fréquentée. Ils attendent sur le trottoir, évitent de se bousculer près de la chaussée et traversent au passage piéton lorsqu’il est disponible, après avoir vérifié que les véhicules s’arrêtent. Un élève qui court derrière un camarade peut déboucher devant une moto : il doit d’abord s’arrêter et observer."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un village, une piste en terre peut être partagée par des élèves à pied, des motos, des charrettes et des animaux. En période de poussière ou au marché, un conducteur voit moins bien les personnes. Les enfants marchent en groupe ordonné, restent hors de la trajectoire des véhicules et ne jouent pas sur la piste. Un adulte peut accompagner les plus jeunes lors d’une traversée difficile."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode et comportement attendus"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Avant de partir, choisir un trajet aussi sûr que possible et repérer les endroits où l’on peut traverser.",
+    "Marcher sur le trottoir s’il existe. Sans trottoir, rester au bord, en file et hors de la chaussée ; suivre les consignes d’un adulte ou d’un agent.",
+    "Pour traverser, s’arrêter au bord, ne pas se cacher derrière un véhicule, regarder des deux côtés et écouter. Vérifier que les véhicules sont suffisamment éloignés ou se sont arrêtés.",
+    "Traverser sans courir, sans jouer et sans utiliser son téléphone. Continuer à regarder pendant la traversée et rejoindre l’autre côté sans s’attarder.",
+    "À vélo ou comme passager, rester attentif, ne pas gêner le conducteur et respecter les panneaux et les consignes applicables. Sur une moto, le conducteur et le passager doivent porter un casque attaché."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une consigne d’agent chargé de la circulation doit être suivie. Un passage piéton aide à traverser, mais ne garantit pas qu’un véhicule s’arrêtera : il faut toujours observer. Les collectivités territoriales peuvent contribuer, dans le cadre de leurs compétences, à l’organisation et à l’amélioration des voies locales ; chaque usager, lui, a le devoir de se comporter prudemment."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire qu’une petite route, une piste en terre ou un moment où la circulation semble faible ne présente aucun danger. Pourtant, une moto peut arriver rapidement, un véhicule peut être masqué par un arbre ou un virage, et la poussière peut réduire la visibilité. Il ne faut pas non plus supposer qu’un conducteur s’est arrêté simplement parce qu’on l’a regardé. La bonne décision est de vérifier réellement que la traversée est possible."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la sécurité routière protège la vie et la santé de tous. Je distingue chaussée, accotement et trottoir ; je reconnais qu’une route peut être urbaine ou rurale, bitumée ou en terre ; je respecte la signalisation et je ne traverse qu’après avoir observé et vérifié que je peux le faire sans danger."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La sécurité routière réunit des règles, des aménagements et des comportements qui préviennent les accidents et protègent tous les usagers.",
+   "question": "Que désigne la sécurité routière ?",
+   "reponses": [
+    "La construction de routes bitumées seulement.",
+    "Les règles et comportements qui préviennent les accidents et en limitent les conséquences.",
+    "L’utilisation de la chaussée par les seuls véhicules."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La chaussée est la partie aménagée pour les véhicules. Le trottoir, lorsqu’il existe, est destiné aux piétons.",
+   "question": "Quelle partie de la route est destinée aux piétons lorsqu’elle existe ?",
+   "reponses": [
+    "Le trottoir.",
+    "La chaussée.",
+    "Le fossé."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "« Bitumée » décrit le revêtement de la route ; « nationale » indique une catégorie liée à son classement et à son rôle.",
+   "question": "Que signifie le mot « bitumée » dans la description d’une route ?",
+   "reponses": [
+    "Qu’elle est réservée aux piétons.",
+    "Qu’elle est toujours sans danger.",
+    "Que son revêtement est en bitume."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Il faut s’arrêter, observer des deux côtés et vérifier que les véhicules sont éloignés ou se sont arrêtés avant de traverser.",
+   "question": "Que doit faire un élève avant de traverser une route ?",
+   "reponses": [
+    "Courir immédiatement pour traverser vite.",
+    "S’arrêter, regarder et vérifier que la traversée est possible.",
+    "Suivre un camarade sans regarder."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une piste peut être dangereuse malgré son aspect calme : motos, véhicules masqués, animaux ou poussière peuvent surprendre le piéton.",
+   "question": "Pourquoi faut-il rester prudent sur une piste en terre dans un village ?",
+   "reponses": [
+    "Parce qu’un véhicule peut arriver et que la visibilité peut être réduite.",
+    "Parce que les pistes sont réservées aux voitures.",
+    "Parce qu’on peut y traverser sans regarder."
+   ]
+  }
+ ]
+}

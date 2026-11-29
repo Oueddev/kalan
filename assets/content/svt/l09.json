@@ -1,0 +1,157 @@
+{
+ "id": "svt-6e-09",
+ "matiere": "SVT",
+ "partie": "Le fruit et la graine",
+ "chapitre": "Le fruit et la graine",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le fruit : description du fruit",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir le fruit et expliquer simplement comment il se forme.",
+  "Décrire les principales parties d’un fruit et distinguer fruit et graine.",
+  "Appliquer une méthode simple d’observation d’un fruit en respectant les règles de sécurité.",
+  "Reconnaître des exemples de fruits du milieu burkinabè : karité, néré, mil et sorgho."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le fruit : description du fruit"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : Le fruit et la graine"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Introduction : Dans les champs, les jardins et les savanes du Burkina Faso, on rencontre des fruits très différents. Le karité porte des fruits charnus, le néré produit de longues gousses et le mil comme le sorgho portent de petits grains. En langage courant, on appelle souvent « fruit » ce qui est sucré et que l’on mange. En SVT, le mot a un sens plus précis : il désigne une partie de la plante qui se forme après la floraison et qui renferme une ou plusieurs graines."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition : Le fruit est l’organe d’une plante à fleurs qui se développe généralement à partir de l’ovaire de la fleur après la fécondation. À l’intérieur de l’ovaire, les ovules fécondés deviennent des graines. La paroi de l’ovaire se transforme en paroi du fruit. Un fruit peut donc contenir une graine, comme le fruit du karité, ou plusieurs graines, comme la gousse de néré. Il existe aussi des fruits secs, parfois très petits, qui ne sont pas sucrés. Les grains de mil et de sorgho sont des fruits secs au sens botanique."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Description organisée du fruit : Pour décrire un fruit, on commence par ce que l’on voit à l’extérieur, puis on l’ouvre avec précaution afin d’observer son intérieur. La partie qui enveloppe les graines est appelée péricarpe : elle provient de la paroi de l’ovaire. Elle peut être épaisse ou mince, tendre ou dure, sèche ou charnue. Chez certains fruits, on distingue trois couches. Elles ne sont pas toujours faciles à séparer et toutes les couches ne sont pas visibles dans chaque fruit."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie observée",
+    "Description et exemple"
+   ],
+   "lignes": [
+    [
+     "Épicarpe",
+     "Couche externe, souvent appelée peau. Chez le karité, elle recouvre le fruit et change de couleur en mûrissant."
+    ],
+    [
+     "Mésocarpe",
+     "Couche moyenne. Elle peut être charnue et parfois comestible, comme la pulpe du karité."
+    ],
+    [
+     "Endocarpe",
+     "Couche interne du péricarpe. Elle peut être dure et former une coque autour de la graine, comme chez le karité."
+    ],
+    [
+     "Graine",
+     "Elle se trouve dans le fruit. Elle possède une enveloppe et contient un jeune plant, appelé embryon, ainsi que des réserves."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Tous les fruits ne présentent pas une peau, une pulpe et une coque nettement séparées. Une gousse de néré est sèche à maturité : sa paroi forme une enveloppe qui contient les graines. Un fruit charnu possède généralement une partie molle et humide autour de la ou des graines. Un fruit sec a une paroi qui devient sèche en mûrissant. Certains fruits secs s’ouvrent à maturité et libèrent leurs graines ; d’autres restent fermés et les graines ne sortent qu’après la décomposition du fruit ou l’action d’un animal."
+  },
+  {
+   "type": "liste",
+   "texte": "Pour réaliser une description complète, on peut relever les caractères suivants :",
+   "items": [
+    "La forme : rond, ovale, allongé ou aplati.",
+    "La taille, la couleur et l’aspect de la surface : lisse, rugueux, épais ou fin.",
+    "La consistance : tendre, ferme, charnue, sèche ou dure.",
+    "Le nombre et la disposition des graines : une graine, plusieurs graines, graines alignées ou dispersées."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés et rôles : Le fruit protège les graines contre les chocs, le dessèchement et certains animaux. Lorsqu’il est charnu, il peut apporter de l’eau et de la nourriture à la graine ou attirer des animaux. Le fruit participe aussi à la dispersion des graines : un animal peut manger la pulpe puis rejeter les graines plus loin ; des fruits légers peuvent être transportés par le vent, et d’autres par l’eau ou les activités humaines. La graine, elle, contient l’embryon qui pourra donner une nouvelle plante si les conditions sont favorables. Tous les fruits ne sont pas consommés par les humains : certains sont trop durs, toxiques ou simplement sans intérêt alimentaire."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode d’observation : Pour étudier un fruit, il faut d’abord choisir un fruit mûr et propre. On note son nom, sa provenance et la plante qui le porte si on la connaît. On observe ensuite le fruit entier : sa forme, sa couleur, sa taille, sa surface et sa consistance. On peut le mesurer avec une règle et le dessiner en respectant ses proportions. Puis, avec l’autorisation de l’enseignant, on le coupe dans le sens de la longueur ou de la largeur. Un adulte ou l’enseignant utilise un couteau ; les élèves ne manipulent pas seuls un outil tranchant. On observe la paroi coupée, la pulpe éventuelle, la coque et les graines. On compte les graines, on décrit leur place et on compare leur aspect. Une loupe peut aider à voir les détails. On inscrit les observations dans un tableau, sans confondre ce que l’on voit avec ce que l’on suppose. Après l’observation, on ne goûte pas un fruit inconnu et on se lave les mains."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : le fruit du karité. Le karité est un arbre présent dans de nombreuses régions du Burkina Faso. Son fruit est généralement ovale et charnu. À maturité, il devient souvent jaunâtre, tandis que sa peau était verte auparavant. En l’ouvrant, on découvre une pulpe molle autour d’une coque dure. Cette coque renferme habituellement une graine, appelée amande. Après le séchage et la transformation de cette amande, on obtient notamment le beurre de karité. Dans une description, on peut donc noter un fruit charnu, à une graine, avec une pulpe et une coque dure. La pulpe et l’amande ne sont pas la même partie : l’amande est la graine, alors que la pulpe appartient au fruit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : la gousse de néré. Le néré est un arbre des savanes et des parcs agroforestiers. Son fruit est une gousse longue, souvent courbée, qui devient sèche et foncée en mûrissant. À l’intérieur, plusieurs graines dures sont séparées par une pulpe farineuse ou poudreuse, de couleur jaunâtre. Les graines peuvent être transformées par fermentation pour fabriquer le soumbala, un condiment utilisé dans les repas. La gousse entière est le fruit ; les éléments durs qu’elle contient sont les graines. Cet exemple montre qu’un fruit peut être sec et renfermer plusieurs graines, même si sa pulpe est recherchée pour l’alimentation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le mil et le sorgho : Dans les champs burkinabè, les grains de mil et de sorgho semblent très différents d’un fruit ordinaire. Pourtant, en botanique, chacun de ces grains est un fruit sec particulier, appelé caryopse. Il contient une seule graine et la paroi du fruit est étroitement soudée à l’enveloppe de la graine. Il est donc difficile de séparer les deux sans les abîmer. Cette observation rappelle qu’un fruit n’est pas forcément gros, sucré ou charnu."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : Dire que la graine est le fruit, ou que seule la partie comestible est le fruit. Par exemple, dans le fruit du karité, la pulpe et la coque appartiennent au fruit, tandis que l’amande est la graine. Dans une gousse de néré, la gousse est le fruit et les graines sont à l’intérieur. Pour éviter la confusion, il faut observer l’ensemble et nommer séparément l’enveloppe du fruit et les graines qu’elle contient."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Le fruit se forme généralement à partir de l’ovaire de la fleur après la fécondation. Il renferme une ou plusieurs graines. Sa paroi, le péricarpe, peut être sèche ou charnue, tendre ou dure. Le fruit protège les graines et peut aider à leur dispersion. Pour le décrire, j’observe l’extérieur, puis l’intérieur, et je distingue bien le fruit de ses graines. Le karité produit un fruit charnu généralement à une graine ; le néré, une gousse sèche à plusieurs graines ; le mil et le sorgho portent des fruits secs appelés caryopses."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le fruit se forme généralement à partir de l’ovaire de la fleur après la fécondation. Les ovules fécondés deviennent des graines.",
+   "question": "Après la fécondation, à partir de quelle partie de la fleur le fruit se forme-t-il généralement ?",
+   "reponses": [
+    "À partir de la racine",
+    "À partir de l’ovaire",
+    "À partir de la feuille"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Chez le karité, la pulpe et la coque appartiennent au fruit. L’amande enfermée dans la coque est la graine.",
+   "question": "Dans le fruit du karité, quelle partie est la graine ?",
+   "reponses": [
+    "La peau",
+    "La pulpe",
+    "L’amande"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La gousse entière est le fruit du néré. Elle renferme plusieurs graines et une pulpe farineuse.",
+   "question": "Quel est le fruit du néré ?",
+   "reponses": [
+    "La gousse",
+    "Une graine isolée",
+    "La pulpe seule"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le mil et le sorgho produisent des caryopses, des fruits secs contenant une graine dont l’enveloppe est soudée à la paroi du fruit.",
+   "question": "Comment appelle-t-on le fruit sec particulier du mil et du sorgho ?",
+   "reponses": [
+    "Une drupe",
+    "Un caryopse",
+    "Une baie"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour bien décrire un fruit, il faut observer l’extérieur, puis l’ouvrir avec précaution afin d’examiner la paroi et les graines.",
+   "question": "Quelle démarche permet de décrire correctement un fruit ?",
+   "reponses": [
+    "Le goûter avant de l’observer",
+    "Observer uniquement sa couleur",
+    "Observer l’extérieur puis l’intérieur et repérer les graines"
+   ]
+  }
+ ]
+}

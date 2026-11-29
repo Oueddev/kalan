@@ -1,0 +1,185 @@
+{
+ "id": "histoire-6e-02",
+ "matiere": "Histoire",
+ "partie": "Introduction à l'histoire",
+ "chapitre": "Introduction à l'histoire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le temps historique",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir le temps historique et distinguer date, durée et période.",
+  "Ordonner des faits et situer une date dans un siècle ou sur une frise.",
+  "Utiliser des repères africains et burkinabè sans confondre événements et processus.",
+  "Identifier une source historique, la contextualiser et en reconnaître les limites."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Introduction à l'histoire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier l’histoire, il ne suffit pas de connaître des noms de personnages ou de retenir quelques événements. Il faut comprendre quand les faits se sont produits, dans quel ordre ils se sont déroulés et combien de temps ils ont duré. Le temps historique permet de situer les sociétés et leurs transformations. Il aide aussi à comparer des événements éloignés et à comprendre leurs liens."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le temps historique est la manière dont les historiens repèrent, ordonnent et interprètent les faits du passé. Ils les situent à l’aide de dates, de durées et de périodes. Une date indique le moment où un fait s’est produit ou a commencé. Une durée mesure le temps écoulé entre deux moments. Une période est un intervalle choisi pour étudier des faits qui présentent des caractéristiques communes. Le découpage en périodes est un outil : les sociétés ne changent pas toutes au même rythme, et une époque ne commence pas partout le même jour."
+  },
+  {
+   "type": "titre",
+   "texte": "Repères chronologiques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour mesurer le temps, on utilise des unités. Une année correspond à douze mois. Une décennie rassemble dix années, un siècle cent années et un millénaire mille années. Les historiens ordonnent les faits du plus ancien au plus récent : cet ordre s’appelle la chronologie. Une frise chronologique représente cet ordre sur une ligne, avec des dates placées à intervalles adaptés."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Unité",
+    "Durée",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Décennie",
+     "10 ans",
+     "De 2000 à 2009"
+    ],
+    [
+     "Siècle",
+     "100 ans",
+     "Le XVIIIe siècle va de 1701 à 1800"
+    ],
+    [
+     "Millénaire",
+     "1 000 ans",
+     "Le Ier millénaire va de l’an 1 à l’an 1000"
+    ]
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Pour trouver le siècle d’une année après Jésus-Christ, on retire 1 à l’année, on divise par 100 en gardant la partie entière, puis on ajoute 1. Ainsi, 1789 appartient au XVIIIe siècle. Pour une date avant Jésus-Christ, on raisonne de la même manière avec le nombre d’années : 450 av. J.-C. appartient au Ve siècle av. J.-C."
+  },
+  {
+   "type": "titre",
+   "texte": "Comprendre et organiser le temps historique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans la chronologie couramment utilisée dans les manuels, les dates sont comptées par rapport à l’ère chrétienne. On écrit av. J.-C. pour une date antérieure à l’an 1 et ap. J.-C., ou simplement la date, pour une date postérieure. Il n’existe pas d’année zéro dans ce système : l’année 1 av. J.-C. est suivie de l’année 1 ap. J.-C. Sur une frise, les dates av. J.-C. deviennent plus anciennes quand leur nombre augmente ; les dates ap. J.-C. deviennent plus récentes quand leur nombre augmente."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les dates servent à établir des repères, mais elles ne racontent pas à elles seules l’histoire. Pour expliquer un événement, il faut rechercher ses causes, identifier les acteurs, décrire son déroulement et examiner ses conséquences. Il faut aussi distinguer l’événement bref, comme une proclamation, d’un processus qui s’étend sur plusieurs années ou plusieurs générations, comme la formation d’un royaume ou le développement du commerce. Une date approximative ou une période large peut être plus juste qu’une précision que les sources ne permettent pas."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les historiens découpent parfois le passé en périodes pour faciliter l’étude : ils repèrent des changements importants, par exemple dans le pouvoir, les échanges ou les techniques. Ces découpages varient selon les régions et les sujets. Les périodes habituellement présentées pour l’histoire européenne ne doivent donc pas être appliquées automatiquement à l’Afrique. Chaque société possède ses propres évolutions, que les sources disponibles permettent de reconstituer plus ou moins précisément."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples africains"
+  },
+  {
+   "type": "exemple",
+   "texte": "En Afrique, l’unification de l’Égypte ancienne est généralement située autour de 3100 av. J.-C. Cette date constitue un repère, mais l’histoire de l’Égypte ne se réduit pas à cet événement : les dynasties, les modes de gouvernement et les échanges ont évolué pendant des siècles. Autre repère : au XIVe siècle, l’empereur du Mali Mansa Musa effectue un pèlerinage à La Mecque, en 1324. Cet épisode témoigne notamment de l’importance de l’empire et de ses relations avec d’autres régions. Ces exemples montrent qu’on peut comparer des faits, à condition de les placer correctement dans le temps et leur contexte."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples burkinabè"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, les ruines de Loropéni, dans le sud-ouest, sont un repère important pour l’étude du passé. Le site, constitué notamment de murs de pierre, est daté sur une longue période, du XIe au XIXe siècle environ. Il rappelle que les vestiges matériels peuvent renseigner sur l’occupation d’un territoire, mais que leur interprétation demande des recherches : on ne connaît pas avec certitude tous les groupes qui les ont construits. Les traditions orales contribuent également à l’histoire des royaumes mossi. Elles transmettent des récits sur les origines et les souverains ; leurs indications chronologiques doivent être comparées avec d’autres sources. Pour l’histoire contemporaine, on peut situer la création de la Haute-Volta en 1919, l’indépendance le 5 août 1960 et le changement de nom en Burkina Faso en 1984. Ces repères marquent des étapes différentes de l’histoire politique du pays."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une date et étudier une source"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une date, on repère d’abord le nombre et l’éventuelle mention av. J.-C. ou ap. J.-C. On détermine ensuite le siècle, puis on compare la date aux autres repères. Ainsi, 1324 est une date du XIVe siècle : elle se situe entre 1301 et 1400. Sur une frise, on vérifie le sens de lecture et l’espacement des dates. Si les intervalles représentés sont réguliers, des écarts égaux sur la ligne correspondent à des durées égales. Il faut enfin demander ce que la date désigne : le début d’un fait, sa fin, ou un événement ponctuel."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Identifier la nature de la source : texte, objet, ruine, image, témoignage oral ou autre document.",
+    "Rechercher qui l’a produite, à quelle époque, dans quel lieu et dans quel contexte.",
+    "Observer ce qu’elle montre ou dit réellement, puis distinguer les informations certaines des interprétations.",
+    "Comparer avec d’autres sources : elles peuvent se compléter ou présenter des points de vue différents.",
+    "Conclure en citant ce que la source permet de savoir et ce qu’elle ne permet pas d’affirmer."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une source est une trace du passé, mais elle ne répond pas à toutes les questions. Un objet archéologique renseigne sur des techniques ou des usages ; un récit oral peut transmettre la mémoire d’une communauté ; un écrit peut exprimer le point de vue de son auteur. Aucun type de source ne doit être rejeté d’avance. L’historien l’étudie avec méthode, tient compte de ses limites et la confronte à d’autres informations."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire qu’un siècle commence par une année qui porte les mêmes deux premiers chiffres. Le XVIIIe siècle ne commence pas en 1700, mais en 1701, et s’achève en 1800. Autre erreur : penser que toutes les sociétés ont vécu les mêmes périodes au même moment. Il faut toujours préciser le lieu, le sujet étudié et les repères employés."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le temps historique sert à situer, ordonner et comparer les faits du passé. Une date, une durée et une période ne désignent pas la même chose. Une frise aide à visualiser la chronologie, mais l’explication historique exige aussi l’étude du contexte et des sources. Les repères africains et burkinabè doivent être étudiés à partir de leurs propres réalités et avec prudence lorsque les dates sont incertaines."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une décennie dure dix ans. Un siècle dure cent ans et un millénaire dure mille ans.",
+   "question": "Combien d’années rassemble un siècle ?",
+   "reponses": [
+    "Dix ans",
+    "Cent ans",
+    "Mille ans"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le XVIIIe siècle va de 1701 à 1800. L’année 1789 se trouve donc dans ce siècle.",
+   "question": "À quel siècle appartient l’année 1789 ?",
+   "reponses": [
+    "Au XVIIe siècle",
+    "Au XIXe siècle",
+    "Au XVIIIe siècle"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "1324 se situe entre 1301 et 1400 : c’est une date du XIVe siècle. Mansa Musa est donc associé à un repère du XIVe siècle.",
+   "question": "L’année 1324 appartient à quel siècle ?",
+   "reponses": [
+    "Au XIVe siècle",
+    "Au XIIIe siècle",
+    "Au XVe siècle"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une source est une trace du passé. Pour l’étudier, il faut identifier sa nature, son contexte et ses limites, puis la comparer à d’autres informations.",
+   "question": "Quelle démarche est la plus juste pour étudier une source historique ?",
+   "reponses": [
+    "La croire entièrement dès qu’elle est ancienne",
+    "L’identifier, la contextualiser et la comparer",
+    "Ne retenir que les dates qu’elle contient"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La Haute-Volta devient indépendante en 1960. Le changement de nom en Burkina Faso intervient plus tard, en 1984.",
+   "question": "Quel repère concerne l’indépendance de la Haute-Volta ?",
+   "reponses": [
+    "La création de la Haute-Volta en 1919",
+    "Le changement de nom en 1984",
+    "L’indépendance en 1960"
+   ]
+  }
+ ]
+}

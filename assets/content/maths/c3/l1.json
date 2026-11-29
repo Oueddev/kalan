@@ -1,0 +1,165 @@
+{
+ "id": "maths-6e-c3-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogramme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Dessins et définitions du parallélogramme",
+ "duree_min": 35,
+ "objectifs": [
+  "Énoncer la définition d’un parallélogramme et nommer correctement ses côtés opposés.",
+  "Utiliser les propriétés des côtés opposés et des diagonales.",
+  "Construire un parallélogramme à partir de deux côtés consécutifs ou de ses diagonales.",
+  "Justifier qu’un quadrilatère est un parallélogramme à partir de données géométriques."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Dessins et définitions du parallélogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélogramme. Dans cette leçon, nous apprenons à reconnaître un parallélogramme, à énoncer ses propriétés et à le construire avec précision. Un dessin qui ressemble à un parallélogramme ne suffit pas pour le prouver : il faut s’appuyer sur la définition ou sur une propriété vérifiable."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un parallélogramme est un quadrilatère non aplati dont les côtés opposés sont parallèles deux à deux. Pour un quadrilatère ABCD dont les sommets sont nommés dans l’ordre, les côtés opposés sont [AB] et [CD], puis [BC] et [DA]. Il faut donc que les deux paires de côtés opposés soient parallèles. Les sommets sont distincts et les côtés forment une figure fermée."
+  },
+  {
+   "type": "formule",
+   "texte": "On note : les droites (AB) et (CD) sont parallèles, et les droites (AD) et (BC) sont parallèles. Ces deux conditions réunies caractérisent le parallélogramme ABCD."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés du parallélogramme"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Les côtés opposés sont parallèles : c’est la définition même du parallélogramme.",
+    "Les côtés opposés ont la même longueur. Ainsi, dans ABCD, AB = CD et AD = BC. Cette propriété permet de retrouver une longueur inconnue lorsqu’une autre est connue.",
+    "Les diagonales se coupent en leur milieu. Si [AC] et [BD] se coupent en O, alors AO = OC et BO = OD. Chaque diagonale est partagée en deux segments de même longueur.",
+    "Les angles opposés ont la même mesure : l’angle en A est égal à l’angle en C, et l’angle en B est égal à l’angle en D."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour reconnaître une figure déjà dessinée, on peut établir que ses deux paires de côtés opposés sont parallèles. On peut aussi utiliser le critère suivant : si les diagonales d’un quadrilatère se coupent en leur milieu, alors ce quadrilatère est un parallélogramme. La réciproque est donc utile pour démontrer qu’une figure est un parallélogramme. Il faut toujours indiquer les mesures ou les constructions qui justifient la conclusion."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : construire un parallélogramme à partir de deux côtés consécutifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On suppose connus deux côtés qui se rejoignent en A, par exemple AB et AD. On utilise une règle et une équerre, ainsi qu’un rapporteur si l’inclinaison doit être fixée. Les directions de AB et AD doivent être différentes ; sinon, la figure serait aplatie."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Tracer [AB] à la longueur demandée, puis tracer [AD] à partir de A, dans la direction indiquée.",
+    "Par B, tracer la droite parallèle à (AD). Cette droite portera le côté [BC].",
+    "Par D, tracer la droite parallèle à (AB). Cette droite portera le côté [DC].",
+    "Nommer C le point d’intersection des deux droites tracées. Relier les sommets dans l’ordre A, B, C, D.",
+    "Vérifier que les côtés opposés sont bien parallèles et que le quadrilatère n’est pas aplati."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut également construire un parallélogramme à partir de ses diagonales : tracer les deux diagonales de façon qu’elles se coupent en O, puis placer les extrémités de chaque diagonale à égale distance de O, de part et d’autre. On relie ensuite les quatre extrémités dans leur ordre autour de la figure. Les égalités AO = OC et BO = OD prouvent que les diagonales se coupent en leur milieu ; le quadrilatère obtenu est donc un parallélogramme."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : reconnaître une figure et calculer son périmètre"
+  },
+  {
+   "type": "exemple",
+   "texte": "On considère le quadrilatère ABCD. On vérifie à l’aide d’une équerre que (AB) est parallèle à (CD), puis que (AD) est parallèle à (BC). Les deux paires de côtés opposés sont parallèles : ABCD est donc un parallélogramme. Si AB = 5 cm et AD = 3 cm, les côtés opposés ont les mêmes longueurs : CD = 5 cm et BC = 3 cm. Son périmètre est la somme de ses quatre côtés : 5 + 3 + 5 + 3 = 16 cm. On peut aussi écrire 2 × (5 + 3) = 16 cm."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : construire à partir de deux côtés"
+  },
+  {
+   "type": "exemple",
+   "texte": "Construisons ABCD avec AB = 6 cm, AD = 4 cm et un angle BAD de 70°. Tracer d’abord [AB] de 6 cm. Au point A, construire un angle de 70° avec [AB], puis placer D sur le côté de l’angle à 4 cm de A. Par B, tracer la parallèle à (AD) ; par D, tracer la parallèle à (AB). Leur intersection est C. On obtient les deux parallélismes exigés par la définition. Comme AB = 6 cm et AD = 4 cm, les côtés opposés mesurent aussi 6 cm et 4 cm. Le périmètre vaut 6 + 4 + 6 + 4 = 20 cm, soit 2 × (6 + 4) = 20 cm."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : construire à partir des diagonales"
+  },
+  {
+   "type": "exemple",
+   "texte": "On veut construire un parallélogramme dont les diagonales mesurent AC = 8 cm et BD = 6 cm. Tracer [AC] de 8 cm et marquer son milieu O : AO = OC = 8 ÷ 2 = 4 cm. Par O, tracer une autre droite, non confondue avec (AC). Sur cette droite, placer B et D de part et d’autre de O avec OB = OD = 6 ÷ 2 = 3 cm. Relier A, B, C et D dans cet ordre. Les calculs donnent AO = OC et BO = OD ; les diagonales se coupent donc en leur milieu. Le quadrilatère construit est un parallélogramme."
+  },
+  {
+   "type": "titre",
+   "texte": "Attention : erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Un seul couple de côtés opposés parallèles ne suffit pas pour conclure qu’un quadrilatère est un parallélogramme. Il peut s’agir d’une autre figure, par exemple un trapèze. Il faut vérifier les deux couples de côtés opposés, ou utiliser un critère valable comme celui des diagonales qui se coupent en leur milieu. Ne conclus pas uniquement à partir de l’apparence : un dessin peut être imprécis. De même, deux côtés opposés de même longueur ne suffisent pas à eux seuls."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un parallélogramme est un quadrilatère dont les côtés opposés sont parallèles deux à deux. Ses côtés opposés ont la même longueur et ses diagonales se coupent en leur milieu. Pour le construire avec deux côtés, on trace par chaque extrémité la parallèle au côté opposé. Pour le construire avec les diagonales, on place leur point d’intersection au milieu de chacune."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte : les deux paires de côtés opposés sont parallèles, ce qui correspond exactement à la définition d’un parallélogramme.",
+   "question": "Dans le quadrilatère ABCD, (AB) est parallèle à (CD) et (AD) est parallèle à (BC). Que peut-on conclure ?",
+   "reponses": [
+    "ABCD est un triangle.",
+    "ABCD est un parallélogramme.",
+    "ABCD est nécessairement un carré."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse A est correcte. Les côtés opposés d’un parallélogramme ont la même longueur : CD = AB = 7,3 cm.",
+   "question": "ABCD est un parallélogramme et AB = 7,3 cm. Quelle est la longueur de CD ?",
+   "reponses": [
+    "7,3 cm",
+    "14,6 cm",
+    "On ne peut pas la déterminer."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse C est correcte. O est le milieu de [BD], donc BO = OD = 4,5 cm. Ainsi BD = BO + OD = 4,5 + 4,5 = 9 cm.",
+   "question": "Les diagonales d’un parallélogramme se coupent en O et BO = 4,5 cm. Quelle est la longueur BD ?",
+   "reponses": [
+    "4,5 cm",
+    "8 cm",
+    "9 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte : la parallèle à (AD) tracée par B et la parallèle à (AB) tracée par D se coupent en C. On obtient alors les deux paires de côtés opposés parallèles.",
+   "question": "Pour construire ABCD à partir des côtés [AB] et [AD], quelle opération permet de placer C ?",
+   "reponses": [
+    "Tracer deux droites perpendiculaires à (AB).",
+    "Tracer par B la parallèle à (AD) et par D la parallèle à (AB).",
+    "Tracer par A une parallèle à (BC)."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse A est correcte. Une seule paire de côtés opposés parallèles ne vérifie pas la définition complète. Il faut aussi établir que l’autre paire est parallèle, ou utiliser un critère de reconnaissance adapté.",
+   "question": "Un quadrilatère possède une seule paire de côtés opposés parallèles. Peut-on affirmer qu’il est un parallélogramme ?",
+   "reponses": [
+    "Non, il faut encore vérifier l’autre paire ou un critère valable.",
+    "Oui, une seule paire suffit toujours.",
+    "Oui, dès que ses quatre côtés ont des longueurs différentes."
+   ]
+  }
+ ]
+}

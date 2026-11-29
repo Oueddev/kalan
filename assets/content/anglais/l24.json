@@ -1,0 +1,211 @@
+{
+ "id": "anglais-6e-24",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Describing mood and physical appearance",
+ "duree_min": 15,
+ "objectifs": [
+  "Comprendre et employer des mots anglais pour décrire des humeurs courantes.",
+  "Nommer des caractéristiques physiques simples, notamment la taille, les cheveux et les yeux.",
+  "Construire des phrases correctes avec be ou have/has selon ce que l’on décrit.",
+  "Poser une question adaptée pour demander l’humeur ou l’apparence d’une personne."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Describing mood and physical appearance"
+  },
+  {
+   "type": "titre",
+   "texte": "Vocabulary"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, tu vas apprendre à décrire comment une personne se sent et à présenter quelques caractéristiques de son apparence physique. Ces descriptions servent à parler de soi, d’un camarade ou d’un personnage. En classe, décris les personnes avec respect : les mots de vocabulaire ne doivent pas servir à se moquer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire. Pour exprimer une humeur, on emploie généralement le verbe be, qui signifie « être », suivi d’un adjectif : sujet + be + adjectif. L’adjectif décrit l’état de la personne. On dit « I am happy » et non « I have happy ». En anglais, be change selon le sujet : I am, you are, he is, she is, we are, they are. À la forme négative, on ajoute not après be : « He is not sad » (Il n’est pas triste). Pour demander l’humeur, on peut dire « How do you feel? » (Comment te sens-tu ?) ou « How does she feel? » (Comment se sent-elle ?)."
+  },
+  {
+   "type": "tableau",
+   "texte": "Vocabulaire des humeurs",
+   "entetes": [
+    "Anglais",
+    "Français",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "happy",
+     "heureux, contente",
+     "I am happy. (Je suis heureux/heureuse.)"
+    ],
+    [
+     "sad",
+     "triste",
+     "She is sad. (Elle est triste.)"
+    ],
+    [
+     "angry",
+     "en colère",
+     "He is angry. (Il est en colère.)"
+    ],
+    [
+     "tired",
+     "fatigué",
+     "We are tired. (Nous sommes fatigués.)"
+    ],
+    [
+     "afraid",
+     "effrayé, qui a peur",
+     "They are afraid. (Ils ont peur.)"
+    ],
+    [
+     "worried",
+     "inquiet",
+     "You are worried. (Tu es inquiet.)"
+    ],
+    [
+     "excited",
+     "très content, enthousiaste",
+     "Awa is excited. (Awa est enthousiaste.)"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire l’apparence physique, on utilise souvent deux constructions. Avec be, on donne une caractéristique générale : « Issa is tall » (Issa est grand). Avec have, on indique une partie du corps ou un détail que la personne possède : « Issa has brown eyes » (Issa a les yeux marron). Have devient has avec he, she et un prénom singulier. On ne dit donc pas « Issa is brown eyes ». Les adjectifs anglais ne s’accordent pas au féminin ou au pluriel : « a tall girl » (une grande fille), « two tall boys » (deux grands garçons)."
+  },
+  {
+   "type": "tableau",
+   "texte": "Vocabulaire de l’apparence physique",
+   "entetes": [
+    "Anglais",
+    "Français",
+    "Construction fréquente"
+   ],
+   "lignes": [
+    [
+     "tall / short",
+     "grand / petit",
+     "be + tall/short"
+    ],
+    [
+     "slim / strong",
+     "mince / fort",
+     "be + slim/strong"
+    ],
+    [
+     "young / old",
+     "jeune / âgé",
+     "be + young/old"
+    ],
+    [
+     "long / short hair",
+     "cheveux longs / courts",
+     "have + hair"
+    ],
+    [
+     "curly / straight hair",
+     "cheveux frisés / raides",
+     "have + hair"
+    ],
+    [
+     "black / brown eyes",
+     "yeux noirs / marron",
+     "have + eyes"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ordre des mots : en anglais, l’adjectif se place généralement avant le nom. On dit « black hair » (des cheveux noirs), pas « hair black ». Quand plusieurs adjectifs précèdent hair, on présente souvent la longueur avant la forme et la couleur : « long curly black hair » (de longs cheveux noirs et frisés). Pour parler de l’apparence, demande « What does he look like? » (À quoi ressemble-t-il ?) Pour demander l’humeur, demande « How does he feel? » (Comment se sent-il ?) Ces deux questions n’appellent pas la même réponse."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour construire une description",
+   "items": [
+    "1. Décide si tu décris une humeur ou une caractéristique physique. Une humeur varie selon la situation ; une taille ou la couleur des yeux décrit l’apparence.",
+    "2. Choisis le sujet : I, you, he, she, we ou they. Vérifie ensuite la forme de be ou de have : « she is », « she has », « they are », « they have ».",
+    "3. Choisis le mot juste dans la leçon. Pour une humeur ou un adjectif avec be, n’ajoute pas de terminaison française : « He is tired », sans s à tired.",
+    "4. Pour des cheveux ou des yeux, utilise have/has, puis les adjectifs avant le nom : « She has short hair ». Relis enfin ta phrase et vérifie qu’elle correspond à la question posée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Awa is happy today. » Traduction : « Awa est heureuse aujourd’hui. » Commentaire : happy indique l’humeur d’Awa ; on utilise is parce qu’Awa est une seule personne et peut être remplacée par she. Today signifie « aujourd’hui » et précise le moment : son humeur peut changer plus tard."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Moussa is tall and strong. » Traduction : « Moussa est grand et fort. » Commentaire : tall et strong décrivent l’apparence physique. Ils suivent is, qui est ici la forme de be employée avec Moussa. Les adjectifs ne prennent pas de marque masculine en anglais ; ils restent identiques si l’on décrit une fille."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Fatou has long black hair and brown eyes. » Traduction : « Fatou a de longs cheveux noirs et les yeux marron. » Commentaire : on emploie has, car Fatou est une personne singulière. Hair signifie « cheveux » et eyes « yeux ». Les mots long et black se placent avant hair ; brown se place avant eyes. La phrase décrit les cheveux et les yeux, pas l’humeur de Fatou."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire mot à mot « Elle est les yeux noirs » par « She is black eyes ». En français, on peut employer « avoir » pour les yeux, et c’est aussi le cas en anglais : il faut dire « She has black eyes » (Elle a les yeux noirs). Autre confusion possible : « She has tall » est incorrect, car tall est un adjectif de taille ; dis « She is tall » (Elle est grande). Retiens donc cette distinction : be + adjectif, mais have/has + partie du corps."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : pour une humeur, utilise be + adjectif : « I am tired » (Je suis fatigué). Pour la taille ou une autre caractéristique décrite par un adjectif, utilise aussi be : « He is short » (Il est petit). Pour les yeux et les cheveux, utilise have ou has : « She has curly hair » (Elle a les cheveux frisés). Be s’accorde avec le sujet ; has s’emploie avec he, she ou un nom singulier. Les adjectifs anglais ne changent ni au féminin ni au pluriel."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est is : Awa est une personne singulière, remplacée par she, donc on dit « Awa is happy » (Awa est heureuse). Has s’emploie pour dire qu’une personne a quelque chose ; are s’emploie avec you, we ou they.",
+   "question": "Complète : Awa ___ happy today.",
+   "reponses": [
+    "is",
+    "has",
+    "are"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « She has long black hair ». On utilise has avec she, puis les adjectifs long et black avant hair. « She is long hair » confond be et have ; « She has hair black » place mal l’adjectif.",
+   "question": "Quelle phrase décrit correctement les cheveux de Rokia ?",
+   "reponses": [
+    "She is long hair.",
+    "She has long black hair.",
+    "She has hair black."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est « He is angry ». Angry signifie « en colère » et décrit une humeur ; he est suivi de is. « He has angry » ne convient pas, car angry n’est pas une partie du corps. « He are angry » ne respecte pas l’accord de be.",
+   "question": "Choisis la phrase qui signifie « Il est en colère ».",
+   "reponses": [
+    "He has angry.",
+    "He are angry.",
+    "He is angry."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « What does she look like? » Cette question porte sur l’apparence physique. « How does she feel? » demande son humeur ou son état ; « What she look like? » oublie l’auxiliaire does nécessaire dans cette question.",
+   "question": "Quelle question poses-tu pour demander à quoi une fille ressemble ?",
+   "reponses": [
+    "What does she look like?",
+    "How does she feel?",
+    "What she look like?"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est have : avec they, on dit « They have brown eyes » (Ils ont les yeux marron). Has accompagne he, she ou un nom singulier ; are signifie « sont » et ne convient pas avant eyes dans cette phrase.",
+   "question": "Complète : They ___ brown eyes.",
+   "reponses": [
+    "has",
+    "have",
+    "are"
+   ]
+  }
+ ]
+}

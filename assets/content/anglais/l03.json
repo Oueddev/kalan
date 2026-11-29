@@ -1,0 +1,187 @@
+{
+ "id": "anglais-6e-03",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Personal pronouns (subject)",
+ "duree_min": 8,
+ "objectifs": [
+  "Reconnaître les pronoms personnels sujets anglais.",
+  "Choisir un pronom selon la personne, le nombre et le sens.",
+  "Remplacer un nom ou un groupe nominal par le pronom sujet adapté.",
+  "Placer le pronom sujet avant le verbe dans une phrase affirmative simple."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Personal pronouns (subject)"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un pronom personnel sujet est un mot qui remplace le nom de la personne, de l’animal ou de la chose qui fait l’action, ou dont on parle. En français, on dit par exemple « Awa travaille » ou « Le livre est neuf ». En anglais, on peut remplacer Awa par she et le livre par it. Le pronom sujet indique ainsi qui est concerné par le verbe. Il évite aussi de répéter le même nom dans plusieurs phrases."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Personne",
+    "Pronom sujet",
+    "Emploi principal",
+    "Repère en français"
+   ],
+   "lignes": [
+    [
+     "Première personne du singulier",
+     "I",
+     "La personne qui parle",
+     "je"
+    ],
+    [
+     "Deuxième personne du singulier ou du pluriel",
+     "you",
+     "La ou les personnes à qui l’on parle",
+     "tu, vous"
+    ],
+    [
+     "Troisième personne du singulier",
+     "he",
+     "Un homme ou un garçon",
+     "il"
+    ],
+    [
+     "Troisième personne du singulier",
+     "she",
+     "Une femme ou une fille",
+     "elle"
+    ],
+    [
+     "Troisième personne du singulier",
+     "it",
+     "Une chose, un animal non identifié ou une situation",
+     "il, elle, cela"
+    ],
+    [
+     "Première personne du pluriel",
+     "we",
+     "La personne qui parle et une ou plusieurs autres personnes",
+     "nous"
+    ],
+    [
+     "Deuxième personne du pluriel",
+     "you",
+     "Plusieurs personnes à qui l’on parle",
+     "vous"
+    ],
+    [
+     "Troisième personne du pluriel",
+     "they",
+     "Plusieurs personnes, animaux ou choses",
+     "ils, elles"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les pronoms sujets anglais sont I, you, he, she, it, we et they. You s’emploie aussi bien pour une seule personne que pour plusieurs : le contexte permet de comprendre. En anglais, I s’écrit toujours avec une majuscule, même au milieu d’une phrase. He et she désignent généralement une personne selon son sexe. Pour une chose, on emploie it, que le nom français soit masculin ou féminin : un livre et une table sont tous les deux it. Pour un animal dont on connaît le sexe ou auquel on s’attache, he ou she peuvent aussi être employés. They s’utilise pour un groupe, quel que soit le genre des personnes ou des choses."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une phrase affirmative simple, le pronom sujet se place normalement avant le verbe. Il ne faut pas le confondre avec un pronom complément : dans « I see him » (« Je le vois »), I est le sujet, tandis que him reçoit l’action. Cette leçon porte sur les formes sujet : I, you, he, she, it, we, they. La forme du verbe dépend aussi du sujet. Avec le verbe be, on dit I am, you are, he is, she is, it is, we are et they are. Les traductions sont « je suis », « tu es/vous êtes », « il est », « elle est », « il/elle est », « nous sommes » et « ils/elles sont ». Il faut donc apprendre le pronom avec le verbe lorsque c’est possible."
+  },
+  {
+   "type": "formule",
+   "texte": "Sujet + verbe + complément. Exemple de structure : She + is + happy = « Elle est heureuse. »"
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour choisir le pronom",
+   "items": [
+    "Repère d’abord qui fait l’action ou de qui parle la phrase. Ce mot ou groupe de mots est le sujet. Exemple de repérage : dans « Les élèves chantent », le sujet est « les élèves ».",
+    "Demande-toi si le sujet représente la personne qui parle, celle à qui l’on parle ou une autre personne. Cela aide à choisir entre I, you et he/she.",
+    "Vérifie le nombre : une personne ou une chose appelle généralement I, you, he, she ou it ; plusieurs personnes ou choses appellent we, you ou they, selon le sens.",
+    "Remplace le nom par le pronom adapté, puis place ce pronom avant le verbe dans une phrase affirmative. Relis enfin la phrase pour vérifier l’accord du verbe, notamment avec be."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « I am a pupil. » Traduction : « Je suis un élève » ou « Je suis une élève ». Commentaire : I représente la personne qui parle. Même si le sujet est placé au début de la phrase, I garde toujours sa majuscule. Le verbe be prend ici la forme am. On ne peut pas supprimer I en anglais, même si le français peut parfois laisser le sujet sous-entendu dans certaines consignes ou réponses."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Awa and Fati are friends. They are in class. » Traduction : « Awa et Fati sont amies. Elles sont en classe. » Commentaire : dans la première phrase, le sujet est le groupe Awa and Fati. Dans la deuxième, they remplace ce groupe pour éviter de répéter les deux prénoms. En anglais, they convient pour plusieurs personnes ; le français traduit ici par « elles » parce que les deux personnes sont des filles. Le verbe be est are avec they."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « The book is on the table. It is new. » Traduction : « Le livre est sur la table. Il est neuf. » Commentaire : it remplace the book, c’est-à-dire « le livre ». Le français utilise « il » parce que « livre » est masculin, mais l’anglais choisit it pour une chose. On ne choisit donc pas he parce que le nom français est masculin, ni she parce qu’un autre nom est féminin. Pour plusieurs livres, on utiliserait they."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une fois le pronom choisi, garde-le lorsque tu répètes le sujet dans la suite du texte : cela rend les phrases plus naturelles et plus faciles à comprendre. Par exemple, un nom propre peut être remplacé par he ou she, mais pas par they s’il s’agit d’une seule personne. Pour parler de soi avec une autre personne, on choisit we : ce pronom comprend la personne qui parle. Pour parler directement à une ou plusieurs personnes, on choisit you. En revanche, we ne signifie pas simplement « plusieurs personnes » : le groupe doit inclure celui ou celle qui parle."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : oublier le sujet parce qu’il semble évident, ou choisir it en fonction du genre français du nom. En anglais, une phrase affirmative simple doit normalement avoir un sujet exprimé devant le verbe. On ne dit donc pas « Is my friend » pour dire « Elle est mon amie » ; on dit « She is my friend. » De même, pour « La table est grande », on emploie it : « It is big. » Le pronom anglais ne reprend pas le genre grammatical français. Attention aussi à ne pas confondre he et him : he est sujet, tandis que him est complément. Ici, on apprend à placer le sujet avant le verbe."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : I signifie « je » et prend toujours une majuscule ; you signifie « tu » ou « vous » ; he et she parlent généralement d’un homme ou d’une femme ; it remplace une chose ou une situation ; we comprend la personne qui parle ; they désigne plusieurs personnes, animaux ou choses. Dans une phrase affirmative simple, le pronom sujet précède le verbe. Pour ne pas te tromper, repère d’abord le sujet, puis vérifie la personne, le nombre et le sens avant de choisir le pronom."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est they. Awa and Fati désigne deux personnes : on remplace donc le groupe par un pronom pluriel. They peut se traduire par « ils » ou « elles », selon le groupe.",
+   "question": "Quel pronom sujet peut remplacer Awa and Fati ?",
+   "reponses": [
+    "she",
+    "we",
+    "they"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est it. Book désigne une chose. En anglais, it s’emploie pour une chose au singulier, que son nom soit masculin ou féminin en français.",
+   "question": "Quel pronom sujet convient pour remplacer a book, « un livre » ?",
+   "reponses": [
+    "he",
+    "it",
+    "they"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est I : « I am a pupil » signifie « Je suis un élève » ou « Je suis une élève ». I désigne la personne qui parle et s’écrit toujours avec une majuscule. Avec I, le verbe be est am.",
+   "question": "Complète : « ___ am a pupil » signifie « ___ suis un élève » ou « ___ suis une élève ».",
+   "reponses": [
+    "I",
+    "He",
+    "They"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est you. Ce pronom sert à s’adresser à une personne ou à plusieurs personnes. Le français traduit selon la situation par « tu », « vous » ou parfois « vous tous ».",
+   "question": "Quel pronom sujet anglais peut s’adresser à une seule personne ou à plusieurs personnes ?",
+   "reponses": [
+    "we",
+    "she",
+    "you"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « He is my brother. » Elle signifie « Il est mon frère. » He est le sujet masculin singulier et se place avant is. Him est une forme complément, et are ne s’emploie pas avec he dans cette phrase.",
+   "question": "Quelle phrase signifie correctement « Il est mon frère » ?",
+   "reponses": [
+    "Him is my brother.",
+    "He is my brother.",
+    "He are my brother."
+   ]
+  }
+ ]
+}

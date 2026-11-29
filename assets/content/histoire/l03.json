@@ -1,0 +1,195 @@
+{
+ "id": "histoire-6e-03",
+ "matiere": "Histoire",
+ "partie": "La préhistoire au Burkina Faso et en Afrique",
+ "chapitre": "La préhistoire au Burkina Faso et en Afrique",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le paléolithique au Burkina Faso et en Afrique",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir la préhistoire et le Paléolithique.",
+  "Situer quelques repères chronologiques de la préhistoire africaine.",
+  "Décrire les modes de vie et les outils des populations paléolithiques.",
+  "Utiliser avec prudence une date et une source archéologique africaine ou burkinabè."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le paléolithique au Burkina Faso et en Afrique"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : La préhistoire au Burkina Faso et en Afrique"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La préhistoire est la longue période de l’histoire humaine qui précède l’apparition de l’écriture. Pour la connaître, les chercheurs étudient surtout les traces matérielles laissées par les populations : outils, ossements, foyers, restes d’animaux, habitats et œuvres. Le Paléolithique, mot qui signifie « âge de la pierre ancienne », est la plus ancienne grande période de la préhistoire. Il se caractérise notamment par la fabrication d’outils en pierre taillée. Les populations vivent principalement de la chasse, de la pêche et de la cueillette. Elles se déplacent selon les saisons, les ressources et les conditions du milieu. Le Paléolithique ne correspond toutefois pas partout aux mêmes dates ni à un mode de vie exactement identique."
+  },
+  {
+   "type": "titre",
+   "texte": "Repères chronologiques"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Repère",
+    "Ce qu’il faut retenir"
+   ],
+   "lignes": [
+    [
+     "Vers 3,3 millions d’années",
+     "Des outils de pierre très anciens sont connus à Lomekwi, au Kenya."
+    ],
+    [
+     "Vers 2,6 millions d’années",
+     "Des outils taillés se répandent dans plusieurs régions d’Afrique."
+    ],
+    [
+     "Vers 1,76 million d’années",
+     "Les bifaces, outils taillés sur deux faces, sont attestés en Afrique."
+    ],
+    [
+     "À partir d’environ 300 000 ans",
+     "Des fossiles d’Homo sapiens apparaissent dans plusieurs régions africaines."
+    ],
+    [
+     "Après environ 50 000 ans",
+     "Les outils et les pratiques se diversifient. La transition vers des modes de vie agricoles se fait beaucoup plus tard et à des dates différentes selon les régions."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces dates sont des repères approximatifs. Les spécialistes distinguent souvent le Paléolithique ancien, moyen et récent. En Afrique, on emploie aussi les expressions « âge de la pierre ancienne », « âge de la pierre moyenne » et « âge de la pierre récente ». Les changements se produisent progressivement : il n’existe pas une date unique qui marque partout la fin du Paléolithique."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "titre",
+   "texte": "1. Les premières populations et leurs outils"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’Afrique occupe une place essentielle dans l’étude des origines humaines. Des espèces anciennes de la famille humaine y ont vécu bien avant Homo sapiens, notre espèce. Certaines se déplaçaient debout et fabriquaient des outils simples en cassant des pierres pour obtenir des éclats coupants. Plus tard, les artisans ont produit des outils plus réguliers, comme les bifaces, utiles pour couper, racler ou travailler des matières. Un outil isolé ne suffit pas toujours à dire qui l’a fabriqué : les archéologues le replacent dans son contexte et le comparent à d’autres découvertes."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Des activités adaptées au milieu"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les groupes paléolithiques tirent leur nourriture des ressources disponibles. Ils chassent des animaux, pêchent lorsqu’ils sont près des cours d’eau ou des lacs, et récoltent des fruits, des graines, des racines et d’autres plantes. Ils connaissent les lieux où trouver de l’eau et des aliments, puis se déplacent lorsque les ressources diminuent ou selon les saisons. Ces déplacements ne signifient pas qu’ils errent sans savoir où aller : ils suivent des itinéraires et reviennent parfois dans des lieux favorables. Ils peuvent s’abriter sous des rochers, dans des abris naturels ou dans des habitats construits. La maîtrise du feu s’est développée progressivement ; elle a permis, selon les lieux et les périodes, de se chauffer, d’éclairer et de cuire des aliments."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Des savoir-faire et des formes d’expression"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les outils sont fabriqués à partir de matériaux disponibles : pierre, bois, os ou autres matières. Les éclats de pierre peuvent servir à découper la viande ou à travailler des peaux. Avec le temps, les techniques deviennent variées et précises. Les découvertes archéologiques montrent aussi que certaines populations ont produit des objets ornés, des gravures ou des peintures. Ces traces témoignent de capacités d’observation, de gestes appris et parfois de pratiques symboliques. Elles ne nous permettent pas toujours de connaître le sens exact que leur donnaient leurs auteurs. Il faut donc distinguer ce qui est observé — par exemple une gravure — de l’interprétation proposée par les chercheurs."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples africains"
+  },
+  {
+   "type": "exemple",
+   "texte": "À Olduvai, en Tanzanie, des outils de pierre et des restes fossiles ont été étudiés dans des couches très anciennes. Ce site aide les chercheurs à comprendre les premiers modes de vie et leurs transformations. À Lomekwi, au Kenya, des outils datant d’environ 3,3 millions d’années montrent que la taille de la pierre est très ancienne ; l’identité de leurs fabricants reste discutée. Au Maroc, à Jebel Irhoud, des fossiles attribués à Homo sapiens ont environ 315 000 ans. Enfin, à Blombos, en Afrique du Sud, des objets gravés et d’autres traces témoignent de comportements élaborés bien plus tard. Ces lieux illustrent la diversité des découvertes africaines : ils ne représentent pas tous la même époque ni les mêmes populations."
+  },
+  {
+   "type": "titre",
+   "texte": "Le Paléolithique au Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, les archéologues ont étudié des objets en pierre taillée recueillis dans différentes régions. Dans le nord, notamment dans l’espace sahélien de l’Oudalan, des outils lithiques attestent des occupations anciennes. Les éclats, les pierres aménagées et les autres objets sont des indices de gestes techniques et de la présence de populations. Leur âge ne se déduit pas seulement de leur apparence : il faut tenir compte de l’endroit où ils ont été trouvés, des couches de terrain et des méthodes de datation disponibles. Autour d’Oursi, des recherches archéologiques ont également révélé une histoire ancienne de l’occupation humaine, qui comprend des périodes postérieures au Paléolithique. Il ne faut donc pas attribuer automatiquement tous les vestiges de cette région au Paléolithique. Les conditions climatiques du passé ont aussi changé : le Sahara et le Sahel ont connu des périodes plus humides, où l’eau et la végétation étaient plus abondantes."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une date et une source"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une date, repère d’abord l’unité : années, milliers ou millions d’années. Les chercheurs écrivent souvent « BP », abréviation de l’anglais before present, c’est-à-dire « avant le présent ». Par convention, le présent correspond à l’année 1950. Ainsi, 100 000 BP signifie environ 100 000 ans avant 1950 ; il ne faut pas lire cela comme 100 000 ans avant Jésus-Christ. Vérifie aussi si la date est précise ou approximative : les expressions « vers » et « environ » signalent une estimation. Pour placer une date sur une frise, respecte l’ordre : les dates les plus anciennes se trouvent à gauche et les plus récentes à droite."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier une source, demande-toi : de quoi s’agit-il ? Où a-t-elle été découverte ? Dans quelle couche du sol ? Comment a-t-elle été datée ? Que permet-elle d’affirmer, et que ne permet-elle pas d’affirmer ? Un outil de pierre est une source matérielle. La stratigraphie étudie la position des couches du sol ; certaines méthodes de datation utilisent des restes organiques, mais ne datent pas directement toutes les pierres. Le chercheur confronte plusieurs indices avant de proposer une conclusion. Dans une réponse d’histoire, distingue donc le fait observé de l’explication."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Il est faux de penser que toutes les populations paléolithiques vivaient dans des grottes, que l’Afrique avait partout le même climat ou que les changements se produisaient au même moment. Les traces conservées dépendent aussi des sols et des recherches réalisées. L’absence de vestiges connus dans un lieu ne prouve pas qu’aucun humain n’y a vécu."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Le Paléolithique est la plus ancienne grande période de la préhistoire et se reconnaît notamment par les outils en pierre taillée. Les populations vivaient de chasse, de pêche et de cueillette, et adaptaient leurs déplacements aux ressources. L’Afrique fournit des découvertes majeures sur les outils et les origines humaines. Au Burkina Faso, les vestiges lithiques, notamment dans le nord et l’Oudalan, sont des sources précieuses ; leur datation doit être vérifiée avec méthode. Les dates sont des repères et les transitions varient selon les régions."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le Paléolithique est une période de la préhistoire caractérisée notamment par la fabrication d’outils en pierre taillée. La pierre polie apparaît dans des périodes plus récentes.",
+   "question": "Quel indice caractérise particulièrement le Paléolithique ?",
+   "reponses": [
+    "L’invention de l’écriture",
+    "La fabrication d’outils en pierre taillée",
+    "La construction de villes"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "BP signifie « avant le présent » et, par convention scientifique, le présent correspond à 1950. Il faut donc lire la date comme une estimation située avant cette année.",
+   "question": "Que signifie une date écrite « 100 000 BP » ?",
+   "reponses": [
+    "100 000 ans après l’année 1950",
+    "100 000 ans avant Jésus-Christ, exactement",
+    "Environ 100 000 ans avant 1950"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Lomekwi, au Kenya, est connu pour des outils de pierre datant d’environ 3,3 millions d’années. Les spécialistes discutent encore de l’identité de leurs fabricants.",
+   "question": "Dans quel pays se trouve le site de Lomekwi ?",
+   "reponses": [
+    "Au Kenya",
+    "Au Burkina Faso",
+    "Au Maroc"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les vestiges lithiques du nord du Burkina Faso, notamment dans l’espace de l’Oudalan, sont des indices d’occupations anciennes. Leur âge doit être établi à partir du contexte et des méthodes de recherche.",
+   "question": "Que nous apprennent les outils de pierre découverts dans l’Oudalan ?",
+   "reponses": [
+    "Que l’écriture existait déjà au Paléolithique",
+    "Qu’il y a eu des occupations humaines anciennes",
+    "Que tous les vestiges de la région ont le même âge"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une source archéologique doit être examinée dans son contexte. Sa position dans les couches, sa nature et les méthodes utilisées aident à établir ce qu’elle peut prouver.",
+   "question": "Quelle démarche convient pour étudier un outil découvert par les archéologues ?",
+   "reponses": [
+    "Le dater uniquement à sa couleur",
+    "Supposer qu’il appartient à la période la plus ancienne",
+    "Étudier son lieu, sa couche et les méthodes de datation"
+   ]
+  }
+ ]
+}

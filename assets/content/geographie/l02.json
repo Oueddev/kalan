@@ -1,0 +1,154 @@
+{
+ "id": "geographie-6e-02",
+ "matiere": "Géographie",
+ "partie": "La géographie, science de l'espace",
+ "chapitre": "La géographie, science de l'espace",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les domaines et branches de la géographie",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la géographie comme une science de l’espace et des relations entre les sociétés et leur environnement.",
+  "Distinguer les grands domaines et citer plusieurs branches de la géographie.",
+  "Lire une carte en utilisant son titre, son orientation, sa légende et son échelle.",
+  "Lire les principales informations d’un climatogramme."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : La géographie, science de l’espace"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La géographie est la science qui étudie les espaces de la Terre, leur organisation et les relations entre les sociétés humaines et leur environnement. Elle cherche à répondre à plusieurs questions : où se trouve un lieu ? À quoi ressemble-t-il ? Pourquoi les activités et les habitants sont-ils répartis de cette façon ? Comment les lieux évoluent-ils ? La géographie ne consiste donc pas seulement à apprendre des noms de pays ou de villes. Elle aide à observer, localiser, décrire, expliquer et comparer les espaces."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé : les domaines et les branches"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La géographie observe des éléments naturels et des éléments liés aux activités humaines. Elle étudie aussi leurs interactions. Le relief, les cours d’eau et le climat influencent les déplacements, les cultures et l’installation des populations. En retour, les sociétés aménagent leur espace : elles construisent des routes, des quartiers, des barrages et des champs. Un même lieu peut donc être étudié sous plusieurs aspects."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On distingue deux grands domaines complémentaires. La géographie physique étudie les composantes naturelles de la Terre. La géographie humaine étudie les populations et leurs activités. La géographie régionale rassemble ces connaissances pour comprendre un territoire dans son ensemble. Au Burkina Faso, par exemple, étudier une région suppose de considérer à la fois son climat, son relief, ses habitants, ses activités et ses voies de communication."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La géomorphologie étudie les formes du relief : plaines, plateaux, collines et vallées.",
+    "La climatologie étudie les climats, les températures, les pluies et leur répartition au fil des saisons.",
+    "L’hydrologie s’intéresse aux eaux de surface et souterraines, notamment aux fleuves, aux rivières et aux retenues d’eau.",
+    "La géographie de la population étudie où vivent les habitants, leur nombre, leurs déplacements et leur répartition.",
+    "La géographie économique analyse les activités comme l’agriculture, l’élevage, le commerce, l’artisanat et l’industrie.",
+    "La géographie urbaine étudie les villes, leur organisation, leur croissance et les services qu’elles offrent.",
+    "La cartographie réalise et étudie les cartes, qui représentent des informations sur un espace."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces branches se complètent. Pour comprendre pourquoi un village est installé près d’un cours d’eau, on peut étudier le relief et l’hydrologie, mais aussi les besoins des habitants et leurs activités. La géographie prend en compte les échelles : on peut observer une cour, une commune, le Burkina Faso, l’Afrique de l’Ouest ou le monde. Une explication valable à l’échelle d’un village ne suffit pas toujours pour expliquer une situation à l’échelle du pays."
+  },
+  {
+   "type": "titre",
+   "texte": "Deux exemples localisés"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans le sud-ouest du Burkina Faso, autour de Banfora, on peut étudier les reliefs et les eaux. Les cascades de Karfiguéla et les dômes de Fabédougou sont des formes de paysage que l’on peut localiser sur une carte de la région des Cascades. La géomorphologie aide à décrire les roches et les formes du terrain ; l’hydrologie permet d’observer les cours d’eau. Les habitants et les visiteurs utilisent aussi ces lieux : leur étude relève alors de la géographie humaine et régionale."
+  },
+  {
+   "type": "exemple",
+   "texte": "À Ouagadougou, capitale située dans le centre du pays, la géographie urbaine peut étudier l’extension des quartiers, la circulation, les marchés, les écoles et l’accès à l’eau. Comparer une carte ancienne à une carte récente permet de repérer les changements de l’espace bâti. Il faut ensuite chercher des explications, par exemple la croissance de la population ou la construction de nouvelles voies. La carte montre des faits ; elle ne donne pas toujours, à elle seule, toutes leurs causes."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une carte"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une carte, commence par examiner son titre : il indique le sujet et souvent l’espace représenté. Repère ensuite l’orientation, généralement indiquée par une flèche du nord. Lis la légende avant d’interpréter les couleurs, les figurés et les symboles : un trait bleu peut représenter un cours d’eau, tandis qu’un figuré ponctuel peut marquer une ville. Vérifie l’échelle, qui permet de relier une distance sur la carte à une distance réelle. Repère enfin les lieux nommés et les limites représentées. Pour répondre à une question, cite des informations précises de la carte et, si nécessaire, situe-les les unes par rapport aux autres."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme présente généralement les précipitations mensuelles sous forme de barres et les températures mensuelles sous forme de courbe. Commence par lire le nom de la station et la période étudiée, puis identifie les unités et les graduations des deux axes verticaux. Ne confonds pas les millimètres de pluie avec les degrés de température. Repère les mois les plus pluvieux et les plus secs, puis les mois les plus chauds et les plus frais. On peut additionner les précipitations mensuelles pour obtenir un total annuel si toutes les valeurs sont disponibles. On peut aussi comparer la température la plus élevée à la plus basse : leur différence est l’amplitude thermique annuelle. Au Burkina Faso, les pluies sont généralement concentrées pendant une saison humide, mais leur durée et leur quantité varient selon les lieux et les années. Un climatogramme décrit une station ; il ne représente pas automatiquement tout le pays."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à confondre la géographie avec la seule mémorisation des lieux, ou à penser qu’une carte montre toute la réalité. Une carte est une représentation simplifiée : elle sélectionne des informations selon son sujet et son échelle. Il faut aussi éviter de confondre une observation et une explication. Dire « les pluies sont plus abondantes au sud qu’au nord sur cette carte » est une observation ; expliquer cette différence demande des connaissances sur les climats et les conditions géographiques."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "La géographie étudie les espaces et les relations entre les sociétés et leur environnement. Ses grands domaines sont la géographie physique, la géographie humaine et la géographie régionale. Ses branches comprennent notamment la climatologie, l’hydrologie, la géomorphologie, la géographie de la population, la géographie économique et la cartographie. Pour étudier un espace, il faut le localiser, observer des documents, décrire les faits et rechercher des explications. Une carte et un climatogramme se lisent avec méthode, en vérifiant leur titre, leur légende ou leurs unités."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La géographie étudie les espaces, leur organisation et les relations entre les sociétés et leur environnement. Elle ne se limite donc pas à réciter des noms de lieux.",
+   "question": "Que cherche principalement à étudier la géographie ?",
+   "reponses": [
+    "Uniquement les noms des pays et des capitales",
+    "Les espaces et les relations entre les sociétés et leur environnement",
+    "Uniquement les températures et les pluies"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La climatologie est une branche de la géographie physique parce qu’elle étudie un élément naturel : le climat. La géographie urbaine étudie les villes et relève de la géographie humaine.",
+   "question": "Quelle branche étudie les températures et les précipitations ?",
+   "reponses": [
+    "La climatologie",
+    "La géographie urbaine",
+    "La géographie économique"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le titre indique le sujet et l’espace représenté. Il faut aussi consulter l’orientation, l’échelle et la légende pour interpréter correctement la carte.",
+   "question": "Quel élément faut-il d’abord repérer pour connaître le sujet d’une carte ?",
+   "reponses": [
+    "La couleur la plus foncée",
+    "La distance entre deux symboles",
+    "Le titre"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sur un climatogramme, les barres représentent généralement les précipitations mensuelles et la courbe les températures. Les unités permettent de vérifier cette lecture.",
+   "question": "Que représentent généralement les barres d’un climatogramme ?",
+   "reponses": [
+    "Les villes et les routes",
+    "Les précipitations mensuelles",
+    "Les altitudes des montagnes"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Banfora se trouve dans le sud-ouest du Burkina Faso. L’étude de ses formes de relief relève notamment de la géomorphologie ; celle de ses cours d’eau relève de l’hydrologie.",
+   "question": "Dans quelle partie du Burkina Faso se trouve Banfora ?",
+   "reponses": [
+    "Dans le sud-ouest",
+    "Dans le nord-est",
+    "Au nord du pays"
+   ]
+  }
+ ]
+}

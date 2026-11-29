@@ -1,0 +1,188 @@
+{
+ "id": "svt-6e-04",
+ "matiere": "SVT",
+ "partie": "L'appareil végétatif",
+ "chapitre": "L'appareil végétatif",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les feuilles : description de la feuille",
+ "duree_min": 45,
+ "objectifs": [
+  "Identifier les principales parties d’une feuille.",
+  "Décrire une feuille à partir de caractères observés.",
+  "Distinguer une feuille simple d’une feuille composée.",
+  "Relier la feuille à quelques fonctions essentielles de la plante."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les feuilles : description de la feuille"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L'appareil végétatif"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La feuille est un organe végétatif généralement vert, qui se développe sur la tige, au niveau d’un nœud. Elle porte souvent un bourgeon à sa base. La tige, les racines et les feuilles forment l’appareil végétatif de la plante. La feuille n’est pas toujours identique d’une espèce à l’autre : elle peut être large ou étroite, simple ou composée, avec ou sans pétiole bien visible. Pour la décrire, on observe plusieurs caractères dans un ordre précis, sans confondre son aspect avec celui de la plante entière."
+  },
+  {
+   "type": "titre",
+   "texte": "Description organisée de la feuille"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On commence par examiner l’insertion : la feuille est attachée à la tige en un point appelé nœud. Certaines feuilles sont portées séparément, d’autres se trouvent par paires ou en groupe. On observe ensuite les principales parties. Le limbe est la partie généralement aplatie et élargie. Il présente une face supérieure et une face inférieure. Son bord est appelé marge et son extrémité est le sommet. La base du limbe est sa partie proche du pétiole ou de la tige."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie ou caractère",
+    "Description à observer"
+   ],
+   "lignes": [
+    [
+     "Limbe",
+     "Sa forme, sa taille, son épaisseur et sa couleur."
+    ],
+    [
+     "Marge et sommet",
+     "Le bord peut être lisse, denté ou ondulé ; le sommet peut être arrondi ou pointu."
+    ],
+    [
+     "Nervures",
+     "Ce sont des lignes visibles dans le limbe. La nervure principale est souvent la plus épaisse."
+    ],
+    [
+     "Pétiole",
+     "Il relie le limbe à la tige. Il est parfois très court ou absent."
+    ],
+    [
+     "Base de la feuille",
+     "Chez les graminées, elle forme souvent une gaine qui entoure une partie de la tige."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les nervures se ramifient dans le limbe et peuvent dessiner un réseau ou rester presque parallèles. Elles soutiennent le limbe et participent au transport de l’eau et des substances nutritives. Une feuille simple possède un seul limbe continu. Une feuille composée est divisée en petites parties appelées folioles. Une foliole ressemble à une petite feuille, mais elle n’a pas de bourgeon à sa base : le bourgeon se trouve à la base de la feuille entière, sur la tige."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés et rôles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La plupart des feuilles sont vertes parce qu’elles contiennent de la chlorophylle. À la lumière, elles fabriquent une partie de la matière nécessaire à la croissance de la plante à partir d’eau et de substances prises dans l’air. Cette fabrication s’appelle la photosynthèse. La feuille permet aussi des échanges gazeux avec l’air, notamment l’entrée du dioxyde de carbone et le rejet de dioxygène. Enfin, de l’eau s’échappe sous forme de vapeur par de petits orifices, surtout présents sur la face inférieure : c’est la transpiration. Celle-ci contribue aux échanges d’eau, mais une perte excessive peut faire flétrir la plante. Ces rôles expliquent pourquoi une feuille saine est importante pour la vie du végétal."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’observation"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Choisir une feuille adulte, intacte et représentative. Si possible, l’observer sur la plante ; on peut aussi utiliser une feuille déjà tombée. Ne pas arracher inutilement les feuilles d’un arbre, en particulier d’une espèce protégée.",
+    "Noter l’espèce si elle est connue, le lieu et les conditions d’observation. Examiner d’abord la manière dont la feuille est attachée à la tige : seule, par paire ou en groupe.",
+    "Observer l’ensemble sans la plier : couleur, longueur, largeur et forme générale. Repérer ensuite le limbe, son sommet, sa base et sa marge.",
+    "Retourner doucement la feuille pour comparer ses deux faces. Chercher les nervures principales et secondaires. Une loupe peut aider à voir les petits détails.",
+    "Vérifier s’il s’agit d’une feuille simple ou composée. Pour une feuille composée, suivre son axe jusqu’à son attache à la tige afin de ne pas prendre une foliole pour une feuille entière.",
+    "Réaliser un dessin d’observation assez grand, fidèle et propre. Ajouter un titre, puis des légendes tracées à la règle qui touchent précisément les parties observées. Le dessin doit montrer ce que l’on voit, sans inventer de caractères."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : le karité et le néré"
+  },
+  {
+   "type": "exemple",
+   "texte": "Chez le karité, arbre fréquent dans les parcs agroforestiers du Burkina Faso, la feuille est simple : elle possède un seul limbe. Celui-ci est assez large, souvent épais, et porté par un pétiole. Les nervures principales et secondaires forment un réseau. Les feuilles sont fréquemment regroupées vers l’extrémité des rameaux. Le bord peut présenter de petites dents ou être ondulé. Ces caractères permettent de la distinguer d’une feuille longue et étroite de graminée. Le néré possède, lui, une feuille composée : plusieurs folioles sont disposées sur des axes secondaires rattachés à un axe principal. Il faut donc décrire la feuille entière, puis ses folioles, et non appeler chaque foliole une feuille indépendante."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : le mil et le sorgho"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le mil et le sorgho sont des céréales importantes au Burkina Faso. Leurs feuilles sont longues, étroites et pointues, avec des nervures qui suivent presque toutes la longueur du limbe. Leur base forme une gaine entourant partiellement la tige. Le pétiole est absent ou peu distinct : le limbe semble prolonger directement la gaine. En comparant une feuille de mil et une feuille de sorgho, on peut retrouver ces caractères communs, tout en notant les différences de taille, de largeur ou de couleur. Il ne faut pas conclure qu’elles sont identiques parce qu’elles appartiennent toutes deux aux graminées."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur courante consiste à confondre les folioles du néré avec des feuilles entières. Pour vérifier, repérer l’attache à la tige et chercher un bourgeon à la base : il se trouve à la base de la feuille entière, pas à celle de chaque foliole. Une autre erreur est de dessiner une feuille de mémoire sans observer ses nervures, sa marge et son pétiole. La description doit toujours s’appuyer sur des caractères réellement visibles."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La feuille est un organe de l’appareil végétatif, attaché à la tige au niveau d’un nœud.",
+    "On décrit notamment le limbe, la marge, le sommet, les nervures, le pétiole et la base.",
+    "Une feuille peut être simple ou composée ; les feuilles de mil et de sorgho ont une base en gaine.",
+    "La feuille contribue à la photosynthèse, aux échanges gazeux et à la transpiration.",
+    "Une observation précise se termine par un dessin fidèle et légendé."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le limbe est la partie généralement aplatie et élargie de la feuille. Le pétiole, quand il est présent, relie le limbe à la tige.",
+   "question": "Quelle partie de la feuille est généralement aplatie et élargie ?",
+   "reponses": [
+    "La racine",
+    "Le limbe",
+    "Le nœud"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La feuille du néré est composée de plusieurs folioles. Une foliole est une partie de la feuille composée et ne porte pas de bourgeon à sa base.",
+   "question": "Comment décrit-on principalement la feuille du néré ?",
+   "reponses": [
+    "Comme une feuille simple à limbe unique",
+    "Comme une feuille sans nervures",
+    "Comme une feuille composée de folioles"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les feuilles du mil et du sorgho sont longues et étroites, et leurs nervures sont presque parallèles. Leur base forme généralement une gaine autour de la tige.",
+   "question": "Quel caractère est fréquent sur les feuilles du mil et du sorgho ?",
+   "reponses": [
+    "Une base en gaine et des nervures presque parallèles",
+    "Des folioles rondes sur un axe ramifié",
+    "Un limbe toujours divisé en trois parties"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La chlorophylle permet à la feuille de réaliser la photosynthèse à la lumière. La feuille assure aussi des échanges gazeux et la transpiration.",
+   "question": "Quel rôle est associé à la chlorophylle de la feuille ?",
+   "reponses": [
+    "Absorber l’eau du sol à la place des racines",
+    "Participer à la photosynthèse",
+    "Former les graines dans le fruit"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour distinguer une feuille entière d’une foliole, il faut suivre l’axe jusqu’à son insertion sur la tige et repérer le bourgeon, situé à la base de la feuille entière.",
+   "question": "Quel indice aide à ne pas confondre une foliole avec une feuille entière ?",
+   "reponses": [
+    "La couleur seule",
+    "La longueur de la foliole uniquement",
+    "La position du bourgeon à la base de la feuille entière"
+   ]
+  }
+ ]
+}

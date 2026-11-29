@@ -1,0 +1,173 @@
+{
+ "id": "anglais-6e-02",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The simple present of « to be » and « to have » (affirmative)",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître les sujets I, you, he, she, it, we et they.",
+  "Conjuguer to be et to have au présent simple dans des phrases affirmatives.",
+  "Construire une phrase selon l’ordre sujet + verbe + complément.",
+  "Éviter les erreurs fréquentes liées à la traduction du français, notamment pour has et l’expression de l’âge."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The simple present of « to be » and « to have » (affirmative)"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Dans cette leçon, nous apprenons à employer au présent simple les verbes to be, qui signifie « être », et to have, qui signifie généralement « avoir ». Nous étudierons seulement les phrases affirmatives : elles disent qu’une personne ou une chose est dans un état, ou qu’elle possède quelque chose. Ces deux verbes sont très utiles pour se présenter, parler de sa famille, de l’école et des objets de la vie quotidienne."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au présent simple, la forme du verbe dépend du sujet. Le sujet est la personne ou la chose qui fait l’action, ou dont on parle. En anglais, une phrase affirmative simple suit généralement l’ordre sujet + verbe + complément. Un complément apporte une information supplémentaire : une qualité, un lieu, un âge ou un objet possédé. Il faut donc choisir la forme du verbe en regardant d’abord le sujet, et non en traduisant mot à mot la phrase française."
+  },
+  {
+   "type": "formule",
+   "texte": "Formule générale : Sujet + forme conjuguée de to be ou de to have + complément. Dans le tableau, you signifie aussi bien « tu » ou « vous » que « vous tous ». La forme anglaise ne change pas selon que l’on s’adresse à une personne ou à plusieurs."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Sujet",
+    "To be",
+    "To have"
+   ],
+   "lignes": [
+    [
+     "I",
+     "am",
+     "have"
+    ],
+    [
+     "You",
+     "are",
+     "have"
+    ],
+    [
+     "He",
+     "is",
+     "has"
+    ],
+    [
+     "She",
+     "is",
+     "has"
+    ],
+    [
+     "It",
+     "is",
+     "has"
+    ],
+    [
+     "We",
+     "are",
+     "have"
+    ],
+    [
+     "They",
+     "are",
+     "have"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "To be est un verbe irrégulier : sa forme change beaucoup selon le sujet. On dit am uniquement avec I, is avec he, she et it, et are avec you, we et they. I signifie « je » ; he et she désignent respectivement une personne de sexe masculin et une personne de sexe féminin ; it s’emploie notamment pour une chose ou un animal dont on ne précise pas le sexe ; they signifie « ils », « elles » ou « ils/elles » pour plusieurs personnes ou choses. En français, nous pouvons parfois ne pas exprimer le sujet de la même manière, mais en anglais le sujet doit être écrit."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avec to have, la plupart des sujets prennent have. Il y a toutefois une forme particulière à retenir : he, she et it prennent has, et non have. C’est la marque du présent simple avec la troisième personne du singulier. He, she et it correspondent ici à une seule personne ou chose. Avec un nom, applique la même règle : Awa correspond à she, donc on choisit has ; les élèves correspond à they, donc on choisit have. To have sert souvent à exprimer la possession, par exemple le fait d’avoir un livre, un sac ou une famille."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour construire correctement une phrase affirmative, suis cette méthode :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repère le sujet de la phrase : est-ce I, you, he, she, it, we, they ou un nom ?",
+    "2. Remplace mentalement le nom par le pronom qui lui correspond. Une seule personne, comme Awa, devient she ; plusieurs élèves deviennent they.",
+    "3. Choisis le verbe demandé. Pour to be, vérifie s’il faut am, is ou are ; pour to have, vérifie s’il faut have ou has.",
+    "4. Place le complément après le verbe. Dans une phrase affirmative simple, ne place pas le verbe avant le sujet.",
+    "5. Relis la phrase en vérifiant que le sujet et la forme du verbe vont ensemble."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : I am a pupil in Bobo-Dioulasso. Traduction : Je suis élève à Bobo-Dioulasso. Commentaire : le sujet I se construit avec am. Le complément a pupil indique la qualité ou le rôle de la personne. En anglais, on exprime le sujet I et le verbe am ; on ne peut pas les supprimer comme on le ferait parfois dans une réponse très courte en français."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Awa is twelve years old and she has a blue schoolbag. Traduction : Awa a douze ans et elle a un sac d’école bleu. Commentaire : Awa est une seule personne ; elle correspond à she. On emploie donc is avec to be, puis has avec to have. Attention à l’âge : l’anglais utilise to be, littéralement « être douze ans », même si le français dit « avoir douze ans ». Dans la deuxième partie, has exprime la possession du sac."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : We are in the classroom and we have English books. Traduction : Nous sommes dans la salle de classe et nous avons des livres d’anglais. Commentaire : we signifie « nous » et prend are avec to be, puis have avec to have. Le même sujet peut être suivi de deux verbes différents dans une phrase, mais chaque verbe garde sa forme correcte. Les compléments indiquent d’abord le lieu, puis les objets que nous possédons."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire directement les mots français et oublier que l’anglais choisit une forme selon le sujet. On peut écrire à tort « She have a book » parce qu’on utilise have avec presque tous les sujets. La forme correcte est « She has a book » : elle a un livre. Une autre erreur consiste à traduire l’âge avec have. On ne dit pas « I have twelve years » ; on dit « I am twelve years old » : J’ai douze ans. Pense toujours au sujet et à la manière dont l’anglais exprime l’idée."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : I am ; you are ; he, she et it is ; we et they are. Pour to have, on emploie have avec I, you, we et they, mais has avec he, she et it. La phrase affirmative suit l’ordre sujet + verbe + complément. Les formes am, is, are, have et has sont des verbes conjugués : il ne faut pas les remplacer par l’infinitif to be ou to have. Pour exprimer l’âge, l’anglais utilise to be ; pour parler de ce que l’on possède, on utilise le plus souvent to have."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "I se conjugue avec am. La phrase signifie : « Je suis élève. »",
+   "question": "Choisis la bonne forme : I ___ a pupil.",
+   "reponses": [
+    "am",
+    "is",
+    "have"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Awa et Mariam sont deux personnes : le sujet est pluriel et correspond à they. On emploie are avec to be. La phrase signifie : « Awa et Mariam sont en classe. »",
+   "question": "Choisis la bonne forme : Awa and Mariam ___ in class.",
+   "reponses": [
+    "is",
+    "are",
+    "has"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "He désigne une seule personne. Avec he, to have devient has. La phrase signifie : « Il a un nouveau crayon. »",
+   "question": "Choisis la bonne forme : He ___ a new pencil.",
+   "reponses": [
+    "have",
+    "has",
+    "is"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "We signifie « nous » et prend are avec to be. Pour l’âge, l’anglais utilise to be. La phrase signifie : « Nous avons dix ans. »",
+   "question": "Choisis la bonne forme : We ___ ten years old.",
+   "reponses": [
+    "are",
+    "have",
+    "is"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "The school est une seule chose et correspond à it. Avec it, to have devient has. La phrase signifie : « L’école a une bibliothèque. »",
+   "question": "Choisis la bonne forme : The school ___ a library.",
+   "reponses": [
+    "has",
+    "have",
+    "are"
+   ]
+  }
+ ]
+}

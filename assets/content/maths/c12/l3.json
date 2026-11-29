@@ -1,0 +1,131 @@
+{
+ "id": "maths-6e-c12-l3",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Nombres relatifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Ensemble des décimaux relatifs",
+ "duree_min": 35,
+ "objectifs": [
+  "Reconnaître un décimal relatif et distinguer les nombres positifs, négatifs et le zéro.",
+  "Déterminer l’opposé d’un décimal relatif et expliquer le lien entre deux nombres opposés.",
+  "Comparer deux décimaux relatifs en tenant compte de leur signe.",
+  "Ranger une liste de décimaux relatifs dans l’ordre croissant."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Ensemble des décimaux relatifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Nombres relatifs. Dans cette leçon, nous étudions les nombres décimaux relatifs, leur signe, leurs opposés et leur comparaison. Ils permettent notamment de représenter des températures sous zéro, des profondeurs ou des positions situées de part et d’autre d’un point de référence."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un nombre décimal relatif est un nombre qui peut s’écrire avec un nombre fini de chiffres après la virgule et qui peut être positif, négatif ou nul. On écrit généralement un signe + devant un nombre positif, mais ce signe peut être omis : +3,7 = 3,7. Le signe − est obligatoire pour un nombre négatif. Le nombre zéro est noté 0 ; il n’est ni positif ni négatif."
+  },
+  {
+   "type": "formule",
+   "texte": "On note souvent D l’ensemble des nombres décimaux relatifs. Une écriture mathématique possible est : D = {a/10ⁿ | a ∈ ℤ et n ∈ ℕ}. Ainsi, −2,35 = −235/100 et +4 = 400/100. Cette écriture montre qu’un nombre décimal relatif possède une écriture décimale finie. Les nombres entiers sont aussi des décimaux relatifs."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "Signe et position par rapport à zéro : un décimal positif est supérieur à 0 ; un décimal négatif est inférieur à 0. Sur une droite graduée, les nombres augmentent de gauche à droite. Par conséquent, tout nombre placé à droite d’un autre est plus grand que celui-ci.",
+    "Opposés : deux nombres opposés ont la même distance à zéro, mais des signes contraires, sauf pour zéro. L’opposé de +a est −a et l’opposé de −a est +a. Un nombre et son opposé ont pour somme 0. L’opposé de 0 est 0.",
+    "Comparaison de signes différents : tout nombre négatif est inférieur à 0, et tout nombre positif est supérieur à 0. Donc tout nombre négatif est inférieur à tout nombre positif.",
+    "Comparaison de deux nombres positifs : on compare leurs écritures décimales comme d’habitude, en examinant d’abord la partie entière, puis les dixièmes, les centièmes, etc. On peut ajouter des zéros à droite après la virgule sans changer la valeur.",
+    "Comparaison de deux nombres négatifs : on compare d’abord leurs distances à zéro, puis on inverse le résultat. Parmi deux nombres négatifs, celui qui est le plus éloigné de zéro est le plus petit."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour comparer ou ranger des décimaux relatifs. Il faut tenir compte du signe avant de comparer les chiffres. Pour ranger une liste dans l’ordre croissant, c’est-à-dire du plus petit au plus grand, applique les étapes suivantes."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère le signe de chaque nombre et place mentalement les négatifs à gauche de 0, les positifs à droite. Le zéro se situe entre les deux.",
+    "Si deux nombres ont des signes différents, le négatif est le plus petit. Compare aussi chaque nombre à 0 pour le placer correctement.",
+    "Si deux nombres positifs sont à comparer, aligne les virgules. Ajoute des zéros à droite si nécessaire, puis compare les chiffres de gauche à droite.",
+    "Si deux nombres négatifs sont à comparer, aligne leurs virgules et compare d’abord les nombres sans leurs signes. Inverse ensuite le résultat obtenu.",
+    "Pour ranger plusieurs nombres, rassemble les négatifs, puis 0, puis les positifs. Range séparément les nombres de chaque groupe en appliquant les règles précédentes, puis réunis les groupes dans cet ordre."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Déterminer l’opposé de −6,35. Le nombre −6,35 est négatif. Son opposé a la même distance à zéro, 6,35, et le signe contraire : c’est +6,35. La vérification est −6,35 + 6,35 = 0. De même, l’opposé de +6,35 est −6,35, et l’opposé de 0 est 0."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Comparer −2,406 et −2,46. Ces deux nombres sont négatifs. Pour comparer leurs distances à zéro, écrivons le même nombre de chiffres après la virgule : 2,406 et 2,460. La comparaison des décimaux positifs donne 2,406 < 2,460. Comme les nombres de départ sont négatifs, il faut inverser le résultat : −2,406 > −2,460, donc −2,406 > −2,46. Sur une droite graduée, −2,406 se trouve à droite de −2,46."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Ranger −3,2 ; +0,45 ; −3,08 ; 0 ; −0,5 et +2 dans l’ordre croissant. Écrivons, si nécessaire, deux chiffres après la virgule : −3,20 ; +0,45 ; −3,08 ; 0,00 ; −0,50 ; +2,00. Les négatifs viennent d’abord, puis 0, puis les positifs. Pour les négatifs, les distances à zéro sont 3,20 ; 3,08 et 0,50. Comme le plus éloigné de zéro est le plus petit, on obtient −3,20 < −3,08 < −0,50. Pour les positifs, 0,45 < 2,00. Le rangement complet est donc : −3,2 < −3,08 < −0,5 < 0 < +0,45 < +2."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Ne compare pas deux nombres négatifs en oubliant leurs signes et ne conclus pas que −4,7 > −4,12 parce que 7 est supérieur à 12 ou parce que 4,7 semble plus petit que 4,12. Aligne d’abord les décimales : −4,70 et −4,12. Comme 4,70 > 4,12, les nombres négatifs sont dans l’ordre inverse : −4,70 < −4,12. Ajouter un zéro après la virgule ne change pas la valeur ; cela sert seulement à faciliter la comparaison."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un décimal relatif porte un signe positif, négatif ou vaut zéro. Les nombres négatifs sont à gauche de 0 et les positifs à droite. Deux opposés ont la même distance à zéro et des signes contraires. Pour comparer deux négatifs, compare leurs distances à zéro puis inverse le résultat. Pour ranger une liste, place d’abord les négatifs, ensuite 0, puis les positifs."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "−3,07 est un décimal relatif : son écriture décimale est finie et il porte le signe −. 1/3 n’a pas d’écriture décimale finie, et √2 n’est pas un nombre décimal.",
+   "question": "Quel nombre est un décimal relatif ?",
+   "reponses": [
+    "−3,07",
+    "1/3",
+    "√2"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Deux nombres opposés ont la même distance à zéro et des signes contraires. L’opposé de +5,4 est donc −5,4.",
+   "question": "Quel est l’opposé de +5,4 ?",
+   "reponses": [
+    "+5,4",
+    "−5,4",
+    "0"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On écrit −1,8 sous la forme −1,80. Comme 1,08 < 1,80, l’ordre s’inverse pour les nombres négatifs : −1,08 > −1,80, donc −1,08 > −1,8.",
+   "question": "Quelle comparaison est exacte ?",
+   "reponses": [
+    "−1,8 > −1,08",
+    "−1,8 = −1,08",
+    "−1,8 < −1,08"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "−0,4 est négatif et 0 n’est ni positif ni négatif. Tout nombre négatif est inférieur à zéro, donc −0,4 < 0.",
+   "question": "Quelle inégalité est vraie ?",
+   "reponses": [
+    "−0,4 < 0",
+    "−0,4 > 0",
+    "−0,4 = 0"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les nombres négatifs viennent avant zéro. Parmi eux, −2,5 < −0,8 car 2,5 > 0,8 et l’ordre s’inverse. Ensuite viennent 0, puis le positif +1,2. L’ordre croissant est donc −2,5 ; −0,8 ; 0 ; +1,2.",
+   "question": "Quel est le rangement dans l’ordre croissant de −0,8 ; +1,2 ; −2,5 ; 0 ?",
+   "reponses": [
+    "−0,8 ; −2,5 ; 0 ; +1,2",
+    "−2,5 ; −0,8 ; 0 ; +1,2",
+    "−2,5 ; 0 ; −0,8 ; +1,2"
+   ]
+  }
+ ]
+}

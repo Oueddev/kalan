@@ -1,0 +1,153 @@
+{
+ "id": "svt-6e-10",
+ "matiere": "SVT",
+ "partie": "Le fruit et la graine",
+ "chapitre": "Le fruit et la graine",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les fruits secs",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir un fruit sec et distinguer un fruit de la graine.",
+  "Identifier le péricarpe, le tégument, l’embryon et les réserves d’une graine.",
+  "Décrire les rôles du fruit et de la graine dans la protection et la reproduction de la plante.",
+  "Observer et comparer des fruits secs du milieu burkinabè, notamment le néré, le mil et le sorgho."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le fruit et la graine"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans les champs, les marchés et les cuisines du Burkina Faso, on rencontre des fruits très différents : les gousses du néré, les grains de mil et de sorgho, ou encore les fruits du karité. Pour les étudier, il faut distinguer le fruit de la graine. Ces deux organes sont liés, mais ils ne sont pas identiques. Cette leçon présente les fruits secs, leurs principales parties, leurs rôles et une méthode simple pour les observer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Après la fécondation de la fleur, l’ovaire se transforme en fruit et les ovules fécondés deviennent des graines. Le fruit protège donc une ou plusieurs graines. La paroi de l’ovaire transformée forme la paroi du fruit, appelée péricarpe. Un fruit sec est un fruit dont le péricarpe devient sec à maturité. Il peut être mince et léger, ou épais et dur. « Sec » décrit ici la paroi du fruit mûr : cela ne signifie pas nécessairement que la graine qu’il contient est morte ou sans réserve."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Description organisée. De l’extérieur vers l’intérieur, on observe d’abord le péricarpe, c’est-à-dire la paroi du fruit. Il entoure la ou les graines et les protège des chocs, du dessèchement et parfois des animaux. À l’intérieur se trouve la graine. Elle possède une enveloppe appelée tégument. Sous cette enveloppe se trouvent l’embryon, qui est la jeune plante en formation, et des réserves nutritives qui l’aideront à commencer sa croissance. Quand les conditions sont favorables — présence d’eau, d’air et température convenable — une graine vivante peut germer."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie observée",
+    "Description simple",
+    "Rôle principal"
+   ],
+   "lignes": [
+    [
+     "Péricarpe",
+     "Paroi du fruit, sèche à maturité dans un fruit sec",
+     "Envelopper et protéger les graines"
+    ],
+    [
+     "Tégument",
+     "Enveloppe qui entoure chaque graine",
+     "Protéger l’embryon et ses réserves"
+    ],
+    [
+     "Embryon et réserves",
+     "Parties situées à l’intérieur de la graine",
+     "Donner naissance à une plantule et soutenir son début de croissance"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les fruits secs se reconnaissent par le dessèchement de leur paroi lorsqu’ils arrivent à maturité. Certains s’ouvrent alors d’eux-mêmes et libèrent les graines : on les appelle fruits secs déhiscents. D’autres restent fermés ; ce sont des fruits secs indéhiscents. Pour étudier un fruit, il faut donc noter s’il est sec ou charnu, s’il s’ouvre spontanément, et combien de graines il contient. Un fruit sec peut contenir une graine ou plusieurs graines. Il ne faut pas confondre « sec » avec « ouvert » : un fruit peut être sec tout en restant fermé."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés et rôles. Le fruit protège les graines pendant leur formation et jusqu’à leur maturité. Une paroi sèche et résistante peut limiter les blessures et ralentir la perte d’eau. Certains fruits secs s’ouvrent et projettent ou laissent tomber leurs graines. D’autres sont transportés entiers par le vent, l’eau, les animaux ou les activités humaines, puis les graines sont libérées ailleurs. Cette dispersion permet aux plantes de coloniser de nouveaux endroits et évite que toutes les jeunes plantes poussent au même endroit que la plante mère. Les graines contiennent souvent des réserves utiles à la germination. Les fruits et graines ont aussi une grande importance pour les populations : ils servent d’aliments, de semences pour les cultures et de produits de vente. Il faut cependant choisir des graines saines pour les semis et conserver les semences à l’abri de l’humidité et des insectes."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode d’observation. Pour comparer des fruits secs, on peut utiliser une gousse mûre de néré et des grains de mil ou de sorgho. Il faut choisir des échantillons mûrs et propres, les poser sur une feuille claire et préparer une loupe, une règle et, si possible, une pince. On observe d’abord la forme, la couleur, la taille et la texture de la paroi. On vérifie si le fruit est sec ou charnu, et s’il s’ouvre naturellement. Ensuite, on examine un fruit déjà ouvert ou on demande à l’enseignant de l’ouvrir prudemment avec un outil adapté. On compte les graines et on repère leur enveloppe. Pour un grain, on peut observer la surface à la loupe et comparer plusieurs grains. On dessine ce que l’on voit et on légende les parties identifiées. Il ne faut ni goûter un échantillon inconnu ni manipuler seul un couteau ou une lame."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Préparer plusieurs échantillons mûrs, propres et différents, puis les disposer sur une feuille claire.",
+    "2. Observer et noter la forme, la couleur, la taille et la texture de chaque fruit ou grain.",
+    "3. Vérifier si le fruit est sec ou charnu et s’il s’ouvre naturellement à maturité.",
+    "4. Examiner l’intérieur d’un fruit ouvert, compter les graines et repérer leur enveloppe.",
+    "5. Dessiner les observations, ajouter des légendes et comparer les échantillons."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : le fruit du néré. Le néré est un arbre que l’on rencontre dans plusieurs régions du Burkina Faso. Il porte des fruits allongés en forme de gousses. À maturité, ces gousses ont une paroi coriace et sèche : elles sont donc des fruits secs. Elles contiennent plusieurs graines, souvent entourées d’une pulpe jaunâtre. En observant une gousse, on distingue la paroi du fruit et les graines qu’elle protège. On peut ouvrir un échantillon pour examiner son contenu, mais cela ne signifie pas que la gousse s’ouvre spontanément dans la nature. Les graines et la pulpe sont utilisées dans l’alimentation et la préparation de produits locaux."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : les grains de mil et de sorgho. Le mil et le sorgho sont des céréales cultivées dans de nombreuses zones du pays. Ce que l’on appelle couramment un « grain » est, en botanique, un fruit sec particulier contenant une seule graine. La paroi du fruit est très étroitement liée à l’enveloppe de la graine ; il est donc difficile de les séparer sans abîmer le grain. Chaque grain renferme l’embryon et des réserves qui alimentent la jeune plante au début de la germination. Les grains servent à la fois de semences et d’aliments. Ils illustrent pourquoi le mot courant « graine » ne correspond pas toujours exactement au nom botanique de l’organe observé."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le karité permet de faire une comparaison utile. Son fruit mûr est charnu : ce n’est pas un fruit sec. Il contient un noyau qui renferme une graine. Ainsi, le fait qu’un fruit possède une graine dure ou un noyau ne suffit pas à le classer parmi les fruits secs ; on examine d’abord la nature de sa paroi à maturité."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : dire que le grain de mil ou de sorgho est uniquement une graine, ou croire que tous les fruits secs s’ouvrent tout seuls. En botanique, le grain de céréale est un fruit sec contenant une graine. De plus, seuls certains fruits secs sont déhiscents ; d’autres restent fermés à maturité. Pour éviter ces confusions, on observe séparément la paroi du fruit et son contenu."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un fruit se forme à partir de l’ovaire de la fleur et contient une ou plusieurs graines. Un fruit sec possède une paroi qui se dessèche à maturité. Il peut s’ouvrir spontanément ou rester fermé. La graine contient un embryon et des réserves, protégés par un tégument. Les gousses du néré et les grains de mil et de sorgho sont des exemples de fruits secs ; le fruit du karité est charnu. L’observation attentive permet de distinguer le fruit de la graine."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un fruit sec est un fruit dont la paroi, appelée péricarpe, se dessèche à maturité. Il peut rester fermé ou s’ouvrir spontanément.",
+   "question": "Qu’est-ce qui caractérise principalement un fruit sec ?",
+   "reponses": [
+    "Il ne contient jamais de graine.",
+    "Sa paroi se dessèche à maturité.",
+    "Il s’ouvre toujours tout seul."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les grains de mil et de sorgho sont des fruits secs particuliers contenant une graine. Dans le langage courant, on les appelle souvent des graines.",
+   "question": "En botanique, que représente généralement un grain de mil ?",
+   "reponses": [
+    "Un fruit sec contenant une graine.",
+    "Une racine de la plante.",
+    "Un fruit charnu sans graine."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La gousse mûre du néré possède une paroi sèche et coriace et contient plusieurs graines. C’est donc un exemple de fruit sec.",
+   "question": "Quel échantillon est un exemple de fruit sec cité dans la leçon ?",
+   "reponses": [
+    "Le fruit charnu du karité.",
+    "Une feuille de mil.",
+    "La gousse mûre du néré."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le fruit du karité est charnu : il ne fait pas partie des fruits secs. Son noyau contient une graine, mais cela ne change pas la nature charnue du fruit.",
+   "question": "Comment classe-t-on le fruit mûr du karité ?",
+   "reponses": [
+    "Comme un fruit sec déhiscent.",
+    "Comme un fruit charnu.",
+    "Comme une graine de céréale."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’observation consiste à examiner la paroi, vérifier si le fruit est sec ou charnu, puis observer son contenu. On ne goûte pas un échantillon inconnu et on ne manipule pas seul une lame.",
+   "question": "Quelle démarche convient pour observer un fruit en classe ?",
+   "reponses": [
+    "Observer sa paroi, puis examiner prudemment son contenu.",
+    "Le goûter pour savoir s’il est sec.",
+    "Le classer sans regarder son intérieur."
+   ]
+  }
+ ]
+}

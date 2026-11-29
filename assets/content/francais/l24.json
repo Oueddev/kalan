@@ -1,0 +1,155 @@
+{
+ "id": "francais-6e-24",
+ "matiere": "Français",
+ "partie": "Expression écrite",
+ "chapitre": "Expression écrite",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Caractéristiques et production d'un dialogue",
+ "duree_min": 35,
+ "objectifs": [
+  "Reconnaître les caractéristiques d’un dialogue.",
+  "Organiser des répliques cohérentes et adaptées à une situation.",
+  "Employer correctement les signes de ponctuation et les verbes de parole.",
+  "Rédiger puis relire un dialogue."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Caractéristiques et production d'un dialogue"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Expression écrite. Dans la vie quotidienne, nous échangeons des paroles avec nos parents, nos camarades, nos enseignants ou des commerçants. Pour raconter ces échanges par écrit, nous produisons un dialogue. Il ne suffit pas d’écrire plusieurs phrases à la suite : il faut faire entendre les voix des interlocuteurs et respecter les règles de présentation et de ponctuation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : reconnaître les caractéristiques d’un dialogue ; organiser les paroles de plusieurs interlocuteurs ; employer correctement les signes de ponctuation et les verbes de parole ; rédiger et relire un dialogue adapté à une situation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition et rappel. Un dialogue est un échange de paroles entre deux personnes ou plus. Dans un texte narratif, le narrateur peut rapporter les paroles des personnages. Dans une pièce de théâtre, les noms des personnages indiquent qui parle. Dans les deux cas, les paroles doivent être compréhensibles, cohérentes et adaptées à la situation. Un dialogue écrit représente donc une conversation, mais il est préparé et corrigé : on choisit les paroles utiles au sujet au lieu de répéter toutes les hésitations de la conversation réelle."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Élément",
+    "Rôle",
+    "Exemple de marque"
+   ],
+   "lignes": [
+    [
+     "Les interlocuteurs",
+     "Ils prennent la parole à tour de rôle.",
+     "Awa, le maître"
+    ],
+    [
+     "Les paroles",
+     "Elles font avancer l’échange et répondent souvent à la réplique précédente.",
+     "Je cherche la bibliothèque."
+    ],
+    [
+     "La ponctuation",
+     "Elle montre le ton et le type de phrase.",
+     "? ! ."
+    ],
+    [
+     "Les verbes de parole",
+     "Ils précisent la manière de parler ou le ton.",
+     "demander, répondre, expliquer"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Règles de présentation et d’écriture",
+   "items": [
+    "Présenter les interlocuteurs. Dans un dialogue de récit, les paroles sont souvent introduites par un verbe de parole suivi de deux-points. On place ensuite les paroles entre guillemets ; un tiret peut signaler chaque changement de locuteur. Dans un dialogue de théâtre ou une présentation en répliques, on écrit le nom de chaque personnage avant ses paroles, généralement suivi de deux-points. Il faut choisir une présentation et la garder jusqu’à la fin.",
+    "Aller à la ligne quand le locuteur change. Cela permet au lecteur de savoir immédiatement qui parle. Dans une présentation avec les noms, chaque réplique commence par le nom du personnage.",
+    "Respecter la ponctuation. Le point termine une phrase déclarative ; le point d’interrogation termine une question ; le point d’exclamation exprime une émotion, un ordre ou une réaction vive. Les signes se placent à la fin des paroles. Une virgule peut séparer des mots ou des groupes de mots dans une phrase.",
+    "Varier les verbes de parole sans en abuser. Dire, demander, répondre, ajouter, expliquer, conseiller ou s’exclamer peuvent préciser l’intention. Le verbe doit rester cohérent avec les paroles : on ne peut pas écrire « murmura-t-il » si le personnage crie.",
+    "Rendre l’échange logique et naturel. Chaque réplique doit apporter une information, poser une question, donner une réponse ou faire progresser l’action. Les mots employés et le ton dépendent de la relation entre les personnes et du lieu où elles se trouvent."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode de production, étape par étape",
+   "items": [
+    "1. Comprendre le sujet. Repère le lieu, le moment, les personnes présentes et le problème ou le but de la conversation. Si le sujet demande un dialogue entre un élève et son directeur, ne transforme pas la scène en discussion entre commerçants.",
+    "2. Déterminer le but de l’échange. Les personnages peuvent demander un renseignement, régler un problème, présenter des excuses, convaincre ou proposer une aide. Le but aide à choisir les paroles.",
+    "3. Préparer les répliques. Note les idées dans l’ordre : début de la conversation, explication ou question, réponse, puis conclusion. Prévois une réponse adaptée à chaque question. Évite les répétitions et les paroles sans rapport avec le sujet.",
+    "4. Rédiger le dialogue. Choisis une présentation régulière. Fais parler les interlocuteurs à tour de rôle. Construis des phrases courtes et compréhensibles, et utilise les signes de ponctuation qui conviennent au ton.",
+    "5. Ajouter les précisions utiles. Un geste, une émotion ou une indication de lieu peut éclairer la scène, mais il ne faut pas en ajouter à chaque réplique. Les verbes de parole peuvent remplacer la répétition de « dit ».",
+    "6. Relire et corriger. Vérifie que l’on sait toujours qui parle, que les réponses correspondent aux questions, que le dialogue a une fin et que les majuscules, les accents et la ponctuation sont corrects. Supprime les paroles qui ne servent pas le sujet."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1 : demander un renseignement à l’école. Situation : Kadi arrive dans une école de Ouagadougou et cherche la bibliothèque. Elle s’adresse à un camarade. Le but est de demander le lieu, puis de remercier. La présentation retenue est celle des noms suivis de deux-points.\n\nKadi : Bonjour, Issa. Peux-tu m’indiquer où se trouve la bibliothèque ?\nIssa : Bonjour, Kadi. Elle est au fond de la cour, près de la salle des maîtres.\nKadi : Est-ce que je peux y aller maintenant ?\nIssa : Oui, mais demande d’abord la clé à la maîtresse.\nKadi : Merci pour ton aide. Je vais la lui demander.\nIssa : De rien. Bonne lecture !\n\nCommentaire : la première réplique ouvre poliment l’échange et pose une question précise. Issa répond directement, puis donne une information supplémentaire utile. Kadi pose une nouvelle question en lien avec la réponse. Les points d’interrogation signalent les questions ; les points terminent les autres phrases. Le dialogue se termine par un remerciement et une formule de politesse."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2 : acheter des mangues au marché. Situation : au marché de Bobo-Dioulasso, un élève veut acheter des mangues pour sa famille. Il demande le prix et négocie avec la vendeuse. Le but est de conclure l’achat sans manquer de respect.\n\nL’élève : Bonjour, maman. Combien coûte ce tas de mangues ?\nLa vendeuse : Bonjour, mon fils. Il coûte mille francs.\nL’élève : Je n’ai que huit cents francs. Pouvez-vous me le laisser à ce prix ?\nLa vendeuse : D’accord, mais prends les mangues bien mûres de ce côté.\nL’élève : Merci. Je vais en choisir quatre.\nLa vendeuse : Voilà. Bonne journée, mon fils !\n\nCommentaire : l’échange suit un ordre clair : salutation, demande de prix, proposition, accord, choix et prise de congé. La négociation reste courtoise, ce qui convient à la situation. Le point d’exclamation rend la dernière parole chaleureuse. Les personnages ne parlent pas tous de la même façon, mais leurs phrases restent simples et compréhensibles."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : oublier de changer de ligne lorsque le locuteur change, ou laisser une réplique sans nom dans un dialogue présenté sous forme de pièce. Le lecteur ne sait alors plus qui parle. Autre erreur courante : écrire une question sans point d’interrogation, ou faire répondre un personnage à une question qui n’a pas été posée. À la relecture, vérifie chaque réplique en te demandant : qui parle, à qui, et pourquoi ?"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un dialogue est un échange organisé de paroles. Pour le réussir, il faut comprendre la situation, choisir un but, préparer des répliques qui se répondent, présenter clairement les locuteurs et employer la ponctuation adaptée. Une bonne relecture permet de corriger les oublis et de rendre la conversation naturelle."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte : un dialogue est un échange de paroles entre deux personnes ou plus. Un monologue est prononcé par une seule personne.",
+   "question": "Qu’est-ce qu’un dialogue ?",
+   "reponses": [
+    "Un texte qui décrit uniquement un lieu.",
+    "Un échange de paroles entre plusieurs interlocuteurs.",
+    "Une liste de mots sans phrases."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse C est correcte : on passe à la ligne quand le locuteur change. Cela aide à reconnaître immédiatement la personne qui prend la parole.",
+   "question": "Que faut-il faire lorsque le locuteur change ?",
+   "reponses": [
+    "Continuer obligatoirement sur la même ligne.",
+    "Supprimer la réplique suivante.",
+    "Aller à la ligne et présenter le nouveau locuteur."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse A est correcte : le point d’interrogation termine une question directe, comme « Où se trouve la classe ? »",
+   "question": "Quel signe termine normalement une question directe ?",
+   "reponses": [
+    "Le point d’interrogation.",
+    "La virgule.",
+    "Le point-virgule."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse B est correcte : préparer les répliques dans un ordre logique évite les répétitions et permet aux personnages de se répondre.",
+   "question": "À quoi sert la préparation des répliques avant la rédaction ?",
+   "reponses": [
+    "À ajouter des paroles sans lien avec le sujet.",
+    "À organiser l’échange et à prévoir des réponses adaptées.",
+    "À remplacer la ponctuation."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse C est correcte : un verbe comme « demander » précise l’intention du personnage et doit correspondre à ce qu’il dit. « Cria » ne conviendrait que si la personne parlait très fort.",
+   "question": "Dans la phrase « Awa ___ où se trouve le centre de santé », quel verbe convient le mieux ?",
+   "reponses": [
+    "dormit",
+    "dessina",
+    "demanda"
+   ]
+  }
+ ]
+}

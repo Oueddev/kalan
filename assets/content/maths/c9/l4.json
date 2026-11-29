@@ -1,0 +1,156 @@
+{
+ "id": "maths-6e-c9-l4",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Médiatrice",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Construction de la médiatrice à la règle et au compas",
+ "duree_min": 15,
+ "objectifs": [
+  "Énoncer la définition de la médiatrice d’un segment.",
+  "Utiliser les propriétés de la médiatrice pour relier appartenance et égalité de distances.",
+  "Choisir une ouverture de compas adaptée à la longueur du segment.",
+  "Construire la médiatrice d’un segment à la règle et au compas."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Construction de la médiatrice à la règle et au compas"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Médiatrice. La médiatrice intervient dans la construction géométrique et permet de repérer les points qui sont à égale distance des extrémités d’un segment. Dans cette leçon, on apprend à la construire avec une règle et un compas, sans avoir besoin de mesurer directement un angle droit."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La médiatrice d’un segment [AB] est la droite perpendiculaire à la droite (AB) qui passe par le milieu du segment [AB]. Si M est le milieu de [AB] et si d est sa médiatrice, alors M appartient à d, AM = MB et d est perpendiculaire à (AB). Il existe une seule médiatrice pour un segment donné."
+  },
+  {
+   "type": "formule",
+   "texte": "Si M est le milieu de [AB], alors AM = MB. La droite d passant par M et perpendiculaire à (AB) est la médiatrice de [AB]."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés de la médiatrice"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Tout point situé sur la médiatrice d’un segment [AB] est à égale distance de A et de B. Ainsi, si I appartient à la médiatrice, alors IA = IB.",
+    "Réciproquement, si un point I vérifie IA = IB, alors I appartient à la médiatrice de [AB]. Ces deux propriétés permettent de reconnaître les points de la médiatrice.",
+    "La médiatrice coupe le segment [AB] en son milieu et forme un angle droit avec la droite (AB). Elle passe donc par un point du segment, mais elle se prolonge de part et d’autre de ce point.",
+    "Pour la construire au compas, on utilise deux arcs de même rayon, l’un centré en A, l’autre centré en B. Le rayon doit être strictement supérieur à la moitié de AB afin que les arcs se croisent en deux points distincts."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de construction à la règle et au compas"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On travaille sur une feuille avec une règle et un compas. La règle sert à tracer des droites ; le compas sert à reporter une même longueur à partir des deux extrémités. On peut mesurer AB avec la règle graduée pour choisir le rayon, mais il ne faut pas se contenter de tracer une droite qui semble perpendiculaire à l’œil."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Tracer le segment [AB] dont on veut construire la médiatrice. Nommer clairement ses extrémités.",
+    "Mesurer AB si nécessaire, puis calculer sa moitié. Choisir une ouverture de compas supérieure à cette moitié. Une ouverture plus grande que AB convient aussi.",
+    "Sans modifier cette ouverture, placer la pointe du compas en A et tracer deux arcs : un de chaque côté du segment.",
+    "Garder exactement la même ouverture, placer la pointe en B et tracer deux arcs qui coupent les premiers. Nommer P et Q les deux points d’intersection obtenus.",
+    "Avec la règle, tracer la droite (PQ). Elle passe par les deux points construits avec des distances égales à A et à B : elle est la médiatrice de [AB].",
+    "Nommer M le point où (PQ) coupe [AB]. M est le milieu du segment : AM = MB. La droite (PQ) est perpendiculaire à (AB).",
+    "Vérifier la construction : P et Q doivent être de part et d’autre de [AB], et la droite tracée doit couper le segment en son milieu. Ne pas déplacer l’ouverture du compas entre les tracés centrés en A et en B."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples rédigés"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire la médiatrice d’un segment AB de 6 cm. La moitié de AB vaut 6 ÷ 2 = 3 cm. On choisit une ouverture de 4 cm, car 4 > 3. On trace les arcs de centre A et de centre B avec cette ouverture inchangée. Ils se coupent en P et Q. On trace (PQ). Comme les arcs ont le même rayon, PA = PB = 4 cm et QA = QB = 4 cm. P et Q sont donc à égale distance de A et de B ; la droite qui les joint est la médiatrice. Elle coupe [AB] en son milieu M, avec AM = MB = 3 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Construire la médiatrice d’un segment CD de 8 cm. On calcule la moitié : 8 ÷ 2 = 4 cm. Une ouverture de 5 cm convient, puisque 5 > 4. On trace deux arcs au-dessus de [CD], puis deux arcs au-dessous, en gardant l’ouverture de 5 cm. Les arcs de centre C et de centre D se coupent en deux points distincts P et Q. À la règle, on trace (PQ). Le point M où cette droite rencontre [CD] est son milieu : CM = MD = 4 cm. La droite (PQ), perpendiculaire à (CD), est la médiatrice de [CD]."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. On veut construire la médiatrice d’un segment EF de 7 cm et l’on règle d’abord le compas à 3,5 cm. Le calcul donne 7 ÷ 2 = 3,5 cm : l’ouverture n’est pas supérieure à la moitié. Les deux arcs ne donnent pas deux points distincts ; ils se touchent seulement au milieu du segment. Cette construction ne permet pas de tracer la droite avec deux points d’intersection. On augmente donc l’ouverture, par exemple à 4 cm, puisque 4 > 3,5. On trace les arcs de centres E et F, on nomme P et Q leurs intersections, puis on trace (PQ). Le milieu M vérifie EM = MF = 3,5 cm : (PQ) est bien la médiatrice de [EF]."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : choisir une ouverture égale à la moitié du segment, ou plus petite. Les arcs n’ont alors pas deux points d’intersection distincts ; on ne peut pas tracer la médiatrice en joignant deux intersections. Il faut choisir un rayon strictement supérieur à la moitié de la longueur du segment. Autre erreur : changer l’ouverture du compas entre les arcs centrés aux deux extrémités. Les points obtenus ne seraient alors pas garantis à égale distance de A et de B."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La médiatrice de [AB] est perpendiculaire à (AB) et passe par le milieu de [AB].",
+    "Un point I appartient à cette médiatrice exactement lorsque IA = IB.",
+    "Pour la construction, tracer deux paires d’arcs avec la même ouverture, supérieure à la moitié de AB.",
+    "Joindre à la règle les deux intersections des arcs : la droite obtenue est la médiatrice."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La moitié de 10 cm est 5 cm. Le rayon doit être strictement supérieur à 5 cm ; 6 cm convient.",
+   "question": "Le segment [AB] mesure 10 cm. Quelle ouverture de compas permet d’obtenir deux intersections distinctes ?",
+   "reponses": [
+    "4 cm",
+    "6 cm",
+    "5 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "P est sur les deux arcs de même rayon, l’un de centre A, l’autre de centre B. Donc PA et PB sont égales.",
+   "question": "Les arcs centrés en A et en B ont été tracés avec la même ouverture et se coupent en P. Que peut-on affirmer ?",
+   "reponses": [
+    "PA = PB",
+    "PA > PB",
+    "P est forcément le milieu de [AB]"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La médiatrice passe par le milieu du segment et lui est perpendiculaire. Elle n’est pas confondue avec le segment.",
+   "question": "Quelle description correspond à la médiatrice de [CD] ?",
+   "reponses": [
+    "Une droite parallèle à (CD) passant par C",
+    "Une droite passant par D et parallèle à (CD)",
+    "Une droite perpendiculaire à (CD) passant par le milieu de [CD]"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La moitié de 8 cm est 4 cm. Une ouverture égale à 4 cm produit un seul point de contact au milieu, pas deux intersections distinctes. Il faut une ouverture supérieure à 4 cm.",
+   "question": "Pour un segment de 8 cm, que se passe-t-il si l’ouverture du compas est exactement 4 cm ?",
+   "reponses": [
+    "Les arcs se coupent en deux points distincts",
+    "Les arcs se touchent au milieu seulement",
+    "Les arcs ne peuvent pas se toucher"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Tout point de la médiatrice est à égale distance des deux extrémités. Ainsi, si I appartient à la médiatrice et IA = 6,2 cm, alors IB = 6,2 cm.",
+   "question": "I appartient à la médiatrice de [AB] et IA mesure 6,2 cm. Quelle est la longueur de IB ?",
+   "reponses": [
+    "6,2 cm",
+    "12,4 cm",
+    "On ne peut pas la connaître"
+   ]
+  }
+ ]
+}

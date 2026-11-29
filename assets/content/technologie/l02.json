@@ -1,0 +1,172 @@
+{
+ "id": "technologie-6e-02",
+ "matiere": "Technologie",
+ "partie": "Les objets techniques",
+ "chapitre": "Les objets techniques",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le besoin, la fonction d'usage et la fonction d'estime",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir un besoin et reconnaître la situation à laquelle il correspond.",
+  "Formuler la fonction d’usage d’un objet technique avec un verbe d’action.",
+  "Distinguer la fonction d’estime de la fonction d’usage.",
+  "Analyser quelques objets courants et citer des précautions de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Les objets techniques. Dans la vie quotidienne, nous utilisons des objets pour répondre à des besoins : nous déplacer, moudre des céréales, nous éclairer ou communiquer. Pour comprendre un objet technique, il faut se demander à quel besoin il répond, ce qu’il permet de faire et pourquoi une personne peut le préférer à un autre objet. Ces questions correspondent au besoin, à la fonction d’usage et à la fonction d’estime."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un besoin est un manque ou un souhait ressenti par une personne ou un groupe. Il peut être vital, comme se nourrir ou s’abriter, ou lié à la vie quotidienne, comme transporter une charge ou joindre un proche. Un objet technique est fabriqué ou transformé par des êtres humains pour répondre à un ou plusieurs besoins. Le besoin existe avant le choix de l’objet : par exemple, vouloir aller au marché est un besoin de déplacement ; le vélo, la moto ou la charrette sont des moyens possibles d’y répondre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Développement organisé : reconnaître le besoin. Le besoin varie selon la personne, le lieu et la situation. Une cultivatrice qui doit déplacer des sacs de mil n’a pas le même besoin immédiat qu’un élève qui veut rejoindre son école. Dans un village, une charrette peut servir à transporter une récolte jusqu’au marché ; en ville, une moto peut permettre un trajet rapide. Un même objet peut répondre à plusieurs besoins, et un même besoin peut être satisfait par différents objets. Le coût, la distance, la disponibilité et l’état des chemins influencent le choix."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La fonction d’usage est le service rendu par l’objet à son utilisateur : elle exprime ce que l’objet permet de faire. Pour la trouver, on peut compléter la phrase « Cet objet permet de… ». On formule généralement cette fonction avec un verbe à l’infinitif suivi d’un complément : « transporter une personne », « moudre du mil » ou « éclairer une pièce ». La fonction d’usage reste la même même si la forme, la couleur ou le prix de deux objets diffèrent. Elle doit être formulée clairement, sans confondre l’objet avec son usage."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La fonction d’estime correspond aux raisons personnelles ou sociales qui font qu’un utilisateur apprécie un objet et le préfère à un autre. Elle peut dépendre de l’apparence, de la couleur, du confort, de la marque, du prix, de la modernité ou de l’image que l’objet donne. Deux personnes peuvent donc juger différemment le même objet. Une personne peut préférer une lampe solaire parce qu’elle est légère et pratique ; une autre peut choisir un modèle parce qu’il est plus joli ou possède une radio. La fonction d’estime ne remplace pas la fonction d’usage : une lampe doit d’abord éclairer."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Objet technique",
+    "Besoin possible",
+    "Fonction d’usage",
+    "Exemple de fonction d’estime"
+   ],
+   "lignes": [
+    [
+     "Vélo",
+     "Se déplacer",
+     "Transporter une personne en roulant",
+     "Couleur ou confort de la selle"
+    ],
+    [
+     "Moto",
+     "Se déplacer rapidement",
+     "Transporter une personne sur une distance",
+     "Modèle, apparence ou marque appréciée"
+    ],
+    [
+     "Moulin à mil",
+     "Préparer la farine",
+     "Moudre des grains de mil",
+     "Facilité d’utilisation ou robustesse"
+    ],
+    [
+     "Lampe solaire",
+     "Voir quand il fait sombre",
+     "Éclairer un espace",
+     "Forme, légèreté ou présence d’une radio"
+    ],
+    [
+     "Téléphone",
+     "Communiquer",
+     "Appeler ou échanger des messages",
+     "Taille, couleur ou fonctions proposées"
+    ],
+    [
+     "Charrette",
+     "Déplacer une charge",
+     "Transporter des biens ou des personnes",
+     "Aspect, solidité ou confort"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Ces exemples montrent qu’il faut distinguer ce qui est nécessaire de ce qui est préféré. Pour une charrette, le besoin peut être le transport d’une récolte et la fonction d’usage, transporter une charge. Sa grande capacité ou ses roues adaptées aux pistes peuvent aussi compter dans le choix. Dire « elle est belle » ou « elle est solide » décrit plutôt une appréciation ou une qualité recherchée ; cela ne remplace pas l’énoncé de son service principal."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Schéma décrit en mots. Imagine trois cases alignées de gauche à droite. Dans la première, écris « utilisateur et situation », par exemple « famille qui veut éclairer une pièce le soir ». Une flèche conduit à la deuxième case : « besoin », ici « voir dans l’obscurité ». Une autre flèche mène à la troisième : « objet technique choisi : lampe solaire ». Sous cette dernière case, ajoute deux lignes : « fonction d’usage : éclairer la pièce » et « fonction d’estime : légère, jolie ou facile à transporter ». Le schéma rappelle que l’objet est choisi pour répondre à un besoin, puis qu’on peut décrire son service et les préférences de l’utilisateur."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Observer l’objet ou lire sa description : repérer sa forme et ses éléments visibles.",
+    "2. Préciser la situation : qui l’utilise, où et pour faire quoi ?",
+    "3. Nommer le besoin en quelques mots, sans donner tout de suite le nom de l’objet.",
+    "4. Compléter « Cet objet permet de… » pour écrire sa fonction d’usage.",
+    "5. Relever les préférences : confort, apparence, prix, marque ou facilité d’emploi.",
+    "6. Vérifier que le besoin, le service rendu et les préférences ne sont pas confondus."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode d’analyse. Prenons un moulin à mil utilisé dans une famille. On précise d’abord la situation : des grains doivent être transformés en farine pour préparer un repas. Le besoin est de disposer de farine. La fonction d’usage du moulin est de moudre les grains. On peut ensuite demander ce qui ferait préférer ce moulin : il peut être moins fatigant, plus rapide, facile à nettoyer ou moins bruyant. Ces éléments participent à la fonction d’estime, selon les attentes de l’utilisateur. Pour comparer deux moulins, on examine les mêmes critères et on évite de conclure qu’un modèle est meilleur sans expliquer pour qui et dans quelle situation."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité. Analyser un objet ne signifie pas qu’il faut le démonter ou l’essayer sans précaution. Pour une moto ou un vélo, on vérifie l’état des freins et on porte un casque adapté ; la moto doit être conduite par une personne autorisée et expérimentée. Avec un moulin, on ne met jamais les doigts près des pièces qui tournent et on attend son arrêt avant de nettoyer. Pour une lampe solaire ou un téléphone, on ne démonte pas la batterie et on signale à un adulte tout appareil abîmé. Une charrette doit être chargée sans dépasser ses possibilités, et sa charge doit être équilibrée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Erreur fréquente. Il ne faut pas confondre le besoin avec l’objet ou avec sa fonction d’usage. « J’ai besoin d’un téléphone » nomme déjà un objet ; le besoin peut être de communiquer avec un parent éloigné. « Le téléphone est joli » exprime une préférence, donc la fonction d’estime, et non le service rendu. « Il permet d’appeler » indique sa fonction d’usage. Pour éviter l’erreur, demande-toi successivement : quel manque faut-il satisfaire ? Que permet de faire l’objet ? Qu’est-ce qui peut me le faire préférer ?"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Le besoin est ce que la personne souhaite satisfaire. La fonction d’usage est le service que l’objet rend : elle répond à « À quoi sert-il ? ». La fonction d’estime désigne les éléments qui font apprécier ou choisir l’objet : elle répond à « Pourquoi celui-ci plutôt qu’un autre ? ». Un même besoin peut conduire à choisir différents objets, et les préférences varient d’une personne à l’autre."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le besoin est de communiquer avec une personne éloignée. Le téléphone est l’objet qui peut répondre à ce besoin.",
+   "question": "Awa veut parler à son frère qui habite loin. Quel est son besoin ?",
+   "reponses": [
+    "Acheter un téléphone",
+    "Communiquer avec son frère",
+    "Avoir un appareil de couleur bleue"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Moudre les grains décrit le service rendu par le moulin : c’est sa fonction d’usage.",
+   "question": "Quelle est la fonction d’usage d’un moulin à mil ?",
+   "reponses": [
+    "Moudre des grains de mil",
+    "Être peint en vert",
+    "Être apprécié par la famille"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La couleur est une préférence esthétique ; elle participe à la fonction d’estime, pas au service principal de la lampe.",
+   "question": "Un utilisateur choisit une lampe solaire parce qu’il aime sa couleur. Cela correspond surtout à quoi ?",
+   "reponses": [
+    "Au besoin de se déplacer",
+    "À la fonction d’usage",
+    "À la fonction d’estime"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La charrette rend le service de transporter la charge. Sa solidité peut influencer le choix, mais ce n’est pas sa fonction d’usage.",
+   "question": "Quelle phrase exprime la fonction d’usage d’une charrette ?",
+   "reponses": [
+    "Elle est jolie",
+    "Elle permet de transporter des biens",
+    "Elle est préférée par le conducteur"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il faut éloigner les mains des pièces en mouvement et attendre l’arrêt avant le nettoyage, afin d’éviter une blessure.",
+   "question": "Quelle précaution faut-il prendre avec un moulin en fonctionnement ?",
+   "reponses": [
+    "Garder les doigts loin des pièces qui tournent",
+    "Nettoyer les pièces sans l’arrêter",
+    "Laisser un enfant le démonter seul"
+   ]
+  }
+ ]
+}

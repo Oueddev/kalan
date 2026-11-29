@@ -1,0 +1,136 @@
+{
+ "id": "maths-6e-c7-l4",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Triangle",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Activités de construction du triangle",
+ "duree_min": 12,
+ "objectifs": [
+  "Vérifier si trois longueurs peuvent former un triangle.",
+  "Construire un triangle avec règle, compas et rapporteur.",
+  "Calculer un angle manquant en utilisant la somme des angles d’un triangle.",
+  "Contrôler une construction à partir des données fournies."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Activités de construction du triangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Triangle. En 6ème, construire un triangle consiste à tracer une figure qui respecte exactement des données géométriques : longueurs de côtés et mesures d’angles. Un croquis aide à organiser le travail, mais il ne remplace pas la construction avec les instruments."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une construction de triangle est un tracé réalisé à l’aide des instruments de géométrie, à partir de données précises, qui permet d’obtenir trois sommets non alignés et trois côtés conformes à ces données. Le triangle obtenu est nommé en indiquant ses sommets, par exemple ABC ; ses côtés sont alors [AB], [BC] et [CA]."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On utilise la règle graduée pour tracer et mesurer les segments, le compas pour reporter une longueur ou tracer un arc, et le rapporteur pour mesurer ou construire un angle. Avant de commencer, on lit toutes les données et on fait un petit croquis à main levée en inscrivant les lettres, les longueurs et les angles. Ce croquis sert de repère et n’a pas besoin d’être à l’échelle."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés utiles pour construire un triangle"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La somme des mesures des trois angles d’un triangle vaut 180°. Ainsi, si deux angles sont connus, la mesure du troisième se calcule en retranchant leur somme de 180°.",
+    "La longueur de chaque côté est strictement inférieure à la somme des longueurs des deux autres côtés. Cette condition doit être vérifiée quand on connaît les trois côtés.",
+    "Si les trois longueurs satisfont cette condition, elles permettent de construire un triangle. Avec ces trois longueurs, le triangle est déterminé, à un retournement près.",
+    "Quand deux côtés et l’angle compris entre eux sont donnés, on peut construire le triangle. Quand un côté et les deux angles situés à ses extrémités sont donnés, il faut que leur somme soit inférieure à 180°."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Pour un triangle ABC : AB < AC + BC ; AC < AB + BC ; BC < AB + AC. De plus, mesure de l’angle BAC + mesure de l’angle ABC + mesure de l’angle ACB = 180°."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de construction"
+  },
+  {
+   "type": "liste",
+   "texte": "Choisir un côté comme base rend souvent le tracé plus simple. Pour chaque arc ou angle, garder les instruments bien posés et reporter les longueurs sans modifier l’ouverture du compas. À la fin, vérifier les données sur la figure.",
+   "items": [
+    "Données : trois côtés. Vérifier d’abord les trois inégalités triangulaires. Tracer un côté, par exemple [AB]. Ouvrir le compas à la longueur AC et tracer un arc de centre A. Ouvrir ensuite le compas à BC et tracer un arc de centre B. Leur intersection donne C. Relier C à A et C à B, puis coder les longueurs données.",
+    "Données : deux côtés et l’angle compris. Tracer le premier côté, par exemple [AB]. À partir de A, construire l’angle indiqué avec le rapporteur et tracer la demi-droite correspondante. Sur cette demi-droite, reporter au compas la longueur AC pour placer C. Tracer [BC].",
+    "Données : un côté et deux angles. Tracer d’abord le côté donné. À chacune de ses extrémités, construire l’angle correspondant, en plaçant les deux demi-droites du même côté du segment. Leur intersection donne le troisième sommet. Si le troisième angle doit être calculé, utiliser la somme de 180° avant de tracer."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : construire ABC avec AB = 6 cm, AC = 4 cm et BC = 3 cm. On vérifie d’abord les longueurs : 6 < 4 + 3, donc 6 < 7 ; 4 < 6 + 3, donc 4 < 9 ; 3 < 6 + 4, donc 3 < 10. Les trois inégalités sont vérifiées. On trace [AB] de 6 cm. Avec le compas ouvert à 4 cm, on trace un arc de centre A. Avec une ouverture de 3 cm, on trace un arc de centre B. On nomme C l’une de leurs intersections, puis on trace [AC] et [BC]. L’autre intersection, de l’autre côté de [AB], donne le triangle retourné."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : construire ABC avec AB = 5 cm, angle BAC = 50° et angle ABC = 70°. Le troisième angle vaut 180° − (50° + 70°) = 180° − 120° = 60°. On trace [AB] de 5 cm. Au point A, on place le rapporteur le long de [AB] et on trace une demi-droite faisant 50° avec [AB]. Au point B, on mesure 70° à partir de [BA], du même côté de [AB], puis on trace la seconde demi-droite. Elles se coupent en C. On relie les sommets et on peut vérifier que l’angle en C mesure 60°."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : construire un triangle ABC tel que AB = 5 cm, AC = 4 cm et angle BAC = 60°. Ici, l’angle donné est compris entre les deux côtés connus AB et AC. On trace [AB] de 5 cm. Au point A, on construit une demi-droite formant 60° avec [AB]. On règle le compas à 4 cm et on marque C sur cette demi-droite, de sorte que AC = 4 cm. On termine en traçant [BC]. Aucun calcul de BC n’est nécessaire : les données demandées sont déjà respectées."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : oublier le mot strictement dans l’inégalité triangulaire. Par exemple, des longueurs 2 cm, 3 cm et 5 cm ne forment pas un triangle, car 5 = 2 + 3. Les deux arcs correspondants se touchent sur la droite de base, mais ne déterminent pas trois sommets non alignés. Autre erreur fréquente : au sommet B, l’angle ABC se mesure à partir de [BA], et non à partir de [AB], qui n’a pas son origine en B."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : faire un croquis, identifier les données, puis vérifier si elles permettent un triangle. Choisir une méthode adaptée : arcs de cercle pour trois côtés, rapporteur et compas pour deux côtés avec l’angle compris, ou deux angles construits à partir d’un côté. Tracer avec précision, nommer les sommets et contrôler les longueurs et les angles indiqués."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La plus grande longueur est 8 cm. Or 8 n’est pas inférieur à 3 + 4 = 7. Les deux arcs ne peuvent donc pas se couper en un sommet non aligné : aucun triangle n’est constructible.",
+   "question": "Peut-on construire un triangle de côtés 3 cm, 4 cm et 8 cm ?",
+   "reponses": [
+    "Oui, car trois longueurs sont données.",
+    "Non, car 8 n’est pas inférieur à 3 + 4.",
+    "Oui, car 3 + 4 est égal à 8."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La somme des angles d’un triangle vaut 180°. On calcule 180° − (45° + 65°) = 180° − 110° = 70°. L’angle C mesure donc 70°.",
+   "question": "Dans ABC, l’angle A mesure 45° et l’angle B mesure 65°. Quelle est la mesure de l’angle C ?",
+   "reponses": [
+    "60°",
+    "65°",
+    "70°"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On trace d’abord [AB] de 6 cm. Pour placer C, l’arc de centre A doit avoir le rayon AC, soit 4 cm, et celui de centre B le rayon BC, soit 5 cm. Leur intersection est C.",
+   "question": "Pour construire ABC avec AB = 6 cm, AC = 4 cm et BC = 5 cm, quels arcs faut-il tracer après [AB] ?",
+   "reponses": [
+    "Centre A, rayon 4 cm ; centre B, rayon 5 cm.",
+    "Centre A, rayon 5 cm ; centre B, rayon 4 cm.",
+    "Deux arcs de centre A, de rayons 4 cm et 5 cm."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’angle BAC a son sommet en A. On trace donc à partir de A une demi-droite formant 75° avec [AB], puis on y place C à 2 cm de A. Ainsi, les deux côtés et l’angle compris sont respectés.",
+   "question": "On donne AB = 4 cm, AC = 2 cm et l’angle BAC = 75°. Comment placer C ?",
+   "reponses": [
+    "Sur [AB], à 2 cm de B.",
+    "Sur une demi-droite issue de A formant 75° avec [AB], à 2 cm de A.",
+    "Sur une demi-droite issue de B formant 75° avec [AB], à 2 cm de B."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La condition exige que la plus grande longueur soit strictement inférieure à la somme des deux autres. Ici, 7 = 3 + 4 : l’inégalité n’est pas stricte. Les trois points seraient alignés ; il n’y a pas de triangle.",
+   "question": "Que conclure pour les longueurs 3 cm, 4 cm et 7 cm ?",
+   "reponses": [
+    "Un triangle existe car 7 = 3 + 4.",
+    "Un triangle existe uniquement si on trace deux arcs.",
+    "Aucun triangle n’existe car l’inégalité n’est pas stricte."
+   ]
+  }
+ ]
+}

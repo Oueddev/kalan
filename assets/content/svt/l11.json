@@ -1,0 +1,192 @@
+{
+ "id": "svt-6e-11",
+ "matiere": "SVT",
+ "partie": "Le fruit et la graine",
+ "chapitre": "Le fruit et la graine",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les fruits charnus",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir un fruit charnu et expliquer son origine à partir de la fleur.",
+  "Nommer et situer les principales parties observables d’un fruit charnu.",
+  "Réaliser une observation simple et distinguer pulpe, noyau et graine.",
+  "Comparer des fruits charnus avec les fruits secs du néré, du mil et du sorgho."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les fruits charnus"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Le fruit et la graine"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans la vie courante, on appelle souvent fruit toute partie d’une plante que l’on peut manger. En SVT, le mot a un sens plus précis. Après la fécondation de la fleur, l’ovaire se développe et devient généralement le fruit ; les ovules contenus dans l’ovaire deviennent des graines. Un fruit peut donc renfermer une graine ou plusieurs graines. Le fruit charnu est un fruit dont la paroi, appelée péricarpe, devient molle, juteuse ou pulpeuse à maturité. Il s’oppose au fruit sec, dont la paroi reste sèche, comme la gousse mûre du néré ou les grains de mil et de sorgho. Un fruit charnu mûr peut être sucré ou acide ; son goût ne suffit pas à le définir. C’est surtout la consistance de sa paroi qui permet de le reconnaître."
+  },
+  {
+   "type": "titre",
+   "texte": "Description organisée du fruit charnu"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire un fruit charnu, on l’observe de l’extérieur vers l’intérieur. La paroi du fruit porte le nom de péricarpe. Selon l’espèce, ses différentes parties sont plus ou moins faciles à distinguer. La partie extérieure protège le fruit ; la partie intermédiaire forme souvent la pulpe ; la partie intérieure peut être tendre ou devenir dure autour de la graine. À l’intérieur se trouvent une ou plusieurs graines, qui proviennent des ovules fécondés."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie observée",
+    "Nom scientifique",
+    "Aspect et rôle"
+   ],
+   "lignes": [
+    [
+     "Enveloppe extérieure",
+     "Épicarpe ou exocarpe",
+     "Souvent la peau ; elle limite les blessures et la dessiccation."
+    ],
+    [
+     "Partie intermédiaire",
+     "Mésocarpe",
+     "Souvent pulpeuse et juteuse ; elle représente la partie charnue."
+    ],
+    [
+     "Enveloppe intérieure",
+     "Endocarpe",
+     "Peut être tendre ou dur ; il entoure ou protège la graine."
+    ],
+    [
+     "Élément reproducteur",
+     "Graine",
+     "Elle contient un jeune plant, l’embryon, et parfois des réserves."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces parties ne sont pas toujours séparées nettement. Dans certains fruits, la paroi est entièrement tendre ; dans d’autres, la pulpe entoure un noyau dur. Le noyau n’est pas toujours la graine elle-même : il peut être formé par l’endocarpe dur, à l’intérieur duquel se trouve la graine. Il faut donc ouvrir le fruit avec soin pour distinguer la pulpe, le noyau et la graine."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés et rôles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La paroi du fruit protège les graines pendant leur formation et leur maturation. La pulpe peut amortir les chocs et empêcher les graines de se dessécher trop vite. Quand le fruit est mûr, sa couleur, son odeur ou son goût attirent parfois des animaux. Ceux-ci mangent la pulpe et peuvent transporter les graines, puis les rejeter loin de la plante mère. Cette dispersion aide la plante à occuper de nouveaux endroits. Toutes les graines ne germent cependant pas : elles ont besoin de conditions favorables, notamment d’eau, d’air et d’une température adaptée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les fruits charnus ont aussi une grande importance pour les populations. Ils fournissent des aliments, des vitamines et parfois des revenus grâce à leur vente. Au Burkina Faso, les fruits de karité sont consommés et le karité possède une grande valeur économique. Les fruits peuvent être consommés frais, transformés ou conservés. Toutefois, un fruit charnu n’est pas nécessairement comestible : certaines plantes produisent des fruits toxiques ou irritants. On ne goûte jamais un fruit sauvage dont on ne connaît pas l’identité."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’observation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier un fruit charnu, choisir un fruit mûr, sain et connu, par exemple une papaye ou un fruit de karité. Il faut disposer d’un plateau, d’un couteau propre, d’une feuille et d’un crayon. Un adulte ou l’enseignant réalise la coupe si l’élève ne peut pas manipuler le couteau sans danger."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Observer d’abord le fruit entier : sa forme, sa taille, sa couleur, son odeur et l’aspect de sa peau. Ne pas le goûter.",
+    "Le poser sur le plateau et le couper dans le sens de la longueur, avec l’aide de l’adulte. Repérer la peau, la pulpe, les graines et, s’il existe, le noyau.",
+    "Observer les graines sans les confondre avec les morceaux de pulpe. Les compter si elles sont visibles et noter leur position : au centre, dans des compartiments ou dispersées dans la chair.",
+    "Réaliser un dessin simple et légendé. Écrire les observations dans l’ordre, de l’extérieur vers l’intérieur, puis comparer le fruit étudié avec un autre.",
+    "Après l’activité, nettoyer le matériel et se laver les mains. Ne jamais utiliser un fruit inconnu pour une dégustation."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Deux exemples décrits"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le fruit du karité se développe sur l’arbre appelé karité, présent notamment dans les régions soudaniennes du Burkina Faso. À maturité, il est généralement jaune ou jaune verdâtre et possède une pulpe tendre que l’on peut consommer. Sous la peau se trouve cette pulpe ; au centre se situe un noyau dur qui protège habituellement une graine. Le fruit du karité est une drupe : c’est un fruit charnu dont l’endocarpe est dur. L’observation permet de comprendre que la partie comestible et la graine sont deux éléments différents. La graine, après extraction et transformation, fournit le beurre de karité, produit important pour l’alimentation et l’artisanat."
+  },
+  {
+   "type": "exemple",
+   "texte": "La papaye est cultivée dans les jardins et les zones maraîchères lorsque les conditions sont favorables. À maturité, sa peau devient jaune ou orangée et sa chair est tendre, souvent orange. En coupant le fruit dans sa longueur, on découvre une cavité centrale contenant de nombreuses graines noires, généralement entourées d’une matière gélatineuse. La papaye est un fruit charnu à plusieurs graines. Contrairement au karité, elle ne possède pas un noyau dur unique qui enferme la graine. Ces deux observations montrent que les fruits charnus peuvent avoir des organisations différentes."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Il ne faut pas appeler fruit charnu tout fruit qui contient une partie consommable, ni confondre fruit, pulpe et graine. Le néré produit une longue gousse contenant des graines entourées d’une pulpe jaune, farineuse et appréciée. Malgré cette pulpe, la gousse mûre est classée parmi les fruits secs, et non parmi les fruits charnus. De même, le mil et le sorgho, cultures essentielles au Burkina Faso, produisent des grains secs. En botanique, chaque grain est un fruit sec particulier appelé caryopse : la paroi du fruit est étroitement liée à l’enveloppe de la graine. Dans le langage courant, on parle souvent de grains ou de semences, mais cela ne transforme pas ces fruits en fruits charnus."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "items": [
+    "Après la fécondation, l’ovaire devient généralement le fruit et les ovules deviennent les graines.",
+    "Un fruit charnu possède une paroi qui devient tendre, juteuse ou pulpeuse à maturité.",
+    "On décrit le fruit de l’extérieur vers l’intérieur : peau, pulpe, partie interne, puis graine(s).",
+    "Le fruit protège les graines et peut faciliter leur dispersion ; le karité et la papaye sont des exemples de fruits charnus.",
+    "Le néré, le mil et le sorgho ne sont pas des fruits charnus : leurs fruits mûrs sont secs."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est l’ovaire : après la fécondation, il se développe généralement en fruit. Les ovules fécondés deviennent les graines.",
+   "question": "Après la fécondation de la fleur, quelle partie devient généralement le fruit ?",
+   "reponses": [
+    "La feuille",
+    "L’ovaire",
+    "La racine"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le fruit du karité est une drupe : sa pulpe entoure un noyau dur, formé notamment par l’endocarpe, qui protège généralement une graine.",
+   "question": "Quelle description correspond au fruit du karité ?",
+   "reponses": [
+    "Un fruit charnu avec une pulpe et un noyau dur",
+    "Un grain sec sans pulpe",
+    "Une gousse sèche contenant seulement une graine"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La papaye possède une chair tendre et une cavité centrale contenant de nombreuses graines. Elle est donc un fruit charnu à plusieurs graines.",
+   "question": "Que trouve-t-on généralement au centre d’une papaye coupée dans la longueur ?",
+   "reponses": [
+    "Un seul noyau dur",
+    "Une gousse sèche",
+    "De nombreuses graines"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le mil et le sorgho produisent des fruits secs appelés caryopses. Leur grain n’est donc pas un fruit charnu, même s’il est très important pour l’alimentation.",
+   "question": "Comment classe-t-on les fruits mûrs du mil et du sorgho ?",
+   "reponses": [
+    "Fruits charnus à noyau",
+    "Fruits secs appelés caryopses",
+    "Fruits charnus à nombreuses graines"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La pulpe jaune du néré est consommable, mais la gousse mûre reste un fruit sec. La présence d’une partie comestible ne suffit donc pas à classer un fruit comme charnu.",
+   "question": "Pourquoi la gousse mûre du néré n’est-elle pas classée parmi les fruits charnus ?",
+   "reponses": [
+    "Parce que sa paroi mûre est sèche, malgré sa pulpe farineuse",
+    "Parce qu’elle ne contient jamais de graines",
+    "Parce qu’elle pousse sur un arbre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "svt-6e-02",
+ "matiere": "SVT",
+ "partie": "L'appareil végétatif",
+ "chapitre": "L'appareil végétatif",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les racines",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la racine et situer cet organe dans l'appareil végétatif.",
+  "Décrire les principales parties visibles d'une racine et distinguer les systèmes pivotant et fasciculé.",
+  "Expliquer les rôles des racines dans l'ancrage, l'absorption et la nutrition de la plante.",
+  "Observer une racine avec soin et réaliser un dessin légendé."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les racines"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L'appareil végétatif\nUne plante à fleurs comprend généralement un appareil végétatif et un appareil reproducteur. L'appareil végétatif rassemble les organes qui assurent la nutrition et la croissance : les racines, la tige et les feuilles. Dans cette leçon, nous étudions les racines. Pour les observer, on peut examiner une jeune plante de mil ou de sorgho, sans arracher un arbre."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La racine est un organe végétal qui se développe le plus souvent dans le sol. Elle porte généralement des ramifications et ne présente ni feuilles ni bourgeons comme une tige. La racine, ses ramifications et leurs prolongements forment le système racinaire. Celui-ci relie la plante au sol et participe à sa nutrition. Chez certaines plantes, une partie des racines peut être visible hors du sol, mais les racines étudiées ici sont principalement souterraines."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Description organisée de la racine"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une jeune plante issue d'une graine possède d'abord une petite racine, appelée racine principale. Elle peut s'allonger vers le bas et porter des racines secondaires, plus fines, qui se ramifient à leur tour. Chez une plante adulte, l'ensemble des racines peut occuper un volume de sol important, même si une partie seulement est visible lorsqu'on déterre la plante.\n\nL'extrémité d'une racine est protégée par une coiffe. Juste derrière se trouve une zone de croissance : ses cellules se multiplient et permettent à la racine de s'allonger. Plus loin, les cellules grandissent et se spécialisent. Dans une partie jeune, on peut parfois voir de très petits poils : les poils absorbants. Ils sont fragiles et se détachent facilement pendant l'arrachage ou le lavage."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Partie observée",
+    "Aspect ou position",
+    "Rôle principal"
+   ],
+   "lignes": [
+    [
+     "Coiffe",
+     "À l'extrémité de la racine",
+     "Protège la pointe qui progresse dans le sol"
+    ],
+    [
+     "Zone de croissance",
+     "Juste derrière la coiffe",
+     "Permet l'allongement de la racine"
+    ],
+    [
+     "Zone portant des poils absorbants",
+     "Sur la partie jeune",
+     "Augmente l'absorption de l'eau et des sels minéraux"
+    ],
+    [
+     "Racines secondaires",
+     "Issues de la racine principale",
+     "Étendent le système racinaire dans le sol"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les plantes n'ont pas toutes la même forme de système racinaire. Chez de nombreuses plantes comme le karité, on observe une racine principale qui se distingue des racines secondaires : le système est dit pivotant. Chez le mil et le sorgho, les racines sont nombreuses et de taille assez voisine ; elles forment un système fasciculé. La forme réelle dépend aussi de l'âge de la plante et de la nature du sol."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Propriétés et rôles des racines"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les racines ont plusieurs rôles complémentaires. Premièrement, elles fixent la plante dans le sol. Cette fixation aide le mil, le sorgho et les grands arbres à résister au vent. Deuxièmement, elles prélèvent dans le sol l'eau et les sels minéraux dissous. Les poils absorbants, très nombreux mais fragiles, augmentent la surface de contact avec la terre. L'eau et les sels minéraux circulent ensuite vers la tige et les feuilles.\n\nLes racines peuvent aussi contribuer à maintenir le sol en place. Un réseau racinaire dense limite le déplacement de certaines particules lors des pluies et peut réduire l'érosion. Enfin, chez certaines plantes, elles stockent des réserves alimentaires. La patate douce, cultivée dans plusieurs régions, possède ainsi des racines renflées qui contiennent des réserves. Ce rôle n'est pas identique chez toutes les plantes.\n\nUne racine ne fabrique pas principalement la nourriture de la plante : ce sont surtout les feuilles vertes qui produisent des substances nutritives grâce à la lumière. La racine fournit notamment l'eau et les sels minéraux nécessaires à cette production."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode d'observation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour observer les racines, choisir une jeune plante abondante et non protégée, par exemple un plant de mil dans un champ ou dans le jardin scolaire. Demander l'autorisation avant toute collecte. Ne jamais déterrer un karité ou un néré : on peut observer un jeune plant déjà arraché lors d'un entretien, ou examiner leurs racines visibles sans abîmer l'arbre.\n\nHumidifier la terre si elle est sèche. Avec une petite daba ou une truelle, creuser à distance de la tige et dégager doucement la motte. Ne pas tirer brutalement sur la plante : les racines secondaires et les poils absorbants se casseraient. Déposer la motte dans une bassine d'eau et enlever la terre avec les doigts, sans frotter fort. Observer à l'œil nu, puis avec une loupe si elle est disponible. Repérer la racine principale, les ramifications et, sur une jeune racine, les poils absorbants. Les noter ou les dessiner avec des légendes. Se laver les mains après l'observation et ne jamais goûter une plante inconnue."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Deux exemples décrits"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : le mil et le sorgho. Ces céréales importantes au Burkina Faso ont un système racinaire généralement fasciculé. Sous la tige, de nombreuses racines fines partent dans plusieurs directions. Chez une jeune plantule, on peut distinguer les premières racines puis les racines qui se développent autour de la base de la tige. Elles prélèvent l'eau et les sels minéraux nécessaires à la croissance. Leur réseau contribue aussi à maintenir la plante dans le sol. L'étendue et la profondeur de ce réseau varient selon la variété, l'âge de la plante et la disponibilité en eau."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : le karité et le néré. Ce sont des arbres présents dans de nombreuses régions du Burkina Faso. Chez un jeune plant, on peut souvent distinguer une racine principale qui s'allonge vers le bas et des racines secondaires qui s'étendent autour d'elle : leur système est de type pivotant. Les ramifications explorent le sol et assurent l'ancrage et l'absorption. Chez un arbre âgé, les racines sont difficiles à observer car elles sont enfouies et étendues. Leur forme peut varier selon le sol et les conditions de croissance ; on ne doit donc pas affirmer que tous les arbres ont exactement les mêmes racines."
+  },
+  {
+   "type": "titre",
+   "texte": "6. Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne pas confondre racine et tige souterraine. Une racine ne porte normalement ni nœuds, ni feuilles, ni bourgeons. Une tige souterraine peut porter des bourgeons qui donneront de nouvelles tiges. Autre erreur : croire que les racines absorbent directement la terre ou l'humus comme nourriture. Elles absorbent surtout l'eau et les sels minéraux dissous dans l'eau du sol."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nLa racine est un organe de l'appareil végétatif, généralement souterrain. Elle fixe la plante, absorbe l'eau et les sels minéraux, et les conduit vers les autres organes. Elle peut aussi stocker des réserves ou aider à maintenir le sol. Un système pivotant possède une racine principale bien visible ; un système fasciculé comprend de nombreuses racines de taille voisine. Pour bien observer les racines, il faut dégager la terre avec soin et éviter de les casser."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La racine est généralement souterraine et ne porte normalement ni feuilles ni bourgeons. Les feuilles appartiennent à la tige ou sont portées par elle.",
+   "question": "Quel énoncé décrit correctement une racine ?",
+   "reponses": [
+    "Elle porte toujours des fleurs.",
+    "Elle est généralement souterraine et ne porte pas de feuilles.",
+    "Elle fabrique seule toute la nourriture de la plante."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les poils absorbants augmentent la surface de contact entre la racine et le sol. Ils facilitent ainsi l'absorption de l'eau et des sels minéraux dissous.",
+   "question": "À quoi servent principalement les poils absorbants ?",
+   "reponses": [
+    "À produire des graines.",
+    "À protéger les fleurs.",
+    "À faciliter l'absorption de l'eau et des sels minéraux."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un système fasciculé comprend de nombreuses racines de taille assez voisine. C'est le type généralement observé chez le mil et le sorgho.",
+   "question": "Quel type de système racinaire est généralement observé chez le mil ?",
+   "reponses": [
+    "Un système fasciculé.",
+    "Un système composé uniquement de bourgeons.",
+    "Un système sans ramifications."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On creuse autour de la plante et on enlève la terre doucement. Tirer sur la tige risquerait de casser la racine principale et les racines secondaires.",
+   "question": "Quelle méthode permet d'observer une jeune racine sans trop l'abîmer ?",
+   "reponses": [
+    "Tirer fortement sur la tige.",
+    "Dégager doucement la motte et rincer sans frotter.",
+    "Couper toutes les racines avant de les regarder."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une racine absorbe surtout l'eau et les sels minéraux dissous dans le sol. Les feuilles vertes fabriquent principalement les substances nutritives grâce à la lumière.",
+   "question": "Quelle affirmation concernant la nutrition de la plante est correcte ?",
+   "reponses": [
+    "Les racines transforment directement toute la terre en nourriture.",
+    "Les racines produisent les fleurs et les graines.",
+    "Les racines absorbent l'eau et les sels minéraux du sol."
+   ]
+  }
+ ]
+}

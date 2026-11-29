@@ -1,0 +1,156 @@
+{
+ "id": "technologie-6e-10",
+ "matiere": "Technologie",
+ "partie": "L'information et le numérique",
+ "chapitre": "L'information et le numérique",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'ordinateur et ses périphériques",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir un ordinateur et un périphérique.",
+  "Classer des périphériques selon leur fonction.",
+  "Expliquer le trajet d’une information numérique.",
+  "Analyser un objet technique et utiliser le matériel avec prudence."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'ordinateur et ses périphériques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : L'information et le numérique"
+  },
+  {
+   "type": "liste",
+   "texte": "Objectifs de la leçon",
+   "items": [
+    "Définir un ordinateur, une information numérique et un périphérique.",
+    "Reconnaître les périphériques d’entrée, de sortie et de stockage.",
+    "Décrire le trajet d’une information dans un ordinateur.",
+    "Analyser un objet technique et appliquer des règles de sécurité."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un ordinateur est une machine électronique qui reçoit des informations, les traite selon des consignes, peut les conserver et fournit des résultats. Il comprend notamment une unité centrale, qui effectue les traitements, et des périphériques qui permettent de communiquer avec lui. Sur un ordinateur portable, plusieurs éléments sont réunis dans le même appareil. Une information numérique est une information codée pour être comprise et traitée par une machine numérique. À ce niveau, on peut retenir que l’ordinateur la représente avec des suites de 0 et de 1. Un périphérique est un appareil relié à l’ordinateur, ou intégré à celui-ci, qui sert à entrer, restituer ou conserver des informations."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. Recevoir et saisir une information. Pour donner une consigne à l’ordinateur, on utilise un périphérique d’entrée. Le clavier sert à saisir des lettres, des nombres et des commandes. La souris permet de déplacer un pointeur et de sélectionner un élément. Un microphone reçoit la voix ; une caméra ou un appareil photo numérique fournit des images. Un écran tactile a une fonction d’entrée quand on le touche. Dans une école, un élève peut taper un texte au clavier ou enregistrer sa voix avec un microphone."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Traiter l’information. L’unité centrale exécute les consignes d’un logiciel. Par exemple, lorsqu’on écrit une phrase, l’ordinateur reçoit les caractères saisis, les organise à l’écran et peut vérifier l’orthographe si un logiciel le permet. Lorsqu’on calcule 25 + 17, il reçoit les deux nombres et l’opération, effectue le calcul, puis prépare le résultat. L’ordinateur ne devine pas ce que l’on veut : il suit des instructions données par une personne ou un programme."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "3. Restituer et conserver. Les périphériques de sortie rendent le résultat perceptible. L’écran affiche un texte ou une image ; les haut-parleurs diffusent un son ; l’imprimante produit une feuille. Les périphériques de stockage gardent des fichiers pour qu’on puisse les retrouver plus tard : une clé USB ou un disque externe, par exemple. L’ordinateur possède aussi une mémoire de stockage. Il faut distinguer l’affichage d’un document et sa sauvegarde : voir un texte à l’écran ne garantit pas qu’il soit enregistré."
+  },
+  {
+   "type": "exemple",
+   "texte": "Ces fonctions se complètent. Pour préparer un devoir, l’élève saisit son texte au clavier, l’ordinateur le traite, l’écran l’affiche, puis l’élève enregistre le fichier. S’il veut le remettre sur papier, il lance ensuite l’impression. Un téléphone est lui-même un appareil numérique : il peut saisir, traiter, afficher et conserver des informations. Relié à un ordinateur, il peut parfois servir à transférer des fichiers ou à fournir une connexion, mais il n’est pas automatiquement un périphérique dans toutes les situations."
+  },
+  {
+   "type": "exemple",
+   "texte": "Pour comprendre ces fonctions, on peut comparer avec des objets courants sans les confondre avec un ordinateur. Dans un moulin à mil, le grain entre, le mécanisme le transforme et la farine sort. Une lampe solaire reçoit l’énergie du soleil, la conserve dans une batterie et produit de la lumière. Un vélo reçoit l’effort du cycliste et permet le déplacement ; une charrette transporte une charge, tandis qu’une moto utilise un moteur pour avancer. Ces objets ont des entrées, des transformations et des résultats, mais ils ne traitent pas nécessairement des informations numériques."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine un schéma disposé de gauche à droite. À gauche, une personne fournit une consigne à l’aide du clavier ou de la souris : une flèche entre dans l’unité centrale. Au milieu, dans l’unité centrale, la consigne est traitée et les données peuvent être conservées. À droite, plusieurs flèches sortent : l’une va vers l’écran, une autre vers les haut-parleurs ou l’imprimante. Une flèche allant vers une clé USB représente l’enregistrement. Les flèches montrent que l’information circule. La personne peut ensuite lire le résultat et donner une nouvelle consigne."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet technique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour analyser un ordinateur ou un autre objet, suis ces étapes. Premièrement, demande-toi à quel besoin l’objet répond : écrire un texte, moudre du mil, éclairer une cour ou transporter une personne. Deuxièmement, repère ce qui entre dans l’objet : informations, matière, énergie ou action de l’utilisateur. Troisièmement, cherche ce qui se passe à l’intérieur : l’ordinateur calcule et organise des données ; le moulin écrase les grains ; la lampe transforme l’énergie électrique en lumière. Quatrièmement, identifie le résultat : un document affiché, de la farine, de la lumière ou un déplacement. Cinquièmement, repère les moyens de commande et de conservation, s’il y en a. Enfin, demande quels éléments communiquent avec l’utilisateur. Pour l’ordinateur, classe-les en entrée, sortie ou stockage. Cette méthode aide à comparer les objets tout en remarquant leurs différences."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et bon usage"
+  },
+  {
+   "type": "attention",
+   "texte": "Installe l’ordinateur sur une surface stable, dans un endroit sec et aussi propre que possible. La poussière, la chaleur et l’humidité peuvent abîmer le matériel ; ne bouche pas les ouvertures de ventilation et ne pose pas de boisson près du clavier. Ne touche jamais une prise ou un fil électrique avec les mains mouillées et ne démonte pas l’unité centrale. Demande l’aide d’un adulte si un câble est dénudé, si l’appareil chauffe anormalement ou s’il sent le brûlé. Débranche en tenant la fiche, pas en tirant sur le fil. Pour un ordinateur portable ou un téléphone, utilise un chargeur adapté et évite de laisser l’appareil exposé au soleil. Protège aussi les informations : ne communique pas ton mot de passe, ne branche pas une clé inconnue et demande conseil avant d’ouvrir un fichier suspect. Fais des pauses et garde une posture confortable."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "On confond souvent périphérique et ordinateur, ou périphérique et Internet. Le clavier est un périphérique d’entrée ; l’écran est un périphérique de sortie, même s’il est parfois intégré à l’ordinateur portable. Internet est un réseau qui relie des appareils : ce n’est pas un périphérique. Une clé USB est un périphérique de stockage, pas un logiciel. Enfin, un moulin à mil, un vélo ou une lampe solaire sont des objets techniques, mais ils ne deviennent pas des ordinateurs simplement parce qu’ils transforment quelque chose. Pour classer un appareil, demande toujours quelle fonction il remplit dans la communication avec l’ordinateur."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : l’ordinateur reçoit des informations, les traite, peut les stocker et restitue des résultats. Le clavier et la souris sont des périphériques d’entrée ; l’écran et l’imprimante sont des périphériques de sortie ; la clé USB sert au stockage. Un périphérique permet à l’utilisateur ou à l’ordinateur de communiquer. Il faut sauvegarder son travail et respecter les règles de sécurité."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le clavier est un périphérique d’entrée : il transmet à l’ordinateur les lettres, les nombres et les commandes saisies par l’utilisateur.",
+   "question": "Quel appareil sert principalement à saisir du texte dans un ordinateur ?",
+   "reponses": [
+    "L’imprimante",
+    "Le clavier",
+    "Les haut-parleurs"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "L’écran restitue les informations sous forme d’images et de textes visibles : c’est un périphérique de sortie. Le clavier et la souris servent surtout à entrer des informations.",
+   "question": "Dans quelle catégorie classe-t-on principalement l’écran ?",
+   "reponses": [
+    "Périphérique d’entrée",
+    "Périphérique de stockage",
+    "Périphérique de sortie"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une clé USB sert à conserver et transporter des fichiers. Elle est donc un périphérique de stockage. Elle ne calcule pas les informations à la place de l’unité centrale.",
+   "question": "À quoi sert principalement une clé USB ?",
+   "reponses": [
+    "À stocker des fichiers",
+    "À afficher les images",
+    "À saisir des lettres"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’ordinateur reçoit les données et les consignes, les traite, puis peut afficher ou enregistrer un résultat. Les périphériques facilitent ces échanges.",
+   "question": "Quel ordre décrit le mieux le fonctionnement général d’un ordinateur ?",
+   "reponses": [
+    "Sortie, stockage, entrée, sans traitement",
+    "Entrée, traitement, puis sortie ou stockage",
+    "Stockage, sortie, puis entrée uniquement"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un fichier suspect peut contenir un programme nuisible ou tromper l’utilisateur. Il faut demander conseil à un adulte plutôt que de l’ouvrir sans vérifier.",
+   "question": "Que faire si l’on reçoit un fichier inconnu sur une clé USB ?",
+   "reponses": [
+    "L’ouvrir immédiatement",
+    "Le copier sur tous les ordinateurs",
+    "Demander conseil avant de l’ouvrir"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "technologie-6e-12",
+ "matiere": "Technologie",
+ "partie": "La réalisation",
+ "chapitre": "La réalisation",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'atelier : outillage, mesures et sécurité",
+ "duree_min": 55,
+ "objectifs": [
+  "Expliquer ce que signifie réaliser un objet technique et reconnaître les étapes du travail.",
+  "Choisir des outils de mesure et utiliser une règle ou un mètre avec précision.",
+  "Analyser les parties, les matériaux et le rôle d’un objet courant.",
+  "Appliquer les règles de sécurité avant, pendant et après une activité d’atelier."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'atelier : outillage, mesures et sécurité"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : La réalisation"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La réalisation est l’ensemble des opérations qui permettent de fabriquer ou de réparer un objet technique à partir d’un besoin, d’une idée ou d’un dessin. Elle consiste à choisir les matériaux et les outils, à mesurer, à tracer, à assembler, puis à vérifier le résultat. En technologie, réaliser ne signifie pas travailler au hasard : on suit une méthode et des règles de sécurité. On peut étudier la réalisation d’un objet simple en carton ou en bois, mais aussi comprendre les opérations nécessaires pour fabriquer une charrette ou réparer un vélo."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. Préparer le travail. Avant de commencer, il faut comprendre à quoi servira l’objet et quelles qualités il doit avoir : être solide, tenir debout, transporter une charge ou éclairer. On observe un modèle, on fait un croquis et on note les dimensions utiles. Pour un support de lampe solaire, par exemple, on prévoit une base stable et une forme qui ne cache pas le panneau. Pour une petite charrette, on repère le plateau, les roues, l’axe et les poignées. Le dessin aide à prévoir les pièces et leur assemblage."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. Choisir les outils et les matériaux. Un outil sert à une opération précise. La règle et le mètre servent à mesurer ; l’équerre aide à tracer un angle droit ; le crayon marque les repères. Les ciseaux coupent du papier ou du carton, tandis qu’une scie est destinée à couper du bois avec l’aide d’un adulte. Un tournevis permet de serrer ou desserrer une vis. On choisit un matériau adapté : carton pour une maquette, bois pour une pièce légère, métal pour des éléments qui doivent résister. Dans un atelier réel, la réparation d’une moto ou d’un moulin à mil demande des compétences et des outils adaptés ; un élève ne démonte pas ces équipements sans encadrement."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Instrument",
+    "Utilisation",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Règle graduée",
+     "Mesurer de petites longueurs et tracer",
+     "Tracer une pièce de maquette"
+    ],
+    [
+     "Mètre ruban",
+     "Mesurer une longueur plus grande",
+     "Mesurer le plateau d’une charrette"
+    ],
+    [
+     "Équerre",
+     "Vérifier ou tracer un angle droit",
+     "Contrôler un coin de caisse"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "3. Mesurer et tracer avec soin. On place le zéro de la règle exactement au début de la longueur à mesurer, puis on lit la graduation à l’autre extrémité. Il faut regarder la règle bien en face pour éviter une lecture décalée. On indique l’unité, généralement le millimètre ou le centimètre, et on garde la même unité pour toutes les pièces d’un même dessin. Le trait de crayon doit rester fin : un trait épais peut déplacer la découpe. Avant de couper, on vérifie les mesures une seconde fois. Une pièce trop courte ne peut parfois plus être corrigée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "4. Fabriquer, assembler et contrôler. On travaille dans l’ordre prévu : découper les pièces, les ajuster, puis les assembler. Pour une maquette de vélo, on peut représenter le cadre par des bandes de carton et les roues par des cercles ; les deux roues doivent être alignées pour que le modèle tienne correctement. L’assemblage peut utiliser de la colle, des attaches ou des vis, selon le matériau et le travail demandé. Après chaque étape, on vérifie la stabilité, l’alignement et la solidité. Enfin, on nettoie l’objet et le poste de travail."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "exemple",
+   "texte": "Imagine le dessin d’une petite charrette vue de côté : un plateau rectangulaire est placé au-dessus de deux roues, et un axe relie les roues sous le plateau. À l’avant, deux longues poignées permettent de tirer la charrette. Des flèches indiquent les pièces à fabriquer, tandis que des traits de cote donnent la longueur et la largeur du plateau. Une vue de face permet de vérifier que les roues sont de chaque côté et que l’ensemble est équilibré. Le schéma ne montre pas forcément tous les détails, mais il doit être assez clair pour guider la réalisation."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour analyser un objet avant de le fabriquer ou de le réparer, on peut suivre ces questions :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Quel besoin l’objet satisfait-il ? Un vélo permet de se déplacer ; une lampe solaire fournit de la lumière après avoir reçu l’énergie du soleil.",
+    "Quelles sont ses parties principales et quel est le rôle de chacune ? Sur un moulin à mil, on distingue notamment la partie qui reçoit le grain, le mécanisme de broyage et la sortie de la farine.",
+    "Quels matériaux et quelles liaisons observe-t-on ? Les pièces peuvent être fixées par une vis, un axe, une soudure ou un assemblage adapté.",
+    "Quelles dimensions faut-il respecter pour que les pièces s’ajustent ? Sur une maquette de charrette, les deux roues doivent avoir des dimensions compatibles avec le plateau.",
+    "Comment vérifier le résultat ? On compare l’objet au dessin et on réalise un essai simple, sans danger : vérifier qu’un support tient debout ou qu’une roue de maquette tourne librement."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Cette analyse évite de fabriquer une pièce inutile ou mal adaptée. Pour un téléphone, par exemple, l’élève peut observer les boutons, l’écran et le port de recharge et expliquer leurs fonctions. Il ne doit pas ouvrir l’appareil : ses composants sont fragiles et certains éléments peuvent être dangereux. L’observation extérieure suffit pour apprendre à relier une partie à son rôle."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La sécurité fait partie de la réalisation : un objet réussi ne doit pas être obtenu au prix d’une blessure. Avant le travail, on écoute les consignes de l’enseignant, on vérifie que l’espace est dégagé et on rassemble seulement les outils nécessaires. On porte des vêtements ajustés, on attache les cheveux longs et on garde les doigts à distance de la zone de coupe. Les outils sont utilisés uniquement pour leur fonction, sans jeu ni geste brusque. On ne court pas dans l’atelier et on ne se passe pas un outil pointu en le lançant."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On coupe sur un support stable, en dirigeant l’outil loin du corps et des autres personnes. Les outils coupants, les appareils électriques et les pièces lourdes ne sont utilisés que sous la surveillance d’un adulte. On ne touche jamais aux fils dénudés, aux prises abîmées, à la batterie d’une moto ou aux parties internes d’une lampe solaire ou d’un téléphone. Si un outil tombe, se casse ou semble dangereux, on arrête le travail et on prévient l’enseignant. À la fin, on range les outils, on ramasse les chutes et on se lave les mains."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente est de commencer à couper dès qu’on a une idée, sans mesurer ni vérifier le dessin. Les pièces deviennent alors trop courtes, mal alignées ou difficiles à assembler. Autre erreur : mesurer depuis le bord de la règle au lieu du zéro, ou mélanger centimètres et millimètres. Pour l’éviter, on repère clairement le zéro, on écrit les unités, on trace d’abord toutes les pièces et on compare les mesures au plan avant la découpe. Il vaut mieux prendre quelques minutes pour contrôler que recommencer tout le travail."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "items": [
+    "Réaliser, c’est préparer, mesurer, tracer, fabriquer, assembler et contrôler.",
+    "Chaque outil et chaque matériau doivent être choisis selon l’opération et l’objet.",
+    "Un dessin coté et des vérifications régulières limitent les erreurs.",
+    "La sécurité et le rangement sont obligatoires à toutes les étapes."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La règle graduée convient aux petites longueurs et permet aussi de tracer droit. Le mètre ruban est plus pratique pour une grande dimension, comme celle du plateau d’une charrette.",
+   "question": "Quel instrument convient le mieux pour mesurer la longueur du plateau d’une charrette ?",
+   "reponses": [
+    "Une équerre",
+    "Un mètre ruban",
+    "Un tournevis"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le zéro doit être placé au début de la longueur. Si l’on commence au bord de la règle sans vérifier la graduation, la mesure risque d’être fausse.",
+   "question": "Comment commencer correctement une mesure avec une règle graduée ?",
+   "reponses": [
+    "Placer le zéro au début de la longueur",
+    "Commencer toujours au bord opposé au zéro",
+    "Tenir la règle loin de la pièce"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On vérifie les dimensions avant de couper, car une pièce trop courte ne peut pas toujours être rattrapée. Le contrôle du dessin et des mesures évite le gaspillage de matériau.",
+   "question": "À quel moment faut-il contrôler les dimensions tracées ?",
+   "reponses": [
+    "Après avoir jeté les outils",
+    "Uniquement quand l’objet est terminé",
+    "Avant de découper les pièces"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un outil coupant s’utilise sur un support stable et en dirigeant la coupe loin du corps et des autres. En cas de doute, l’élève demande l’aide de l’enseignant.",
+   "question": "Quelle attitude est sûre lors d’une découpe ?",
+   "reponses": [
+    "Couper en tenant la pièce dans l’air",
+    "Couper sur un support stable, loin du corps",
+    "Se dépêcher pour finir avant les autres"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une lampe solaire reçoit de l’énergie grâce à son panneau. L’observer de l’extérieur permet d’étudier les parties et leur rôle sans ouvrir un appareil fragile ou potentiellement dangereux.",
+   "question": "Que peut-on faire pour analyser une lampe solaire sans prendre de risque ?",
+   "reponses": [
+    "Observer ses parties extérieures et expliquer leur rôle",
+    "Ouvrir l’appareil pour toucher les fils",
+    "Retirer sa batterie sans surveillance"
+   ]
+  }
+ ]
+}

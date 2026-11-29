@@ -1,0 +1,139 @@
+{
+ "id": "maths-6e-c8-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Cercle et disque",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Périmètre du cercle et aire du disque",
+ "duree_min": 8,
+ "objectifs": [
+  "Distinguer le périmètre du cercle et l’aire du disque.",
+  "Utiliser les relations d = 2r et les formules de calcul correspondantes.",
+  "Calculer un périmètre ou une aire à partir d’un rayon ou d’un diamètre.",
+  "Choisir l’unité adaptée et présenter un résultat exact ou approché."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Périmètre du cercle et aire du disque"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Cercle et disque ». Un cercle peut être étudié comme une ligne dont on mesure la longueur, ou comme le bord d’une surface dont on mesure l’aire. Il faut donc distinguer le périmètre du cercle et l’aire du disque. Les deux mesures font intervenir le même nombre, π, mais les formules et les unités sont différentes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Dans un plan, le cercle de centre O et de rayon r est l’ensemble des points situés à la distance r de O. Le disque de centre O et de rayon r est la région du plan limitée par ce cercle, cercle compris. Le périmètre du cercle désigne la longueur de sa ligne frontière. L’aire du disque désigne la mesure de la surface intérieure délimitée par le cercle. Le diamètre d est le segment qui passe par le centre et dont les extrémités appartiennent au cercle ; sa longueur vérifie d = 2r."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le nombre π (pi) est le rapport entre le périmètre d’un cercle et son diamètre. Ce rapport est le même pour tous les cercles. π est un nombre qui ne s’écrit pas exactement sous forme décimale ; pour les calculs usuels de cette leçon, on prendra π ≈ 3,14, sauf indication différente. On peut aussi laisser une réponse exacte avec π, par exemple 8π cm, puis donner une valeur approchée."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Le périmètre P d’un cercle est proportionnel à son diamètre : P = π × d.",
+    "Comme d = 2r, on peut aussi calculer P avec le rayon : P = 2 × π × r.",
+    "L’aire A du disque dépend du carré du rayon : A = π × r². Le carré r² signifie r × r.",
+    "Si le rayon est multiplié par 2, le périmètre est multiplié par 2, mais l’aire est multipliée par 4.",
+    "Un périmètre s’exprime en unités de longueur ; une aire s’exprime en unités carrées."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Périmètre : P = π × d = 2 × π × r. Aire du disque : A = π × r²."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour le périmètre, l’unité suit celle du rayon ou du diamètre : des centimètres donnent un périmètre en centimètres. Pour l’aire, on écrit l’unité au carré : des centimètres donnent une aire en cm². Avant de calculer, les longueurs doivent être exprimées dans une même unité. Si l’énoncé demande un résultat approché, on effectue le calcul avec π ≈ 3,14 et on arrondit seulement à la fin, au rang demandé. Une réponse exacte et une réponse approchée ne doivent pas être confondues."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode de calcul"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire la question et repérer ce qu’il faut mesurer : une longueur autour du cercle ou une surface dans le disque.",
+    "Relever la donnée utile, rayon ou diamètre, et noter son unité. Convertir les longueurs si elles ne sont pas dans la même unité.",
+    "Si le diamètre est donné et que l’on cherche l’aire, calculer d’abord le rayon : r = d ÷ 2. Pour le périmètre, on peut utiliser directement P = π × d.",
+    "Choisir la formule adaptée, remplacer les lettres par les valeurs et calculer en gardant les unités.",
+    "Écrire une réponse avec l’unité correcte, puis vérifier qu’elle correspond bien à une longueur ou à une aire."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Un disque a un rayon de 5 cm. Calculons le périmètre de son cercle et l’aire du disque. Pour le périmètre, P = 2 × π × r = 2 × 3,14 × 5 = 31,4 cm. La valeur exacte est 10π cm. Pour l’aire, A = π × r² = 3,14 × 5² = 3,14 × 25 = 78,5 cm². La valeur exacte est 25π cm². Le résultat de l’aire est exprimé en centimètres carrés, contrairement au périmètre."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Le diamètre d’un cercle mesure 14 cm. Calculons les deux mesures. Pour le périmètre, on utilise directement le diamètre : P = π × d = 3,14 × 14 = 43,96 cm. Pour l’aire, il faut d’abord trouver le rayon : r = 14 ÷ 2 = 7 cm. Alors A = π × r² = 3,14 × 7² = 3,14 × 49 = 153,86 cm². Les valeurs exactes sont respectivement 14π cm et 49π cm²."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un jardin circulaire a un diamètre de 20 m. On veut poser une clôture tout autour et couvrir le sol. Le fil nécessaire correspond au périmètre : P = π × 20 = 3,14 × 20 = 62,8 m. La surface à couvrir est l’aire du disque. Le rayon vaut r = 20 ÷ 2 = 10 m, donc A = π × 10² = 3,14 × 100 = 314 m². Il faut prévoir 62,8 m de clôture et la surface du jardin est de 314 m², sans tenir compte d’éventuelles pertes ou ouvertures."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — erreur fréquente. Le diamètre n’est pas le rayon : le rayon vaut la moitié du diamètre. Employer d à la place de r dans la formule A = π × r² donnerait une aire quatre fois trop grande. Autre erreur : écrire cm pour une aire ou cm² pour un périmètre. Enfin, ne pas confondre la ligne du cercle, mesurée par P, et la surface du disque, mesurée par A."
+  },
+  {
+   "type": "attention",
+   "texte": "À RETENIR — Le rayon r relie le centre au cercle et le diamètre vérifie d = 2r. Pour la longueur du cercle : P = π × d ou P = 2 × π × r. Pour la surface du disque : A = π × r². Avec π ≈ 3,14, on calcule et on indique toujours l’unité : unité de longueur pour P, unité carrée pour A. Si le diamètre est donné pour calculer une aire, penser à le diviser par 2 avant d’utiliser la formule."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "P = 2 × 3,14 × 4 = 25,12 cm. On choisit la réponse 25,12 cm, car le périmètre est une longueur.",
+   "question": "Un cercle a un rayon de 4 cm. Quel est son périmètre, avec π ≈ 3,14 ?",
+   "reponses": [
+    "25,12 cm",
+    "50,24 cm",
+    "12,56 cm²"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le rayon vaut 10 ÷ 2 = 5 cm. Donc A = 3,14 × 5² = 3,14 × 25 = 78,5 cm².",
+   "question": "Un disque a un diamètre de 10 cm. Quelle est son aire ?",
+   "reponses": [
+    "31,4 cm²",
+    "78,5 cm²",
+    "314 cm²"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le diamètre est constitué de deux rayons alignés passant par le centre. Sa longueur est donc le double du rayon : d = 2r.",
+   "question": "Quelle relation lie le diamètre d et le rayon r d’un même cercle ?",
+   "reponses": [
+    "d = r ÷ 2",
+    "d = r²",
+    "d = 2r"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Avec r = 3 m, A = 3,14 × 3² = 3,14 × 9 = 28,26 m². Le carré de l’unité est nécessaire pour une aire.",
+   "question": "Quelle est l’aire d’un disque de rayon 3 m, avec π ≈ 3,14 ?",
+   "reponses": [
+    "28,26 m²",
+    "18,84 m",
+    "9,42 m²"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le périmètre se calcule avec le diamètre : P = π × d = 3,14 × 1,2 = 3,768 m, soit 3,77 m au centième près. L’aire ne convient pas, car on demande une longueur autour de la table.",
+   "question": "Une table circulaire a un diamètre de 1,2 m. Quelle longueur de bordure faut-il pour faire le tour, au centième de mètre près ?",
+   "reponses": [
+    "1,13 m",
+    "3,77 m",
+    "7,54 m"
+   ]
+  }
+ ]
+}

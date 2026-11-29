@@ -1,0 +1,150 @@
+{
+ "id": "anglais-6e-13",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Present progressive (interrogative)",
+ "duree_min": 12,
+ "objectifs": [
+  "Former des questions fermées au présent progressif.",
+  "Choisir correctement am, is ou are selon le sujet.",
+  "Poser une question avec what ou un autre mot interrogatif.",
+  "Écrire et employer des réponses courtes adaptées."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le présent progressif interrogatif sert à poser des questions sur une action qui est en train de se dérouler au moment où l’on parle, ou autour de ce moment. On peut souvent reconnaître cette situation grâce à des expressions comme now (maintenant), right now (en ce moment même) et at the moment (à l’instant). Il est utile pour demander ce que fait une personne, ce qui se passe dans la classe ou ce que font des amis."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire : pour former une question fermée, c’est-à-dire une question à laquelle on peut répondre par yes ou no, on place le verbe be avant le sujet. Le verbe principal garde la terminaison -ing. La structure est donc : am, is ou are + sujet + verbe en -ing ? On n’utilise pas do ou does dans cette forme. Be est l’auxiliaire qui permet de construire la question ; le verbe en -ing indique l’action en cours."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Sujet",
+    "Forme interrogative",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "I",
+     "Am + I + verbe en -ing ?",
+     "Am I speaking?"
+    ],
+    [
+     "You / We / They",
+     "Are + sujet + verbe en -ing ?",
+     "Are they speaking?"
+    ],
+    [
+     "He / She / It",
+     "Is + sujet + verbe en -ing ?",
+     "Is she speaking?"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Choisis am avec I, are avec you, we et they, puis is avec he, she et it. Le sujet est placé juste après l’auxiliaire. Dans la question Are they speaking?, are vient avant they, alors que dans une phrase affirmative on dit They are speaking. Une question fermée se termine par un point d’interrogation. À l’oral, l’intonation monte souvent à la fin."
+  },
+  {
+   "type": "formule",
+   "texte": "Forme avec un mot interrogatif : mot interrogatif + am, is ou are + sujet + verbe en -ing ? Par exemple, What is he doing? signifie « Que fait-il ? ». Le mot interrogatif se place au début, mais l’ordre auxiliaire-sujet reste le même."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour construire une question :",
+   "items": [
+    "1. Repère la personne ou la chose dont tu veux parler : I, you, Awa, the boys, etc.",
+    "2. Remplace le nom par son pronom si nécessaire : Awa devient she ; the boys devient they.",
+    "3. Choisis l’auxiliaire correspondant au sujet : am, is ou are.",
+    "4. Place cet auxiliaire avant le sujet, puis ajoute le verbe principal avec -ing.",
+    "5. Si la question commence par what, where ou another question word, place ce mot en premier. Termine par un point d’interrogation."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : Are you reading a book now? Traduction : « Es-tu en train de lire un livre maintenant ? » Commentaire : le sujet you est précédé de are. Le verbe read devient reading. Pour répondre, on peut dire Yes, I am. (« Oui. ») ou No, I’m not. (« Non. ») Dans la réponse, la personne interrogée utilise I parce qu’elle parle d’elle-même."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Is Awa cooking rice? Traduction : « Awa est-elle en train de préparer du riz ? » Commentaire : Awa peut être remplacée par she ; on choisit donc is. L’auxiliaire vient avant le sujet : Is Awa, et non Awa is. Le verbe cook prend -ing : cooking. Réponse possible : Yes, she is. (« Oui. ») ou No, she isn’t. (« Non. »)."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : What are the pupils doing in the classroom? Traduction : « Que font les élèves dans la classe ? » Commentaire : what demande quelle action est en cours. The pupils correspond à they, donc on utilise are. Le mot what vient en premier, puis are, le sujet et doing. La réponse pourrait être They are writing. (« Ils sont en train d’écrire. »)."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour écrire correctement le verbe en -ing, on ajoute généralement -ing : play devient playing et read devient reading. Si le verbe finit par un e muet, on enlève ce e : make devient making. Pour certains verbes courts qui finissent par consonne-voyelle-consonne, on double la dernière consonne : sit devient sitting. Ces changements concernent le verbe principal, pas am, is ou are."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire chaque mot du français et écrire Do you are reading? ou You are reading? pour poser une question. Dans le présent progressif, il ne faut pas ajouter do ou does : on déplace simplement am, is ou are devant le sujet. La forme correcte est Are you reading? Attention aussi à ne pas oublier -ing : Are they play? est incorrect ; il faut dire Are they playing?"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : am / is / are se place avant le sujet dans une question fermée. Le verbe qui exprime l’action prend -ing. Avec un mot interrogatif, celui-ci vient avant am / is / are. Pour répondre brièvement à Are you…?, dis Yes, I am ou No, I’m not. Pour Are they…?, dis Yes, they are ou No, they aren’t. Vérifie toujours le sujet et le point d’interrogation."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse correcte est Are you listening? You se construit avec are, placé avant le sujet ; listen prend -ing. Do n’est pas utilisé dans cette structure.",
+   "question": "Quelle question demande : « Es-tu en train d’écouter ? »",
+   "reponses": [
+    "Do you listening?",
+    "Are you listening?",
+    "Is you listening?"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse correcte est Is she cooking? She exige is. Dans une question, is se place avant le sujet ; cooking porte la terminaison -ing.",
+   "question": "Choisis la forme correcte pour demander si elle prépare le repas en ce moment.",
+   "reponses": [
+    "Is she cooking?",
+    "Are she cooking?",
+    "She is cooking?"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse correcte est What are the boys doing? What vient au début, puis are, car the boys correspond à they, puis le sujet et le verbe en -ing.",
+   "question": "Quelle question signifie « Que font les garçons ? »",
+   "reponses": [
+    "What the boys are doing?",
+    "What is the boys doing?",
+    "What are the boys doing?"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On demande « Suis-je en train d’écrire ? » avec Am I writing? I s’emploie avec am, et l’auxiliaire est placé avant le sujet.",
+   "question": "Complète : ___ I writing a letter?",
+   "reponses": [
+    "Is",
+    "Am",
+    "Are"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est Are they playing football? They se construit avec are. Il faut également écrire playing, et non play, car le verbe principal prend -ing au présent progressif.",
+   "question": "Quelle phrase est correctement écrite ?",
+   "reponses": [
+    "Are they playing football?",
+    "Do they are playing football?",
+    "Is they play football?"
+   ]
+  }
+ ]
+}

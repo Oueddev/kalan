@@ -1,0 +1,157 @@
+{
+ "id": "eps-6e-01",
+ "matiere": "EPS",
+ "partie": "L'EPS et ses activités",
+ "chapitre": "L'EPS et ses activités",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'éducation physique et sportive et les APSA",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir l'EPS et reconnaître plusieurs familles d'APSA.",
+  "Appliquer des règles simples de course, de relais et de jeu collectif.",
+  "Décrire et réaliser une course de vitesse et une transmission de témoin.",
+  "Tenir les rôles d'athlète, de juge ou d'arbitre en respectant la sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : L'EPS et ses activités"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. L'éducation physique et sportive, ou EPS, est une discipline scolaire qui utilise les mouvements du corps pour apprendre, progresser et vivre ensemble. Elle ne consiste pas seulement à courir ou à jouer. L'élève y développe sa santé, sa coordination, sa force, son endurance et sa confiance. Il apprend aussi à respecter des règles, à coopérer, à accepter un résultat et à protéger les autres. Les APSA sont les activités physiques, sportives et artistiques pratiquées et enseignées en EPS : elles comprennent notamment l'athlétisme, les jeux collectifs, la gymnastique, la danse et les activités d'opposition."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Développement organisé. Une séance d'EPS comporte généralement un échauffement, des situations d'apprentissage, un jeu ou un défi, puis un retour au calme. L'échauffement prépare progressivement le cœur, les muscles et les articulations : on commence par marcher ou trottiner, puis on mobilise les épaules, les hanches, les genoux et les chevilles. L'effort est adapté à l'âge et aux capacités de chacun ; on cherche à progresser, pas à épuiser un camarade. Au Burkina Faso, on privilégie si possible les heures moins chaudes, un terrain dégagé et des pauses pour boire de l'eau."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Famille d'APSA",
+    "Exemples à l'école",
+    "Ce que l'on apprend"
+   ],
+   "lignes": [
+    [
+     "Athlétisme",
+     "Course, saut, lancer",
+     "Courir, sauter ou lancer avec maîtrise et mesurer un résultat"
+    ],
+    [
+     "Jeux collectifs",
+     "Jeu de passes, mini-handball",
+     "Coopérer, se démarquer et respecter des règles communes"
+    ],
+    [
+     "Activités artistiques",
+     "Danse, déplacements en groupe",
+     "Créer, rythmer ses mouvements et présenter une production"
+    ],
+    [
+     "Gymnastique",
+     "Équilibres et enchaînements simples",
+     "Se placer, se gainer et maîtriser ses appuis"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles et organisation. Avant de jouer, la classe délimite l'espace, choisit un signal de départ et vérifie que le sol ne présente ni trous, ni pierres, ni objets coupants. En course de vitesse, chacun court dans le couloir qui lui est attribué et franchit la ligne d'arrivée sans pousser ni gêner les autres. En compétition officielle, un départ anticipé peut entraîner une sanction ; en apprentissage, l'enseignant peut faire recommencer pour expliquer la règle. En relais, le témoin doit être transmis dans la zone de transmission matérialisée. On ne le jette pas vers le partenaire. Dans un jeu de type handball, les joueurs se font des passes ; la règle officielle simplifiée autorise trois pas au maximum sans dribbler et trois secondes de conservation du ballon. Il est interdit de pousser, de frapper ou d'arracher brutalement le ballon. Les règles adaptées en classe sont annoncées avant le jeu et ne doivent pas contredire la sécurité."
+  },
+  {
+   "type": "liste",
+   "texte": "Technique expliquée : course de vitesse et transmission du témoin. Ces étapes aident à courir efficacement et à éviter les collisions. La distance est courte et adaptée au terrain disponible ; l'enseignant marque clairement les couloirs et la zone de transmission.",
+   "items": [
+    "1. Au signal de l'enseignant, l'élève se place derrière la ligne de départ, un pied légèrement en avant et le regard vers la ligne d'arrivée. Il attend sans bouger.",
+    "2. Au signal sonore, il pousse sur le sol avec ses jambes et part vers l'avant. Il ne se redresse pas brusquement : son buste se relève progressivement pendant les premières foulées.",
+    "3. Il court dans son couloir, balance les bras d'avant en arrière près du corps et pose les pieds rapidement. Il regarde devant lui, sans tourner la tête vers les autres coureurs.",
+    "4. À l'approche de l'arrivée, il continue à courir au-delà de la ligne avant de ralentir progressivement. Il ne s'arrête pas juste devant un autre élève.",
+    "5. Pour le relais, le receveur démarre quand le donneur approche, tend une main ouverte en arrière et garde son couloir. Le donneur annonce le témoin et le dépose dans la main du receveur, à l'intérieur de la zone."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les rôles de l'élève. Comme athlète, chacun s'échauffe, respecte le signal, fait de son mieux et accepte le résultat sans se moquer. Comme juge, un élève peut observer un fait précis : départ correct, passage de la ligne, transmission dans la zone ou nombre de points. Il compte ou note le résultat sans favoriser son équipe. Comme arbitre, un autre élève fait respecter les règles annoncées, signale une faute par la voix ou un geste convenu, puis aide à reprendre le jeu. Le juge mesure ou observe ; l'arbitre dirige le jeu et tranche selon la règle. Ces responsabilités tournent afin que tous les élèves apprennent à jouer et à organiser une activité équitablement."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de séance réalisable en 55 minutes avec peu de matériel. Il suffit d'un espace plat, de craie ou de petits repères sûrs, et d'un témoin fabriqué avec un bâton lisse et léger. Pendant 5 minutes, l'enseignant contrôle l'espace et explique les consignes. Pendant 8 minutes, la classe marche, trottine et mobilise les articulations. Ensuite, durant 12 minutes, des groupes courent deux fois sur une courte distance en observant le départ et le ralentissement. Pendant 15 minutes, ils s'entraînent au relais dans une zone tracée à la craie. Durant 10 minutes, ils font une course-relais : un juge note les transmissions valides et un arbitre veille aux règles. Les 5 dernières minutes servent à marcher, respirer calmement, boire et dire ce qui a été réussi. Les distances et le nombre de passages sont réduits si la chaleur ou la fatigue l'exigent."
+  },
+  {
+   "type": "liste",
+   "texte": "Exercices d'apprentissage. Chaque exercice se répète sans précipitation. L'enseignant peut remplacer le témoin par une petite bouteille en plastique vide et propre, sans bouchon coupant, ou par un morceau de tissu noué. Il choisit du matériel léger et vérifie qu'aucun objet ne roule sous les pieds.",
+   "items": [
+    "Départ et arrivée : par deux, l'un court pendant que l'autre observe si le départ a lieu au signal et si le coureur dépasse la ligne avant de ralentir. Ils échangent ensuite les rôles et donnent un conseil précis.",
+    "Transmission immobile : par groupes de deux, donneur et receveur s'entraînent à placer le témoin dans la main ouverte, sans le lancer. Après plusieurs réussites, ils recommencent en marchant.",
+    "Transmission en déplacement : le receveur trottine dans son couloir ; le donneur s'approche et annonce le témoin. Le groupe augmente légèrement l'allure seulement quand la transmission est maîtrisée.",
+    "Relais observé : quatre élèves courent chacun une petite portion. Un camarade juge les passages dans la zone et note les réussites. Les équipes changent de rôle, puis cherchent à améliorer leur organisation plutôt qu'à courir à tout prix."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Beaucoup d'élèves tournent la tête pour regarder le partenaire pendant qu'ils courent, ralentissent ou sortent de leur couloir. Le receveur doit tendre sa main vers l'arrière, mais garder les yeux devant lui et écouter l'annonce du donneur. Une autre erreur est de lancer le témoin : il peut tomber ou blesser quelqu'un. Il faut le remettre dans la main. En cas de transmission manquée, les élèves s'arrêtent sans se bousculer, récupèrent le témoin et recommencent à allure réduite."
+  },
+  {
+   "type": "attention",
+   "texte": "Sécurité. L'activité se déroule loin des routes, des murs, des fossés et des zones où d'autres groupes circulent. Les élèves portent des vêtements permettant de bouger et des chaussures adaptées si le terrain le permet ; ils signalent toute douleur, gêne respiratoire ou malaise à l'enseignant et s'arrêtent. On ne pousse pas, on ne traverse pas les couloirs d'une course et on attend son tour derrière la ligne. Par forte chaleur, l'enseignant réduit l'effort, prévoit de l'ombre, des pauses et de l'eau. Les objets utilisés sont légers, propres et sans bord dangereux. Personne ne reprend l'activité avant le signal de l'enseignant."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. L'EPS fait apprendre par l'action, la réflexion et la coopération. Une APSA a des règles, un espace et des rôles à respecter. L'athlète agit, le juge observe ou mesure, l'arbitre fait appliquer les règles. Pour progresser, je m'échauffe, je répète la technique, j'écoute les conseils et je reste attentif à ma sécurité et à celle des autres."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "L'EPS utilise les activités physiques, sportives et artistiques pour développer les capacités corporelles, la santé et le respect des autres. Elle ne se limite donc pas à courir.",
+   "question": "Que signifie APSA ?",
+   "reponses": [
+    "Activités personnelles sans apprentissage",
+    "Activités physiques, sportives et artistiques",
+    "Ateliers pratiques sans activité sportive"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "En relais, le témoin doit être transmis dans la zone prévue et matérialisée. Le lancer du témoin est dangereux et ne respecte pas la règle.",
+   "question": "Où le témoin doit-il être transmis lors d'un relais ?",
+   "reponses": [
+    "Dans la zone de transmission",
+    "N'importe où sur le terrain",
+    "Après l'arrivée de tous les coureurs"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans la règle simplifiée du handball présentée, un joueur peut faire au maximum trois pas sans dribbler et garder le ballon trois secondes.",
+   "question": "Combien de pas au maximum un joueur peut-il faire sans dribbler dans le jeu de type handball ?",
+   "reponses": [
+    "Un pas",
+    "Cinq pas",
+    "Trois pas"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le juge observe ou mesure un fait déterminé et note le résultat. L'arbitre, lui, dirige le jeu et fait respecter les règles annoncées.",
+   "question": "Quel est le rôle principal du juge ?",
+   "reponses": [
+    "Modifier les règles pendant le jeu",
+    "Observer ou mesurer un fait et noter le résultat",
+    "Pousser les joueurs pour accélérer la course"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un espace dégagé, des consignes claires, des pauses et de l'eau réduisent les risques. En cas de forte chaleur, l'effort doit être adapté par l'enseignant.",
+   "question": "Que faut-il faire si la chaleur devient forte pendant la séance ?",
+   "reponses": [
+    "Réduire l'effort et prévoir repos, ombre et eau",
+    "Continuer sans pause pour terminer plus vite",
+    "Courir près de la route pour trouver de l'ombre"
+   ]
+  }
+ ]
+}

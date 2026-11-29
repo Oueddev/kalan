@@ -1,0 +1,200 @@
+{
+ "id": "anglais-6e-11",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Days of the week",
+ "duree_min": 8,
+ "objectifs": [
+  "Nommer et traduire les sept jours de la semaine.",
+  "Réciter les jours dans l’ordre et reconnaître le jour qui précède ou suit un autre.",
+  "Employer on avec un jour et distinguer le jour précis de l’habitude répétée.",
+  "Écrire les jours avec une majuscule initiale en anglais."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Vocabulary"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Vocabulary. Dans cette leçon, tu vas apprendre à nommer les sept jours de la semaine en anglais, à les remettre dans l’ordre et à les employer dans des phrases simples. Ce vocabulaire sert à parler de l’école, des activités, des rendez-vous et des habitudes. Apprends d’abord les mots et leur ordre ; ensuite, entraîne-toi à les utiliser avec les prépositions et les expressions de temps."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire : les sept jours en anglais sont Monday, Tuesday, Wednesday, Thursday, Friday, Saturday et Sunday. Dans cette leçon, nous les présentons du lundi au dimanche, ordre souvent utilisé dans les calendriers scolaires. Certains calendriers anglophones commencent cependant par Sunday : les noms et l’ordre des jours de la semaine restent les mêmes, seul le point de départ du calendrier change. Il faut savoir réciter les sept mots sans en oublier et reconnaître chacun d’eux quand on le lit ou l’entend."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Ordre",
+    "Anglais",
+    "Français"
+   ],
+   "lignes": [
+    [
+     "1",
+     "Monday",
+     "lundi"
+    ],
+    [
+     "2",
+     "Tuesday",
+     "mardi"
+    ],
+    [
+     "3",
+     "Wednesday",
+     "mercredi"
+    ],
+    [
+     "4",
+     "Thursday",
+     "jeudi"
+    ],
+    [
+     "5",
+     "Friday",
+     "vendredi"
+    ],
+    [
+     "6",
+     "Saturday",
+     "samedi"
+    ],
+    [
+     "7",
+     "Sunday",
+     "dimanche"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Observe la formation des mots : ils se terminent tous par day, qui signifie jour. Monday vient de moon, la lune ; Sunday vient de sun, le soleil. Ces rapprochements peuvent aider à mémoriser deux mots, mais il ne faut pas essayer de traduire littéralement chaque nom. Apprends les formes complètes. Monday, Tuesday, Wednesday, Thursday et Friday désignent généralement les jours de semaine. Saturday et Sunday sont les jours du week-end, que l’on appelle weekend en anglais. Les activités habituelles de l’école se déroulent souvent du Monday au Friday, mais l’organisation dépend des établissements."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Emploi",
+    "Exemple de forme"
+   ],
+   "lignes": [
+    [
+     "Nom du jour",
+     "Un jour précis",
+     "Monday"
+    ],
+    [
+     "Nom avec s",
+     "Une habitude répétée",
+     "Mondays"
+    ],
+    [
+     "on + jour",
+     "Une activité un jour précis",
+     "on Monday"
+    ],
+    [
+     "on + jour avec s",
+     "Une activité répétée chaque semaine",
+     "on Mondays"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les noms des jours prennent toujours une majuscule initiale en anglais, même au milieu d’une phrase : Monday, et non monday. En français, on écrit généralement lundi sans majuscule ; il ne faut donc pas transférer cette habitude en anglais. Pour situer une activité un jour donné, on emploie généralement la préposition on avant le nom du jour : on Tuesday signifie mardi ou le mardi, selon la phrase. Pour parler d’une habitude qui se répète chaque semaine, on ajoute souvent s au nom du jour : on Tuesdays signifie tous les mardis. Le contexte permet de comprendre si l’activité a lieu une seule fois ou régulièrement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour apprendre et employer les jours : commence par dire les sept mots lentement, du Monday au Sunday, puis répète-les dans l’ordre sans regarder le tableau. Ensuite, cache la colonne française et donne la traduction de chaque mot. Pour parler d’une activité, repère d’abord le jour concerné ; place on devant le jour, puis écris le reste de la phrase. Si l’action se répète chaque semaine, pense à la forme avec s, comme Fridays. Enfin, vérifie que le nom du jour commence par une majuscule. Tu peux t’entraîner en reliant chaque jour à ton emploi du temps : quel jour as-tu anglais, sport ou repos ?"
+  },
+  {
+   "type": "liste",
+   "texte": "Cette démarche évite de mémoriser les mots isolément. Elle t’aide aussi à construire une phrase correcte. Par exemple, si une activité a lieu le jeudi, tu peux partir de Thursday, ajouter on, puis dire ce que tu fais. Si tu expliques ce que tu fais chaque jeudi, la forme du jour devient Thursdays. À l’oral, répète les phrases à voix haute pour t’habituer à leur rythme.",
+   "items": [
+    "1. Récite les jours dans l’ordre, puis recommence à partir de Wednesday.",
+    "2. Associe chaque mot anglais à son équivalent français.",
+    "3. Choisis le bon jour pour parler de ton emploi du temps.",
+    "4. Ajoute on avant le jour si tu indiques quand une activité a lieu.",
+    "5. Ajoute s au jour pour exprimer une habitude hebdomadaire et vérifie la majuscule."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : My English lesson is on Monday. Traduction : Mon cours d’anglais est le lundi. Commentaire : on précède Monday parce que la phrase indique le jour où le cours a lieu. Monday commence par une majuscule. Ici, on parle d’un cours prévu ce jour-là ; la phrase ne précise pas forcément qu’il a lieu tous les lundis."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : We play football on Saturdays. Traduction : Nous jouons au football tous les samedis. Commentaire : Saturdays prend un s parce que l’activité se répète chaque semaine. On garde la préposition on devant le nom du jour. Cette forme permet de parler d’une habitude, par exemple d’un entraînement régulier ou d’une activité faite en famille."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Today is Wednesday, and tomorrow is Thursday. Traduction : Aujourd’hui, nous sommes mercredi, et demain, nous serons jeudi. Commentaire : today signifie aujourd’hui et tomorrow signifie demain. Wednesday est le jour qui vient après Tuesday ; Thursday vient juste après Wednesday. Cette phrase montre comment utiliser les jours pour situer une journée par rapport à aujourd’hui. Les deux noms gardent leur majuscule."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : écrire in Monday ou dire Monday sans majuscule parce qu’en français le nom du jour n’en prend généralement pas. Pour exprimer le jour d’une activité, on dit on Monday, pas in Monday. Il faut également distinguer on Monday, qui indique un lundi précis ou un horaire prévu le lundi, et on Mondays, qui signifie tous les lundis. Attention à ne pas ajouter s si l’activité n’est pas présentée comme une habitude. Relis ta phrase en te demandant si elle parle d’une seule occasion ou d’une répétition."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Monday = lundi ; Tuesday = mardi ; Wednesday = mercredi ; Thursday = jeudi ; Friday = vendredi ; Saturday = samedi ; Sunday = dimanche. Tous les jours commencent par une majuscule en anglais. On + jour sert à situer une activité : on Friday, le vendredi. On + jour avec s exprime souvent une habitude : on Fridays, tous les vendredis. Le week-end se dit weekend et comprend généralement Saturday et Sunday. Pour retenir l’ordre, récite la suite complète et vérifie le jour qui vient avant ou après celui que tu as choisi."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Tuesday est le jour qui vient après Monday. La suite commence ainsi : Monday, Tuesday, Wednesday.",
+   "question": "Quel jour vient après Monday ?",
+   "reponses": [
+    "Sunday",
+    "Tuesday",
+    "Friday"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les noms des jours prennent une majuscule initiale en anglais. La forme correcte est Wednesday, même au milieu d’une phrase.",
+   "question": "Quelle écriture est correcte en anglais ?",
+   "reponses": [
+    "Wednesday",
+    "wednesday",
+    "WednesDay"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On utilise on devant un jour pour indiquer quand une activité a lieu : on Saturday signifie le samedi. In Saturday n’est pas la forme attendue.",
+   "question": "Complète : They play football ___ Saturday.",
+   "reponses": [
+    "in",
+    "at",
+    "on"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sundays porte un s parce que la phrase parle d’une habitude répétée chaque semaine. On Sundays signifie tous les dimanches.",
+   "question": "Complète pour parler d’une activité faite chaque dimanche : I visit my grandmother on ___.",
+   "reponses": [
+    "Sunday",
+    "Sundays",
+    "Sundayss"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’ordre présenté dans la leçon va de Monday à Sunday. Après Tuesday viennent Wednesday puis Thursday.",
+   "question": "Quelle suite donne les jours dans le bon ordre ?",
+   "reponses": [
+    "Tuesday, Wednesday, Thursday",
+    "Wednesday, Tuesday, Thursday",
+    "Thursday, Wednesday, Tuesday"
+   ]
+  }
+ ]
+}

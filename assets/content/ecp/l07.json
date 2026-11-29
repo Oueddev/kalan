@@ -1,0 +1,161 @@
+{
+ "id": "ecp-6e-07",
+ "matiere": "ECP",
+ "partie": "L'hygiène",
+ "chapitre": "L'hygiène",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'hygiène du cadre de vie et la propreté",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir l’hygiène du cadre de vie et distinguer propreté, hygiène et sécurité.",
+  "Expliquer les effets des déchets et des eaux stagnantes sur la santé et l’environnement.",
+  "Citer les responsabilités collectives prévues par les textes burkinabè et les règles de prudence.",
+  "Adopter à l’école, à la maison et au village des gestes de propreté adaptés à son âge."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Chapitre : L’hygiène"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’hygiène du cadre de vie désigne l’ensemble des habitudes et des actions qui permettent de garder propres, sains et sûrs les lieux où nous vivons, apprenons et circulons. Le cadre de vie comprend la maison, la cour, l’école, les rues, les marchés, les points d’eau et les espaces communs du village ou de la ville. La propreté consiste à éviter les salissures et à enlever les déchets sans les disperser. L’hygiène ne concerne donc pas seulement le corps : elle concerne aussi les sols, l’eau, l’air, les latrines et les objets partagés. Elle protège la santé et rend les lieux agréables à fréquenter."
+  },
+  {
+   "type": "titre",
+   "texte": "Fondements dans les textes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Constitution du Burkina Faso affirme, à son article 29, que le droit à un environnement sain est reconnu et que la protection, la défense et la promotion de l’environnement sont un devoir pour tous. Son article 30 reconnaît au citoyen la possibilité d’engager ou de rejoindre une action collective, sous forme de pétition, contre des actes portant atteinte à l’environnement ou au patrimoine culturel ou historique. Ces dispositions montrent que préserver un cadre de vie sain relève à la fois d’un droit et d’une responsabilité."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code général des collectivités territoriales, institué par la loi n° 055-2004/AN du 21 décembre 2004 et modifié depuis, organise les responsabilités des collectivités, notamment celles des communes. À l’échelle locale, la commune contribue aux services de proximité liés à l’hygiène, à l’assainissement et à la gestion des déchets, dans le cadre des compétences que les textes lui attribuent. Cela ne dispense pas les habitants d’agir : une commune ne peut maintenir propres les lieux si chacun y abandonne ses ordures."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code de la route fixe les règles de circulation et de sécurité sur les voies. Il faut donc garder à l’esprit qu’un déchet, une branche ou un tas de sable abandonné sur une voie peut gêner les piétons et les véhicules, masquer un obstacle ou provoquer une chute. La propreté contribue à la sécurité routière. La Convention relative aux droits de l’enfant (CDE), notamment ses articles 24 et 29, relie le droit de l’enfant à la santé à l’éducation aux règles d’hygiène et au respect de l’environnement. L’élève a ainsi le droit d’apprendre dans un milieu sain et le devoir de participer à sa préservation."
+  },
+  {
+   "type": "titre",
+   "texte": "Pourquoi garder le cadre de vie propre ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les ordures abandonnées attirent des mouches, des rats et d’autres animaux susceptibles de transporter des microbes. Les eaux stagnantes peuvent favoriser la multiplication des moustiques. Des matières coupantes ou des trous cachés sous les déchets peuvent blesser les enfants. Les détritus jetés dans les caniveaux les bouchent et, pendant les pluies, aggravent les stagnations et les inondations. Les déchets brûlés à proximité des habitations produisent une fumée qui gêne la respiration. Enfin, une cour sale donne une mauvaise image de l’école ou du village et rend les activités quotidiennes moins agréables. Nettoyer, trier lorsque cela est possible et utiliser les lieux prévus limitent ces risques."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "À l’école, la propreté est l’affaire de toute la communauté scolaire. Les élèves utilisent les poubelles ou les récipients prévus, gardent leurs papiers jusqu’à la prochaine poubelle et ne jettent rien dans la cour ou les caniveaux. Les enseignants expliquent les consignes et organisent les activités adaptées. Le personnel chargé de l’entretien accomplit ses tâches dans de bonnes conditions, avec du matériel approprié. Les latrines doivent être utilisées correctement et laissées propres. Les points d’eau et les récipients servant à boire ne doivent pas être souillés."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "À la maison et dans le village, chaque famille garde sa cour propre et met les déchets à l’endroit indiqué par les autorités locales ou le service de collecte, lorsqu’il existe. Il faut protéger les puits et les bornes-fontaines, ne pas jeter d’ordures dans les eaux et maintenir les abords des habitations dégagés. Les lieux de vente et de rassemblement demandent une attention collective : chacun ramasse les déchets qu’il produit et respecte les consignes locales. Les déchets dangereux, les objets coupants ou les produits inconnus ne se manipulent pas sans adulte."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples au Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un établissement de Koudougou, après la récréation, une classe constate que des sachets et des papiers sont restés près des bancs. Les élèves les déposent dans les récipients prévus, puis la classe rappelle la règle à tous. Si les récipients sont pleins, un délégué prévient un adulte au lieu de les renverser ou de brûler les déchets. Dans un village du Centre-Est, des habitants remarquent que le passage vers une borne-fontaine est encombré. Ils signalent le problème à la personne responsable ou à la commune et dégagent le passage avec l’aide d’un adulte, sans jeter les déchets dans le caniveau voisin. Ces exemples montrent qu’une action utile doit être organisée et sans danger."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode et comportement attendu"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour agir correctement, l’élève peut suivre cette méthode :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Observer le lieu et repérer les déchets, les eaux stagnantes, les récipients pleins ou les passages obstrués, sans toucher un objet dangereux.",
+    "2. Identifier une cause simple : absence de poubelle, mauvais emplacement, manque de rappel des consignes ou dépôt irrégulier.",
+    "3. Choisir une action adaptée : jeter son propre déchet dans le récipient prévu, avertir un adulte, proposer un nettoyage encadré ou demander l’aide des responsables.",
+    "4. Se protéger : porter des chaussures et, si l’activité le prévoit, des gants adaptés. Ne jamais ramasser à mains nues du verre, une seringue, une matière inconnue ou un déchet toxique.",
+    "5. Nettoyer seulement dans le cadre organisé par l’école, la famille ou le village. Ne pas brûler les déchets et ne pas les déplacer vers un autre endroit.",
+    "6. Vérifier que le lieu est propre, que les déchets sont déposés à l’endroit convenu et que les outils sont rangés. Recommencer chaque jour les gestes simples."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’élève respecte les consignes de l’établissement et les décisions locales, montre l’exemple, encourage ses camarades sans les humilier et informe un adulte lorsqu’un problème dépasse ses capacités. Il ne doit pas nettoyer seul une route, un caniveau profond ou un dépôt dangereux. La responsabilité de l’enfant est de contribuer selon son âge et ses moyens ; la protection et l’organisation des travaux relèvent des adultes et des autorités compétentes."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire qu’un lieu est propre dès lors que les déchets ne sont plus visibles devant sa porte. Les pousser dans le caniveau, derrière un mur ou sur un terrain voisin ne les fait pas disparaître : cela déplace le problème et peut nuire à d’autres personnes. Brûler des sachets ou manipuler sans protection des déchets coupants n’est pas une solution. Il faut respecter le mode d’évacuation prévu et demander conseil si l’on ne sait pas quoi faire."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la propreté du cadre de vie protège la santé, la sécurité et la dignité de tous. Je ne jette pas mes déchets par terre ; je respecte les poubelles et les consignes locales ; je garde propres les lieux communs ; je signale les dangers à un adulte. La Constitution reconnaît le droit à un environnement sain et fait de sa protection un devoir collectif. À l’école comme au village, chacun contribue, mais toute opération de nettoyage doit être organisée et sans danger."
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B : l’hygiène du cadre de vie concerne les lieux que nous habitons, fréquentons et partageons. Elle ne se limite pas à la toilette personnelle.",
+   "question": "Que signifie l’hygiène du cadre de vie ?",
+   "reponses": [
+    "Se laver uniquement les mains et le corps.",
+    "Garder propres et sains les lieux où l’on vit, apprend et circule.",
+    "Nettoyer seulement sa chambre."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A : l’article 29 de la Constitution reconnaît le droit à un environnement sain et présente sa protection comme un devoir pour tous.",
+   "question": "Que dit, en substance, l’article 29 de la Constitution du Burkina Faso ?",
+   "reponses": [
+    "Le droit à un environnement sain est reconnu et sa protection est un devoir collectif.",
+    "Seules les communes doivent protéger l’environnement.",
+    "Les élèves peuvent jeter leurs déchets où ils le souhaitent."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est C : un déchet dans la voie peut gêner la circulation ou provoquer une chute. La propreté participe donc à la sécurité routière.",
+   "question": "Pourquoi ne faut-il pas abandonner des déchets sur une voie ?",
+   "reponses": [
+    "Parce qu’ils deviennent invisibles après la pluie.",
+    "Parce que les piétons ne doivent jamais emprunter les voies.",
+    "Parce qu’ils peuvent gêner les usagers et provoquer un accident."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est B : un objet coupant ou inconnu peut blesser ou être dangereux. Il faut avertir un adulte et ne pas le manipuler sans protection et sans consigne.",
+   "question": "Que doit faire un élève qui trouve un objet coupant dans la cour ?",
+   "reponses": [
+    "Le ramasser à mains nues et le cacher.",
+    "Éloigner les camarades et prévenir un adulte.",
+    "Le pousser dans le caniveau."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est A : déplacer les déchets vers le caniveau ne règle rien et peut le boucher. Il faut utiliser le lieu prévu ou demander la consigne à un adulte.",
+   "question": "Que faire si les déchets s’accumulent devant une poubelle pleine ?",
+   "reponses": [
+    "Prévenir un adulte et suivre la solution prévue, sans brûler ni disperser les déchets.",
+    "Les jeter dans le caniveau le plus proche.",
+    "Les brûler dans la cour de l’école."
+   ]
+  }
+ ]
+}

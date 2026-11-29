@@ -1,0 +1,220 @@
+{
+ "id": "histoire-6e-01",
+ "matiere": "Histoire",
+ "partie": "Introduction à l'histoire",
+ "chapitre": "Introduction à l'histoire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Définition et sources de l'histoire",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir l’histoire et reconnaître les principales sortes de sources historiques.",
+  "Situer des événements dans le temps et lire correctement une date.",
+  "Identifier la nature et l’intérêt d’une source sans la confondre avec toute la vérité.",
+  "Connaître quelques exemples de sources africaines et burkinabè."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Définition et sources de l'histoire"
+  },
+  {
+   "type": "titre",
+   "texte": "Introduction à l'histoire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’histoire nous aide à comprendre comment les sociétés humaines ont vécu et changé au fil du temps. Pour connaître le passé, l’historien ne se contente pas de raconter des souvenirs : il recherche des traces, les étudie et les compare. Dans cette leçon, nous allons définir l’histoire, découvrir ses principales sources et apprendre à lire une date et à examiner un document."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Définir l’histoire et reconnaître les principales sortes de sources historiques.",
+    "Situer des événements dans le temps et lire correctement une date.",
+    "Identifier la nature et l’intérêt d’une source sans la confondre avec toute la vérité.",
+    "Connaître quelques exemples de sources africaines et burkinabè."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition de l’histoire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’histoire est à la fois le passé des sociétés humaines et l’étude de ce passé. Quand nous parlons de l’histoire d’un peuple, nous parlons des événements, des activités et des transformations qui ont marqué sa vie. Quand nous parlons de l’histoire comme discipline, nous désignons le travail qui consiste à rechercher et à expliquer ces faits à partir de traces vérifiables. L’histoire étudie donc les femmes et les hommes, leurs façons de vivre, leurs croyances, leurs échanges, leurs conflits et leurs réalisations."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une source historique est une trace du passé utilisée pour connaître une époque ou un événement. Elle peut avoir été produite au moment des faits ou transmise plus tard. L’historien pose des questions à cette source : qui l’a produite ? À quelle date et dans quel lieu ? Que nous apprend-elle ? Que ne peut-elle pas nous apprendre ? Une source isolée peut être incomplète ou partiale. Pour établir une explication solide, il faut souvent comparer plusieurs sources et tenir compte de leur contexte."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Des repères pour se situer dans le temps"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour raconter le passé, on classe les événements dans l’ordre où ils se sont produits : c’est la chronologie. Une frise chronologique représente cet ordre. Une date peut être donnée en années avant Jésus-Christ, abrégées av. J.-C., ou après Jésus-Christ. Les années av. J.-C. se comptent à rebours en allant vers le présent : 500 av. J.-C. est plus ancien que 200 av. J.-C. Dans la chronologie utilisée ici, il n’y a pas d’année zéro : l’année 1 av. J.-C. est suivie de l’année 1 apr. J.-C."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour trouver le siècle d’une année : de 1 à 100, c’est le Ier siècle ; de 101 à 200, le IIe siècle. Pour les années suivantes, on prend le groupe de cent années qui contient la date. Ainsi, 1900 appartient au XIXe siècle, tandis que 1960 appartient au XXe siècle. Les siècles av. J.-C. se lisent de la même manière : 320 av. J.-C. appartient au IVe siècle av. J.-C."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Repère",
+    "Ce qu’il indique"
+   ],
+   "lignes": [
+    [
+     "5 août 1960",
+     "Proclamation de l’indépendance de la Haute-Volta, ancien nom du Burkina Faso."
+    ],
+    [
+     "4 août 1984",
+     "Le pays prend le nom de Burkina Faso."
+    ],
+    [
+     "Aujourd’hui",
+     "Le présent, à partir duquel nous étudions et questionnons le passé."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les repères aident à ordonner les faits, mais les découpages du temps ne sont pas identiques partout. Les périodes souvent nommées Préhistoire, Antiquité, Moyen Âge, époque moderne et époque contemporaine ont été élaborées surtout à partir de l’histoire européenne. Elles ne décrivent pas toujours de façon adaptée les changements vécus en Afrique. Pour étudier une société, on choisit donc des repères qui correspondent aussi à son histoire et à ses sources."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Les sources de l’histoire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les sources sont variées. Les sources écrites comprennent les lettres, les récits, les actes officiels, les journaux, les registres et les manuscrits. Les sources orales sont des récits, des témoignages, des généalogies, des chants ou des traditions transmis par la parole. Les sources matérielles sont des objets et des traces observables : outils, poteries, bâtiments, tombes, restes de nourriture ou vestiges de fours. Les images, les cartes, les photographies, les enregistrements sonores et les films sont également des sources."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Type de source",
+    "Exemples",
+    "Ce qu’elle peut apporter"
+   ],
+   "lignes": [
+    [
+     "Écrite",
+     "Lettre, registre, manuscrit",
+     "Des informations sur des personnes, des décisions ou des événements."
+    ],
+    [
+     "Orale",
+     "Témoignage, récit, généalogie",
+     "Des souvenirs et des traditions transmis dans une communauté."
+    ],
+    [
+     "Matérielle",
+     "Outil, poterie, ruine, four",
+     "Des indices sur les techniques et les modes de vie."
+    ],
+    [
+     "Image ou son",
+     "Carte, photographie, film, enregistrement",
+     "Des lieux, des personnes ou des paroles représentés."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chaque type de source a ses avantages et ses limites. Un objet peut montrer une technique, mais ne pas nous dire le nom de la personne qui l’a fabriqué. Un récit oral peut conserver une mémoire importante, mais sa transmission peut faire varier certains détails. Un texte officiel peut renseigner sur une décision, sans montrer comment toute la population l’a vécue. Il ne faut donc pas opposer les sources : leur comparaison permet souvent de compléter les informations et de mieux comprendre le passé."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Exemples africains et burkinabè"
+  },
+  {
+   "type": "exemple",
+   "texte": "En Afrique, les manuscrits conservés à Tombouctou, au Mali, renseignent notamment sur des savoirs, des échanges et des activités intellectuelles. Les vestiges de Djenné-Djeno, également au Mali, donnent aux archéologues des indices sur une ancienne ville et sur la vie de ses habitants. Les constructions de pierre du Grand Zimbabwe, en Afrique australe, témoignent d’une société organisée et de savoir-faire importants. Ces exemples montrent que l’histoire africaine s’étudie à partir de sources écrites, orales et matérielles."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, le site de Douroula conserve des traces anciennes de la métallurgie du fer. L’étude des fours et des déchets de fabrication aide à comprendre les techniques et le travail des artisans. Les ruines de Loropéni, dans le Sud-Ouest, sont constituées notamment d’enceintes en pierre. Elles sont souvent rapprochées de l’histoire des échanges liés à l’or, mais leur fonction et leur datation sont étudiées par les chercheurs : il est donc important de ne pas présenter toutes les interprétations comme des certitudes. Les traditions orales sur les royaumes mossi et d’autres communautés constituent aussi des sources, à comparer avec les vestiges et les documents disponibles."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Méthode : lire une date et étudier une source"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire toute la date : repérer le jour, le mois, l’année et la mention av. J.-C. ou apr. J.-C., si elle est donnée.",
+    "Situer la date : la comparer aux autres dates et déterminer le siècle. Par exemple, 1960 appartient au XXe siècle.",
+    "Identifier la source : préciser si c’est un texte, un récit oral, un objet, une image ou un autre document.",
+    "Relever les informations utiles : qui a produit la source, quand, où et dans quel but ?",
+    "Expliquer son intérêt et ses limites, puis la comparer à d’autres sources lorsque c’est possible."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de lecture : une copie d’un texte officiel daté du 5 août 1960 est une source écrite. Cette date se situe au XXe siècle. Si le texte annonce l’indépendance de la Haute-Volta, il renseigne sur une décision politique et sur la manière dont celle-ci est formulée. Pour étudier l’événement plus largement, on peut le rapprocher d’autres documents ou de témoignages. Le texte officiel ne suffit pas, à lui seul, à décrire l’expérience de tous les habitants."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire qu’une source raconte forcément toute la vérité parce qu’elle est ancienne ou écrite. Une source est une trace produite dans un contexte précis. Elle peut être exacte sur certains points, silencieuse sur d’autres ou présenter un point de vue particulier. Il faut l’examiner et la comparer, sans rejeter automatiquement les sources orales ni accepter sans examen les sources écrites."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : l’histoire étudie le passé des sociétés humaines à partir de sources. Ces sources peuvent être écrites, orales, matérielles, visuelles ou sonores. L’historien les questionne, les situe dans le temps et les compare. Une date sert à ordonner les événements ; une source apporte des indices, mais ne répond pas nécessairement à toutes les questions."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Une source historique est une trace du passé utilisée pour l’étudier. Elle peut être écrite, orale, matérielle, visuelle ou sonore ; elle n’est pas seulement un document écrit.",
+   "question": "Qu’appelle-t-on une source historique ?",
+   "reponses": [
+    "Un événement qui se produit aujourd’hui.",
+    "Une trace du passé qui aide à étudier une époque.",
+    "Une date que l’on apprend par cœur."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "1960 se trouve entre 1901 et 2000 : c’est donc une année du XXe siècle.",
+   "question": "À quel siècle appartient l’année 1960 ?",
+   "reponses": [
+    "Au XXe siècle.",
+    "Au XIXe siècle.",
+    "Au XXIe siècle."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un récit transmis oralement est une source orale. Il peut conserver une mémoire importante et doit être étudié et comparé à d’autres indices.",
+   "question": "Un récit transmis par la parole de génération en génération est une source…",
+   "reponses": [
+    "Matérielle.",
+    "Écrite.",
+    "Orale."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Douroula est un exemple burkinabè de site où des traces liées à la métallurgie ancienne du fer sont étudiées. Les vestiges renseignent notamment sur les techniques des artisans.",
+   "question": "Quel site burkinabè conserve des traces anciennes de la métallurgie du fer ?",
+   "reponses": [
+    "Tombouctou.",
+    "Douroula.",
+    "Le Grand Zimbabwe."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il faut identifier la nature, l’origine et la date d’une source, puis examiner ce qu’elle apprend et ses limites. La comparer à d’autres sources aide à éviter les conclusions trop rapides.",
+   "question": "Que doit faire l’historien lorsqu’il étudie une source ?",
+   "reponses": [
+    "L’interroger et, si possible, la comparer à d’autres sources.",
+    "La croire entièrement parce qu’elle est ancienne.",
+    "La rejeter si elle n’est pas écrite."
+   ]
+  }
+ ]
+}

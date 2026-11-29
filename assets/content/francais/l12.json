@@ -1,0 +1,193 @@
+{
+ "id": "francais-6e-12",
+ "matiere": "Français",
+ "partie": "Conjugaison",
+ "chapitre": "Conjugaison",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La forme pronominale",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître un verbe pronominal à l’infinitif et dans une phrase.",
+  "Choisir et placer correctement le pronom qui accompagne le verbe.",
+  "Conjuguer un verbe pronominal au présent et au passé composé.",
+  "Éviter les erreurs fréquentes de forme et d’accord."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La forme pronominale"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Conjugaison."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître un verbe pronominal à l’infinitif et dans une phrase.",
+    "Choisir et placer correctement le pronom qui accompagne le verbe.",
+    "Conjuguer un verbe pronominal au présent et au passé composé.",
+    "Éviter les erreurs fréquentes de forme et d’accord."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un verbe pronominal est un verbe qui se construit avec un pronom de la même personne que son sujet. À l’infinitif, ce pronom est se ou s’ devant une voyelle : se laver, se préparer, s’habiller, s’asseoir. Dans une phrase, se change selon le sujet : je me lave, tu te laves, il ou elle se lave, nous nous lavons, vous vous lavez, ils ou elles se lavent. Le pronom accompagne le verbe et se place généralement devant lui."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le pronominal peut exprimer plusieurs idées. Dans « Aïssata se coiffe », le sujet fait l’action sur lui-même : c’est un emploi réfléchi. Dans « Les deux équipes se saluent », chaque équipe salue l’autre : l’emploi est réciproque. Certains verbes se construisent habituellement avec un pronom et ont un sens particulier, comme se souvenir ou s’enfuir. Il faut apprendre leur forme avec le pronom."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles de formation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour conjuguer un verbe pronominal, on accorde d’abord le pronom avec le sujet, puis on conjugue le verbe selon son groupe et son temps. Au présent, le pronom se place avant le verbe. Les terminaisons sont celles du verbe non pronominal : on conjugue laver comme un verbe du premier groupe, mais on ajoute le pronom correspondant. Devant une voyelle ou un h muet, me, te et se deviennent m’, t’ et s’ : je m’habille, tu t’installes, elle s’arrête."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Sujet",
+    "Pronom",
+    "Forme complète"
+   ],
+   "lignes": [
+    [
+     "je",
+     "me",
+     "je me lave"
+    ],
+    [
+     "tu",
+     "te",
+     "tu te laves"
+    ],
+    [
+     "il, elle, on",
+     "se",
+     "elle se lave"
+    ],
+    [
+     "nous",
+     "nous",
+     "nous nous lavons"
+    ],
+    [
+     "vous",
+     "vous",
+     "vous vous lavez"
+    ],
+    [
+     "ils, elles",
+     "se",
+     "ils se lavent"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au passé composé, un verbe pronominal se conjugue avec l’auxiliaire être. Le pronom se place devant cet auxiliaire : nous nous sommes préparés. Le participe passé s’accorde généralement avec le sujet : elles se sont habillées. Cependant, cet accord dépend de la fonction du pronom et de la place du complément. Quand un complément d’objet direct suit le participe, celui-ci ne s’accorde pas : elles se sont lavé les mains. Cette distinction sera vérifiée dans les exemples."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "À l’impératif affirmatif, le pronom se place après le verbe et s’attache à lui par un trait d’union : « Lave-toi avant le repas ! » À la forme négative, il revient avant le verbe : « Ne te lave pas avec cette eau. »"
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour conjuguer"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer le sujet et trouver l’infinitif du verbe. Dans « Les filles se préparent », l’infinitif est se préparer.",
+    "Choisir le pronom de la même personne que le sujet. Avec elles, on emploie se ; avec nous, on emploie nous.",
+    "Conjuguer le verbe au temps demandé, en conservant ses règles habituelles. Par exemple, se lever donne je me lève, avec le changement d’accent.",
+    "Placer le pronom au bon endroit : avant le verbe au présent, avant l’auxiliaire au passé composé.",
+    "Au passé composé, vérifier l’accord du participe passé et chercher si un complément d’objet direct est placé après lui."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : À la borne-fontaine, Aïssata se lave les mains. Le sujet est Aïssata, que l’on peut remplacer par elle. L’infinitif est se laver ; avec elle, le pronom devient se. Au présent, laver se conjugue lave à la troisième personne du singulier. On écrit donc « Aïssata se lave ». Le groupe « les mains » précise ce qu’elle lave : il n’empêche pas le pronom se d’accompagner le verbe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Après le match au terrain du quartier, les joueurs se félicitent. Le sujet est les joueurs, donc le pronom est se, qui convient aussi à ils. L’infinitif est se féliciter. Au présent, féliciter devient félicitent à la troisième personne du pluriel. La phrase signifie que les joueurs félicitent les uns les autres : l’action est réciproque. On n’écrit pas « les joueurs nous félicitent », car nous ne correspond pas au sujet."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Les vendeuses se sont installées près du marché de Bobo-Dioulasso. Le sujet est féminin pluriel. L’infinitif est s’installer, et le temps est le passé composé. On place le pronom se devant l’auxiliaire être : se sont. Le participe passé de installer est installé ; ici, le pronom est complément d’objet direct et aucun autre complément direct ne suit. Il s’accorde donc avec le sujet féminin pluriel : installées."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège à éviter"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à garder se devant tous les sujets : on écrit « je me prépare », et non « je se prépare ». Une autre erreur est d’accorder automatiquement tous les participes passés avec le sujet. Comparez : « Les enfants se sont lavés » (ils ont lavé eux-mêmes : accord) et « Les enfants se sont lavé les mains » (le complément direct les mains suit le participe : pas d’accord). Pour vérifier, ne regardez donc pas seulement l’auxiliaire être : repérez aussi le complément."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un verbe pronominal se reconnaît à se ou s’ dans son infinitif. Le pronom varie avec le sujet : me, te, se, nous, vous, se. Au présent, il se place avant le verbe. Au passé composé, il précède l’auxiliaire être ; l’accord du participe passé doit être vérifié, notamment en cherchant un complément direct placé après le participe."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le sujet Awa correspond à elle. Le pronom attendu est donc se : « Awa se prépare ». « Me prépare » irait avec je.",
+   "question": "Complète : « Awa ___ prépare pour aller au marché. »",
+   "reponses": [
+    "me",
+    "se",
+    "nous"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Avec nous, le pronom pronominal est nous. Le verbe laver se conjugue lavons au présent : « Nous nous lavons avant le repas. »",
+   "question": "Choisis la forme correcte : « Nous ___ avant le repas. »",
+   "reponses": [
+    "nous lavons",
+    "se lavons",
+    "nous lavez"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Les amis se saluent » signifie que chacun salue l’autre : l’action est réciproque. Dans les autres phrases, le sujet fait l’action sur lui-même ou le verbe exprime un changement.",
+   "question": "Dans quelle phrase le verbe pronominal exprime-t-il une action réciproque ?",
+   "reponses": [
+    "Il se lave après le match.",
+    "Les amis se saluent à la sortie de l’école.",
+    "Le ciel s’assombrit avant la pluie."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le sujet est féminin pluriel et le participe passé s’accorde avec lui : on écrit « installées ». Au passé composé, le pronom se précède l’auxiliaire sont.",
+   "question": "Complète : « Les vendeuses se sont ___ près du marché. »",
+   "reponses": [
+    "installé",
+    "installés",
+    "installées"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le complément direct les mains est placé après le participe passé. Le participe reste donc invariable : « Les garçons se sont lavé les mains. »",
+   "question": "Complète : « Les garçons se sont ___ les mains avant de manger. »",
+   "reponses": [
+    "lavés",
+    "lavé",
+    "lavées"
+   ]
+  }
+ ]
+}

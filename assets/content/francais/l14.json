@@ -1,0 +1,148 @@
+{
+ "id": "francais-6e-14",
+ "matiere": "Français",
+ "partie": "Vocabulaire",
+ "chapitre": "Vocabulaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les indicateurs spatio-temporels dans le récit",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître les indicateurs de lieu et de temps dans un récit.",
+  "Comprendre le rôle des repères spatiaux et temporels.",
+  "Classer les indicateurs selon l’information qu’ils donnent.",
+  "Utiliser des repères clairs et cohérents pour organiser un récit."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les indicateurs spatio-temporels dans le récit"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Vocabulaire. Dans un récit, les indicateurs spatio-temporels aident le lecteur à se représenter les lieux et à suivre le déroulement des événements. Ils rendent le récit plus clair et plus vivant."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître les indicateurs de lieu et de temps dans un récit.",
+    "Comprendre leur rôle dans la représentation des événements.",
+    "Choisir des indicateurs adaptés pour organiser un récit.",
+    "Éviter les erreurs fréquentes dans leur emploi."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un indicateur spatio-temporel est un mot ou un groupe de mots qui apporte une information sur le lieu ou le moment d’une action racontée. « Spatio » se rapporte à l’espace, c’est-à-dire aux lieux ; « temporel » se rapporte au temps. Dans une phrase, ces indicateurs complètent souvent le verbe. Ils répondent notamment aux questions « où ? », « quand ? », « depuis quand ? », « pendant combien de temps ? » ou « dans quel ordre ? »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : « Au lever du soleil, Awa quitta sa concession et se dirigea vers le marché de Koudougou. » « Au lever du soleil » indique le moment du départ ; « vers le marché de Koudougou » indique la direction et le lieu visé. Si l’on retire ces précisions, on sait qu’Awa part, mais le lecteur imagine moins bien la scène."
+  },
+  {
+   "type": "tableau",
+   "lignes": [
+    [
+     "Type d’indicateur",
+     "Questions utiles",
+     "Exemples"
+    ],
+    [
+     "Lieu ou espace",
+     "Où ? Vers où ? D’où ? Par où ?",
+     "dans la cour, près du puits, à Bobo-Dioulasso, vers la gare, au bord de la route"
+    ],
+    [
+     "Temps ou durée",
+     "Quand ? Depuis quand ? Pendant combien de temps ?",
+     "hier, à midi, en saison des pluies, depuis trois jours, toute la matinée"
+    ],
+    [
+     "Ordre des événements",
+     "Que se passe-t-il avant, après ou ensuite ?",
+     "d’abord, puis, ensuite, enfin, le lendemain"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles à connaître\n1. Les indicateurs de lieu situent les personnages et les actions. Ils peuvent préciser un endroit, une origine, une direction ou un passage. On les rencontre souvent avec des prépositions : à, dans, sur, sous, près de, loin de, vers, depuis, à travers. Le nom qui suit peut être un lieu précis, comme « le village de Réo », ou un lieu commun, comme « la cour ».\n2. Les indicateurs de temps situent l’action à un moment ou indiquent sa durée. Certains donnent un repère précis : « lundi matin », « à six heures ». D’autres donnent une période : « pendant la saison sèche », « toute la nuit ». Les mots « longtemps » ou « soudain » donnent une indication plus générale.\n3. Les connecteurs temporels organisent les actions dans l’ordre. « D’abord », « puis », « ensuite » et « enfin » font avancer le récit. « La veille » et « le lendemain » situent une action par rapport à un autre moment déjà mentionné.\n4. Un même indicateur peut dépendre du contexte. « Il revint dans la soirée » situe le retour dans le temps ; « il entra dans la maison » situe son action dans l’espace. Il faut donc observer le sens de la phrase.\n5. Il est possible de placer un indicateur au début, au milieu ou à la fin de la phrase. Au début, il annonce souvent le cadre : « Le soir, les enfants rentrèrent. » Une virgule sépare généralement un indicateur placé en tête de phrase."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour repérer et employer les indicateurs\nÉtape 1 : lis la phrase ou le passage pour comprendre ce qui arrive. Ne relève pas un mot isolément : son rôle dépend de la phrase.\nÉtape 2 : pose les questions au verbe. Demande « où ? » ou « vers où ? » pour chercher le lieu ; demande « quand ? » ou « combien de temps ? » pour chercher le temps.\nÉtape 3 : classe chaque réponse. Un lieu indique un espace, une origine ou une direction. Un temps précise un moment, une durée ou l’ordre des actions.\nÉtape 4 : vérifie la cohérence. Les indications doivent correspondre à l’événement et ne pas se contredire. « À midi » ne peut pas présenter naturellement une action comme ayant lieu « à minuit » au même moment.\nÉtape 5 : si tu écris un récit, choisis quelques repères utiles. Commence par situer la scène, puis relie les actions dans leur ordre. Évite d’accumuler des indications inutiles : elles peuvent alourdir le texte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1 : « À l’aube, Salif sortit de sa maison à Kaya. Il marcha jusqu’au forage, puis attendit près de la pompe. » On demande de relever les indications et de préciser leur rôle. « À l’aube » répond à « quand ? » : c’est un repère de temps placé au début du récit. « De sa maison » indique le lieu d’origine du déplacement ; « à Kaya » précise où se trouve la maison. « Jusqu’au forage » indique la destination de la marche. « Puis » annonce l’action suivante. Enfin, « près de la pompe » situe l’endroit où Salif attend. Les repères permettent de suivre son trajet et l’ordre des actions."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2 : « Pendant la saison des pluies, Mariam partit tôt du village. Elle traversa les champs, puis rejoignit sa tante au marché de Ouahigouya. » « Pendant la saison des pluies » indique une période ; « tôt » donne un moment approximatif. « Du village » marque le point de départ. « À travers les champs » indique le passage emprunté ; « au marché de Ouahigouya » précise le lieu où elle rejoint sa tante. « Puis » ordonne les deux actions : elle traverse d’abord les champs, ensuite elle rejoint sa tante. On pourrait améliorer la précision en ajoutant une durée, par exemple « après une heure de marche », mais seulement si cette information est utile au récit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3 : « La veille de la fête, les habitants préparèrent la cour. Le lendemain matin, ils installèrent les bancs sous le grand manguier. » « La veille de la fête » situe la préparation par rapport à un événement connu. « Le lendemain matin » indique le jour et le moment de l’installation : il faut comprendre que celle-ci a lieu après la préparation. « Dans la cour » est un indicateur de lieu ; « sous le grand manguier » précise l’emplacement des bancs. Ces indications permettent de visualiser le rassemblement et de comprendre la succession des préparatifs."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à une erreur fréquente : confondre un indicateur de temps avec un indicateur de lieu, ou employer un repère sans point de référence. Dans « Nous nous sommes retrouvés après le marché », l’expression « après le marché » peut vouloir dire après la fin du marché : elle indique alors le temps. Dans « Nous sommes passés après le marché », elle peut aussi désigner un endroit situé derrière le marché : le contexte doit permettre de comprendre. De même, « le lendemain » est clair seulement si le lecteur sait quel jour ou quel événement sert de repère. Pour éviter l’ambiguïté, écris par exemple « Le lendemain de la cérémonie… »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : les indicateurs spatio-temporels répondent aux questions « où ? » et « quand ? ». Les indicateurs spatiaux situent un personnage, une action, une origine ou une direction. Les indicateurs temporels précisent le moment, la durée ou l’ordre des événements. Pour les repérer, pose une question au verbe et vérifie le sens dans le contexte. Pour raconter, choisis des repères clairs, utiles et cohérents ; ils aident le lecteur à imaginer la scène et à suivre les événements."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "« À six heures » répond à la question « quand ? ». C’est donc un indicateur de temps, plus précisément un moment précis.",
+   "question": "Dans la phrase « À six heures, Issa ouvrit la boutique », que précise « À six heures » ?",
+   "reponses": [
+    "Le lieu où se trouve Issa",
+    "Le moment de l’action",
+    "La direction de son déplacement"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "« Près du forage » répond à « où attendit-elle ? ». L’expression situe l’action dans l’espace.",
+   "question": "Dans « Aïssata attendit près du forage », quel est l’indicateur de lieu ?",
+   "reponses": [
+    "près du forage",
+    "attendit",
+    "Aïssata"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "« Ensuite » annonce une action qui vient après une autre. C’est un connecteur temporel qui organise le récit.",
+   "question": "Quel mot indique que l’action arrive après une première action ?",
+   "reponses": [
+    "sous",
+    "depuis",
+    "ensuite"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Depuis trois jours » indique la durée écoulée depuis le début de la pluie. C’est un indicateur temporel.",
+   "question": "Dans « Il pleut depuis trois jours », que signifie « depuis trois jours » ?",
+   "reponses": [
+    "Le lieu où il pleut",
+    "La durée de la pluie jusqu’au moment où l’on parle",
+    "L’ordre entre deux déplacements"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "« Le lendemain matin » donne un repère de temps. « Dans la cour » situe l’action dans l’espace et « puis » organise les actions.",
+   "question": "Dans « Le lendemain matin, les enfants se retrouvèrent dans la cour, puis ils partirent », quel groupe indique le temps ?",
+   "reponses": [
+    "Le lendemain matin",
+    "dans la cour",
+    "puis"
+   ]
+  }
+ ]
+}

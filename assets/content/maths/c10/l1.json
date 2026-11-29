@@ -1,0 +1,153 @@
+{
+ "id": "maths-6e-c10-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Symétrie orthogonale",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Figures symétriques",
+ "duree_min": 7,
+ "objectifs": [
+  "Définir la symétrie orthogonale d’axe d à l’aide de la médiatrice d’un segment.",
+  "Construire l’image d’un point à la règle, à l’équerre et au compas.",
+  "Construire l’image d’un polygone à partir de ses sommets.",
+  "Utiliser les propriétés de conservation des longueurs et des angles pour vérifier une figure."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Figures symétriques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Symétrie orthogonale. En géométrie, une figure symétrique s’obtient en transformant chaque point d’une figure selon une règle commune. La droite qui sert de repère est appelée axe de symétrie. Cette leçon apprend à construire l’image d’un point et d’une figure, puis à utiliser les propriétés de la transformation pour vérifier un tracé et résoudre des problèmes."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La symétrie orthogonale d’axe d est une transformation qui associe à tout point M un point M’, appelé image de M, de sorte que d soit la médiatrice du segment [MM’]. Cela signifie que d est perpendiculaire à (MM’) et coupe [MM’] en son milieu. Si M appartient à d, alors son image est confondue avec lui : M’ = M. L’image d’une figure est l’ensemble des images de tous ses points."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour un point M qui n’est pas sur d, les points M, H et M’ sont alignés sur une droite perpendiculaire à d. H est le point d’intersection de cette perpendiculaire avec d, et HM = HM’. Ainsi, H est le milieu de [MM’].",
+    "Tout point situé sur l’axe d reste à la même place : il est son propre image. En particulier, si une figure est entièrement sur d, elle ne change pas par cette symétrie.",
+    "La symétrie orthogonale conserve les longueurs : si A’ et B’ sont les images de A et B, alors A’B’ = AB. Elle conserve également les mesures des angles. Une image a donc la même forme et les mêmes dimensions que la figure de départ.",
+    "Des points alignés ont des images alignées. Des droites parallèles ont pour images des droites parallèles ; une droite perpendiculaire à d reste sur la même droite, tandis qu’une droite parallèle à d a pour image une droite parallèle située de l’autre côté de d.",
+    "L’image d’un segment [AB] est le segment [A’B’]. Pour construire l’image d’un polygone, il suffit de construire l’image de chacun de ses sommets puis de relier les sommets images dans le même ordre."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de construction de l’image d’un point"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer le point M et l’axe d. Si M appartient à d, écrire directement M’ = M.",
+    "2. Sinon, avec une équerre, tracer par M la droite perpendiculaire à d. Nommer H son point d’intersection avec d.",
+    "3. Mesurer la longueur HM à la règle graduée, ou régler le compas sur cette longueur.",
+    "4. Sur la même perpendiculaire, de l’autre côté de d, placer M’ à la distance HM’ = HM. Au compas, piquer en H et reporter le rayon HM.",
+    "5. Vérifier que H appartient à [MM’], que HM = HM’ et que (MM’) est perpendiculaire à d. Ces trois vérifications établissent que d est la médiatrice de [MM’].",
+    "Pour une figure, appliquer la méthode à chaque sommet. Nommer chaque image avec la même lettre munie d’une apostrophe, puis relier les points images dans l’ordre initial. Ne pas déplacer ni retourner l’axe pendant la construction."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : construire l’image d’un point"
+  },
+  {
+   "type": "exemple",
+   "texte": "On considère un axe d et un point A situé à 3,2 cm de d. On trace par A la perpendiculaire à d ; elle coupe d en H. On mesure AH = 3,2 cm. Sur cette perpendiculaire, de l’autre côté de d, on place A’ tel que HA’ = 3,2 cm. Le segment [AA’] est donc perpendiculaire à d et H est son milieu. Sa longueur vaut AA’ = AH + HA’ = 3,2 + 3,2 = 6,4 cm. Le point A’ construit est bien le symétrique de A par rapport à d."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : construire l’image d’un triangle"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le triangle ABC est donné, et son axe de symétrie est la droite d. Le sommet A est sur d ; B et C ne sont pas sur d. Par A, la symétrie donne A’ = A. Par B, on trace la perpendiculaire à d, qui la coupe en H ; on sait que BH = 2,5 cm. On place B’ de l’autre côté de d avec HB’ = 2,5 cm : BB’ = 2,5 + 2,5 = 5 cm. De même, la perpendiculaire issue de C coupe d en K ; si CK = 1,8 cm, on place C’ avec KC’ = 1,8 cm, donc CC’ = 1,8 + 1,8 = 3,6 cm. Enfin, on relie A’, B’ et C’. Par conservation des longueurs, A’B’ = AB, A’C’ = AC et B’C’ = BC. Le triangle A’B’C’ est l’image exacte du triangle ABC."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : reconnaître une image déjà construite"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un segment [PQ] est perpendiculaire à d et coupe d en I. On mesure IP = 2 cm et IQ = 2 cm, les points P et Q étant de part et d’autre de d. Comme I est sur d et IP = IQ, I est le milieu de [PQ]. La droite d, perpendiculaire à [PQ] en son milieu, est donc sa médiatrice. Les images sont P’ = Q et Q’ = P. La longueur PQ vaut 2 + 2 = 4 cm ; son image a également une longueur de 4 cm."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à l’erreur fréquente : il ne suffit pas de placer M’ à la même distance de l’axe que M. Il faut aussi que M, H et M’ soient alignés sur une perpendiculaire à l’axe. Une distance mesurée obliquement depuis M jusqu’à d ne convient pas. Pour vérifier une construction, contrôler ensemble l’angle droit et l’égalité HM = HM’."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "L’axe d est la médiatrice de chaque segment joignant un point à son image.",
+    "Un point de l’axe ne bouge pas.",
+    "La symétrie conserve les longueurs et les angles.",
+    "Pour construire une image : perpendiculaire à l’axe, puis report de la même distance de l’autre côté."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "L’axe d est la médiatrice de [MM’]. Il est donc perpendiculaire à [MM’] et passe par son milieu. C’est la proposition B.",
+   "question": "Quelle propriété caractérise d comme axe de symétrie de M et de son image M’ ?",
+   "reponses": [
+    "d est parallèle à [MM’].",
+    "d est la médiatrice de [MM’].",
+    "d passe par M seulement."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Tout point de l’axe reste fixe. L’image de A est donc A’ = A, soit la proposition C.",
+   "question": "Le point A appartient à l’axe d. Quelle est son image ?",
+   "reponses": [
+    "Un point A’ situé à 1 cm de A.",
+    "Un point A’ placé de l’autre côté de d.",
+    "Le point A lui-même."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La distance de M à d est MH = 3,4 cm. Comme HM’ = HM, on obtient MM’ = 3,4 + 3,4 = 6,8 cm.",
+   "question": "La perpendiculaire issue de M coupe d en H et MH = 3,4 cm. Quelle est la longueur MM’ ?",
+   "reponses": [
+    "6,8 cm",
+    "3,4 cm",
+    "1,7 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La symétrie conserve les longueurs. L’image de [AB] mesure donc A’B’ = AB = 5 cm.",
+   "question": "On a AB = 5 cm. Quelle est la longueur A’B’ après symétrie orthogonale ?",
+   "reponses": [
+    "10 cm",
+    "5 cm",
+    "Elle dépend de la position de l’axe."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour obtenir l’image, il faut tracer par M une perpendiculaire à d, repérer H, puis reporter HM de l’autre côté. On choisit donc la réponse C.",
+   "question": "Quelle construction permet de placer correctement l’image M’ d’un point M hors de d ?",
+   "reponses": [
+    "Reporter la distance depuis un point quelconque de d, sans tracer de perpendiculaire.",
+    "Placer M’ sur la droite d à la distance HM.",
+    "Tracer par M la perpendiculaire à d et reporter HM de l’autre côté de d."
+   ]
+  }
+ ]
+}

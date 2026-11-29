@@ -1,0 +1,154 @@
+{
+ "id": "francais-6e-16",
+ "matiere": "Français",
+ "partie": "Orthographe",
+ "chapitre": "Orthographe",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'orthographe de « ce », « se » et « ceux »",
+ "duree_min": 10,
+ "objectifs": [
+  "Distinguer ce, se et ceux selon leur rôle dans la phrase.",
+  "Employer ce comme déterminant ou pronom démonstratif.",
+  "Écrire se devant un verbe pronominal et reconnaître ceux comme pronom masculin pluriel.",
+  "Appliquer une méthode de vérification à l’écrit."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'orthographe de « ce », « se » et « ceux »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Orthographe. Dans une phrase, ce, se et ceux peuvent se prononcer de façon proche, mais ils n’ont ni le même rôle ni la même orthographe. Pour choisir correctement, il faut observer la place du mot dans la phrase et le mot auquel il se rapporte. On ne décide donc pas seulement en écoutant : on examine la construction et le sens."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle 1 : ce est un déterminant démonstratif masculin singulier lorsqu’il accompagne un nom. Il sert à montrer ou à désigner une personne, un animal ou une chose : ce marché, ce cahier, ce troupeau. Il est placé juste avant le nom, parfois avant un adjectif qui accompagne ce nom : ce grand arbre. Le nom qui suit est masculin singulier. Devant un nom masculin commençant par une voyelle ou un h muet, ce devient cet : cet élève, cet habit. Au féminin, on écrit cette ; au pluriel, ces."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ce peut aussi être un pronom démonstratif : il ne précède alors pas un nom et désigne une chose ou une idée. On le trouve notamment dans c’est, ce sont, ce qui, ce que et ce dont. Exemples : Ce sont les cahiers de la classe. Je comprends ce que tu expliques. Dans ce sont, le mot ce est le sujet du verbe être ; il ne faut pas le confondre avec se, qui accompagne un verbe pronominal."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle 2 : se est un pronom personnel de la troisième personne. Il accompagne un verbe pronominal, c’est-à-dire un verbe qui se construit avec un pronom de la même famille : se laver, se lever, se rendre, s’habiller. Il se place généralement devant le verbe conjugué : Il se lève tôt. Il peut aussi précéder un infinitif : Les enfants vont se reposer. Avec un sujet pluriel, se peut exprimer une action faite par chacun sur soi-même ou une action réciproque : Les élèves se lavent les mains ; Les deux équipes se saluent."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle 3 : ceux est un pronom démonstratif masculin pluriel. Il remplace un nom masculin pluriel déjà connu ou que l’on peut comprendre. Il ne se place donc pas devant ce nom pour le déterminer : il prend sa place. On le rencontre souvent avec un complément introduit par de, ou avec qui, que et qui précise de quelles personnes ou de quelles choses il s’agit : ceux du village, ceux qui arrivent. Ses formes correspondantes sont celui au masculin singulier, celle au féminin singulier et celles au féminin pluriel."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mot",
+    "Rôle et indice",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "ce",
+     "Déterminant ou pronom démonstratif",
+     "ce panier ; ce sont"
+    ],
+    [
+     "se",
+     "Pronom placé avec un verbe pronominal",
+     "Elle se prépare"
+    ],
+    [
+     "ceux",
+     "Pronom qui remplace un nom masculin pluriel",
+     "ceux du quartier"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour choisir l’orthographe :"
+  },
+  {
+   "type": "liste",
+   "texte": "Procède dans cet ordre :",
+   "items": [
+    "1. Repère le mot qui suit le mot à écrire. S’agit-il d’un nom, d’un verbe ou d’un pronom comme qui ou que ?",
+    "2. Si un nom masculin singulier suit, vérifie que le mot sert à le désigner : écris ce, ou cet si le nom commence par une voyelle ou un h muet. Si le nom est féminin, écris cette ; s’il est pluriel, écris ces.",
+    "3. Si le mot est placé devant un verbe et qu’il appartient à un verbe pronominal, écris se. Pour vérifier, transforme la phrase en changeant de personne : Il se lave devient Je me lave.",
+    "4. Si le mot remplace un nom masculin pluriel et n’est pas suivi directement de ce nom, écris ceux. Essaie de préciser le nom remplacé : ceux qui attendent signifie les voyageurs qui attendent.",
+    "5. Relis toute la phrase pour vérifier que le choix respecte à la fois la grammaire et le sens."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1 : « Ce car quitte le marché de Kaya à midi. » Le mot placé après ce est le nom car, masculin singulier. Ce accompagne ce nom et le désigne : c’est donc un déterminant démonstratif. On ne peut pas écrire ceux, car ceux remplacerait le nom au lieu de l’accompagner. On ne peut pas écrire se, car car n’est pas un verbe. On écrit : Ce car quitte le marché de Kaya à midi."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2 : « Ce matin, les élèves se rendent au jardin scolaire. » Dans ce matin, matin est un nom masculin singulier ; ce le précède et le désigne. Dans se rendent, se est placé devant le verbe rendent. Le groupe se rendre est un verbe pronominal. On peut vérifier en changeant de personne : Nous nous rendons au jardin scolaire. Il faut donc écrire ce dans le premier groupe et se dans le second. La phrase contient les deux mots, mais ils n’ont pas le même rôle."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3 : « Ceux qui vendent les mangues près de la route rangent leurs paniers. » Ceux ne précède pas le nom vendeurs : il le remplace. On peut reformuler la phrase ainsi : Les vendeurs qui vendent les mangues près de la route rangent leurs paniers. Vendeurs est masculin pluriel ; on écrit donc ceux. Le mot qui introduit une précision sur les personnes désignées. Si l’on parlait uniquement de vendeuses, on écrirait celles qui vendent."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : ne confonds pas ceux et ces. Dans « ces élèves entrent en classe », ces est un déterminant pluriel placé devant le nom élèves. Dans « ceux qui entrent en classe », ceux remplace un nom masculin pluriel ; aucun nom ne suit directement. Écrire « ceux élèves » est donc incorrect. Autre erreur courante : écrire « il ce prépare ». Comme préparer est ici employé avec le pronom du verbe se préparer, il faut écrire « il se prépare ». Le test du changement de personne permet de repérer l’erreur : « je me prépare »."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : ce accompagne un nom masculin singulier ou désigne une idée dans des formes comme c’est, ce sont et ce que. Se accompagne un verbe pronominal : il se lève, elles se parlent. Ceux remplace un nom masculin pluriel : ceux du secteur, ceux qui arrivent. Pour décider, observe ce qui suit, repère le rôle du mot, puis vérifie avec une transformation ou un remplacement."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "Il faut écrire ce : le mot accompagne le nom masculin singulier marché et le désigne. Se ne convient pas devant un nom ; ceux remplacerait un nom pluriel.",
+   "question": "Complète : « ___ marché de Bobo-Dioulasso ouvre à l’aube. »",
+   "reponses": [
+    "Ce",
+    "Se",
+    "Ceux"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Il faut écrire se, car se laver est un verbe pronominal. Awa fait l’action sur elle-même. On peut vérifier en disant : Je me lave les mains.",
+   "question": "Complète : « Avant de manger, Awa ___ lave les mains. »",
+   "reponses": [
+    "ce",
+    "se",
+    "ceux"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Il faut écrire Ceux : le mot remplace un nom masculin pluriel, par exemple voyageurs. Il est suivi de qui, qui précise de quelles personnes il s’agit.",
+   "question": "Complète : « ___ qui attendent le car à Dori montent par ordre. »",
+   "reponses": [
+    "Ce",
+    "Se",
+    "Ceux"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On écrit Ce sont. Ce est un pronom démonstratif placé avec le verbe être ; il ne précède pas ici un nom. Se ne peut pas être sujet du verbe être, et ceux aurait besoin d’un nom masculin pluriel à remplacer.",
+   "question": "Complète : « ___ sont les cahiers de la classe. »",
+   "reponses": [
+    "Ce",
+    "Se",
+    "Ceux"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La phrase correctement écrite est « Ces enfants se préparent ». Ces accompagne le nom pluriel enfants ; ceux remplacerait ce nom. Se est nécessaire devant le verbe pronominal se préparer.",
+   "question": "Choisis la phrase correctement orthographiée.",
+   "reponses": [
+    "Les enfants ce préparent pour le départ.",
+    "Ceux enfants se préparent pour le départ.",
+    "Ces enfants se préparent pour le départ."
+   ]
+  }
+ ]
+}

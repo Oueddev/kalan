@@ -1,0 +1,155 @@
+{
+ "id": "maths-6e-c10-l4",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Symétrie orthogonale",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Figures usuelles admettant un axe de symétrie",
+ "duree_min": 12,
+ "objectifs": [
+  "Définir un axe de symétrie à l’aide de la réflexion orthogonale.",
+  "Connaître les axes des figures usuelles étudiées.",
+  "Construire un axe et justifier qu’il en est un par la correspondance des éléments."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Figures usuelles admettant un axe de symétrie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Symétrie orthogonale. Certaines figures géométriques peuvent être partagées en deux parties qui se superposent exactement par pliage. La droite selon laquelle on plie est alors un axe de symétrie. Reconnaître les axes des figures usuelles permet de les construire et de justifier leurs propriétés."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une droite d est un axe de symétrie d’une figure F lorsque la symétrie orthogonale d’axe d transforme F en elle-même : l’image de chaque point de F appartient encore à F, et l’ensemble des images reconstitue toute la figure. Si un point M de F n’est pas sur d, son image M’ est de l’autre côté de d. La droite d est la médiatrice du segment [MM’] : elle est perpendiculaire à [MM’] et le coupe en son milieu. Les points situés sur l’axe restent fixes."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés des figures usuelles"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Un segment [AB] admet deux axes : la droite (AB), qui laisse ses points fixes, et la médiatrice de [AB], qui échange A et B.",
+    "Un angle non plat admet pour axe sa bissectrice : elle partage l’angle en deux angles de même mesure.",
+    "Un triangle isocèle non équilatéral admet un axe : la droite passant par le sommet principal et le milieu de la base. Elle est perpendiculaire à la base. Un triangle équilatéral a trois axes, un par sommet ; un triangle scalène n’en a aucun.",
+    "Un rectangle non carré a deux axes : les droites passant par les milieux de deux paires de côtés opposés. Elles passent par le centre et sont parallèles aux côtés.",
+    "Un losange non carré a deux axes : ses diagonales. Un carré a quatre axes : les deux droites passant par les milieux des côtés opposés et les deux diagonales.",
+    "Un cercle a une infinité d’axes : toutes les droites passant par son centre. Une droite qui ne passe pas par le centre n’est pas un axe du cercle.",
+    "Une symétrie conserve les longueurs et les mesures des angles. Ainsi, deux points échangés par un axe sont à égale distance de cet axe."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour reconnaître ou tracer un axe"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On ne décide pas qu’une droite est un axe simplement parce que la figure semble régulière. Il faut vérifier la correspondance des éléments de part et d’autre de cette droite."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer la nature de la figure et ses éléments égaux : côtés, angles, sommets ou rayon du cercle.",
+    "2. Proposer les droites candidates à partir des propriétés connues : diagonale d’un losange, bissectrice d’un angle, droite passant par un sommet et le milieu de la base d’un triangle isocèle, par exemple.",
+    "3. Tracer la droite candidate avec la règle et l’équerre. Pour construire une médiatrice, repérer le milieu du segment puis tracer la perpendiculaire en ce point.",
+    "4. Vérifier la réflexion : chaque sommet hors de la droite doit être associé à un sommet situé de l’autre côté, à la même distance de l’axe. Le segment qui les joint doit être perpendiculaire à l’axe et coupé en son milieu.",
+    "5. Vérifier toute la figure, et pas seulement un côté. Pour un polygone, les côtés et les angles doivent également se correspondre. Si une seule partie ne se superpose pas, la droite n’est pas un axe."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 — Axe d’un triangle isocèle"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans le triangle ABC, on donne AB = AC = 5 cm et BC = 6 cm. On cherche son axe. On place M au milieu de [BC]. Le calcul donne BM = MC = 6 ÷ 2 = 3 cm. Les triangles ABM et ACM ont AB = AC = 5 cm, BM = CM = 3 cm et AM en commun : ils sont égaux par le critère des trois côtés. Les angles AMB et AMC sont donc égaux. Comme B, M et C sont alignés, ces deux angles sont supplémentaires ; deux angles égaux et supplémentaires mesurent chacun 180° ÷ 2 = 90°. Ainsi, AM est perpendiculaire à BC et passe par son milieu. La réflexion d’axe (AM) échange B et C et laisse A fixe : (AM) est l’unique axe du triangle."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 — Axes d’un rectangle"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le rectangle ABCD a AB = CD = 8 cm et BC = AD = 5 cm. Appelons M le milieu de [AB], N celui de [DC], P celui de [AD] et Q celui de [BC]. On calcule AM = MB = DN = NC = 8 ÷ 2 = 4 cm, et AP = PD = BQ = QC = 5 ÷ 2 = 2,5 cm. La droite (MN) passe par les milieux des côtés [AB] et [DC] et leur est perpendiculaire : elle échange A avec B et D avec C. La droite (PQ) passe par les milieux de [AD] et [BC] et leur est perpendiculaire : elle échange A avec D et B avec C. Ce sont les deux axes du rectangle. Une diagonale, par exemple (AC), n’est pas un axe : si elle l’était, elle échangerait B et D, ce qui imposerait AB = AD. Or 8 cm ≠ 5 cm."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 — Axes d’un carré"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un carré ABCD a pour côté 4,2 cm. Le milieu de chaque côté le partage en deux segments de longueur 4,2 ÷ 2 = 2,1 cm. Les deux droites qui joignent les milieux des côtés opposés sont des axes : chacune échange deux sommets opposés par paires. Les diagonales (AC) et (BD) sont aussi des axes. Par exemple, la diagonale (AC) laisse A et C fixes et échange B et D ; les triangles ABC et ADC sont égaux, car AB = AD, BC = DC et AC est commun. Le carré admet donc exactement quatre axes."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège ou erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne confonds pas une diagonale et un axe de symétrie. Dans un rectangle non carré, les diagonales se coupent en leur milieu, mais elles ne sont généralement pas des axes. De même, deux côtés de même longueur ne suffisent pas à prouver qu’une figure possède un axe : il faut que la réflexion superpose toute la figure."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Un axe de symétrie partage une figure en deux parties qui se correspondent par réflexion. Les points échangés sont alignés sur une perpendiculaire à l’axe et se trouvent à égale distance de celui-ci. Avant de conclure, vérifie que tous les éléments de la figure se superposent."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La droite passant par A et le milieu de [BC] est l’axe : elle est perpendiculaire à la base et échange B et C. Un triangle isocèle non équilatéral n’a qu’un seul axe.",
+   "question": "Dans un triangle isocèle ABC tel que AB = AC, quelle droite est son axe ?",
+   "reponses": [
+    "La droite passant par A et le milieu de [BC]",
+    "La droite (BC)",
+    "La droite passant par B et le milieu de [AC]"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un rectangle non carré a exactement deux axes : les droites passant par les milieux de ses côtés opposés et parallèles à ses côtés. Ses diagonales ne sont pas des axes.",
+   "question": "Combien d’axes de symétrie possède un rectangle non carré ?",
+   "reponses": [
+    "Un",
+    "Deux",
+    "Quatre"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le carré possède deux axes passant par les milieux des côtés opposés et deux axes qui sont ses diagonales : 2 + 2 = 4.",
+   "question": "Combien d’axes de symétrie possède un carré ?",
+   "reponses": [
+    "Un",
+    "Deux",
+    "Quatre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Toute droite passant par le centre du cercle est un axe : la réflexion conserve le cercle et échange ses points par paires. Il y en a une infinité.",
+   "question": "Quelle droite est un axe de symétrie d’un cercle ?",
+   "reponses": [
+    "Toute droite passant par son centre",
+    "Toute droite tangente au cercle",
+    "Toute droite passant par un point du cercle, même si elle évite le centre"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La diagonale devrait échanger les deux sommets qui ne sont pas sur elle. Cela imposerait notamment l’égalité de deux côtés voisins du rectangle. Comme 8 cm est différent de 5 cm, cette diagonale n’est pas un axe.",
+   "question": "Un rectangle a des côtés de 8 cm et de 5 cm. Sa diagonale est-elle un axe ?",
+   "reponses": [
+    "Oui, car les diagonales d’un rectangle se coupent en leur milieu",
+    "Non, car les côtés voisins ont des longueurs différentes",
+    "Oui, car toute droite reliant deux sommets est un axe"
+   ]
+  }
+ ]
+}

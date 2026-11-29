@@ -1,0 +1,127 @@
+{
+ "id": "maths-6e-c10-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Symétrie orthogonale",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Symétrique d'un point",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir le symétrique d’un point par rapport à une droite.",
+  "Reconnaître les propriétés de l’axe et du segment qui joint un point à son symétrique.",
+  "Construire le symétrique d’un point à l’aide des instruments de géométrie.",
+  "Utiliser la conservation des longueurs pour calculer ou vérifier une figure symétrique."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Symétrique d'un point"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans le chapitre officiel « Symétrie orthogonale », on étudie comment construire l’image d’un point par rapport à une droite. Cette droite est appelée axe de symétrie. La construction repose sur deux idées essentielles : la perpendicularité et l’égalité de distances. Savoir construire le symétrique d’un point permet ensuite de transformer des figures tout en conservant leurs longueurs."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soit (d) une droite et A un point du plan. Le symétrique de A par rapport à (d), noté A', est le point tel que (d) est la médiatrice du segment [AA']. Autrement dit, si H est le point où la perpendiculaire à (d) passant par A coupe (d), alors H est le milieu de [AA'] : les points A, H et A' sont alignés, AH = HA', et (AA') est perpendiculaire à (d). Si A appartient à (d), son symétrique est A lui-même : A' = A."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour deux points distincts A et A', la droite (d) est perpendiculaire à (AA') et passe par le milieu de [AA']. C’est pourquoi on dit que (d) est la médiatrice de [AA'].",
+    "Si A n’appartient pas à (d), A et A' sont de part et d’autre de la droite (d), à la même distance de celle-ci. La distance du point à l’axe est la longueur du segment perpendiculaire qui les relie.",
+    "Tout point de l’axe reste fixe : si M appartient à (d), son symétrique M' vérifie M' = M. Ainsi, MM' = 0 cm.",
+    "La symétrie orthogonale conserve les longueurs. Si A et B ont pour symétriques A' et B', alors AB = A'B'. En particulier, une figure et son image ont des côtés correspondants de même longueur.",
+    "La symétrie est réciproque : le symétrique de A' par rapport au même axe est A. On peut donc retrouver le point de départ en recommençant la construction."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode de construction. Pour construire le symétrique A' d’un point A qui n’est pas sur l’axe, on utilise une équerre et un compas, ou une règle graduée."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Place l’équerre contre la droite (d) et fais-la glisser jusqu’à ce que son bord perpendiculaire passe par A.",
+    "Trace la perpendiculaire à (d) passant par A. Elle coupe (d) en H. Le point H est le pied de la perpendiculaire.",
+    "Ouvre le compas à la longueur HA, en plaçant une pointe sur H et l’autre sur A.",
+    "Sans modifier l’ouverture, reporte cette longueur sur la même droite, de l’autre côté de (d). Le point obtenu est A'.",
+    "Vérifie que A, H et A' sont alignés, que (AH) est perpendiculaire à (d) et que HA = HA'.",
+    "Si A est sur l’axe, ne cherche pas un point de l’autre côté : écris directement A' = A."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. On veut construire le symétrique A' d’un point A par rapport à une droite (d). La perpendiculaire issue de A coupe (d) en H et la mesure donne AH = 2,6 cm. On place A' de l’autre côté de l’axe, sur la droite (AH), en reportant la même longueur : HA' = AH = 2,6 cm. La distance entre A et son image vaut donc AA' = AH + HA' = 2,6 + 2,6 = 5,2 cm. Le contrôle est complet : H appartient à (d), AH = HA' et (AA') est perpendiculaire à (d). Si l’on plaçait A' à 2,6 cm de A, la construction serait fausse : les 2,6 cm mesurent HA, pas AA'."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Le point P appartient à l’axe (d). Son symétrique est donc P' = P, et la longueur PP' est nulle : PP' = 0 cm. Considérons aussi un point Q extérieur à (d). La perpendiculaire issue de Q coupe l’axe en K, avec KQ = 1,8 cm. Pour construire Q', on reporte 1,8 cm à partir de K, de l’autre côté de (d) : KQ' = KQ = 1,8 cm. Comme K est entre Q et Q', on obtient QQ' = QK + KQ' = 1,8 + 1,8 = 3,6 cm. Q est à 1,8 cm de l’axe, et Q' est aussi à 1,8 cm de l’axe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. On construit les symétriques A', B' et C' des sommets d’un triangle ABC par rapport à une même droite (d). Les mesures du triangle sont AB = 4 cm, BC = 3,2 cm et CA = 5,1 cm. La symétrie conserve les longueurs : A'B' = 4 cm, B'C' = 3,2 cm et C'A' = 5,1 cm. Le périmètre du triangle image est donc 4 + 3,2 + 5,1 = 7,2 + 5,1 = 12,3 cm. Le triangle A'B'C' a le même périmètre que le triangle ABC. Cette propriété permet de vérifier une image sans confondre les longueurs des côtés correspondants."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Il arrive de reporter la longueur AH en gardant A' du même côté de (d) que A, ou de confondre AH et AA'. Dans les deux cas, la définition n’est pas respectée. Pour éviter l’erreur, repère d’abord le pied H sur l’axe, puis place A' de l’autre côté. La longueur à reporter est HA. Ensuite, vérifie séparément la perpendicularité et l’égalité AH = HA'."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Le symétrique A' de A par rapport à (d) est défini par le fait que (d) est la médiatrice de [AA']. Pour le construire, on trace par A la perpendiculaire à (d), puis on reporte de l’autre côté la distance entre A et l’axe. Si A est sur l’axe, il ne bouge pas. La symétrie orthogonale conserve les longueurs."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La droite (d) doit être perpendiculaire à (AA') et passer par le milieu de [AA']. C’est précisément la définition de la médiatrice du segment [AA'].",
+   "question": "Quelle condition caractérise le symétrique A' de A par rapport à la droite (d) ?",
+   "reponses": [
+    "(d) est parallèle à (AA') et passe par A.",
+    "(d) est perpendiculaire à (AA') et passe par son milieu.",
+    "(d) passe par A et A', sans autre condition."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "H est le milieu de [AA'], donc AH = HA' = 3,4 cm. Alors AA' = AH + HA' = 3,4 + 3,4 = 6,8 cm.",
+   "question": "La perpendiculaire issue de A à l’axe (d) le coupe en H. Si AH = 3,4 cm, quelle est la longueur AA' ?",
+   "reponses": [
+    "3,4 cm",
+    "5,4 cm",
+    "6,8 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Tout point appartenant à l’axe de symétrie reste fixe. Le symétrique de P est donc P lui-même : P' = P.",
+   "question": "Le point P appartient à la droite (d). Quel est son symétrique par rapport à (d) ?",
+   "reponses": [
+    "P' = P",
+    "P' est forcément un autre point de (d).",
+    "P' se trouve à une distance quelconque de (d)."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La symétrie orthogonale conserve les longueurs. Comme AB = 7,2 cm, les images vérifient A'B' = AB = 7,2 cm.",
+   "question": "Les points A et B ont pour symétriques A' et B'. Si AB = 7,2 cm, combien mesure A'B' ?",
+   "reponses": [
+    "14,4 cm",
+    "7,2 cm",
+    "3,6 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour obtenir le symétrique, il faut reporter HA de l’autre côté de l’axe sur la perpendiculaire. A' doit donc être de l’autre côté de (d) et vérifier HA' = HA.",
+   "question": "La perpendiculaire à (d) passant par A coupe l’axe en H. Quelle construction donne A' ?",
+   "reponses": [
+    "Placer A' sur (d), à la distance HA de H.",
+    "Placer A' du même côté de (d) que A, à la distance HA de H.",
+    "Placer A' sur (AH), de l’autre côté de (d), avec HA' = HA."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "francais-6e-19",
+ "matiere": "Français",
+ "partie": "Conjugaison",
+ "chapitre": "Conjugaison",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les temps employés dans le discours direct",
+ "duree_min": 35,
+ "objectifs": [
+  "Définir le discours direct et repérer les paroles rapportées.",
+  "Reconnaître les principaux temps employés dans les paroles directes.",
+  "Choisir un temps selon le moment et la valeur de l’action.",
+  "Conjuguer les verbes des paroles sans les transformer automatiquement."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les temps employés dans le discours direct"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Conjugaison. Dans cette leçon, nous apprenons à choisir le temps du verbe lorsque nous rapportons exactement les paroles d’une personne. Nous allons observer la situation, repérer le moment où elle parle et justifier le temps choisi."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le discours direct rapporte les paroles d’une personne telles qu’elle les a prononcées. On les place généralement entre guillemets et on les introduit par un verbe de parole, comme dire, demander, répondre, annoncer ou conseiller. Exemple : Le maître demande : « Avez-vous terminé l’exercice ? » Les paroles rapportées sont « Avez-vous terminé l’exercice ? » ; le verbe demande introduit ces paroles. Dans le discours direct, le locuteur s’exprime depuis son propre moment de parole. Le temps choisi dépend donc de ce qu’il veut dire et du moment où se déroule l’action."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Temps du verbe",
+    "Emploi fréquent",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Présent",
+     "Action en cours ou vérité générale",
+     "« Le marché est animé. »"
+    ],
+    [
+     "Imparfait",
+     "Action passée qui durait ou habitude passée",
+     "« Nous attendions le car. »"
+    ],
+    [
+     "Passé composé",
+     "Action passée et achevée",
+     "« J’ai acheté des mangues. »"
+    ],
+    [
+     "Futur simple",
+     "Action située après le moment où l’on parle",
+     "« Nous partirons demain. »"
+    ],
+    [
+     "Impératif présent",
+     "Ordre, conseil ou consigne",
+     "« Fermez la porte. »"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles à connaître. Première règle : le présent convient à ce qui se passe au moment de la parole ou à ce qui est toujours vrai. Deuxième règle : pour raconter un fait passé achevé, on emploie souvent le passé composé ; pour décrire une situation passée, une action en cours ou une habitude, on emploie souvent l’imparfait. Troisième règle : le futur simple exprime ce qui se produira plus tard. Quatrième règle : l’impératif sert à donner directement un ordre ou un conseil ; le sujet n’est pas exprimé. Enfin, le temps du verbe qui introduit les paroles ne commande pas automatiquement celui des verbes cités. Ainsi, après « il a dit », on peut encore trouver un présent, un imparfait ou un futur, selon le sens."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour choisir le temps :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repère les paroles exactes, généralement placées entre guillemets. Ne confonds pas leur verbe avec le verbe introducteur situé à l’extérieur.",
+    "2. Demande-toi à quel moment parle la personne : maintenant, dans le passé ou à propos de l’avenir. Les mots aujourd’hui, hier et demain aident, mais il faut les comprendre depuis le moment de parole du locuteur.",
+    "3. Observe la valeur de l’action. Se déroule-t-elle maintenant ? A-t-elle duré ou se répétait-elle dans le passé ? Est-elle achevée ? Est-elle encore à venir ? S’agit-il d’un ordre ?",
+    "4. Choisis le temps qui correspond à cette valeur, puis conjugue le verbe en tenant compte de son sujet et de sa personne : je, tu, il ou elle, nous, vous, ils ou elles.",
+    "5. Relis la phrase entière. Vérifie que le temps est cohérent avec les indications de temps et que les paroles directes sont correctement introduites par la ponctuation."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1. Awa arrive à l’école et dit à son amie : « Je dépose mon sac ici et j’entre en classe. » Les verbes rapportés sont dépose et entre. Le pronom je désigne Awa, qui parle au moment où elle agit. Les actions se déroulent maintenant : on choisit donc le présent. Déposer et entrer prennent ici les formes dépose et entre, à la première personne du singulier. Le mot ici renvoie au lieu où Awa se trouve au moment de parler. Il ne faut pas remplacer ces présents par des imparfaits simplement parce que le verbe introducteur serait au passé."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2. Boubacar raconte un épisode passé : « Hier, nous attendions le car sous le hangar. Soudain, il est arrivé. » Dans la première phrase, attendions indique une attente qui durait ; l’imparfait présente le décor et la situation en cours. Le sujet nous appelle la forme attendions. Dans la seconde, est arrivé désigne un événement achevé qui survient à un moment précis ; le passé composé convient. Le sujet il, qui remplace le car, donne la forme est arrivé. Hier situe les deux faits dans le passé, mais ne suffit pas à imposer le même temps aux deux verbes : c’est aussi la manière de présenter chaque action qui compte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3. Après la classe, Mariam dit à son frère : « Demain, nous porterons les vivres au centre de santé. Prépare aussi les cartons. » Porterons est au futur simple : l’action aura lieu après le moment où Mariam parle. Le sujet nous appelle la terminaison -ons. Prépare est à l’impératif présent : Mariam donne une consigne à son frère. Le sujet tu n’est pas écrit, mais il est compris. La phrase conserve le discours direct, car elle rapporte les paroles de Mariam sans les transformer."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente : on croit parfois que si le verbe introducteur est au passé, les paroles doivent aussi être mises au passé. C’est faux en discours direct. On peut écrire : Le directeur a annoncé : « Les élèves viendront demain. » Le directeur a annoncé est au passé composé, mais viendront reste au futur simple, car l’annonce présente une action future par rapport au moment où le directeur parle. Autre piège : demain se rapporte au moment de parole du directeur, pas nécessairement au jour où le lecteur découvre la phrase."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : dans le discours direct, les paroles sont rapportées telles qu’elles sont prononcées. Le temps se choisit d’après le moment et la valeur de l’action : présent pour ce qui se passe maintenant, imparfait pour une durée ou une habitude passée, passé composé pour un fait passé achevé, futur pour ce qui viendra, impératif pour un ordre ou un conseil. Le temps du verbe introducteur ne transforme pas automatiquement les temps des paroles."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « chauffe ». Aïssata parle au moment où elle prépare le thé ; l’action est en cours. Le présent convient. Le sujet je donne la forme chauffe.",
+   "question": "Aïssata dit : « Je … l’eau pour le thé. » Quel verbe complète correctement la phrase ?",
+   "reponses": [
+    "chauffais",
+    "chauffe",
+    "chaufferai"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est « partiront ». Le mot demain annonce une action à venir par rapport au moment où les enfants parlent. On emploie donc le futur simple, à la troisième personne du pluriel.",
+   "question": "Les enfants annoncent : « Demain, nous … au village avec notre tante. » Quelle forme convient ?",
+   "reponses": [
+    "sommes partis",
+    "partions",
+    "partirons"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est « allais ». L’expression chaque saison indique une habitude passée. L’imparfait du verbe aller convient avec le sujet je : j’allais.",
+   "question": "Un garçon raconte : « Quand j’étais petit, … au marché avec mon père chaque saison des pluies. » Quelle forme choisir ?",
+   "reponses": [
+    "j’allais",
+    "je suis allé",
+    "j’irai"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est « bavardaient ». L’action de bavarder durait pendant que le gardien ouvrait le portail. L’imparfait présente cette action en cours. Le passé composé a sonné marque, lui, l’événement achevé qui survient.",
+   "question": "Choisis la forme correcte : « Pendant que les élèves …, la cloche a sonné. »",
+   "reponses": [
+    "bavardent",
+    "bavardé",
+    "bavardaient"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « Rangez vos cahiers ». C’est une consigne adressée à plusieurs élèves : on emploie l’impératif présent. Le sujet vous n’est pas écrit. Les autres formes ne donnent pas directement un ordre.",
+   "question": "Le professeur veut donner directement un ordre à plusieurs élèves. Quelle phrase convient ?",
+   "reponses": [
+    "Vous rangerez vos cahiers hier.",
+    "Rangez vos cahiers.",
+    "Vous rangiez vos cahiers."
+   ]
+  }
+ ]
+}

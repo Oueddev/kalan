@@ -1,0 +1,177 @@
+{
+ "id": "anglais-6e-01",
+ "matiere": "Anglais",
+ "partie": "Speaking",
+ "chapitre": "Speaking",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Formal and informal greetings",
+ "duree_min": 20,
+ "objectifs": [
+  "Distinguer les salutations formelles des salutations informelles.",
+  "Employer la salutation qui convient au moment de la journée.",
+  "Demander des nouvelles et y répondre poliment en anglais.",
+  "Construire un court dialogue de salutation et de prise de congé."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Formal and informal greetings"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Speaking"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, tu vas apprendre à saluer quelqu’un en anglais et à répondre à une salutation. On ne parle pas de la même manière à un ami, à un camarade, à un professeur ou à une personne que l’on ne connaît pas. Il faut choisir une expression adaptée à la personne et au moment de la journée. Une salutation est souvent le début d’une conversation : on salue, on demande des nouvelles, on répond, puis on poursuit l’échange ou on prend congé."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle générale : les salutations formelles sont utilisées avec une personne que l’on veut respecter ou que l’on connaît peu, par exemple un professeur, un directeur, un visiteur ou un adulte. On parle d’une voix calme et polie. Les salutations informelles conviennent surtout aux amis, aux frères et sœurs et aux camarades proches. Une expression informelle n’est pas forcément impolie, mais elle peut sembler trop familière dans certaines situations. En classe, commence de préférence par une formule polie lorsque tu t’adresses à un adulte."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Expression en anglais",
+    "Sens en français",
+    "Quand l’utiliser"
+   ],
+   "lignes": [
+    [
+     "Good morning.",
+     "Bonjour, le matin.",
+     "Pour saluer le matin, jusqu’à midi environ."
+    ],
+    [
+     "Good afternoon.",
+     "Bonjour, l’après-midi.",
+     "À partir de midi environ, dans l’après-midi."
+    ],
+    [
+     "Good evening.",
+     "Bonsoir.",
+     "Pour saluer quelqu’un le soir, quand on le rencontre."
+    ],
+    [
+     "Hello.",
+     "Bonjour ; salut.",
+     "Formule neutre, utilisable dans beaucoup de situations."
+    ],
+    [
+     "Hi.",
+     "Salut.",
+     "Formule familière, surtout avec un ami ou un camarade."
+    ],
+    [
+     "Hey!",
+     "Hé ! ; salut !",
+     "Très familier ; à éviter avec un professeur ou un adulte."
+    ],
+    [
+     "How are you?",
+     "Comment allez-vous ? ; comment vas-tu ?",
+     "Question polie pour demander des nouvelles."
+    ],
+    [
+     "How are you doing?",
+     "Comment ça va ?",
+     "Question courante, plutôt familière."
+    ],
+    [
+     "Good night.",
+     "Bonne nuit.",
+     "Pour prendre congé le soir ou souhaiter une bonne nuit."
+    ]
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à la différence entre « Good evening » et « Good night ». « Good evening » signifie « bonsoir » et sert à commencer une rencontre le soir. « Good night » signifie « bonne nuit » : on le dit plutôt quand on part, quand on va dormir ou quand la conversation se termine tard. Pour saluer quelqu’un que tu rencontres en soirée, choisis donc « Good evening », et non « Good night »."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour répondre à « How are you? », tu peux dire « I’m fine, thank you. » (« Je vais bien, merci. »). Tu peux ensuite demander des nouvelles à ton tour avec « And you? » (« Et vous ? » ou « Et toi ? »). Le même « you » peut signifier « tu », « vous » ou « vous tous » ; c’est la situation qui permet de comprendre. Pour donner une réponse différente, tu peux dire « I’m very well, thank you. » (« Je vais très bien, merci. ») ou « I’m not very well. » (« Je ne vais pas très bien. »). Il est poli de remercier la personne qui s’informe de toi."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour réussir un échange : premièrement, regarde à qui tu parles et choisis une formule formelle ou familière. Deuxièmement, pense au moment de la journée : matin, après-midi ou soir. Troisièmement, prononce la salutation clairement et avec une intonation accueillante. Quatrièmement, écoute la réponse ; si la personne demande de tes nouvelles, réponds brièvement et poliment. Enfin, tu peux continuer la conversation ou prendre congé. Dans un dialogue, les deux personnes se saluent généralement : n’oublie pas de répondre lorsque quelqu’un te dit bonjour."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour construire un petit dialogue, tu peux suivre ce modèle : salutation + question sur la santé + réponse + question en retour. La question « How are you? » se prononce comme une question et se termine par un point d’interrogation. La réponse « I’m fine, thank you. » contient une contraction : « I’m » est la forme courte de « I am », qui signifie « je suis » ou « je vais » dans cette expression. À l’oral, les contractions sont très courantes. À l’écrit, pense à mettre une majuscule au début d’une phrase et un signe de ponctuation à la fin."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : A pupil says, “Good morning, sir. How are you?” (« Un élève dit : “Bonjour, Monsieur. Comment allez-vous ?” »). The teacher replies, “I’m fine, thank you. And you?” (« Le professeur répond : “Je vais bien, merci. Et vous ?” »). Commentaire : l’élève parle à un adulte et choisit donc une salutation polie. « Sir » signifie « Monsieur » et marque le respect. L’expression « And you? » montre qu’il s’intéresse à son interlocuteur."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Awa says, “Hi, Mariam! How are you doing?” (« Awa dit : “Salut, Mariam ! Comment ça va ?” »). Mariam answers, “I’m fine, thanks. And you?” (« Mariam répond : “Je vais bien, merci. Et toi ?” »). Commentaire : les deux filles sont amies ; « Hi » est donc approprié. « Thanks » signifie « merci » et est une façon un peu plus familière de remercier que « thank you ». Avec un professeur, il serait préférable d’utiliser « Good morning » ou « Hello »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : At 7 p.m., Issa meets his neighbour and says, “Good evening, madam.” (« À 19 heures, Issa rencontre sa voisine et dit : “Bonsoir, Madame.” »). Later, when he leaves, he says, “Good night, madam.” (« Plus tard, quand il part, il dit : “Bonne nuit, Madame.” »). Commentaire : la première expression ouvre la rencontre du soir ; la deuxième termine l’échange. « Madam » signifie « Madame » et convient à une adresse respectueuse."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : employer « Good night » pour dire « bonsoir » en arrivant. Cette confusion vient du fait que les deux expressions contiennent le mot « night », qui signifie « nuit ». Pourtant, elles n’ont pas le même rôle : « Good evening » accueille quelqu’un le soir, tandis que « Good night » sert à dire au revoir ou à souhaiter une bonne nuit. Autre erreur à éviter : répondre seulement « Fine » à un adulte. Une réponse complète et polie est « I’m fine, thank you. » (« Je vais bien, merci. »)."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : choisis ta salutation selon la personne et le moment. « Good morning » signifie « bonjour le matin », « Good afternoon » signifie « bonjour l’après-midi », « Good evening » signifie « bonsoir » pour commencer une rencontre, et « Good night » signifie « bonne nuit » pour prendre congé. « Hi » est familier ; « Hello » est plus neutre. Après « How are you? », réponds par exemple « I’m fine, thank you. » et, si tu le souhaites, ajoute « And you? ». Parle clairement, reste poli et réponds à ton interlocuteur."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "« Good morning » signifie « bonjour le matin ». C’est une formule convenable pour saluer un professeur le matin. « Hi » est familier et « Good night » sert plutôt à prendre congé.",
+   "question": "Tu rencontres ton professeur le matin. Quelle formule convient le mieux ?",
+   "reponses": [
+    "Good morning, sir. (Bonjour, Monsieur.)",
+    "Hi! (Salut !)",
+    "Good night, sir. (Bonne nuit, Monsieur.)"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Good evening » signifie « bonsoir » et sert à commencer une rencontre le soir. « Good night » signifie « bonne nuit » et s’emploie plutôt au moment de partir ou de dormir.",
+   "question": "Tu rencontres une voisine à 19 heures. Que peux-tu lui dire pour la saluer ?",
+   "reponses": [
+    "Good night. (Bonne nuit.)",
+    "Good evening. (Bonsoir.)",
+    "Good morning. (Bonjour, le matin.)"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "« I’m fine, thank you » signifie « Je vais bien, merci ». C’est une réponse complète et polie à « How are you? » (« Comment allez-vous ? » ou « Comment vas-tu ? »).",
+   "question": "Quel est le sens de « How are you? » et quelle réponse convient ?",
+   "reponses": [
+    "« Au revoir » ; « Good night. » (Bonne nuit.)",
+    "« Comment vous appelez-vous ? » ; « My name is Ali. » (Je m’appelle Ali.)",
+    "« Comment allez-vous ? » ; « I’m fine, thank you. » (Je vais bien, merci.)"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "« Hi » signifie « salut » et convient entre amis. Pour s’adresser à un professeur ou à un adulte avec respect, il vaut mieux choisir « Good morning » (« Bonjour, le matin ») ou « Hello » (« Bonjour »).",
+   "question": "Quelle formule est la plus familière et convient surtout à un ami ?",
+   "reponses": [
+    "Hi. (Salut.)",
+    "Good afternoon. (Bonjour, l’après-midi.)",
+    "Good evening, madam. (Bonsoir, Madame.)"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La séquence correcte commence par la salutation, continue avec la question, puis donne une réponse et une question en retour. « Hello » signifie « Bonjour », « How are you? » signifie « Comment allez-vous ? », et « And you? » signifie « Et vous ? » ou « Et toi ? ».",
+   "question": "Quel dialogue suit l’ordre salutation, question, réponse et question en retour ?",
+   "reponses": [
+    "« I’m fine, thank you. » (« Je vais bien, merci. ») puis « Hello. » (« Bonjour. »)",
+    "« Hello. » (« Bonjour. »), « How are you? » (« Comment allez-vous ? »), « I’m fine, thank you. » (« Je vais bien, merci. »), « And you? » (« Et vous ? »)",
+    "« Good night. » (« Bonne nuit. »), « I’m fine. » (« Je vais bien. »), puis « Good morning. » (« Bonjour, le matin. »)"
+   ]
+  }
+ ]
+}

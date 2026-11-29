@@ -1,0 +1,140 @@
+{
+ "id": "maths-6e-c12-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Nombres relatifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Ensemble des entiers relatifs",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître un entier relatif et distinguer les entiers négatifs, positifs et le zéro.",
+  "Représenter des entiers relatifs sur une droite graduée.",
+  "Déterminer l’opposé et la valeur absolue d’un entier relatif.",
+  "Comparer et ranger des entiers relatifs en justifiant leur ordre."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Ensemble des entiers relatifs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Nombres relatifs. Dans ce chapitre, on étudie les entiers relatifs, leur représentation sur une droite graduée et les règles permettant de les comparer. Ils permettent notamment de traduire des situations où une quantité peut se trouver au-dessus ou au-dessous d’une référence : une température de 4 degrés au-dessous de zéro s’écrit −4 °C, tandis qu’une altitude de 120 mètres au-dessus du niveau de la mer peut s’écrire +120 m."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un entier relatif est un nombre entier muni d’un signe. Les entiers positifs sont les entiers supérieurs à 0 ; on les écrit avec le signe + ou, le plus souvent, sans écrire ce signe. Les entiers négatifs sont les entiers inférieurs à 0 et s’écrivent avec le signe −. Le nombre 0 est un entier relatif, mais il n’est ni positif ni négatif. Les nombres tels que −3, 0 et +8 sont des entiers relatifs. En revanche, −2,5 n’est pas un entier relatif, car il comporte une partie décimale non nulle."
+  },
+  {
+   "type": "formule",
+   "texte": "On désigne par ℤ l’ensemble des entiers relatifs. Il comprend tous les entiers négatifs, zéro et tous les entiers positifs. Les points de suspension indiquent que la suite se poursuit sans fin dans les deux directions."
+  },
+  {
+   "type": "paragraphe"
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "Un entier relatif non nul possède un signe : − pour un entier négatif et + pour un entier positif. Le signe + peut être omis : +6 s’écrit généralement 6.",
+    "Sur une droite graduée, le point d’origine porte le nombre 0. Les entiers positifs se placent à droite de 0 et les entiers négatifs à gauche. Deux graduations successives représentent deux entiers qui se suivent.",
+    "L’opposé d’un entier est l’entier situé à la même distance de 0, mais de l’autre côté. Deux entiers opposés ont la même distance à zéro et des signes contraires, sauf 0, qui est son propre opposé.",
+    "L’ordre des entiers suit leur position sur la droite : un entier est inférieur à un autre s’il est placé à sa gauche. Par exemple, −6 < −2 < 0 < 3.",
+    "Entre deux entiers négatifs, le plus éloigné de 0 est le plus petit : −9 < −4. Entre deux entiers positifs, celui qui est le plus éloigné de 0 est le plus grand.",
+    "Tout entier relatif possède un entier suivant et un entier précédent. Par exemple, le suivant de −3 est −2 et son précédent est −4."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La distance d’un entier à zéro s’appelle sa valeur absolue. Elle est toujours positive ou nulle. On note cette distance entre deux barres verticales : par exemple, |−7| = 7, |+7| = 7 et |0| = 0. La valeur absolue indique une distance ; elle ne donne pas l’opposé du nombre."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour placer et comparer des entiers relatifs"
+  },
+  {
+   "type": "liste",
+   "texte": "Procédure",
+   "items": [
+    "Repérer le zéro et choisir une unité régulière sur la droite graduée.",
+    "Pour placer un entier positif, compter les unités vers la droite à partir de 0 ; pour un entier négatif, compter les unités vers la gauche.",
+    "Pour comparer deux entiers, commencer par examiner leurs signes. Tout entier négatif est inférieur à 0, et tout entier positif est supérieur à 0.",
+    "Si les deux entiers sont positifs, comparer leurs valeurs comme des nombres entiers habituels. Si les deux sont négatifs, comparer leurs distances à zéro : celui dont la distance est la plus grande est le plus petit.",
+    "Vérifier le résultat en imaginant les deux points sur la droite : l’entier le plus à gauche est toujours le plus petit."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Placer −3, 0 et +2 sur une droite graduée, puis les ranger dans l’ordre croissant. On marque d’abord 0. À partir de 0, on compte trois unités vers la gauche pour placer −3 et deux unités vers la droite pour placer +2. De gauche à droite, les points sont donc −3, 0 et +2. L’ordre croissant est : −3 < 0 < +2. Cette écriture signifie que −3 est inférieur à 0, et que 0 est inférieur à +2."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Comparer −12 et −5. Les deux nombres sont négatifs ; on compare donc leurs distances à zéro. La distance de −12 à 0 est |−12| = 12. La distance de −5 à 0 est |−5| = 5. Comme 12 > 5, −12 est plus éloigné de 0 que −5. Sur la droite graduée, −12 est à gauche de −5. On conclut : −12 < −5. Attention, la comparaison des distances s’inverse pour des nombres négatifs."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Déterminer l’opposé de −8, l’opposé de +8 et leur distance à zéro. L’opposé de −8 est +8, car les deux nombres sont à huit unités de 0, de part et d’autre. L’opposé de +8 est −8, pour la même raison. On a donc : opposé de −8 = +8 ; opposé de +8 = −8 ; |−8| = |+8| = 8. L’opposé change le côté de 0 ; la valeur absolue, elle, exprime seulement une distance."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Il est faux de penser que −12 est supérieur à −5 parce que 12 est supérieur à 5. Cette comparaison oublie que les deux nombres sont négatifs : sur la droite, −12 est à gauche de −5, donc −12 < −5. Il faut également distinguer l’opposé et la valeur absolue : l’opposé de −8 est +8, tandis que sa valeur absolue est 8. Enfin, 0 n’est ni positif ni négatif."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — ℤ contient les entiers négatifs, 0 et les entiers positifs. Sur une droite graduée, les négatifs sont à gauche de 0 et les positifs à droite. Pour comparer deux entiers, on se réfère à leur position : celui qui est le plus à gauche est le plus petit. Pour deux entiers négatifs, le plus éloigné de 0 est le plus petit. Deux opposés sont à la même distance de 0, de côtés contraires ; leur valeur absolue est identique."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "−4 est inférieur à 0, donc il est négatif. 0 n’est ni positif ni négatif, tandis que +4 est positif. La bonne réponse est donc la proposition B.",
+   "question": "Quelle affirmation est exacte ?",
+   "reponses": [
+    "−4 est positif.",
+    "0 n’est ni positif ni négatif.",
+    "+4 est négatif."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les nombres négatifs sont à gauche de 0 et les positifs à droite. Parmi −8 et −2, −8 est le plus éloigné de 0 et se trouve donc le plus à gauche. L’ordre croissant est −8 < −2 < 0 < 5.",
+   "question": "Quel est le rangement correct dans l’ordre croissant ?",
+   "reponses": [
+    "−8 < −2 < 0 < 5",
+    "−2 < −8 < 0 < 5",
+    "0 < −8 < −2 < 5"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "L’opposé d’un entier se trouve à la même distance de 0, de l’autre côté. L’opposé de −13 est donc +13. La réponse C est correcte.",
+   "question": "Quel est l’opposé de −13 ?",
+   "reponses": [
+    "−13",
+    "−1",
+    "+13"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les deux entiers sont négatifs. Leurs distances à zéro sont |−6| = 6 et |−2| = 2. Comme 6 > 2, −6 est le plus éloigné de 0 et donc le plus petit : −6 < −2.",
+   "question": "Quelle comparaison est vraie ?",
+   "reponses": [
+    "−2 < −6",
+    "−6 < −2",
+    "−6 > 0"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La valeur absolue est la distance à zéro. La distance de −9 à 0 vaut 9, donc |−9| = 9. Son opposé est +9 : ce n’est pas la même notion que sa valeur absolue.",
+   "question": "Quelle égalité est correcte ?",
+   "reponses": [
+    "|−9| = 9",
+    "L’opposé de −9 est −9.",
+    "|−9| = −9"
+   ]
+  }
+ ]
+}

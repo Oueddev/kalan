@@ -1,0 +1,160 @@
+{
+ "id": "anglais-6e-21",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The comparative of equality",
+ "duree_min": 20,
+ "objectifs": [
+  "Reconnaître une comparaison d’égalité et comprendre son sens en français.",
+  "Construire une comparaison avec as + adjectif + as et employer correctement be.",
+  "Distinguer les adjectifs, les adverbes et les formes de quantité many et much.",
+  "Former une comparaison négative et éviter les erreurs fréquentes de traduction."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The comparative of equality"
+  },
+  {
+   "type": "titre",
+   "texte": "Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, nous apprenons à comparer deux personnes, deux animaux ou deux choses qui ont le même degré d’une qualité. En français, nous utilisons souvent aussi… que : par exemple, aussi grand que ou aussi rapide que. En anglais, la structure principale est as + adjectif + as. Le premier as signifie aussi et le second as signifie que dans cette comparaison. Il faut conserver les deux as : ils encadrent l’adjectif."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire : avec un adjectif, on utilise le sujet, le verbe be, as, l’adjectif, puis as et la personne ou la chose comparée. La formule est : sujet + be + as + adjectif + as + complément. Le verbe be s’accorde avec le sujet : am avec I, is avec he, she ou it, et are avec you, we ou they. L’adjectif garde sa forme habituelle. On ne lui ajoute pas -er et on ne place pas more devant lui dans cette construction."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Situation",
+    "Forme",
+    "Sens en français"
+   ],
+   "lignes": [
+    [
+     "Égalité avec un adjectif",
+     "subject + be + as + adjective + as + complement",
+     "aussi… que"
+    ],
+    [
+     "Absence d’égalité",
+     "subject + be + not as + adjective + as + complement",
+     "pas aussi… que"
+    ],
+    [
+     "Égalité avec un adverbe",
+     "subject + verb + as + adverb + as + complement",
+     "aussi… que"
+    ],
+    [
+     "Quantité dénombrable",
+     "as many + nom pluriel + as",
+     "autant de… que"
+    ],
+    [
+     "Quantité indénombrable",
+     "as much + nom indénombrable + as",
+     "autant de… que"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour dire que deux éléments n’ont pas le même degré, on place not après le verbe be : subject + be + not as + adjective + as + complement. On peut aussi rencontrer not so… as, surtout dans certains usages, mais pour cette leçon, privilégie not as… as. La négation ne supprime pas le deuxième as. Avec les autres verbes, on construit la phrase négative avec do not ou does not : subject + do/does not + verb + as + adverb + as. Après does not, le verbe reste à sa forme simple."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour comparer une manière de faire, on utilise un adverbe après le premier as : as + adverbe + as. Un adjectif décrit une personne ou une chose, tandis qu’un adverbe précise comment on réalise une action. Par exemple, tall est un adjectif qui décrit une personne ; quickly est un adverbe qui explique comment quelqu’un court. Pour comparer une quantité, il faut regarder le nom. Many accompagne un nom dénombrable au pluriel, comme books ou mangoes. Much accompagne un nom indénombrable, comme water ou rice. Ces formes expriment autant de… que."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode",
+   "items": [
+    "1. Repère ce que tu compares : une qualité, une manière de faire ou une quantité.",
+    "2. Pour une qualité, choisis l’adjectif et construis as + adjectif + as. Vérifie que le verbe be correspond au sujet.",
+    "3. Pour une action, choisis un adverbe après as. Utilise do not ou does not si la phrase est négative avec un verbe d’action.",
+    "4. Pour une quantité, choisis many avec un nom pluriel dénombrable ou much avec un nom indénombrable.",
+    "5. Relis la phrase et vérifie les deux as, l’ordre des mots et le sens de la comparaison."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "1. Awa is as tall as Mariam. Traduction : Awa est aussi grande que Mariam. Commentaire : tall est l’adjectif qui indique la taille. Le verbe is s’accorde avec le sujet singulier Awa. Les deux as encadrent tall et introduisent la comparaison avec Mariam. L’anglais ne dit pas as taller as : l’adjectif ne prend pas la terminaison -er."
+  },
+  {
+   "type": "exemple",
+   "texte": "2. This bag is not as heavy as that one. Traduction : Ce sac n’est pas aussi lourd que celui-là. Commentaire : la phrase exprime une différence de degré. Not se place après is et avant le premier as. Heavy reste à sa forme simple. That one signifie celui-là et évite de répéter le nom bag. La phrase ne signifie pas que le sac n’est pas lourd du tout, mais qu’il est moins lourd que l’autre."
+  },
+  {
+   "type": "exemple",
+   "texte": "3. Issa runs as quickly as his brother. Traduction : Issa court aussi rapidement que son frère. Commentaire : runs est le verbe d’action et quickly est l’adverbe qui précise comment Issa court. La structure as quickly as compare la manière de courir. On ne choisit pas quick ici, car quick est généralement un adjectif ; quickly est l’adverbe attendu. Avec un sujet singulier au présent, le verbe runs prend -s."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire directement chaque mot de aussi… que et écrire as tall than ou as taller as. Ces formes sont incorrectes. Le français que ne se traduit pas ici par than : la comparaison d’égalité se construit avec le deuxième as. Il ne faut pas non plus ajouter -er à l’adjectif après as. Il faut mémoriser le groupe complet as + adjectif + as, sans le séparer."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : pour exprimer l’égalité avec un adjectif, utilise as + adjectif + as. Pour exprimer une différence, utilise not as + adjectif + as. Pour comparer la manière de faire, place un adverbe dans as + adverbe + as. Pour une quantité, choisis as many avec un nom dénombrable au pluriel et as much avec un nom indénombrable. Vérifie toujours le verbe, les deux as et la forme du mot comparé."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est as tall as. La structure de l’égalité demande as avant l’adjectif tall et as après lui. On écrit donc The tree is as tall as that one, qui signifie L’arbre est aussi grand que celui-là. Taller appartient à une autre construction de comparaison.",
+   "question": "Complète : The tree is ___ that one. (L’arbre est aussi grand que celui-là.)",
+   "reponses": [
+    "as taller as",
+    "as tall as",
+    "tall as"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est not as fast as. Pour nier l’égalité avec be, not se place après is : The bicycle is not as fast as the motorbike. Fast reste un adjectif sous sa forme simple. La phrase signifie Le vélo n’est pas aussi rapide que la moto.",
+   "question": "Choisis la bonne forme : The bicycle is ___ the motorbike. (Le vélo n’est pas aussi rapide que la moto.)",
+   "reponses": [
+    "as fast than",
+    "not as faster as",
+    "not as fast as"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est carefully. Le mot décrit comment les élèves écrivent : il faut donc un adverbe après as. Carefully signifie soigneusement. La phrase complète, The pupils write as carefully as the teacher, signifie Les élèves écrivent aussi soigneusement que l’enseignant.",
+   "question": "Choisis le mot qui complète la phrase : The pupils write as ___ as the teacher.",
+   "reponses": [
+    "carefully",
+    "careful",
+    "carefuller"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est many. Books est un nom dénombrable au pluriel : on peut compter les livres. On emploie donc as many books as, qui signifie autant de livres que. Much s’emploie avec un nom indénombrable, par exemple water.",
+   "question": "Complète : We have as ___ books as they do. (Nous avons autant de livres qu’eux.)",
+   "reponses": [
+    "much",
+    "many",
+    "more"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est My sister is not as old as me. C’est la construction correcte pour dire Ma sœur n’est pas aussi âgée que moi. Not se place après is et les deux as encadrent l’adjectif old. On n’utilise ni than ni older dans cette structure.",
+   "question": "Quelle phrase signifie Ma sœur n’est pas aussi âgée que moi ?",
+   "reponses": [
+    "My sister is not older as me.",
+    "My sister is not as old than me.",
+    "My sister is not as old as me."
+   ]
+  }
+ ]
+}

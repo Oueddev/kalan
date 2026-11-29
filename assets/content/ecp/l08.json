@@ -1,0 +1,164 @@
+{
+ "id": "ecp-6e-08",
+ "matiere": "ECP",
+ "partie": "Le civisme en milieu scolaire",
+ "chapitre": "Le civisme en milieu scolaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le civisme : définition et exemples en milieu scolaire",
+ "duree_min": 45,
+ "objectifs": [
+  "Définir le civisme et reconnaître son importance dans la vie scolaire.",
+  "Identifier des droits, des règles et des responsabilités liés à la vie en communauté.",
+  "Donner des exemples de comportements civiques dans un établissement ou un village.",
+  "Choisir une conduite sûre et respectueuse face à un problème courant."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Chapitre : Le civisme en milieu scolaire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "À l’école, nous apprenons des connaissances, mais aussi à vivre avec les autres. La classe, la cour, la cantine et le chemin de l’école sont des lieux de vie collective. Chacun y a des droits et des responsabilités. Une conduite civique contribue à la sécurité, à la bonne entente et à la réussite de tous. Elle se pratique chaque jour, dans les petites actions comme dans les décisions prises ensemble."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le civisme est une manière d’agir qui montre que l’on respecte les droits des autres, les règles communes et les biens collectifs, et que l’on participe à la vie de sa communauté. En milieu scolaire, être civique, c’est par exemple écouter une personne qui parle, suivre le règlement intérieur, protéger le matériel de l’école et aider à résoudre un problème sans violence. Le civisme ne consiste pas seulement à éviter une punition : il signifie comprendre que nos actes ont des conséquences pour les autres."
+  },
+  {
+   "type": "titre",
+   "texte": "Les textes qui éclairent le civisme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Constitution du Burkina Faso reconnaît des droits et des libertés. Son article 1 affirme notamment l’égalité des Burkinabè en droits et interdit les discriminations. Son article 18 reconnaît l’éducation parmi les droits sociaux et culturels. À l’école, cela invite à accueillir les élèves sans les écarter en raison de leur origine, de leur sexe, de leur langue, de leur religion ou de leur situation. Le respect de l’égalité n’empêche pas de tenir compte des besoins particuliers d’un élève."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Convention relative aux droits de l’enfant (CDE), adoptée le 20 novembre 1989 et ratifiée par le Burkina Faso le 31 août 1990, complète ces principes. Son article 2 concerne la non-discrimination, son article 3 demande que l’intérêt supérieur de l’enfant soit une considération primordiale, son article 12 reconnaît à l’enfant le droit d’exprimer son opinion sur les questions qui le concernent, et son article 28 porte sur le droit à l’éducation. S’exprimer ne signifie pas insulter ou interrompre : l’élève donne son avis avec respect, et les adultes l’écoutent selon les règles de l’école."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La loi n° 025-2008/AN du 8 mai 2008 portant Code de la route donne un cadre aux déplacements des usagers. Le civisme s’y manifeste par le respect des règles de circulation et la prudence. La loi n° 055-2004/AN du 21 décembre 2004 portant Code général des collectivités territoriales organise notamment la vie des collectivités locales. Elle rappelle l’importance de la participation à la vie de la commune. Ces textes concernent la société entière ; ils donnent des repères, tandis que le règlement intérieur précise les règles quotidiennes propres à chaque établissement."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Respecter les personnes et les droits de chacun"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le premier devoir civique est de reconnaître que chaque élève mérite considération. On s’adresse poliment aux camarades et aux adultes ; on écoute sans se moquer ; on refuse les injures, les menaces, le harcèlement et les gestes violents. On ne prend pas le cahier ou le repas d’un camarade sans son accord. Si un élève est en difficulté, on peut lui proposer de l’aide ou prévenir un adulte. Aider ne veut pas dire faire le travail à sa place : il s’agit de l’encourager et de lui permettre d’apprendre."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une classe de 6e d’un établissement de Bobo-Dioulasso, une élève se trompe en lisant à voix haute. Un camarade civique ne rit pas et ne l’imite pas. Il la laisse terminer ; si elle le souhaite, il l’aide à reprendre un mot. Les autres peuvent ensuite poser des questions sans la rabaisser. Ce comportement protège la dignité de l’élève et rend la classe plus favorable aux apprentissages."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Respecter les règles et protéger les biens communs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les règles d’école organisent les entrées, les sorties, les déplacements, les heures de cours et l’usage du matériel. Les respecter évite le désordre et protège chacun. Un élève arrive à l’heure autant que possible, demande la parole selon les habitudes de la classe et suit les consignes de sécurité. Il prend soin des tables, des livres, des latrines, des points d’eau et des arbres. Un bien collectif appartient à tous : le casser, le salir ou le gaspiller pénalise toute la communauté scolaire. En cas de dommage, il faut le signaler plutôt que le cacher."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une école d’un village du Burkina Faso, des élèves trouvent un robinet qui fuit près du point d’eau. Le comportement civique n’est pas de jouer avec l’eau ni d’accuser quelqu’un sans preuve. Ils préviennent l’enseignant ou le responsable désigné. La classe peut ensuite discuter d’une manière d’économiser l’eau et de garder l’endroit propre. On protège ainsi une ressource utile à tous."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Participer et contribuer au bien commun"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Être civique, c’est aussi prendre part à la vie de la classe et de l’établissement. On peut accomplir le rôle confié par le groupe, participer à une activité de propreté organisée par l’école, proposer une idée et respecter la décision collective lorsqu’elle a été prise selon les règles. Participer ne signifie pas imposer son avis ni décider à la place de tous. Cela demande d’écouter, de discuter calmement et de partager les tâches. L’attention à l’environnement, la solidarité et la prudence sur le chemin de l’école font également partie de cette participation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Après une pluie, le chemin qui mène à une école d’un village est boueux et des déchets obstruent un passage. Les élèves ne doivent pas se mettre en danger ni agir seuls dans une zone risquée. Ils peuvent avertir l’enseignant, leurs parents ou les responsables du village. Si une activité de nettoyage est organisée avec des adultes et des consignes sûres, chacun peut y contribuer. Cette coopération relie l’école à la communauté locale, sans remplacer le travail des services compétents."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : comment adopter un comportement civique ?"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Observer la situation et vérifier les faits, sans répandre une rumeur.",
+    "2. Repérer la règle, le droit ou le bien commun concerné.",
+    "3. Choisir une action respectueuse et sans danger : parler calmement, aider, réparer si cela est possible et autorisé.",
+    "4. Si le problème est grave, persiste ou dépasse ses capacités, prévenir un adulte responsable.",
+    "5. Après l’action, vérifier que la situation s’est améliorée et tirer une leçon pour la prochaine fois."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Sur le chemin de l’école, un élève ne joue pas au milieu de la route. Il reste prudent, suit les consignes de circulation et demande conseil à un adulte en cas de danger. Dans l’établissement, s’il voit une dispute, il ne l’aggrave pas en encourageant les coups ou en filmant les élèves. Il peut demander de l’aide à un enseignant. Cette méthode permet d’agir utilement sans se mettre en danger ni se substituer aux adultes."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que le civisme signifie obéir aveuglément à tout adulte, ou que seuls les élèves doivent respecter les règles. Le civisme demande le respect des règles justes et la protection des droits de chacun. Un élève qui pense subir une injustice ne doit ni répondre par la violence ni rester forcément silencieux : il explique les faits avec calme à un adulte de confiance, à son enseignant ou à la direction. Les adultes ont aussi la responsabilité de traiter les élèves avec respect."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le civisme scolaire consiste à respecter les personnes et les règles, à protéger les biens communs et à participer au bien-être de tous. Il s’exerce par des gestes concrets : écouter, ne pas discriminer, prendre soin du matériel, rester prudent sur la route et demander de l’aide lorsqu’un problème dépasse ses capacités. Chaque élève peut contribuer, à son niveau, à une école plus sûre, propre et accueillante."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le civisme consiste à respecter les droits des autres, les règles communes et les biens collectifs, tout en participant à la vie du groupe.",
+   "question": "Que signifie être civique à l’école ?",
+   "reponses": [
+    "Faire uniquement ce qui permet d’éviter une punition.",
+    "Respecter les personnes et les règles, et contribuer au bien commun.",
+    "Imposer ses idées pour que la classe avance plus vite."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’article 1 de la Constitution affirme notamment l’égalité des Burkinabè en droits et interdit les discriminations.",
+   "question": "Quel principe est notamment affirmé par l’article 1 de la Constitution du Burkina Faso ?",
+   "reponses": [
+    "L’égalité des Burkinabè en droits et l’interdiction des discriminations.",
+    "L’obligation pour les élèves de nettoyer seuls leur établissement.",
+    "Le droit de prendre le matériel d’un camarade sans lui demander."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Quand un robinet fuit, il faut prévenir un responsable plutôt que gaspiller l’eau ou cacher le problème. Le point d’eau est un bien utile à tous.",
+   "question": "Un élève remarque un robinet qui fuit à l’école. Que doit-il faire ?",
+   "reponses": [
+    "Jouer avec l’eau avant que le robinet ne soit réparé.",
+    "Accuser immédiatement un camarade sans vérifier les faits.",
+    "Avertir un enseignant ou le responsable désigné."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Un élève peut exprimer son opinion avec respect. L’article 12 de la CDE reconnaît le droit de l’enfant à être entendu sur les questions qui le concernent.",
+   "question": "Comment un élève peut-il exprimer un désaccord de manière civique ?",
+   "reponses": [
+    "Insulter la personne qui n’est pas de son avis.",
+    "Expliquer calmement son opinion et écouter les autres.",
+    "Empêcher les autres élèves de participer à la discussion."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La sécurité est prioritaire : l’élève ne doit pas aggraver la dispute. Il peut avertir un adulte responsable, qui pourra intervenir.",
+   "question": "Que faire si une dispute devient violente dans la cour ?",
+   "reponses": [
+    "Ne pas encourager les coups et demander l’aide d’un adulte.",
+    "Filmer la scène et inviter les autres à regarder.",
+    "Se joindre à la dispute pour défendre son camarade."
+   ]
+  }
+ ]
+}

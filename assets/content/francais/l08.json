@@ -1,0 +1,175 @@
+{
+ "id": "francais-6e-08",
+ "matiere": "Français",
+ "partie": "Conjugaison",
+ "chapitre": "Conjugaison",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Valeurs et emploi de l'imparfait",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître les formes de l’imparfait de l’indicatif.",
+  "Former l’imparfait à partir de la première personne du pluriel au présent.",
+  "Employer l’imparfait pour décrire, exprimer une habitude ou présenter une action en cours.",
+  "Justifier la terminaison choisie en tenant compte du sujet."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Valeurs et emploi de l'imparfait"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Conjugaison."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Objectifs de la leçon : reconnaître un verbe à l’imparfait ; former correctement l’imparfait des verbes usuels ; expliquer la valeur de l’imparfait dans une phrase ; distinguer une action habituelle ou en cours d’une action ponctuelle."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel et définition\nL’imparfait est un temps de l’indicatif qui situe une action ou un état dans le passé. Il présente généralement cette action comme en cours, habituelle ou descriptive, sans en montrer précisément le début ou la fin. Il s’emploie souvent dans un récit pour installer le cadre et décrire ce qui se passait. Exemple : La cour était calme. Le verbe était indique un état passé."
+  },
+  {
+   "type": "titre",
+   "texte": "Les principales valeurs de l’imparfait"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L’imparfait d’habitude ou de répétition : il exprime une action qui se répétait dans le passé. Des expressions comme chaque jour, souvent, tous les samedis ou autrefois aident à reconnaître cette valeur. Exemple : Autrefois, mon grand-père se rendait au marché à pied.",
+    "L’imparfait de description ou d’état : il présente une personne, un lieu, un objet, une situation ou un état dans le passé. Exemple : Le ciel était couvert et les rues du quartier étaient boueuses.",
+    "L’imparfait d’action en cours ou de durée : il montre une action qui se déroulait à un moment passé. Il sert aussi à présenter l’action qui formait le fond d’un récit. Exemple : Les élèves travaillaient quand la pluie a commencé."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un récit, plusieurs verbes à l’imparfait peuvent exprimer des actions qui se déroulaient en même temps : Pendant que maman préparait le tô, les enfants mettaient la table. L’imparfait peut ainsi construire une scène. Une action ponctuelle qui survient au milieu de cette scène est souvent exprimée à un autre temps du passé : Nous traversions le marché quand le car est arrivé. Traversions présente l’action en cours ; est arrivé indique l’événement qui survient."
+  },
+  {
+   "type": "tableau",
+   "texte": "La formation de l’imparfait",
+   "entetes": [
+    "Personne",
+    "Terminaison",
+    "Exemple avec chanter"
+   ],
+   "lignes": [
+    [
+     "je",
+     "-ais",
+     "je chantais"
+    ],
+    [
+     "tu",
+     "-ais",
+     "tu chantais"
+    ],
+    [
+     "il, elle, on",
+     "-ait",
+     "elle chantait"
+    ],
+    [
+     "nous",
+     "-ions",
+     "nous chantions"
+    ],
+    [
+     "vous",
+     "-iez",
+     "vous chantiez"
+    ],
+    [
+     "ils, elles",
+     "-aient",
+     "ils chantaient"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour la plupart des verbes, on prend la forme de nous au présent de l’indicatif, on retire la terminaison -ons et on ajoute les terminaisons de l’imparfait. Ces terminaisons sont toujours les mêmes : -ais, -ais, -ait, -ions, -iez, -aient. Exemple : nous finissons devient le radical finiss- ; on ajoute -ais pour obtenir je finissais."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le verbe être est une exception importante : son radical est ét-. On écrit donc j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. Pour les autres verbes, la méthode du nous au présent fonctionne aussi avec les verbes irréguliers : nous faisons donne je faisais ; nous prenons donne tu prenais. Il faut toutefois respecter l’orthographe du radical : nous mangeons donne je mangeais, avec le e conservé ; nous commençons donne je commençais, avec ç devant a."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour conjuguer un verbe à l’imparfait\n1. Repérer le verbe à conjuguer et le sujet : le sujet indique la personne à employer.\n2. Dire le verbe au présent avec nous. Par exemple, pour préparer, on dit nous préparons.\n3. Enlever -ons : préparons devient prépar-.\n4. Ajouter la terminaison qui correspond au sujet : pour nous, on ajoute -ions ; on obtient nous préparions.\n5. Relire la forme pour vérifier l’accord avec le sujet, la terminaison et l’orthographe du radical. Si le verbe est être, utiliser le radical ét-."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1 : Au début de l’hivernage, nous préparions les champs avec nos parents. Le sujet est nous. Au présent, on dit nous préparons ; on retire -ons et l’on garde prépar-. On ajoute -ions, terminaison de nous : préparions. Le repère au début de l’hivernage situe la scène dans le passé, mais ne précise pas la fin de l’activité. L’imparfait présente donc une action en cours ou qui durait."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2 : Chaque vendredi, le marché de Ziniaré attirait beaucoup de clients. Le sujet est le marché, que l’on peut remplacer par il. Au présent, on dit nous attirons ; le radical est attir-. Pour il, on ajoute -ait : attirait. L’expression chaque vendredi montre que l’action se répétait. L’imparfait a ici une valeur d’habitude."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3 : La nuit tombait sur le village pendant que les femmes préparaient le tô. Pour tombait, le sujet est la nuit, donc il ; nous tombons donne le radical tomb-, auquel on ajoute -ait. Pour préparaient, le sujet est les femmes, donc elles ; nous préparons donne prépar-, auquel on ajoute -aient. Les deux actions se déroulaient en même temps. Le premier verbe décrit aussi le cadre de la scène."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : ne confonds pas -ais et -ait. La terminaison dépend du sujet, même si les deux se prononcent de la même façon. On écrit je marchais, mais il marchait. Il ne faut pas non plus écrire nous finissons à l’imparfait : cette forme est au présent. À l’imparfait, on écrit nous finissions. Vérifie toujours le sujet avant de choisir la terminaison."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : radical de nous au présent, sans -ons, puis terminaison de l’imparfait. Les terminaisons sont -ais, -ais, -ait, -ions, -iez, -aient. L’imparfait sert surtout à exprimer une habitude, une description, un état ou une action passée en cours. Être se conjugue avec le radical ét-."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Nous prenons donne le radical pren- après le retrait de -ons. Avec le sujet nous, on ajoute -ions : nous prenions.",
+   "question": "Quand nous étions petits, nous … les chèvres au pâturage. Complète avec le verbe conduire.",
+   "reponses": [
+    "conduisons",
+    "conduisions",
+    "conduirons"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Être est le verbe qui fait exception : son radical à l’imparfait est ét-. Avec le sujet il, on ajoute -ait : il était.",
+   "question": "À midi, il … très chaud dans la cour de l’école. Choisis la forme de être.",
+   "reponses": [
+    "était",
+    "est",
+    "étaient"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "L’expression tous les soirs indique une répétition dans le passé. L’imparfait exprime donc une habitude : rentrait.",
+   "question": "Tous les soirs, Awa … les repas avec sa famille. Quelle valeur a l’imparfait de partager dans cette phrase ?",
+   "reponses": [
+    "Une action qui vient de se produire",
+    "Un ordre donné dans le présent",
+    "Une habitude dans le passé"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Nous attendions présente une action qui était en cours. L’arrivée du car est un événement ponctuel qui survient pendant cette action.",
+   "question": "Nous … le car quand l’orage a éclaté. Choisis la forme qui convient pour attendre.",
+   "reponses": [
+    "avons attendu",
+    "attendions",
+    "attendîmes"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Nous commençons donne commenç- après le retrait de -ons. Devant la terminaison -ions, le c s’écrit c et non ç : nous commencions.",
+   "question": "Après la récolte, nous … les travaux de la cour. Choisis la forme correcte de commencer.",
+   "reponses": [
+    "commencions",
+    "commençions",
+    "commencerons"
+   ]
+  }
+ ]
+}

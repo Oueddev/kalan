@@ -1,0 +1,148 @@
+{
+ "id": "francais-6e-01",
+ "matiere": "Français",
+ "partie": "Lecture",
+ "chapitre": "Lecture",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Explication de texte : lecture cursive de « La case de mon père », extrait de L'enfant noir de Camara Laye",
+ "duree_min": 35,
+ "objectifs": [
+  "Distinguer l’explication de texte du simple résumé.",
+  "Repérer le thème, le point de vue et les indices importants d’un extrait.",
+  "Justifier une interprétation par des éléments précis du texte.",
+  "Rédiger une réponse organisée et compréhensible."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Explication de texte : lecture cursive de « La case de mon père », extrait de L'enfant noir de Camara Laye"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Lecture. Dans cette leçon, nous apprenons à expliquer un extrait après l’avoir lu de façon suivie. Le texte étudié est tiré de L'enfant noir, roman autobiographique de Camara Laye publié en 1953. Le narrateur évoque son enfance en Guinée. Nous nous appuyons d’abord sur les mots et les détails présents dans l’extrait, sans lui inventer des idées."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition et rappel précis. La lecture cursive consiste à lire un texte assez long ou une œuvre entière pour en saisir le sens général, les personnages et les événements importants. L’explication de texte est un travail organisé qui montre comment le texte construit son sens. Expliquer ne signifie donc ni répéter le passage ni raconter seulement ce qui s’y passe. Il faut formuler une idée sur le texte, puis la justifier par des indices précis : titre, mots, pronoms, actions, descriptions ou sentiments. Une interprétation est recevable lorsqu’elle s’appuie sur ces indices."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règles à respecter. Premièrement, on répond au sujet posé et on reste dans les limites de l’extrait. Deuxièmement, toute idée importante doit être justifiée par un détail du texte : on peut reprendre un mot ou un groupe de mots entre guillemets, sans recopier de longues phrases. Troisièmement, on distingue ce que le texte dit clairement de ce que l’on comprend grâce aux indices. Quatrièmement, on ne confond pas le thème et le résumé : le thème indique le sujet général, tandis que le résumé raconte les faits dans leur ordre. Enfin, on distingue l’auteur, Camara Laye, du narrateur, la voix qui raconte l’histoire. Dans ce roman autobiographique, le narrateur raconte à la première personne une enfance inspirée de celle de l’auteur, mais les deux notions ne sont pas identiques."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Élément observé",
+    "Question à se poser",
+    "Ce qu’on peut relever"
+   ],
+   "lignes": [
+    [
+     "Le titre",
+     "De quoi le passage semble-t-il parler ?",
+     "Le lieu évoqué et son lien avec le père"
+    ],
+    [
+     "Les personnages",
+     "Qui agit ou qui est décrit ?",
+     "Le narrateur, son père, les autres personnes mentionnées"
+    ],
+    [
+     "Les mots et les actions",
+     "Quels détails reviennent ou sont importants ?",
+     "Le vocabulaire du lieu, du travail, des gestes ou des émotions"
+    ],
+    [
+     "La narration",
+     "Qui raconte et avec quels pronoms ?",
+     "Les marques de la première personne et le point de vue personnel"
+    ]
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode étape par étape",
+   "items": [
+    "Étape 1 : lire l’extrait une première fois pour comprendre la situation générale. Repérer le lieu, les personnes et ce qui se passe, sans s’arrêter à chaque mot.",
+    "Étape 2 : relire et annoter. Souligner les mots qui désignent la case, le père, ses activités et les réactions du narrateur. Entourer les pronoms comme je, me ou mon, s’ils apparaissent.",
+    "Étape 3 : identifier le thème et l’idée principale. Le thème est souvent formulé en quelques mots ; l’idée principale exprime ce que le passage nous apprend sur ce thème.",
+    "Étape 4 : choisir deux ou trois indices utiles. Pour chacun, demander ce qu’il montre et pourquoi il est important. Ne pas accumuler des détails sans les expliquer.",
+    "Étape 5 : organiser la réponse. Présenter l’idée, donner l’indice, puis expliquer le lien entre les deux. On peut employer : « Cela montre que… », « Ce détail souligne… » ou « Le narrateur fait comprendre que… ».",
+    "Étape 6 : relire sa réponse. Vérifier qu’elle est claire, qu’elle répond à la question et que chaque interprétation est justifiée par l’extrait."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1 — Comprendre le titre et proposer le thème. Le titre est « La case de mon père ». Le mot case annonce un lieu, tandis que mon établit un lien personnel entre le narrateur et son père. On peut donc proposer comme thème le lieu associé au père et aux souvenirs d’enfance du narrateur. Pour aller plus loin, on vérifie cette hypothèse dans le passage : on repère les mots qui décrivent la case et les détails qui la relient au père. Si le texte présente aussi cet espace comme un lieu de vie ou de travail, on peut expliquer que la case représente davantage qu’un bâtiment : elle donne accès au monde familial du narrateur. La conclusion doit rester prudente et s’appuyer sur les détails réellement présents dans l’extrait."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2 — Étudier le point de vue. Dans L'enfant noir, le narrateur raconte son enfance à la première personne. Pour l’établir dans l’extrait, on relève les pronoms de première personne et les marques de possession, par exemple je ou mon, si elles y figurent. Ces indices montrent que les événements sont présentés à travers une expérience personnelle. On peut alors écrire : « Le récit adopte un point de vue personnel, car le narrateur parle de son père et du lieu à partir de ses souvenirs. » Cette interprétation est justifiée par les pronoms relevés et par le sujet du passage. Il ne faut toutefois pas conclure que chaque détail est un souvenir exactement reproduit : un roman autobiographique reste une œuvre littéraire."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 3 — Expliquer le portrait du père. Le père de Camara Laye est présenté dans l’œuvre comme un forgeron. Si l’extrait mentionne sa forge, ses outils ou ses gestes, on relève ces éléments, puis on explique leur effet. Les mots du travail peuvent montrer que le père est habile et actif ; les réactions du narrateur peuvent faire comprendre l’importance qu’il lui accorde. Une réponse complète pourrait dire : « Les détails liés au travail du père le présentent comme un homme de métier ; les remarques du narrateur montrent que ce monde retient son attention. » Pour justifier cette réponse, l’élève doit citer un détail effectivement présent dans son extrait. Il peut rapprocher ce métier de ceux qu’il connaît au Burkina Faso, par exemple un artisan du quartier, mais sans prétendre que les traditions sont partout identiques."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Ne donne pas une opinion personnelle à la place d’une explication. Écrire « la case est belle » ou « le père est gentil » ne suffit pas : ces jugements doivent être appuyés par des indices, et le texte doit permettre de les formuler. Autre erreur : raconter tout l’extrait ligne après ligne. Pour éviter ces pièges, choisis une idée importante, relève un détail précis et explique ce qu’il révèle."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une bonne explication répond à une question sur le texte. Elle présente une idée claire, la justifie par un indice précis et explique le lien entre les deux. Pour l’extrait de Camara Laye, observe en particulier le titre, le lieu, le père et le regard du narrateur. Ne cite jamais un détail que tu n’as pas vérifié dans le passage."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse 2 est juste : expliquer un texte consiste à présenter une interprétation et à la justifier par des indices. Répéter ou résumer ne suffit pas.",
+   "question": "Que faut-il principalement faire dans une explication de texte ?",
+   "reponses": [
+    "Recopier les phrases les plus longues",
+    "Formuler une idée et la justifier avec des indices",
+    "Raconter toute l’histoire sans commentaire"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse 1 est juste : le titre associe un lieu, la case, au père du narrateur. Cette première hypothèse doit ensuite être vérifiée dans l’extrait.",
+   "question": "Que suggère d’abord le titre « La case de mon père » ?",
+   "reponses": [
+    "Un lieu lié au père et au narrateur",
+    "Une bataille racontée par plusieurs soldats",
+    "Une leçon sur les règles de grammaire"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse 3 est juste : une interprétation doit être soutenue par des éléments vérifiables du passage, comme des mots ou des actions.",
+   "question": "Quel indice peut aider à expliquer le portrait du père ?",
+   "reponses": [
+    "Une information inventée sur sa vie",
+    "L’avis d’un camarade qui n’a pas lu le texte",
+    "Les mots qui décrivent ses gestes ou son travail"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse 2 est juste : les marques de première personne indiquent que le récit est présenté à travers l’expérience du narrateur. Elles ne permettent pas de confondre simplement narrateur et auteur.",
+   "question": "Que peuvent montrer les pronoms de première personne dans l’extrait ?",
+   "reponses": [
+    "Que le texte ne contient aucun personnage",
+    "Que le récit adopte un point de vue personnel",
+    "Que le passage est forcément une pièce de théâtre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse 1 est juste : une opinion sans preuve ne constitue pas une explication. Il faut relever un indice du texte et dire ce qu’il montre.",
+   "question": "Quelle réponse faut-il éviter ?",
+   "reponses": [
+    "Le père est admirable, parce que je le trouve gentil.",
+    "Le narrateur parle de son père à partir de ses souvenirs.",
+    "Les mots désignant le travail renseignent sur l’activité du père."
+   ]
+  }
+ ]
+}

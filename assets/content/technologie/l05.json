@@ -1,0 +1,206 @@
+{
+ "id": "technologie-6e-05",
+ "matiere": "Technologie",
+ "partie": "Les matériaux",
+ "chapitre": "Les matériaux",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les propriétés des matériaux et leur choix",
+ "duree_min": 55,
+ "objectifs": [
+  "Distinguer les objets techniques des matériaux qui les composent.",
+  "Identifier des propriétés mécaniques, physiques et liées aux conditions d’utilisation.",
+  "Analyser des objets courants à partir de leurs parties et de leurs fonctions.",
+  "Choisir et justifier un matériau en tenant compte des contraintes et des ressources disponibles."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les propriétés des matériaux et leur choix"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Les matériaux. Niveau : 6ème. Dans cette leçon, nous allons apprendre à reconnaître les matériaux qui composent des objets courants, à décrire leurs propriétés et à choisir un matériau adapté à un besoin. À la maison, à l’école, au marché ou dans un atelier, nous utilisons chaque jour des objets fabriqués avec un ou plusieurs matériaux."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Distinguer un objet technique du matériau qui le compose.",
+    "Décrire quelques propriétés utiles des matériaux.",
+    "Relier une propriété à l’usage d’une partie d’objet.",
+    "Suivre une méthode simple pour justifier le choix d’un matériau."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un matériau est une matière que l’on utilise pour fabriquer un objet ou une partie d’un objet. Le métal, le bois, le plastique, le verre, le caoutchouc et le tissu sont des exemples de matériaux. Un objet technique est fabriqué pour répondre à un besoin : se déplacer, moudre des céréales, s’éclairer ou communiquer. Il peut être composé de plusieurs matériaux, car toutes ses parties n’ont pas le même rôle. Par exemple, un vélo est un objet ; son cadre peut être en acier ou en aluminium, ses poignées en caoutchouc et certains éléments en plastique. Il ne faut donc pas confondre l’objet entier et la matière utilisée pour le fabriquer."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement : reconnaître et décrire les propriétés"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les propriétés sont les caractéristiques d’un matériau. Elles permettent de prévoir son comportement lorsqu’il est utilisé. Pour étudier un matériau, on observe une petite pièce ou un échantillon et on se pose des questions précises : est-il dur ou souple ? supporte-t-il une charge ? laisse-t-il passer l’eau ? conduit-il la chaleur ou l’électricité ? Une propriété n’est intéressante que par rapport à l’usage attendu. Un matériau peut convenir à une partie d’objet et ne pas convenir à une autre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les propriétés mécaniques concernent le comportement sous l’action d’une force. La résistance indique si le matériau peut supporter un effort sans se casser ou se déformer excessivement. La dureté correspond à la difficulté à rayer ou à enfoncer sa surface. La souplesse permet à une pièce de se courber ; l’élasticité lui permet de reprendre sa forme après une déformation limitée. La fragilité signifie qu’un matériau peut casser brusquement. Le cadre d’un vélo ou d’une moto doit être résistant, car il supporte le conducteur et les chocs de la route. Les pneus doivent être souples et adhérer au sol. Une pièce trop fragile pourrait se briser pendant l’utilisation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les propriétés physiques concernent notamment la masse, l’aspect et le passage de la chaleur, de la lumière ou de l’électricité. Un matériau léger facilite le déplacement d’un objet, mais il doit aussi être assez solide. Le verre laisse passer la lumière, tandis qu’un métal opaque la bloque. Le caoutchouc conduit peu l’électricité et sert souvent à isoler ou à protéger. Certains métaux conduisent bien l’électricité et la chaleur. Une lampe solaire comporte une partie qui reçoit la lumière et des éléments électriques : il faut donc des matériaux adaptés à chacune de ces fonctions. Le boîtier protège les composants, alors que la face du panneau doit laisser parvenir la lumière à sa surface."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "D’autres propriétés sont importantes dans les conditions de vie au Burkina Faso. Un matériau peut résister plus ou moins bien à l’eau, à la poussière, à la chaleur ou à la corrosion. La corrosion est la détérioration progressive de certains métaux au contact de l’humidité et de l’air. Une charrette utilisée sur des pistes doit avoir une structure solide et des roues adaptées aux chemins. Un moulin à mil doit comporter des pièces assez résistantes pour supporter les efforts répétés et faciles à nettoyer. Le coût, la disponibilité au marché ou chez les artisans, la facilité de réparation et la durée d’utilisation comptent également. Un matériau très performant mais introuvable ou trop coûteux n’est pas toujours le meilleur choix."
+  },
+  {
+   "type": "tableau",
+   "texte": "Exemples de liens entre l’objet, le matériau et son usage.",
+   "entetes": [
+    "Objet courant",
+    "Partie et matériau possible",
+    "Propriété recherchée"
+   ],
+   "lignes": [
+    [
+     "Vélo",
+     "Cadre en acier ou en aluminium",
+     "Résistance ; masse adaptée"
+    ],
+    [
+     "Moto",
+     "Cadre métallique, pneus en caoutchouc",
+     "Solidité ; adhérence au sol"
+    ],
+    [
+     "Moulin à mil",
+     "Pièces de broyage en métal",
+     "Dureté et résistance à l’usure"
+    ],
+    [
+     "Lampe solaire",
+     "Boîtier en plastique, panneau protégé",
+     "Protection ; passage de la lumière"
+    ],
+    [
+     "Téléphone",
+     "Boîtier en plastique ou métal, écran en verre",
+     "Protection ; surface transparente et dure"
+    ],
+    [
+     "Charrette",
+     "Structure métallique ou en bois, roues adaptées",
+     "Résistance à la charge et aux pistes"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse et de choix"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour choisir un matériau, on ne commence pas par dire qu’un matériau est toujours meilleur qu’un autre. On suit une démarche. Premièrement, on précise le besoin et la partie à fabriquer ou à réparer. Deuxièmement, on décrit les contraintes : charge à supporter, contact avec l’eau, chaleur, chocs, poids, prix et possibilité d’entretien. Troisièmement, on propose plusieurs matériaux disponibles. Quatrièmement, on compare leurs propriétés par rapport aux contraintes. Enfin, on choisit et on justifie la décision avec des faits."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Nommer le besoin et la partie concernée.",
+    "Lister les contraintes de l’usage et les conditions du lieu.",
+    "Repérer les matériaux possibles et disponibles.",
+    "Comparer les propriétés utiles, le coût et la réparation.",
+    "Choisir le matériau le plus adapté et expliquer pourquoi."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : pour réparer le support d’une charrette qui transporte des sacs de mil, il faut d’abord connaître la charge et observer les chemins parcourus. Le support doit résister au poids et aux secousses. On peut comparer une pièce en bois disponible localement et une pièce métallique. Le choix dépendra de leur solidité, de leur état, du prix et de la possibilité de réparer la charrette avec les outils de l’atelier. On ne choisira pas seulement le matériau qui paraît le plus solide : il faut aussi considérer son coût et son entretien. Pour une lampe solaire, au contraire, le panneau doit recevoir la lumière ; il ne faut pas le recouvrir d’un matériau opaque."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine un schéma lu de gauche à droite. À gauche, dessine le besoin : transporter des personnes avec un vélo. Une flèche mène à la partie étudiée : le cadre. Une deuxième flèche mène aux contraintes : porter le conducteur, résister aux chocs et rester maniable. Puis dessine deux cases contenant les matériaux possibles, par exemple l’acier et l’aluminium. Dans chaque case, note les propriétés utiles et une limite. À droite, dessine la décision accompagnée d’une justification. Le schéma montre que le choix résulte d’une comparaison entre le besoin, les contraintes et les propriétés ; il ne dépend pas seulement de l’apparence."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité pendant l’observation"
+  },
+  {
+   "type": "attention",
+   "texte": "On observe les objets sans les démonter si l’enseignant ne l’a pas autorisé. Il ne faut pas tester la résistance en frappant violemment, en cassant ou en brûlant un matériau. Les essais de rayure ou de flexion se font seulement sur des échantillons prévus, avec l’accord de l’enseignant et sans diriger une pièce vers une personne. Les bords de tôle, les éclats de verre et les outils peuvent couper : on les manipule avec prudence et on signale toute pièce cassée. Pour une lampe solaire ou un téléphone, on ne touche pas aux fils dénudés et on n’ouvre pas la batterie. On se lave les mains après une activité et on range les outils."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire qu’un matériau est adapté à tous les usages parce qu’il est dur ou solide. Or la dureté ne signifie pas forcément qu’il est léger, facile à réparer ou résistant à la corrosion. Le verre d’un écran est transparent et dur, mais il peut se casser lors d’un choc. Le caoutchouc d’un pneu est moins dur qu’un métal, mais il est souple et adhère à la route. Il faut donc toujours relier une propriété à la fonction de la pièce et aux conditions réelles d’utilisation."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un matériau sert à fabriquer tout ou partie d’un objet. Ses propriétés peuvent être mécaniques, physiques ou liées à sa résistance aux conditions extérieures. Le choix dépend du besoin, des contraintes, des matériaux disponibles, du coût et de la réparation. On justifie un choix en expliquant quelles propriétés répondent à l’usage prévu."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réponse 2 est correcte. Le vélo est l’objet technique ; l’acier ou l’aluminium peut être le matériau de son cadre. Un objet peut réunir plusieurs matériaux.",
+   "question": "Quelle phrase distingue correctement l’objet et le matériau ?",
+   "reponses": [
+    "Le métal est l’objet et le vélo est une propriété.",
+    "Le vélo est un objet et l’acier peut être un matériau de son cadre.",
+    "Le caoutchouc est un objet technique complet."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse 1 est correcte. Le cadre porte le conducteur et subit des efforts ; il doit donc être résistant. Le choix final dépend aussi du poids, du coût et de la disponibilité.",
+   "question": "Quelle propriété est particulièrement importante pour le cadre d’un vélo ?",
+   "reponses": [
+    "La résistance aux efforts.",
+    "La transparence.",
+    "La capacité à laisser passer l’eau."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse 3 est correcte. La face qui reçoit la lumière doit la laisser parvenir au panneau. Un matériau opaque empêcherait ou réduirait cette réception.",
+   "question": "Pourquoi la partie exposée au soleil d’une lampe solaire doit-elle laisser passer la lumière ?",
+   "reponses": [
+    "Pour rendre le boîtier plus lourd.",
+    "Pour empêcher la lampe de recevoir la lumière.",
+    "Pour permettre au panneau de recevoir la lumière."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse 2 est correcte. La corrosion est une détérioration qui peut toucher certains métaux au contact de l’humidité et de l’air. Il faut considérer cette contrainte pour un objet utilisé dehors.",
+   "question": "Que signifie le mot corrosion ?",
+   "reponses": [
+    "La capacité d’un matériau à devenir transparent.",
+    "La détérioration progressive de certains métaux.",
+    "La facilité avec laquelle un matériau se plie sans reprendre sa forme."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse 1 est correcte. On commence par préciser le besoin et la partie concernée. Ensuite, on relève les contraintes et on compare les matériaux possibles avant de justifier son choix.",
+   "question": "Quelle est la première étape de la méthode de choix ?",
+   "reponses": [
+    "Préciser le besoin et la partie à fabriquer ou à réparer.",
+    "Choisir le matériau le plus cher.",
+    "Casser un échantillon pour voir ce qui se passe."
+   ]
+  }
+ ]
+}

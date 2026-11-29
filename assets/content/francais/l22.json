@@ -1,0 +1,128 @@
+{
+ "id": "francais-6e-22",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La transformation passive",
+ "duree_min": 12,
+ "objectifs": [
+  "Distinguer le sujet, le verbe et le COD dans une phrase active.",
+  "Reconnaître les phrases qui peuvent être transformées à la voix passive.",
+  "Appliquer les étapes de transformation en conservant le temps du verbe.",
+  "Accorder correctement le participe passé avec le sujet de la phrase passive."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La transformation passive"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Grammaire.\nDans une phrase, on peut présenter d’abord la personne ou la chose qui fait l’action, ou mettre en avant la personne ou la chose qui reçoit cette action. La transformation passive permet de passer d’une présentation à l’autre sans changer le sens principal de la phrase. On l’emploie, par exemple, pour parler d’un travail réalisé dans une cour d’école, d’une récolte ou d’une activité au marché."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une phrase active, le sujet fait généralement l’action exprimée par le verbe : Les élèves nettoient la classe. Les élèves est le sujet et fait l’action de nettoyer. La classe reçoit cette action : c’est le complément d’objet direct, ou COD. Dans la phrase passive, le COD de la phrase active devient le sujet : La classe est nettoyée par les élèves. Le sens reste le même, mais l’attention est d’abord portée sur la classe."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à connaître",
+   "items": [
+    "On ne transforme au passif que les phrases dont le verbe est construit avec un COD, sans préposition. Pour trouver le COD, on pose la question qui ? ou quoi ? après le verbe : Les élèves nettoient quoi ? La classe. La réponse est le COD.",
+    "Le COD de la phrase active devient le sujet de la phrase passive. Il commande l’accord du participe passé : La cour est nettoyée ; Les murs sont nettoyés.",
+    "Le verbe de la phrase passive se forme avec le verbe être conjugué au même temps que le verbe actif, suivi du participe passé du verbe principal : nettoient devient est nettoyée ; nettoyaient devient était nettoyée.",
+    "Le sujet de la phrase active peut devenir un complément d’agent, généralement introduit par par : par les élèves, par le cultivateur, par la vendeuse. On peut ne pas exprimer ce complément si l’on ignore qui fait l’action ou si cela n’est pas important."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Phrase active : sujet + verbe + COD. Phrase passive : sujet (ancien COD) + être au même temps + participe passé accordé + complément d’agent éventuel. Le temps ne change pas : au présent, Awa vend les tomates devient Les tomates sont vendues par Awa ; à l’imparfait, Les élèves ramassaient les papiers devient Les papiers étaient ramassés par les élèves."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode en six étapes",
+   "items": [
+    "Lire la phrase active et repérer son sujet ainsi que son verbe.",
+    "Chercher le COD en posant la question qui ? ou quoi ? après le verbe. S’il n’y a pas de COD, on ne peut pas faire cette transformation.",
+    "Placer le COD au début de la phrase passive : il devient le nouveau sujet.",
+    "Conjuguer être au temps et à la personne qui conviennent avec ce nouveau sujet.",
+    "Mettre le verbe principal au participe passé et l’accorder avec le nouveau sujet.",
+    "Ajouter, si on le souhaite, l’ancien sujet après par. Relire la phrase pour vérifier que l’action et le temps sont conservés."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : Awa vend des mangues au marché. Le sujet est Awa et le verbe vend est au présent. On demande : Awa vend quoi ? Des mangues est le COD. On place ce COD en tête : Des mangues. On conjugue être au présent avec ce sujet pluriel : sont. Le participe passé vendu s’accorde au féminin pluriel avec mangues : vendues. On ajoute l’ancien sujet avec par. Phrase passive : Des mangues sont vendues par Awa au marché. Le groupe au marché indique le lieu ; il ne devient pas sujet et reste dans la phrase."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Les élèves nettoyaient la cour de l’école. Les élèves est le sujet ; nettoyaient est à l’imparfait. La question Les élèves nettoyaient quoi ? donne la cour de l’école comme COD. Ce groupe devient le sujet passif. Il est féminin singulier : on écrit était, puis nettoyée avec un e final. La phrase obtenue est : La cour de l’école était nettoyée par les élèves. Le verbe être est bien à l’imparfait, comme le verbe de la phrase de départ."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Le comité a distribué des cahiers. Le sujet est le comité et le verbe a distribué est au passé composé. Le comité a distribué quoi ? Des cahiers : c’est le COD, masculin pluriel. Ce COD devient le sujet. Pour garder le passé composé, on conjugue être à ce temps : ont été. Le participe distribué s’accorde avec cahiers et prend s. Phrase passive : Des cahiers ont été distribués par le comité. On conserve ainsi le temps de l’action et le sens de la phrase."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention au piège de l’accord : il ne faut pas accorder le participe passé avec le complément d’agent. Dans La cour est nettoyée par les élèves, nettoyée s’accorde avec cour, sujet féminin singulier, et non avec élèves. De même, dans Les cahiers sont distribués par le comité, distribués s’accorde avec cahiers. Une autre erreur fréquente consiste à changer le temps : Awa préparera le tô ne devient pas Le tô est préparé par Awa, mais Le tô sera préparé par Awa. Enfin, un verbe sans COD, comme dormir dans Le bébé dort, ne permet pas cette transformation."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Pour passer de l’actif au passif, le COD devient sujet. Le verbe se construit avec être au même temps que le verbe actif et le participe passé s’accorde avec le nouveau sujet. L’ancien sujet devient souvent un complément introduit par par. Il faut d’abord vérifier qu’il existe un COD."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est Les tomates sont vendues par Awa au marché. Des tomates, COD de vend, devient sujet ; être est au présent et vendues s’accorde au féminin pluriel avec tomates. Le groupe au marché reste inchangé.",
+   "question": "Transforme à la voix passive : Awa vend des tomates au marché.",
+   "reponses": [
+    "Awa est vendue par les tomates au marché.",
+    "Des tomates sont vendues par Awa au marché.",
+    "Des tomates étaient vendues par Awa au marché."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est Le portail sera fermé par le gardien. Le verbe fermera est au futur ; être doit donc être au futur : sera. Portail est masculin singulier, d’où fermé. La réponse avec est change le temps.",
+   "question": "Transforme à la voix passive : Le gardien fermera le portail.",
+   "reponses": [
+    "Le portail sera fermé par le gardien.",
+    "Le portail est fermé par le gardien.",
+    "Le gardien sera fermé par le portail."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est Les élèves ont porté des sacs. Dans la phrase donnée, sacs est le sujet passif et les élèves le complément d’agent. À l’actif, les élèves redeviennent sujet et ont porté reste au passé composé ; des sacs est le COD.",
+   "question": "Quelle phrase active correspond à Des sacs ont été portés par les élèves ?",
+   "reponses": [
+    "Les sacs ont porté les élèves.",
+    "Les élèves sont portés par des sacs.",
+    "Les élèves ont porté des sacs."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est Le bébé dort. Le verbe dormir n’a pas de COD dans cette phrase : on ne peut pas demander le bébé dort quoi ? Les autres phrases ont un COD, qui peut devenir le sujet de la phrase passive.",
+   "question": "Quelle phrase ne peut pas être transformée à la voix passive ?",
+   "reponses": [
+    "Le cultivateur récolte le mil.",
+    "Le bébé dort.",
+    "Les vendeuses emballent les légumes."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est Les filles ont été récompensées par la directrice. Filles est le nouveau sujet, féminin pluriel : récompensées prend donc e et s. Le participe passé ne s’accorde pas avec directrice, qui est le complément d’agent.",
+   "question": "Choisis la transformation passive correcte : La directrice a récompensé les filles.",
+   "reponses": [
+    "Les filles ont été récompensé par la directrice.",
+    "La directrice a été récompensée par les filles.",
+    "Les filles ont été récompensées par la directrice."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "francais-6e-11",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Discours direct et discours indirect",
+ "duree_min": 10,
+ "objectifs": [
+  "Distinguer le discours direct du discours indirect.",
+  "Choisir la liaison adaptée à une déclaration, une question ou un ordre.",
+  "Transformer les pronoms, les temps et certains indicateurs de temps ou de lieu.",
+  "Appliquer une méthode pour rapporter correctement des paroles."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Discours direct et discours indirect"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Grammaire. Dans la vie quotidienne, nous rapportons souvent les paroles d’une personne : les conseils d’un parent, les consignes d’un enseignant ou les paroles d’un commerçant au marché. En français, on peut rapporter ces paroles de deux façons : au discours direct ou au discours indirect. Il faut savoir les reconnaître et passer correctement de l’un à l’autre."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définitions et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le discours direct rapporte les paroles telles qu’elles ont été prononcées. Elles sont généralement annoncées par un verbe de parole, comme dire, demander, répondre, annoncer ou conseiller. On les sépare du reste de la phrase par deux-points et on les encadre de guillemets. Dans un dialogue, un tiret peut signaler le changement de locuteur."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le discours indirect rapporte les paroles sans les reproduire exactement. Elles sont intégrées à la phrase du narrateur. On enlève les guillemets et les deux-points ; on emploie souvent un mot de liaison comme que ou si. Les pronoms et parfois les temps des verbes changent pour que la phrase reste correcte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de reconnaissance : « Le maître dit : “Sortez vos cahiers.” » est au discours direct. « Le maître demande aux élèves de sortir leurs cahiers. » est au discours indirect."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Règles de transformation"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour transformer du discours direct en discours indirect, on respecte les règles suivantes."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour une phrase déclarative, on introduit généralement les paroles par que, qui devient qu’ devant une voyelle : « Je suis prêt », dit Adama. → Adama dit qu’il est prêt.",
+    "On adapte les pronoms personnels et les déterminants possessifs à la situation. Je peut devenir il ou elle ; mon peut devenir son ou sa. Le changement dépend de la personne qui parle et de celle qui rapporte les paroles.",
+    "Pour une question à laquelle on répond par oui ou non, on emploie si : « Tu viens ? », demande Awa. → Awa demande si je viens. On supprime est-ce que et on ne garde pas l’ordre interrogatif.",
+    "Pour une question qui contient un mot interrogatif, comme où, quand, pourquoi ou comment, on conserve ce mot : « Où vas-tu ? », demande le père. → Le père demande où je vais.",
+    "Pour un ordre ou un conseil, on emploie souvent de + infinitif. À la forme négative, on écrit de ne pas + infinitif : « Ne courez pas ! » → Il leur demande de ne pas courir.",
+    "Si le verbe qui annonce les paroles est au présent, le temps du verbe rapporté ne change généralement pas. S’il est au passé, certains temps changent."
+   ]
+  },
+  {
+   "type": "tableau",
+   "texte": "Correspondances fréquentes des temps",
+   "entetes": [
+    "Temps dans les paroles directes",
+    "Après un verbe introducteur au passé"
+   ],
+   "lignes": [
+    [
+     "Présent",
+     "Imparfait"
+    ],
+    [
+     "Passé composé",
+     "Plus-que-parfait"
+    ],
+    [
+     "Futur simple",
+     "Conditionnel présent"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces changements sont nécessaires lorsque le récit est situé dans le passé. Les mots qui indiquent le temps ou le lieu peuvent aussi changer si le point de vue se déplace : aujourd’hui peut devenir ce jour-là, demain peut devenir le lendemain, et ici peut devenir là."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Méthode étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère le verbe qui introduit les paroles et observe son temps : dit est au présent ; a dit est au passé.",
+    "Lis les paroles et détermine leur type : déclaration, question ou ordre.",
+    "Choisis le mot de liaison adapté : que pour une déclaration, si pour une question sans mot interrogatif ; conserve où, pourquoi, quand ou comment dans les autres questions.",
+    "Remplace les pronoms et les déterminants possessifs en te demandant qui parle et de qui l’on parle.",
+    "Fais les changements de temps nécessaires, puis enlève les guillemets et vérifie la ponctuation et l’ordre des mots."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "4. Exemples entièrement traités"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : Mariam dit : « Je prépare le tô avec ma mère. » Le verbe introducteur dit est au présent : le temps reste donc le présent. Mariam est la personne qui parle ; dans le récit, elle devient elle. Le déterminant ma devient sa, car il désigne la mère de Mariam. On retire les deux-points et les guillemets et on ajoute que : Mariam dit qu’elle prépare le tô avec sa mère. La phrase rapportée est maintenant intégrée à la phrase principale."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : Le maître a demandé à Issa : « As-tu fini l’exercice ? » C’est une question à laquelle on peut répondre par oui ou par non : on emploie si. Le maître s’adresse à Issa, donc tu devient il. Le verbe a fini est au passé composé ; comme le verbe introducteur a demandé est au passé, il devient avait fini, au plus-que-parfait. On enlève les guillemets et le point d’interrogation de la question rapportée : Le maître a demandé à Issa s’il avait fini l’exercice."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : Le père a annoncé à ses enfants : « Nous irons à Bobo demain. » Le verbe introducteur a annoncé est au passé. Le futur irons devient donc le conditionnel iraient. Le père et ses enfants sont désignés par ils dans le récit ; demain devient le lendemain si le récit est raconté après le jour de l’annonce. La phrase obtenue est : Le père a annoncé à ses enfants qu’ils iraient à Bobo le lendemain. On utilise que parce qu’il s’agit d’une déclaration."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Piège fréquent"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne confonds pas si et que dans les questions. On écrit : « Est-ce que le car part ? » → Elle demande si le car part. Il ne faut pas écrire « Elle demande que le car part » ni conserver est-ce que. Pense aussi à la personne qui parle : je ne devient pas toujours il ; il peut devenir elle, selon le locuteur."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le discours direct reproduit les paroles exactes et utilise généralement les deux-points et les guillemets. Le discours indirect intègre les paroles dans une phrase. Pour le transformer, choisis la bonne liaison, adapte les pronoms, puis change les temps si le verbe introducteur est au passé. Une question indirecte n’a pas de point d’interrogation à l’intérieur de la phrase."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La phrase rapportée est une déclaration, donc on emploie que. Comme le verbe introducteur dit est au présent, le temps ne change pas. Je désigne Aïcha et devient elle : Aïcha dit qu’elle est au marché.",
+   "question": "Mets au discours indirect : « Je suis au marché », dit Aïcha.",
+   "reponses": [
+    "Aïcha dit si elle était au marché.",
+    "Aïcha dit qu’elle est au marché.",
+    "Aïcha dit : elle est au marché."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "C’est une question sans mot interrogatif : on choisit si. Le verbe introducteur a demandé est au passé. Le présent viens devient l’imparfait venait. Tu désigne Moussa, donc il faut écrire il : Le père a demandé à Moussa s’il venait.",
+   "question": "Mets au discours indirect : Le père a demandé à Moussa : « Est-ce que tu viens ? »",
+   "reponses": [
+    "Le père a demandé à Moussa que tu viens.",
+    "Le père a demandé à Moussa s’il venait.",
+    "Le père a demandé à Moussa : est-ce qu’il venait ?"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La question contient le mot interrogatif où, qu’on conserve. On enlève l’inversion vas-tu et on adapte tu en je, si le narrateur est Issa. Le verbe introducteur est au présent : Le maître demande où je vais.",
+   "question": "Issa rapporte les paroles du maître. Quelle phrase est correcte ? Le maître demande : « Où vas-tu, Issa ? »",
+   "reponses": [
+    "Le maître demande à Issa où il va.",
+    "Le maître demande à Issa si où il va.",
+    "Le maître demande à Issa que où va-t-il."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour rapporter un ordre, on emploie demander à quelqu’un de suivi de l’infinitif. À la forme négative, on écrit de ne pas toucher. La phrase correcte est : La vendeuse demande aux enfants de ne pas toucher aux mangues.",
+   "question": "Mets au discours indirect : La vendeuse dit aux enfants : « Ne touchez pas aux mangues ! »",
+   "reponses": [
+    "La vendeuse dit aux enfants qu’ils ne touchent pas aux mangues.",
+    "La vendeuse demande aux enfants si ne touchez pas aux mangues.",
+    "La vendeuse demande aux enfants de ne pas toucher aux mangues."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le verbe introducteur a annoncé est au passé : le futur irons devient le conditionnel iraient. Nous désigne le père et ses enfants ; dans le récit, ils devient ils. Demain devient le lendemain si l’annonce est rapportée plus tard. On emploie que pour la déclaration.",
+   "question": "Mets au discours indirect : Le père a annoncé : « Nous irons à Bobo demain. »",
+   "reponses": [
+    "Le père a annoncé qu’ils iront à Bobo demain.",
+    "Le père a annoncé qu’ils iraient à Bobo le lendemain.",
+    "Le père a annoncé s’ils iraient à Bobo le lendemain."
+   ]
+  }
+ ]
+}

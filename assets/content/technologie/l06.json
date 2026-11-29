@@ -1,0 +1,213 @@
+{
+ "id": "technologie-6e-06",
+ "matiere": "Technologie",
+ "partie": "Les énergies",
+ "chapitre": "Les énergies",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les sources et les formes d'énergie",
+ "duree_min": 45,
+ "objectifs": [
+  "Distinguer une source d’énergie d’une forme d’énergie.",
+  "Reconnaître les principales formes d’énergie dans des objets courants.",
+  "Décrire les transformations d’énergie dans un vélo, une moto, un moulin, une lampe solaire, un téléphone ou une charrette.",
+  "Appliquer une méthode simple d’analyse et respecter les règles de sécurité liées à l’énergie."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les énergies"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’énergie est ce qui permet à un objet ou à un être vivant de produire un mouvement, de la lumière, de la chaleur ou un autre changement. Elle n’est pas toujours visible, mais on peut observer ses effets. Par exemple, une lampe éclaire, une moto se déplace et un moulin à mil écrase les grains grâce à de l’énergie. Une source d’énergie est ce qui fournit l’énergie utilisée : le Soleil, les aliments, le vent, un carburant ou une pile. Une forme d’énergie désigne la manière dont cette énergie se manifeste : mouvement, chaleur, lumière, électricité ou énergie stockée dans une substance. Il faut donc distinguer la provenance de l’énergie et la forme qu’elle prend dans l’objet."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Les sources d’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les objets ont besoin d’une source d’énergie pour fonctionner. Les êtres humains et les animaux tirent de l’énergie des aliments. Le cycliste utilise l’énergie de son corps pour faire avancer son vélo ; un âne peut tirer une charrette. Le Soleil est une source importante et renouvelable : ses rayons peuvent chauffer un objet ou être captés par un panneau solaire. Le vent et l’eau en mouvement peuvent également fournir de l’énergie lorsqu’on dispose d’équipements adaptés. Les combustibles, comme l’essence ou le bois, contiennent de l’énergie qui peut être libérée, notamment par combustion. Les piles et les batteries alimentent des appareils ; elles stockent de l’énergie et la fournissent sous forme électrique. Certaines sources se renouvellent naturellement à l’échelle humaine, comme le Soleil et le vent. Les carburants fossiles, eux, existent en quantité limitée et leur combustion pollue l’air."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Sources renouvelables : Soleil, vent, eau en mouvement et énergie fournie par les aliments.",
+    "Sources non renouvelables : pétrole utilisé pour fabriquer l’essence, gaz et charbon.",
+    "Sources stockées dans des dispositifs : piles et batteries, qui doivent être rechargées ou remplacées."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les formes d’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un même objet peut utiliser plusieurs formes d’énergie, successivement ou en même temps. L’énergie mécanique est liée au mouvement ou à la position d’un objet : une roue qui tourne en est un exemple. L’énergie thermique se manifeste par la chaleur, comme celle produite par un moteur qui fonctionne. L’énergie lumineuse est transportée par la lumière, par exemple celle d’une lampe solaire. L’énergie électrique circule dans les fils et alimente de nombreux appareils. L’énergie chimique est stockée dans les aliments, l’essence ou une batterie. Ces mots servent à décrire ce que l’énergie fait ou la façon dont elle se présente, et non nécessairement sa source d’origine."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Objet courant",
+    "Source d’énergie",
+    "Forme utile observée"
+   ],
+   "lignes": [
+    [
+     "Vélo",
+     "Énergie du cycliste, issue des aliments",
+     "Mouvement des pédales et des roues"
+    ],
+    [
+     "Moto",
+     "Essence",
+     "Mouvement du moteur et chaleur"
+    ],
+    [
+     "Moulin à mil",
+     "Électricité, carburant ou effort humain selon le modèle",
+     "Rotation des meules"
+    ],
+    [
+     "Lampe solaire",
+     "Soleil, puis batterie intégrée",
+     "Électricité et lumière"
+    ],
+    [
+     "Téléphone",
+     "Batterie rechargée",
+     "Électricité, lumière et son"
+    ],
+    [
+     "Charrette",
+     "Effort humain ou animal",
+     "Mouvement de la charrette"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une lampe solaire, le panneau reçoit la lumière du Soleil et la transforme en électricité. La batterie conserve de l’énergie pour une utilisation ultérieure. Quand on allume la lampe, l’électricité alimente la diode, qui produit de la lumière et un peu de chaleur. Pour le téléphone, la batterie fournit aussi de l’électricité, mais cette batterie a généralement été rechargée à partir d’une prise ou d’un dispositif solaire. Le moulin à mil peut fonctionner avec un moteur électrique ou à carburant ; un moulin manuel utilise l’effort de la personne. Il faut observer le modèle réel avant de répondre."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Les transformations d’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un objet, l’énergie change souvent de forme. Le vélo ne crée pas l’énergie : le cycliste transforme l’énergie des aliments en mouvement musculaire, puis les pédales entraînent les roues. La moto transforme l’énergie chimique de l’essence en mouvement, mais une partie devient aussi chaleur et bruit. Une transformation utile permet d’obtenir l’effet recherché ; les autres effets, comme l’échauffement du moteur, sont des pertes pour l’usage principal. L’énergie ne disparaît pas simplement : elle se transforme et se disperse souvent dans l’environnement, notamment sous forme de chaleur."
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imaginez des cases reliées par des flèches de gauche à droite. Pour la lampe solaire, écrivez dans la première case « Soleil : lumière », puis une flèche vers « panneau : électricité », puis une flèche vers « batterie : énergie stockée », et enfin vers « lampe allumée : lumière et chaleur ». Pour le vélo, inscrivez « aliments », puis « muscles », puis « pédales et chaîne », puis « roues en mouvement ». Les flèches indiquent le trajet et les transformations de l’énergie ; elles ne représentent pas forcément un fil électrique. On peut ajouter à côté les effets secondaires, par exemple la chaleur du moteur d’une moto."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode pour analyser un objet technique"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Nommer l’objet et préciser sa fonction : que doit-il faire ? Une lampe doit éclairer ; un moulin doit écraser les grains.",
+    "Repérer la source d’énergie : observer s’il utilise une personne, un animal, le Soleil, une batterie, un moteur à carburant ou une prise électrique.",
+    "Décrire l’effet observable : l’objet se déplace-t-il, tourne-t-il, chauffe-t-il, éclaire-t-il ou produit-il un son ?",
+    "Relier les étapes dans l’ordre : source, transformations et résultat utile. Dire aussi si une partie de l’énergie chauffe ou fait du bruit.",
+    "Vérifier ses observations sans démonter l’objet. Si plusieurs modèles existent, préciser celui que l’on étudie."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple d’application : pour une charrette tirée par un âne, la fonction est de transporter une charge. La source est l’énergie du corps de l’animal, obtenue grâce aux aliments. L’effort des muscles tire les brancards et met les roues en mouvement. Pour une charrette poussée par une personne, la chaîne est comparable, mais c’est l’énergie du corps de la personne qui est utilisée. Cette analyse évite de confondre l’objet qui reçoit l’énergie avec la source qui la fournit."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Sécurité et bon usage"
+  },
+  {
+   "type": "attention",
+   "texte": "L’énergie est utile, mais certains usages présentent des dangers. Une moto et un moulin motorisé comportent des pièces chaudes ou en rotation : ne pas les toucher pendant le fonctionnement et garder les vêtements, les mains et les cheveux éloignés des parties mobiles. L’essence et le bois doivent rester loin des flammes, et un carburant ne doit jamais être versé près d’un moteur chaud. Avec l’électricité, ne jamais manipuler une prise ou un fil avec les mains mouillées ni utiliser un câble abîmé. Ne pas ouvrir une batterie de téléphone ou de lampe solaire et ne pas la jeter au feu : elle peut brûler ou fuir. Pour entretenir un équipement, demander l’aide d’un adulte et suivre les consignes du fabricant. Économiser l’énergie, éteindre les lampes inutilisées et privilégier le Soleil quand c’est possible sont aussi de bonnes habitudes."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne pas confondre source et forme d’énergie. Dire « la lumière » comme source d’une lampe solaire n’explique pas toute la chaîne : le Soleil est la source initiale, la lumière est une forme reçue par le panneau, puis l’énergie devient électrique et est stockée dans la batterie. De même, une batterie n’est pas une forme d’énergie : c’est un dispositif qui stocke de l’énergie chimique et fournit de l’électricité. Autre erreur : croire que tout moulin à mil fonctionne de la même façon. Il faut toujours identifier son mode de fonctionnement."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "items": [
+    "Une source fournit l’énergie ; une forme décrit comment elle se manifeste.",
+    "Mouvement, chaleur, lumière, électricité et énergie chimique sont des formes que l’on peut observer ou identifier.",
+    "Un objet transforme souvent l’énergie pour accomplir sa fonction ; il peut aussi produire de la chaleur ou du bruit.",
+    "Pour analyser un objet, suivre le trajet de l’énergie depuis sa source jusqu’à l’effet utile et respecter les règles de sécurité."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le Soleil est la source initiale. La lumière est une forme d’énergie que le panneau reçoit avant de la convertir en électricité.",
+   "question": "Pour une lampe solaire, quelle proposition désigne la source initiale d’énergie ?",
+   "reponses": [
+    "La diode de la lampe",
+    "Le Soleil",
+    "La lumière produite par la lampe"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le cycliste utilise l’énergie de son corps, obtenue grâce aux aliments. Ses muscles transmettent ensuite l’effort aux pédales et aux roues.",
+   "question": "Quelle source d’énergie permet au cycliste de faire avancer son vélo ?",
+   "reponses": [
+    "L’énergie de son corps, issue des aliments",
+    "L’essence",
+    "La batterie du vélo"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans un moulin manuel, la personne fournit l’effort. Le mouvement de rotation des meules est la forme utile observée.",
+   "question": "Dans un moulin à mil manuel, quelle forme d’énergie permet directement aux meules de tourner ?",
+   "reponses": [
+    "La lumière solaire",
+    "L’énergie électrique d’une prise",
+    "L’énergie mécanique produite par l’effort humain"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La moto transforme l’énergie chimique de l’essence en mouvement, mais une partie est aussi transformée en chaleur et en bruit.",
+   "question": "Que devient une partie de l’énergie utilisée par une moto en fonctionnement ?",
+   "reponses": [
+    "Elle disparaît sans laisser d’effet",
+    "Elle se transforme notamment en chaleur et en bruit",
+    "Elle devient uniquement de la lumière"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une batterie est un dispositif de stockage. Elle conserve de l’énergie et fournit de l’électricité à l’appareil ; elle n’est pas elle-même une forme d’énergie.",
+   "question": "Quelle phrase décrit correctement la batterie d’un téléphone ?",
+   "reponses": [
+    "Elle stocke de l’énergie et fournit de l’électricité",
+    "Elle est une source de lumière",
+    "Elle produit toujours de l’énergie sans être rechargée"
+   ]
+  }
+ ]
+}

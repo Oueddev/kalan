@@ -1,0 +1,140 @@
+{
+ "id": "francais-6e-17",
+ "matiere": "Français",
+ "partie": "Lecture",
+ "chapitre": "Lecture",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Explication de texte : un texte de dialogue",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître les caractéristiques d’un texte de dialogue et repérer qui parle.",
+  "Comprendre la situation, le sujet de l’échange et les intentions des personnages.",
+  "Interpréter les paroles en s’appuyant sur le vocabulaire et la ponctuation.",
+  "Présenter une explication claire en justifiant ses réponses par des indices du texte."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Explication de texte : un texte de dialogue"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Lecture. Cette leçon apprend à expliquer un texte où des personnages échangent des paroles. Expliquer, c’est comprendre la situation, le sujet et les intentions des personnages, puis justifier ses réponses avec des indices du texte."
+  },
+  {
+   "type": "liste",
+   "texte": "Objectifs de la leçon",
+   "items": [
+    "Reconnaître les caractéristiques d’un texte de dialogue et repérer qui parle.",
+    "Comprendre la situation, le sujet de l’échange et les intentions des personnages.",
+    "Interpréter les paroles en s’appuyant sur le vocabulaire et la ponctuation.",
+    "Présenter une explication claire en justifiant ses réponses par des indices du texte."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition et rappel. Un texte de dialogue rapporte un échange de paroles entre deux personnes ou davantage. Les personnages parlent à tour de rôle : chacune de leurs prises de parole s’appelle une réplique. Le dialogue peut être présenté sous forme de pièce de théâtre, avec le nom du personnage avant sa réplique, ou être inséré dans un récit, où un narrateur peut introduire les paroles et raconter des actions. Dans les deux cas, l’explication ne consiste pas seulement à redire les paroles. Elle cherche à comprendre ce que les personnages font en parlant : demander, répondre, informer, proposer, conseiller, refuser, remercier ou convaincre."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles d’observation",
+   "items": [
+    "Repérer les personnages. Le nom placé devant une réplique indique généralement qui parle. Dans un récit, les verbes comme « dit », « demande », « répond » ou « s’exclame » aident aussi à identifier le locuteur. Il faut distinguer celui qui parle de celui à qui l’on parle.",
+    "Observer la présentation. Une nouvelle ligne ou un tiret peut marquer un changement de locuteur. Les guillemets peuvent encadrer les paroles dans un récit. Les conventions varient : il faut donc regarder les noms, la ponctuation et le contexte, sans décider qu’un signe isolé suffit toujours.",
+    "Étudier la ponctuation et les mots. Le point d’interrogation signale une question, le point d’exclamation peut traduire une émotion ou une insistance, et les points de suspension peuvent marquer une hésitation ou une parole interrompue. Ces signes donnent des indices, mais leur sens doit être confirmé par les mots et la situation.",
+    "Distinguer le sujet de l’intention. Le sujet est ce dont on parle ; l’intention est ce qu’un personnage cherche à faire par ses paroles. Par exemple, le sujet peut être le prix d’un panier, tandis que l’intention d’un acheteur est d’obtenir un prix qui convient à son budget.",
+    "Justifier chaque interprétation. Une réponse correcte s’appuie sur un élément précis : une parole, un verbe de parole, un mot ou un signe de ponctuation. On évite d’inventer des sentiments, des événements ou des lieux que le texte ne permet pas de connaître."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode d’explication, étape par étape",
+   "items": [
+    "1. Lire l’ensemble du texte pour comprendre la situation générale. Repérer le titre, s’il y en a un, et les éventuelles indications sur le lieu ou le moment. Ne pas isoler une réplique avant d’avoir compris l’échange.",
+    "2. Identifier les interlocuteurs. Relever les noms des personnages et noter qui s’adresse à qui. Si le locuteur n’est pas nommé, chercher les verbes de parole et les indices dans les répliques voisines.",
+    "3. Situer la scène avec les indices disponibles. Dire où les personnages se trouvent seulement si le texte le précise ou le suggère nettement. Préciser le lien entre eux uniquement lorsque les paroles le révèlent.",
+    "4. Formuler le sujet en une phrase. Se demander : de quoi parlent-ils ? Une formulation brève est préférable, par exemple : « Les personnages discutent de la réparation d’une pompe. »",
+    "5. Suivre le déroulement de l’échange. Repérer le début, les réponses et la fin. Observer si un personnage pose une question, si l’autre apporte une solution ou si le désaccord demeure. On peut ensuite résumer les étapes sans recopier tout le dialogue.",
+    "6. Interpréter les paroles et la ponctuation. Pour chaque réplique importante, préciser sa fonction et relever un indice. Une question demande une information ; une proposition offre une possibilité ; un remerciement marque une reconnaissance. Vérifier toutefois le contexte avant de conclure.",
+    "7. Présenter l’explication de façon organisée. Commencer par la situation et les personnages, puis donner le sujet, le déroulement et les intentions. Terminer par ce que l’échange permet de comprendre. Dans chaque réponse, citer quelques mots utiles ou désigner clairement l’indice utilisé."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 1. Texte : Au marché de Koudougou, Awa s’arrête devant une vendeuse. Awa : Bonjour, tante. Combien coûte le panier de tomates ? Vendeuse : Il est à 1 500 francs. Elles viennent de mon jardin. Awa : J’en ai besoin pour la sauce, mais je n’ai que 1 000 francs. Vendeuse : Je peux te donner un petit panier à ce prix. Awa : D’accord. Merci, tante."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Explication commentée : Les personnages sont Awa et une vendeuse ; l’indication « au marché de Koudougou » situe la scène. Awa s’adresse à la vendeuse en disant « tante », une marque de politesse et une façon courante de s’adresser à une aînée. Le sujet est l’achat de tomates. L’échange commence par une salutation et une question sur le prix. La vendeuse répond en donnant le prix et en précisant l’origine des tomates. Awa explique ensuite qu’elle n’a que 1 000 francs : cette précision montre pourquoi elle ne peut pas acheter le panier proposé au prix annoncé. La vendeuse fait une proposition adaptée, celle d’un petit panier. Awa accepte et remercie la vendeuse. Les questions et réponses font avancer la négociation. On peut conclure que les deux personnages parviennent à un accord par un échange poli. Cette conclusion s’appuie sur la proposition, « D’accord » et « Merci »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple traité 2. Texte : Dans la cour de l’école, Moussa dit à Aïssata : « Le robinet est encore ouvert. » Aïssata répond : « Je vais le fermer. Le bidon est presque plein. » Moussa ajoute : « Merci. Gardons l’eau pour les autres classes. » Aïssata dit : « Tu as raison. Je vais aussi prévenir le maître. »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Explication commentée : La scène se déroule dans la cour de l’école, comme le précise le début du texte. Moussa et Aïssata parlent d’un robinet laissé ouvert et de l’eau à conserver. Le sujet est donc l’utilisation de l’eau à l’école. Moussa signale un problème ; Aïssata s’engage à fermer le robinet. Quand Moussa dit « Gardons l’eau », il invite les autres à agir : le verbe « gardons » exprime une demande collective. Aïssata accepte, puis annonce qu’elle préviendra le maître. Les paroles montrent une coopération et une volonté d’éviter le gaspillage. Elles ne prouvent pas que le robinet est déjà fermé ni que le maître est au courant : ce sont des actions annoncées, pas encore réalisées. Cette distinction aide à rester fidèle au texte."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente : confondre le sujet et l’intention, ou attribuer une émotion sans preuve. Dans le premier exemple, le sujet est l’achat de tomates ; Awa cherche à obtenir une quantité adaptée à son argent. Elle n’est pas nécessairement « mécontente » : aucun mot ne l’affirme. De même, une phrase interrogative est une question, mais elle peut aussi servir à demander poliment. Pour expliquer, appuie-toi sur plusieurs indices et préfère une formulation prudente lorsque le texte ne donne pas de certitude."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Un dialogue est un échange de répliques entre des personnages. Pour l’expliquer, je repère les locuteurs, la situation et le sujet ; je suis l’ordre de l’échange ; je détermine ce que les personnages cherchent à faire en parlant ; je justifie mes réponses par des mots ou des signes précis. Je n’invente pas ce que le texte ne dit pas."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La réplique est une prise de parole d’un personnage. Elle peut être courte ou longue ; elle reste une partie de l’échange.",
+   "question": "Comment appelle-t-on une prise de parole d’un personnage dans un dialogue ?",
+   "reponses": [
+    "Une description",
+    "Une réplique",
+    "Un titre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Awa demande le prix du panier et explique ensuite son budget. L’échange porte donc sur l’achat de tomates, notamment sur le prix et la quantité.",
+   "question": "Dans le premier exemple, quel est le sujet principal de l’échange ?",
+   "reponses": [
+    "L’achat de tomates au marché",
+    "La préparation d’un repas à l’école",
+    "La réparation d’un robinet"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "« Combien coûte le panier de tomates ? » se termine par un point d’interrogation et demande une information : c’est une question.",
+   "question": "Que fait Awa lorsqu’elle dit : « Combien coûte le panier de tomates ? » ?",
+   "reponses": [
+    "Elle remercie la vendeuse.",
+    "Elle accepte une proposition.",
+    "Elle demande une information."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le texte situe explicitement la scène « dans la cour de l’école ». Cette réponse s’appuie donc sur une indication précise, et non sur une supposition.",
+   "question": "Où se déroule la scène du deuxième exemple ?",
+   "reponses": [
+    "Au marché de Koudougou",
+    "Dans la cour de l’école",
+    "Dans la maison d’Aïssata"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "« Gardons l’eau » invite à agir ensemble. Le verbe « gardons » est un indice qui montre que Moussa demande de préserver l’eau.",
+   "question": "Quelle est l’intention de Moussa lorsqu’il dit : « Gardons l’eau pour les autres classes » ?",
+   "reponses": [
+    "Encourager à éviter le gaspillage",
+    "Demander le prix de l’eau",
+    "Refuser de fermer le robinet"
+   ]
+  }
+ ]
+}

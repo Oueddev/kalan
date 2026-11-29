@@ -1,0 +1,166 @@
+{
+ "id": "anglais-6e-14",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Parts of the day",
+ "duree_min": 12,
+ "objectifs": [
+  "Nommer en anglais les principales parties de la journée.",
+  "Distinguer morning, afternoon, evening et night.",
+  "Employer correctement in, at et les expressions sans préposition.",
+  "Comprendre la différence entre Good evening et Good night."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Parts of the day"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Vocabulary\nDans cette leçon, tu vas apprendre à nommer les différents moments de la journée et à les utiliser dans des phrases simples. Ces mots servent à parler de tes activités à l’école, à la maison ou au village : quand tu te lèves, quand tu étudies, quand tu prends un repas ou quand tu vas dormir. Les horaires précis peuvent varier selon les personnes et les saisons ; les limites entre les moments de la journée ne sont donc pas toujours exactes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire\nA day signifie « un jour » ou « une journée ». La journée se divise en plusieurs parties. Morning désigne le matin, du réveil jusqu’à midi environ. Afternoon désigne l’après-midi, après midi et avant le soir. Evening désigne le soir, la partie de la journée où il commence à faire tard, avant la nuit ou au début de la nuit selon les habitudes. Night désigne la nuit, le moment où il fait sombre et où beaucoup de personnes dorment. Ces limites sont approximatives : on peut appeler evening un moment différent selon la saison ou la situation.\n\nDeux mots indiquent des heures très précises. Noon signifie « midi », c’est-à-dire 12 heures. Midnight signifie « minuit », c’est-à-dire 00 heure. Dawn signifie « l’aube », le moment où le jour commence à paraître. Sunrise signifie « le lever du soleil » ; sunset signifie « le coucher du soleil ». Daytime est la période où il fait jour, par opposition à night-time, la période de nuit."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mot ou expression",
+    "Sens en français",
+    "Exemple de repère"
+   ],
+   "lignes": [
+    [
+     "morning",
+     "le matin",
+     "before noon : avant midi"
+    ],
+    [
+     "afternoon",
+     "l’après-midi",
+     "after noon : après midi"
+    ],
+    [
+     "evening",
+     "le soir",
+     "late part of the day : fin de journée"
+    ],
+    [
+     "night",
+     "la nuit",
+     "when it is dark : quand il fait sombre"
+    ],
+    [
+     "noon",
+     "midi",
+     "12 o’clock : 12 heures"
+    ],
+    [
+     "midnight",
+     "minuit",
+     "12 o’clock at night : 00 heure"
+    ],
+    [
+     "dawn",
+     "l’aube",
+     "when the day begins : début du jour"
+    ],
+    [
+     "sunrise / sunset",
+     "lever / coucher du soleil",
+     "the sun appears / disappears : le soleil apparaît / disparaît"
+    ]
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Formes à connaître\nPour parler d’une activité qui a lieu pendant une partie de la journée, on emploie généralement in the avant morning, afternoon et evening. On dit in the morning, in the afternoon et in the evening. En revanche, l’expression courante pour « la nuit » est at night, sans the. Avec une heure ou un moment précis, on utilise souvent at : at noon, at midnight, at dawn, at sunrise ou at sunset.\n\nOn retire généralement la préposition devant this, every et last : this morning signifie « ce matin », every evening signifie « chaque soir » et last night signifie « hier soir » ou « la nuit dernière », selon le contexte. Pour préciser le jour, on emploie on : on Monday morning signifie « lundi matin ». Apprends l’expression complète, et pas seulement le nom : retiens in the morning et at night."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour construire une phrase",
+   "items": [
+    "Étape 1 : repère le sens voulu en français : matin, après-midi, soir ou nuit.",
+    "Étape 2 : choisis le mot anglais : morning, afternoon, evening ou night.",
+    "Étape 3 : vérifie s’il faut une préposition. Pour une habitude, pense à in the morning, in the afternoon, in the evening, mais à at night.",
+    "Étape 4 : vérifie s’il s’agit d’une heure précise : dis at noon ou at midnight. Si l’expression commence par this, every ou last, ne rajoute généralement pas de préposition."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : “I brush my teeth in the morning.” Traduction : « Je me brosse les dents le matin. » Commentaire : l’action se passe le matin. On utilise in the morning, et non seulement morning, car l’expression complète indique le moment où l’action se déroule. Le sujet I signifie « je »."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : “We eat lunch at noon.” Traduction : « Nous déjeunons à midi. » Commentaire : noon nomme l’heure de midi. On utilise at devant ce moment précis. We signifie « nous » et eat signifie « mangeons ». La phrase donne une information simple sur l’heure du repas."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : “My father comes home in the evening, but he goes to bed at night.” Traduction : « Mon père rentre à la maison le soir, mais il va se coucher la nuit. » Commentaire : la phrase compare deux moments. On dit in the evening pour « le soir », puis at night pour « la nuit ». But signifie « mais » et relie les deux idées."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone\nEn français, on dit « le matin » et « la nuit ». Un élève peut donc traduire mot à mot et dire “at the morning” ou “in the night”. Pour parler d’une activité habituelle le matin, la forme à apprendre est in the morning. Pour la nuit, l’expression la plus courante est at night. Compare aussi “Good evening” et “Good night”. Good evening signifie « bonsoir » quand on salue quelqu’un en arrivant ou en le rencontrant le soir. Good night signifie « bonne nuit » quand on prend congé, souvent avant de dormir. On ne les échange pas simplement parce qu’il fait sombre."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nMorning = matin ; afternoon = après-midi ; evening = soir ; night = nuit. Utilise in the morning, in the afternoon et in the evening, mais at night. Dis at noon pour « à midi » et at midnight pour « à minuit ». Avec this, every ou last, ne mets généralement pas de préposition : this evening, every morning, last night. Good evening sert à saluer ; Good night sert à prendre congé ou à souhaiter une bonne nuit."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "Sunrise signifie « lever du soleil ». Dawn signifie « aube », la période où le jour commence à paraître. Evening veut dire « soir », tandis que midnight signifie « minuit ». La bonne réponse est donc sunrise.",
+   "question": "Que signifie sunrise ?",
+   "reponses": [
+    "Le lever du soleil",
+    "Le soir",
+    "Minuit"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Pour dire « le soir », on emploie in the evening. At night signifie « la nuit », et on ne dit pas at the evening dans cette expression. La phrase correcte est “I read in the evening.”",
+   "question": "Complète : “I read ___.” (Je lis le soir.)",
+   "reponses": [
+    "at the evening",
+    "in the evening",
+    "in night"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Good night se dit lorsqu’on prend congé le soir, notamment avant d’aller dormir. Good evening est plutôt une salutation quand on rencontre quelqu’un le soir. La bonne réponse est la première.",
+   "question": "Tu vas te coucher et tu souhaites « bonne nuit » à ta famille. Que dis-tu ?",
+   "reponses": [
+    "Good night!",
+    "Good noon!",
+    "Good afternoon!"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Noon signifie midi, soit 12 heures. At noon signifie « à midi ». Midnight signifie minuit, et afternoon désigne l’après-midi, pas l’heure exacte de midi.",
+   "question": "Quelle expression signifie « à midi » ?",
+   "reponses": [
+    "at midnight",
+    "in the afternoon",
+    "at noon"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Devant this, on n’ajoute généralement pas de préposition : on dit this morning. In the morning est correct pour « le matin » en général, mais pas devant this. La phrase correcte est “This morning, I go to school.”",
+   "question": "Choisis la phrase correcte pour dire « Ce matin, je vais à l’école. »",
+   "reponses": [
+    "In this morning, I go to school.",
+    "This morning, I go to school.",
+    "At this morning, I go to school."
+   ]
+  }
+ ]
+}

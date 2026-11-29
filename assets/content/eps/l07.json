@@ -1,0 +1,172 @@
+{
+ "id": "eps-6e-07",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le saut en longueur",
+ "duree_min": 50,
+ "objectifs": [
+  "Expliquer les quatre phases du saut en longueur et les règles essentielles de validité.",
+  "Réaliser un élan progressif, un appel sur un pied et une réception équilibrée.",
+  "Mesurer un essai et tenir correctement les rôles d’athlète, de juge et d’arbitre.",
+  "Appliquer les consignes de sécurité avant, pendant et après les sauts."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : L’athlétisme"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le saut en longueur est une épreuve d’athlétisme dans laquelle l’athlète prend son élan, s’impulse sur un pied et saute le plus loin possible dans une zone de réception, généralement un bac rempli de sable. La performance dépend de plusieurs éléments : la vitesse de course, la précision de l’appel, l’équilibre pendant le saut et la qualité de la réception. Il ne suffit donc pas de courir très vite : il faut coordonner ses actions et respecter les règles. En classe de 6e, chacun apprend d’abord à sauter avec maîtrise, puis cherche à améliorer progressivement sa distance."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’activité comprend quatre moments liés. Pendant l’élan, l’élève accélère dans un couloir sans perdre le contrôle. À l’appel, il pose un seul pied près de la planche ou de la ligne d’appel et pousse énergiquement vers l’avant et vers le haut. En suspension, il garde son équilibre et prépare ses jambes. À la réception, il projette les pieds vers l’avant et amortit l’arrivée dans le sable. La distance mesurée est le résultat de l’ensemble de ces actions. Un élan régulier et un appel maîtrisé valent mieux qu’une course désordonnée."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles officielles simplifiées"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En compétition, l’athlète saute à tour de rôle dans une aire composée d’un couloir d’élan, d’une planche d’appel et d’un bac de réception. Le juge vérifie la validité de l’essai et mesure la marque la plus proche de la planche. À l’école, le professeur peut remplacer la planche par une ligne tracée au sol et adapter le nombre d’essais, sans changer les principes essentiels."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "L’élève doit s’impulser avant ou sur la ligne d’appel, sans dépasser son bord côté bac. Un appel avant la ligne est valable, mais la distance mesurée sera plus courte.",
+    "L’essai est nul si le pied d’appel dépasse la ligne, si l’élève fait une culbute, ou s’il touche le sol hors du bac entre la ligne et la marque laissée dans le sable.",
+    "Après la réception, il faut sortir du bac en avançant vers l’avant ou sur le côté. Revenir vers la planche en traversant le bac peut annuler l’essai.",
+    "La mesure se fait à angle droit par rapport à la ligne d’appel, depuis celle-ci jusqu’à la marque la plus proche laissée dans le sable par le corps ou les pieds.",
+    "En compétition, chaque athlète dispose généralement de trois essais dans un concours ; le meilleur essai valable est retenu. Le règlement particulier de l’épreuve peut prévoir une phase supplémentaire.",
+    "On respecte l’ordre de passage et on ne commence son saut qu’après l’autorisation du juge. À l’école, le professeur annonce clairement « prêt », « sautez » et « bac libre »."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Réalisation technique, étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Se préparer : choisir son pied d’appel, celui avec lequel on se sent le plus fort pour pousser. Se placer au départ, regarder le couloir et attendre que le bac soit libre. Une marque au sol aide à retrouver un départ régulier.",
+    "2. Prendre son élan : courir droit, d’abord à allure contrôlée puis en accélérant progressivement. Garder les yeux vers l’avant et les bras actifs. Pour les premiers apprentissages, un élan de six à dix foulées suffit ; on évite de rallonger sa course au point de perdre ses repères.",
+    "3. S’impulser : poser le pied d’appel près de la ligne, sans la dépasser. Le pied se place rapidement sous le corps, la jambe pousse vigoureusement et le genou de l’autre jambe monte vers l’avant. Les bras accompagnent l’impulsion. Il faut regarder devant soi et non fixer ses pieds.",
+    "4. Se maintenir en l’air : garder le buste équilibré, poursuivre le mouvement des bras et ramener progressivement les deux jambes vers l’avant. Au début, une suspension simple suffit ; les élèves n’ont pas besoin d’apprendre une technique complexe de compétition.",
+    "5. Réussir la réception : tendre les jambes vers l’avant, talons en premier, puis fléchir les genoux. Incliner le buste vers l’avant et laisser les bras accompagner le mouvement. Après le contact avec le sable, sortir sans poser les mains derrière soi ni revenir en arrière."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices d’apprentissage et séance réalisable"
+  },
+  {
+   "type": "exemple",
+   "texte": "Une séance d’environ 50 minutes peut se faire avec un bac de sable, une corde ou une ligne tracée, quelques cailloux repères et un râteau. Commencer par 8 à 10 minutes d’échauffement : marche active, petit trot, mouvements des chevilles et des genoux, puis quelques bonds légers. Expliquer ensuite la consigne et montrer le geste. Les élèves travaillent par petits groupes : pendant qu’un élève saute, les autres attendent derrière la ligne, observent ou tiennent le rôle de juge. Chaque élève réalise plusieurs passages, avec une pause suffisante entre les efforts. Terminer par un retour au calme et un bref bilan : quelle action a aidé à sauter plus loin ?"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Exercice 1, l’appel : depuis une ou deux foulées, s’impulser sur le pied choisi et retomber sur les deux pieds dans le sable. Faire quatre répétitions. Le camarade observateur vérifie que le pied ne dépasse pas la ligne.",
+    "Exercice 2, la réception : depuis une petite course ou un saut sans élan, envoyer les pieds vers l’avant, fléchir les genoux et sortir du bac vers l’avant. Répéter trois ou quatre fois pour apprendre à ne pas tomber en arrière.",
+    "Exercice 3, l’élan complet : choisir un départ repéré, courir sur six à dix foulées, appeler près de la ligne et sauter. Faire deux ou trois essais, puis ajuster le départ si le pied arrive trop tôt ou dépasse la ligne.",
+    "Avec très peu de matériel, une ligne dessinée dans la terre remplace la planche ; une zone de sable propre sert de réception. Si aucun bac n’est disponible, pratiquer seulement les courses d’élan et les appels sur un sol souple, sous la conduite du professeur, sans chercher une réception lointaine sur un sol dur."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Rôles des élèves"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’athlète écoute le signal, réalise son essai et quitte le bac correctement. Le juge observe le pied d’appel, annonce « valable » ou « nul » et, avec l’accord du professeur, mesure la marque. L’arbitre, souvent le professeur ou un élève désigné sous sa supervision, organise l’ordre de passage, veille au respect des règles et fait cesser l’activité si elle devient dangereuse. Les rôles tournent afin que chacun apprenne à pratiquer et à observer avec honnêteté."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité"
+  },
+  {
+   "type": "attention",
+   "texte": "Avant chaque séance, le professeur vérifie que le sable est meuble, que le bac ne contient ni pierre ni objet coupant, et que le couloir est dégagé. Un seul élève saute à la fois ; personne ne traverse la piste ni ne se tient dans le bac. On attend le signal avant de courir et on ne ratisse le sable qu’après avoir vérifié que personne ne saute. Les lacets doivent être attachés. Au Burkina Faso, la chaleur impose aussi des pauses à l’ombre et de l’eau disponible. On arrête si le sol est glissant, dur ou trop chaud pour pratiquer sans risque."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente et correction"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente est de ralentir brutalement à l’approche de la ligne pour éviter de la dépasser. Ce freinage diminue la vitesse et rend l’appel moins efficace. Pour corriger, placer un repère de départ, répéter la même course d’élan et ajuster peu à peu le repère, sans regarder ses pieds à chaque foulée. Une autre erreur est de poser les mains derrière soi à la réception : il faut ramener les jambes et le buste vers l’avant, puis sortir du bac dans cette direction."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Le saut en longueur associe un élan progressif, un appel sur un pied, une suspension équilibrée et une réception pieds en avant. Un essai est nul si le pied dépasse la ligne d’appel. La distance se mesure depuis la ligne jusqu’à la marque la plus proche dans le sable. Je respecte les signaux, j’attends mon tour et je protège les autres autant que moi-même."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La poussée se fait sur un seul pied, près de la ligne d’appel. L’autre jambe et les bras aident à produire et à équilibrer l’impulsion.",
+   "question": "Au moment de l’appel, que doit faire l’athlète ?",
+   "reponses": [
+    "Sauter en poussant simultanément sur les deux pieds.",
+    "S’impulser sur un pied sans dépasser la ligne.",
+    "S’arrêter devant la ligne puis marcher dans le bac."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Si le pied d’appel dépasse le bord de la ligne côté bac, l’essai est nul. Un appel avant la ligne est valable, même s’il peut réduire la distance mesurée.",
+   "question": "Dans quel cas l’essai est-il nul selon la règle d’appel ?",
+   "reponses": [
+    "Le pied d’appel dépasse la ligne.",
+    "L’élève s’élance avec un petit nombre de foulées.",
+    "L’élève retombe sur les deux pieds."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La mesure se fait perpendiculairement à la ligne d’appel, jusqu’à la marque la plus proche laissée dans le sable. C’est cette marque, et non le point où les pieds se trouvent ensuite, qui compte.",
+   "question": "Comment mesure-t-on un saut valable ?",
+   "reponses": [
+    "Depuis le départ de la course jusqu’aux pieds.",
+    "En suivant la trajectoire de l’élève dans le bac.",
+    "Depuis la ligne d’appel jusqu’à la marque la plus proche dans le sable."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On attend que le bac soit libre et que le signal soit donné. Sauter à tour de rôle évite les collisions et permet au juge de voir chaque essai.",
+   "question": "Que doit faire un élève qui attend son tour ?",
+   "reponses": [
+    "Traverser le couloir pour aller ratisser le bac.",
+    "Rester derrière la ligne et attendre l’autorisation.",
+    "Se placer dans le bac pour observer la réception."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "À la réception, l’élève envoie ses pieds vers l’avant, fléchit les genoux et amène le buste vers l’avant. Poser les mains derrière soi laisse une marque plus proche de la ligne et réduit la performance.",
+   "question": "Quelle action aide à réussir une bonne réception ?",
+   "reponses": [
+    "Ramener les jambes vers l’avant et fléchir les genoux.",
+    "Se pencher en arrière et poser les mains derrière soi.",
+    "Sortir en courant vers la planche."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "maths-6e-c14-l4",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Proportionnalité",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Situations de proportionnalité",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir et reconnaître une situation de proportionnalité.",
+  "Calculer un coefficient de proportionnalité.",
+  "Compléter un tableau de proportionnalité.",
+  "Justifier qu’un tableau n’est pas proportionnel."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Situations de proportionnalité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Proportionnalité. Dans la vie courante, on rencontre des situations où deux quantités varient ensemble : le prix dépend de la quantité achetée, ou la distance parcourue dépend du temps lorsque la vitesse reste constante. En 6ème, il faut savoir reconnaître ces situations, les représenter dans un tableau et calculer une valeur manquante en justifiant la méthode."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Définir deux grandeurs proportionnelles et reconnaître un tableau de proportionnalité.",
+    "Déterminer le coefficient de proportionnalité en tenant compte des unités.",
+    "Compléter un tableau de proportionnalité par un calcul expliqué.",
+    "Repérer une situation qui n’est pas proportionnelle."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deux grandeurs sont proportionnelles lorsque, pour passer de chaque valeur de la première grandeur à la valeur correspondante de la deuxième, on multiplie toujours par un même nombre. Ce nombre constant est appelé coefficient de proportionnalité. Dans un tableau, si la première ligne contient les valeurs x et la deuxième les valeurs correspondantes y, il existe un nombre k tel que y = k × x pour chaque colonne. Le coefficient dépend de l’ordre des grandeurs : le coefficient qui transforme des kilogrammes en francs CFA n’est pas le même que celui qui transforme des francs CFA en kilogrammes."
+  },
+  {
+   "type": "formule",
+   "texte": "y = k × x ; k = y ÷ x lorsque x ≠ 0"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les unités permettent de vérifier le sens du coefficient. Si k transforme des kilogrammes en francs CFA, son unité est le franc CFA par kilogramme. Pour la valeur x = 0, la relation impose y = 0. On ne calcule pas un quotient y ÷ x lorsque x vaut zéro."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Dans un tableau de proportionnalité, le quotient de la valeur de la deuxième grandeur par la valeur correspondante de la première est constant, dès que cette première valeur n’est pas nulle.",
+    "Si l’on multiplie ou divise une valeur d’une ligne par un nombre non nul, il faut appliquer la même opération à la valeur correspondante de l’autre ligne. La proportionnalité est ainsi conservée.",
+    "On peut passer d’une ligne à l’autre en multipliant par le coefficient de proportionnalité. Pour revenir à la première grandeur, on divise par ce coefficient, s’il est non nul.",
+    "Un tableau est proportionnel si toutes ses colonnes vérifient la même relation y = k × x. Une seule colonne qui ne respecte pas cette relation suffit à montrer que le tableau n’est pas proportionnel."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour tester un tableau, on calcule les quotients entre les valeurs correspondantes. Si les quotients sont tous égaux, le tableau est proportionnel. Si les quotients ne sont pas égaux, il ne l’est pas. Lorsque la première ligne contient un zéro, on vérifie d’abord que la valeur située juste en dessous est également zéro, puis on compare les autres colonnes."
+  },
+  {
+   "type": "tableau",
+   "texte": "Exemple de tableau proportionnel : le quotient est le même dans les trois colonnes.",
+   "entetes": [
+    "Quantité x",
+    "Valeur correspondante y",
+    "Quotient y ÷ x"
+   ],
+   "lignes": [
+    [
+     "2",
+     "600",
+     "300"
+    ],
+    [
+     "5",
+     "1 500",
+     "300"
+    ],
+    [
+     "8",
+     "2 400",
+     "300"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour compléter un tableau"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire les intitulés et les unités des deux grandeurs. Repérer la valeur connue et la valeur manquante, puis vérifier que les données décrivent bien une situation de proportionnalité.",
+    "Choisir une méthode. Si le coefficient est connu ou facile à trouver, calculer le quotient entre deux valeurs correspondantes non nulles.",
+    "Appliquer le coefficient à la valeur connue pour obtenir la valeur manquante. Écrire le calcul avec les unités, puis effectuer le résultat.",
+    "Si le coefficient n’est pas donné, passer éventuellement par une valeur simple, souvent l’unité : calculer la valeur correspondant à 1, puis multiplier par la nouvelle valeur.",
+    "Vérifier le résultat : l’opération doit respecter le sens des grandeurs. Une quantité plus grande doit donner une valeur plus grande si le coefficient est positif. Présenter la réponse avec son unité."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : calculer une valeur à l’aide du coefficient"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au marché, 4 kg de riz coûtent 2 800 F CFA. Le prix est proportionnel à la masse si le prix par kilogramme reste constant. On cherche le prix de 7 kg. Le coefficient qui transforme la masse en prix vaut 2 800 ÷ 4 = 700 F CFA par kilogramme. On multiplie alors la masse recherchée par ce coefficient : 7 × 700 = 4 900. Ainsi, 7 kg de riz coûtent 4 900 F CFA. Vérification : 4 kg coûtent 4 × 700 = 2 800 F CFA, ce qui correspond bien à la donnée."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : reconnaître une situation proportionnelle"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un véhicule parcourt 45 km en 1 h, 90 km en 2 h et 135 km en 3 h, à vitesse constante. Vérifions la proportionnalité entre le temps et la distance. Pour chaque colonne, le quotient distance ÷ temps vaut : 45 ÷ 1 = 45 km/h ; 90 ÷ 2 = 45 km/h ; 135 ÷ 3 = 45 km/h. Le même quotient est obtenu chaque fois : le tableau est proportionnel. Le coefficient de proportionnalité est 45, avec l’unité kilomètre par heure. En 5 h, la distance parcourue serait donc 5 × 45 = 225 km."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : compléter par passage à l’unité"
+  },
+  {
+   "type": "exemple",
+   "texte": "Six cahiers identiques coûtent 2 100 F CFA. On cherche le prix de 8 cahiers. Le prix étant proportionnel au nombre de cahiers, calculons d’abord le prix d’un cahier : 2 100 ÷ 6 = 350 F CFA. Pour 8 cahiers, on obtient 8 × 350 = 2 800 F CFA. Le prix de 8 cahiers est donc 2 800 F CFA. On peut aussi remarquer que 8 cahiers coûtent 8 ÷ 6 = 4 ÷ 3 fois le prix de 6 cahiers ; le calcul donne bien 2 100 × 4 ÷ 3 = 2 800 F CFA."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège fréquent"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne pas confondre proportionnalité et ajout d’un même nombre. Par exemple, de 2 à 4 on ajoute 2, et de 10 à 12 on ajoute aussi 2. Pourtant, les quotients ne sont pas égaux : 10 ÷ 2 = 5, alors que 12 ÷ 4 = 3. Ces deux couples ne définissent donc pas une situation de proportionnalité. Pour tester un tableau, on compare les quotients ou on vérifie un même coefficient multiplicateur, jamais seulement les différences."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Une situation est proportionnelle si l’on passe toujours d’une grandeur à l’autre en multipliant par le même nombre k.",
+    "La relation s’écrit y = k × x. Le coefficient k se calcule par y ÷ x lorsque x est non nul.",
+    "Pour vérifier un tableau, comparer les quotients des valeurs correspondantes.",
+    "Pour trouver une valeur manquante, appliquer le coefficient ou passer par l’unité, puis écrire le résultat avec son unité."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le coefficient est 1 800 ÷ 3 = 600 F CFA par kilogramme. Pour 5 kg : 5 × 600 = 3 000 F CFA. La réponse correcte est donc 3 000 F CFA.",
+   "question": "Trois kilogrammes de maïs coûtent 1 800 F CFA. Quel est le prix de 5 kg, si le prix est proportionnel à la masse ?",
+   "reponses": [
+    "2 400 F CFA",
+    "3 000 F CFA",
+    "3 600 F CFA"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les quotients sont 20 ÷ 2 = 10, 50 ÷ 5 = 10 et 70 ÷ 7 = 10. Ils sont tous égaux : le tableau est proportionnel.",
+   "question": "Le tableau donne les couples (2 ; 20), (5 ; 50) et (7 ; 70). Que peut-on conclure ?",
+   "reponses": [
+    "Le tableau n’est pas proportionnel, car les valeurs sont différentes.",
+    "Le tableau est proportionnel de coefficient 5.",
+    "Le tableau est proportionnel de coefficient 10."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le prix d’un cahier est 1 200 ÷ 4 = 300 F CFA. Pour 9 cahiers, on calcule 9 × 300 = 2 700 F CFA.",
+   "question": "Quatre cahiers coûtent 1 200 F CFA. Combien coûtent 9 cahiers au même prix unitaire ?",
+   "reponses": [
+    "2 700 F CFA",
+    "2 400 F CFA",
+    "3 000 F CFA"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les quotients ne sont pas égaux : 12 ÷ 3 = 4, tandis que 25 ÷ 5 = 5. Il n’existe donc pas de coefficient unique et le tableau n’est pas proportionnel.",
+   "question": "Les couples d’un tableau sont (3 ; 12) et (5 ; 25). Le tableau est-il proportionnel ?",
+   "reponses": [
+    "Oui, de coefficient 4.",
+    "Non, car les quotients correspondants sont différents.",
+    "Oui, car les deux valeurs augmentent."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le coefficient temps-distance vaut 36 ÷ 2 = 18 km/h. En 6 h, la distance est 6 × 18 = 108 km.",
+   "question": "Un cycliste parcourt 36 km en 2 h à vitesse constante. Quelle distance parcourt-il en 6 h ?",
+   "reponses": [
+    "72 km",
+    "96 km",
+    "108 km"
+   ]
+  }
+ ]
+}

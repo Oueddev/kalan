@@ -1,0 +1,168 @@
+{
+ "id": "maths-6e-c11-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Fractions",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Opérations sur les fractions",
+ "duree_min": 15,
+ "objectifs": [
+  "Additionner et soustraire des fractions après les avoir réduites au même dénominateur.",
+  "Multiplier des fractions et simplifier un produit avant ou après le calcul.",
+  "Diviser par une fraction non nulle en utilisant son inverse.",
+  "Respecter les priorités opératoires et donner un résultat simplifié."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Opérations sur les fractions"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Fractions. Dans ce chapitre, on effectue des opérations sur des fractions en conservant une écriture exacte. Le résultat est ensuite simplifié lorsque cela est possible. Une fraction peut être supérieure à 1 ; il n’est donc pas nécessaire de la transformer en nombre décimal."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une fraction est une écriture de la forme a/b, où a et b sont des nombres entiers et où b est différent de 0. a est le numérateur et b le dénominateur. Une fraction a/b désigne le quotient de a par b. Le dénominateur ne peut jamais être nul, car une division par zéro n’est pas définie. Deux fractions peuvent s’écrire différemment tout en désignant le même nombre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour obtenir une fraction équivalente, on multiplie ou on divise le numérateur et le dénominateur par un même nombre non nul. Simplifier une fraction consiste à diviser ces deux termes par un diviseur commun. Une fraction est irréductible lorsqu’aucun nombre supérieur à 1 ne divise à la fois son numérateur et son dénominateur."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés des opérations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour additionner ou soustraire des fractions, il faut les écrire avec un même dénominateur. Si elles ont déjà le même dénominateur, on conserve celui-ci et on additionne ou on soustrait les numérateurs."
+  },
+  {
+   "type": "formule",
+   "texte": "a/b + c/b = (a + c)/b ; a/b − c/b = (a − c)/b"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Lorsque les dénominateurs sont différents, on peut utiliser leur produit comme dénominateur commun. On préfère souvent le plus petit multiple commun, car les calculs sont alors plus simples. Dans les deux cas, on transforme chaque fraction en une fraction équivalente avant de calculer."
+  },
+  {
+   "type": "formule",
+   "texte": "a/b + c/d = (a×d + c×b)/(b×d) ; a/b − c/d = (a×d − c×b)/(b×d), avec b et d non nuls"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux. On peut simplifier avant le calcul en divisant un numérateur et un dénominateur par un même diviseur commun, y compris en diagonale."
+  },
+  {
+   "type": "formule",
+   "texte": "a/b × c/d = (a×c)/(b×d), avec b et d non nuls"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour diviser par une fraction non nulle, on multiplie par son inverse. L’inverse de c/d est d/c, à condition que c ne soit pas nul. On ne change pas la première fraction : on remplace uniquement la division par la multiplication par l’inverse de la deuxième fraction."
+  },
+  {
+   "type": "formule",
+   "texte": "(a/b) ÷ (c/d) = (a/b) × (d/c) = (a×d)/(b×c), avec b, c et d non nuls"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour additionner ou soustraire"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer les dénominateurs. S’ils sont égaux, passer directement au calcul des numérateurs.",
+    "2. S’ils sont différents, choisir un dénominateur commun, de préférence le plus petit multiple commun des dénominateurs.",
+    "3. Transformer chaque fraction en une fraction équivalente ayant ce dénominateur. Le numérateur doit être multiplié par le même nombre que le dénominateur.",
+    "4. Additionner ou soustraire les numérateurs en conservant le dénominateur commun.",
+    "5. Simplifier le résultat si le numérateur et le dénominateur ont un diviseur commun."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour multiplier ou diviser"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour un produit, rechercher d’abord des simplifications possibles entre un numérateur et un dénominateur. Effectuer ensuite les produits des numérateurs et des dénominateurs, puis vérifier si le résultat peut encore être simplifié.",
+    "Pour un quotient, vérifier que la fraction par laquelle on divise n’est pas nulle. Écrire ensuite la multiplication par son inverse, effectuer le produit et simplifier.",
+    "Dans une expression contenant plusieurs opérations, calculer d’abord les parenthèses, puis les multiplications et les divisions, et enfin les additions et les soustractions. À priorité égale, effectuer les calculs de gauche à droite."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Calculer 2/3 + 5/6 − 1/4. Les dénominateurs 3, 6 et 4 ont pour plus petit dénominateur commun 12. On transforme les fractions : 2/3 = 8/12, car 3×4 = 12 et 2×4 = 8 ; 5/6 = 10/12, car 6×2 = 12 et 5×2 = 10 ; 1/4 = 3/12, car 4×3 = 12 et 1×3 = 3. Alors 2/3 + 5/6 − 1/4 = 8/12 + 10/12 − 3/12 = (8 + 10 − 3)/12 = 15/12. On simplifie en divisant par 3 : 15/12 = 5/4. Le résultat est 5/4."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Calculer 14/15 × 25/21. On cherche des simplifications avant de multiplier. 14 et 21 sont divisibles par 7 : 14/21 devient 2/3. 25 et 15 sont divisibles par 5 : 25/15 devient 5/3. Ainsi, 14/15 × 25/21 = (2×5)/(3×3) = 10/9. Le numérateur 10 et le dénominateur 9 n’ont pas de diviseur commun supérieur à 1 : 10/9 est irréductible."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Calculer (3/5 − 1/10) ÷ 7/20. On commence par la parenthèse. Le dénominateur commun de 5 et 10 est 10, donc 3/5 = 6/10. Ainsi, 3/5 − 1/10 = 6/10 − 1/10 = 5/10 = 1/2. On calcule alors 1/2 ÷ 7/20. La fraction 7/20 n’est pas nulle ; son inverse est 20/7. Donc 1/2 ÷ 7/20 = 1/2 × 20/7 = 20/14 = 10/7, après simplification par 2."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Il est faux d’additionner les numérateurs et les dénominateurs : 1/2 + 1/3 n’est pas égal à 2/5. Il faut d’abord obtenir le même dénominateur : 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Autre erreur à éviter dans une division : on inverse seulement la fraction qui divise, pas les deux fractions."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Pour une somme ou une différence, rendre d’abord les dénominateurs égaux. Pour un produit, multiplier les numérateurs entre eux et les dénominateurs entre eux. Pour un quotient, multiplier par l’inverse de la deuxième fraction, qui doit être non nulle. Dans tous les cas, vérifier que les dénominateurs ne sont pas nuls et simplifier le résultat final."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Les dénominateurs sont déjà égaux. On conserve 9 et on additionne les numérateurs : 2/9 + 5/9 = 7/9. La bonne réponse est B.",
+   "question": "Calculer 2/9 + 5/9.",
+   "reponses": [
+    "7/18",
+    "7/9",
+    "3/9"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Un dénominateur commun de 4 et 9 est 36. On a 3/4 = 27/36 et 2/9 = 8/36. Donc 3/4 − 2/9 = 27/36 − 8/36 = 19/36. La bonne réponse est C.",
+   "question": "Calculer 3/4 − 2/9.",
+   "reponses": [
+    "1/5",
+    "5/36",
+    "19/36"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On simplifie avant le produit : 18/12 = 3/2 et 5/25 = 1/5. Ainsi, 5/12 × 18/25 = 1/2 × 3/5 = 3/10. La bonne réponse est A.",
+   "question": "Calculer 5/12 × 18/25.",
+   "reponses": [
+    "3/10",
+    "90/300",
+    "23/37"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On remplace la division par une multiplication par l’inverse de 14/15 : 7/8 ÷ 14/15 = 7/8 × 15/14. On simplifie 7/14 = 1/2, donc le résultat est 15/16. La bonne réponse est B.",
+   "question": "Calculer 7/8 ÷ 14/15.",
+   "reponses": [
+    "49/120",
+    "15/16",
+    "16/15"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On effectue d’abord la multiplication : 2/5 × 3/4 = 6/20 = 3/10. Puis on additionne : 1/3 + 3/10 = 10/30 + 9/30 = 19/30. La bonne réponse est C.",
+   "question": "Calculer 1/3 + 2/5 × 3/4.",
+   "reponses": [
+    "5/7",
+    "7/12",
+    "19/30"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "francais-6e-20",
+ "matiere": "Français",
+ "partie": "Vocabulaire",
+ "chapitre": "Vocabulaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La synonymie",
+ "duree_min": 12,
+ "objectifs": [
+  "Définir la synonymie et reconnaître des mots ou expressions de sens proche.",
+  "Repérer la nature grammaticale d’un mot avant de chercher son synonyme.",
+  "Choisir un synonyme adapté au sens d’une phrase et à son contexte.",
+  "Remplacer un mot en respectant les accords et les nuances de sens."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La synonymie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Vocabulaire."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Des mots sont synonymes lorsqu’ils ont un sens identique ou très proche. Par exemple, rapide et prompt peuvent parfois avoir des sens voisins. Les mots synonymes permettent d’éviter les répétitions et de préciser ce que l’on veut dire. Toutefois, ils ne sont pas toujours interchangeables dans toutes les phrases : le contexte, la construction de la phrase et le niveau de langue peuvent modifier le choix du mot. Ainsi, les synonymes sont généralement des mots de même nature grammaticale : un nom remplace un nom, un adjectif remplace un adjectif, un verbe remplace un verbe."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles à connaître",
+   "items": [
+    "La synonymie concerne le sens des mots. Dans la phrase Le trajet est long, long peut être remplacé par étendu si l’on parle d’une distance. Le sens reste voisin.",
+    "Les synonymes appartiennent en principe à la même classe grammaticale. On peut remplacer un adjectif par un autre adjectif, mais pas directement par un nom : courageux et audacieux sont des adjectifs ; courage et audace sont des noms.",
+    "Le contexte aide à choisir le bon synonyme. Le mot tête désigne une partie du corps dans Elle se couvre la tête, mais il peut désigner une personne qui dirige dans la tête du groupe. Un même synonyme ne convient donc pas dans tous les emplois.",
+    "Les synonymes peuvent avoir des nuances différentes. Maison et habitation ont un sens proche, mais habitation est plus soutenu. Content et ravi expriment tous deux la satisfaction, mais ravi marque une joie plus forte.",
+    "Quand on remplace un mot dans une phrase, on conserve les accords et la conjugaison nécessaires. Si une fille est décrite comme courageuse, on écrit audacieuse, au féminin. Si un verbe est au passé, son synonyme doit aussi être correctement conjugué."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour trouver et employer un synonyme. Il ne suffit pas de chercher un mot qui ressemble au mot de départ. Il faut vérifier qu’il convient dans la phrase. Procède dans l’ordre suivant :"
+  },
+  {
+   "type": "liste",
+   "texte": "Étapes de la méthode",
+   "items": [
+    "Lis la phrase entière et repère le mot à remplacer.",
+    "Détermine la nature du mot : nom, verbe, adjectif ou adverbe, par exemple.",
+    "Cherche le sens précis du mot dans cette phrase. Demande-toi ce qu’il exprime ici.",
+    "Propose un mot de même nature dont le sens est proche. Tu peux t’aider d’un dictionnaire ou du contexte.",
+    "Remplace le mot et relis la phrase. Vérifie que le sens reste cohérent, que la phrase est correcte et que les accords sont respectés."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Les élèves de Bobo-Dioulasso sont contents après le match. » On veut remplacer contents. D’abord, ce mot est un adjectif qualificatif au masculin pluriel : il décrit l’état des élèves. Dans cette phrase, contents signifie qu’ils éprouvent de la joie. On peut choisir heureux, qui est aussi un adjectif. On écrit donc : « Les élèves de Bobo-Dioulasso sont heureux après le match. » Le sens général est conservé. Il faut garder le masculin pluriel, car l’adjectif s’accorde avec élèves. Le synonyme ravis conviendrait également, mais il exprimerait une joie plus forte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Au marché de Koudougou, la vendeuse vend des tomates. » Le mot vend est un verbe conjugué au présent. Dans cette phrase, il signifie qu’elle propose des tomates contre de l’argent. On peut reformuler avec le verbe commercialise : « Au marché de Koudougou, la vendeuse commercialise des tomates. » Les deux verbes indiquent une activité de vente et gardent la même construction dans cette phrase. Cependant, commercialise est plus soutenu et moins courant dans une conversation quotidienne. Le remplacement dépend donc aussi du ton recherché."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Après la pluie, le chemin du village est boueux. » Boueux est un adjectif masculin singulier ; il décrit le chemin couvert de boue ou rendu difficile par la boue. On peut le remplacer par couvert de boue : « Après la pluie, le chemin du village est couvert de boue. » Cette fois, le synonyme est une expression, et non un seul mot. Le sens reste proche, mais la phrase change de construction : l’adjectif boueux est remplacé par une expression avec le verbe être et un complément. La méthode permet aussi de repérer ces synonymes formés de plusieurs mots."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : croire que deux synonymes peuvent toujours se remplacer. Dans « Aïssata a une voix douce », douce signifie agréable ou peu forte. Dans « Elle tient une mangue mûre et douce », douce décrit le goût. Un mot voisin peut convenir dans une phrase et être maladroit dans une autre. Il faut donc toujours vérifier le sens dans son contexte. Attention également aux mots de nature différente : remplacer beau par beauté ne fonctionne pas directement dans « un beau champ » ; on peut dire « un champ d’une grande beauté », mais la phrase est alors transformée."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la synonymie est une relation de sens proche entre des mots ou des expressions. Pour choisir un synonyme, observe le sens dans la phrase, la nature grammaticale et les nuances. Remplace le mot, puis relis toute la phrase. Un synonyme doit convenir au contexte et respecter les accords ; il n’est pas forcément utilisable dans toutes les situations."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est heureux. Contents et heureux sont des adjectifs masculins pluriels et expriment ici la joie. Tristes est un antonyme, tandis que bonheur est un nom et ne peut pas remplacer directement l’adjectif.",
+   "question": "Dans « Les enfants sont contents de retrouver leurs camarades », quel mot peut remplacer contents ?",
+   "reponses": [
+    "tristes",
+    "heureux",
+    "bonheur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est commercialise. C’est un verbe qui peut remplacer vend dans cette phrase. L’adjectif cher n’a pas la même nature grammaticale et signifie que le prix est élevé. Achat est un nom.",
+   "question": "Dans « Le commerçant vend du mil au marché », quel verbe est un synonyme possible de vend ?",
+   "reponses": [
+    "cher",
+    "achat",
+    "commercialise"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est grand. Dans « une vaste cour », vaste est un adjectif qui signifie que la cour a beaucoup d’espace. Grand est aussi un adjectif et convient dans ce contexte. Petit exprime le sens contraire ; grandeur est un nom.",
+   "question": "Quel adjectif peut remplacer vaste dans « L’école possède une vaste cour » ?",
+   "reponses": [
+    "grande",
+    "petite",
+    "grandeur"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est rapidement. C’est un adverbe qui peut remplacer vite dans « Le car roule vite ». Rapide est un adjectif : on pourrait dire « le car est rapide », mais on ne le place pas directement après roule dans cette phrase.",
+   "question": "Dans « Le car roule vite sur la route de Kaya », quel mot peut remplacer vite ?",
+   "reponses": [
+    "rapide",
+    "lenteur",
+    "rapidement"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est « couvert de boue ». Dans cette phrase, boueux décrit le chemin après la pluie. L’expression proposée garde ce sens. Sécher signifie perdre son humidité et propre ne décrit pas un chemin couvert de boue.",
+   "question": "Dans « Le chemin du village est boueux après l’orage », quelle expression peut remplacer boueux ?",
+   "reponses": [
+    "devenu sec",
+    "couvert de boue",
+    "très propre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "ecp-6e-06",
+ "matiere": "ECP",
+ "partie": "L'hygiène",
+ "chapitre": "L'hygiène",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'hygiène corporelle et vestimentaire",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir l'hygiène corporelle et l'hygiène vestimentaire.",
+  "Expliquer leur importance pour la santé, la dignité et la vie collective.",
+  "Décrire des gestes corrects de toilette, de lavage et de séchage du linge.",
+  "Adopter un comportement respectueux et contribuer à la propreté de l'école et du village."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'hygiène corporelle et vestimentaire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : L'hygiène. Niveau : 6ème. Durée indicative : 50 minutes."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L'hygiène corporelle et vestimentaire est l'ensemble des habitudes qui permettent de garder son corps et ses vêtements propres, de protéger sa santé et de vivre correctement avec les autres. L'hygiène corporelle concerne notamment la peau, les mains, les dents, les cheveux, les ongles et les parties intimes. L'hygiène vestimentaire consiste à porter des vêtements propres, adaptés à la météo et aux activités, puis à les laver et à les faire sécher convenablement. Être propre ne signifie pas être riche ni porter des habits neufs : on peut entretenir soigneusement des vêtements simples. Ces habitudes demandent de l'eau, du savon et du temps, mais elles peuvent être pratiquées de façon raisonnable, sans gaspiller les ressources."
+  },
+  {
+   "type": "titre",
+   "texte": "Pourquoi cette hygiène est-elle importante ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La poussière, la transpiration et les microbes peuvent se déposer sur le corps, les mains ou les habits. Se laver régulièrement, se sécher avec une serviette propre et porter du linge propre aide à limiter les mauvaises odeurs, les irritations et la transmission de certaines maladies. Se laver les mains au savon avant de manger et après être allé aux toilettes est particulièrement important. L'hygiène donne aussi confiance en soi et facilite les relations : chacun a droit au respect, même s'il n'a pas accès à beaucoup d'eau ou de vêtements. Il ne faut donc pas se moquer d'un camarade. Lorsque les moyens manquent, la famille, l'école et la commune peuvent chercher ensemble des solutions adaptées."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les textes burkinabè éclairent cette responsabilité. La Constitution du Burkina Faso reconnaît le droit à la santé et prévoit que l'État œuvre à sa promotion (article 26 du texte constitutionnel de référence). La Convention relative aux droits de l'enfant, ratifiée par le Burkina Faso, reconnaît à l'enfant le droit de jouir du meilleur état de santé possible. Son article 24 mentionne notamment l'information sur l'hygiène et la salubrité de l'environnement. Le Code général des collectivités territoriales, institué par la loi n°055-2004/AN et ses modifications, organise les compétences des collectivités ; les communes contribuent à l'assainissement et à la salubrité du cadre de vie. Le Code de la route organise la sécurité des usagers, dont les piétons : des vêtements visibles et des chaussures adaptées sont des précautions utiles pour se déplacer. Ces textes ne donnent pas une liste complète de soins personnels ; ils rappellent des droits, des responsabilités et l'importance d'un milieu sain."
+  },
+  {
+   "type": "titre",
+   "texte": "A. Prendre soin de son corps"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chaque jour, il faut se laver le corps, particulièrement après un effort ou lorsqu'on a beaucoup transpiré. On utilise de l'eau propre et du savon, puis on se rince et on se sèche soigneusement, surtout entre les orteils et dans les plis de la peau. Il est préférable d'avoir sa propre serviette, son peigne et sa brosse à dents : les partager peut transmettre des infections. On se brosse les dents matin et soir, si possible avec un dentifrice adapté, et on rince sa brosse après usage. Les ongles doivent être gardés courts et propres ; on ne les ronge pas et on ne les nettoie pas avec un objet dangereux. Les cheveux sont entretenus régulièrement selon leur nature. Les parties intimes se lavent doucement, à l'extérieur, avec de l'eau propre ; on évite les produits irritants et le partage du linge. Pendant les règles, une fille doit pouvoir changer régulièrement sa protection et se laver les mains avant et après. Elle mérite discrétion et respect, jamais des moqueries."
+  },
+  {
+   "type": "titre",
+   "texte": "B. Entretenir ses vêtements"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On change de sous-vêtement et de vêtements lorsqu'ils sont sales ou mouillés ; si les moyens le permettent, les sous-vêtements sont changés chaque jour. On lave le linge avec de l'eau et du savon, puis on le fait sécher complètement dans un endroit propre et aéré. Un vêtement humide, mal séché ou rangé dans un lieu sale peut sentir mauvais et gêner la peau. On garde séparément le linge propre et le linge sale. À l'école, la tenue doit être correcte, confortable et adaptée aux consignes de l'établissement. Pour marcher dans le village ou aller à l'école, des chaussures adaptées protègent les pieds ; à la tombée de la nuit, un habit clair ou visible aide les conducteurs à repérer le piéton. Cette précaution complète les règles de circulation, elle ne remplace pas le fait de marcher prudemment et de traverser avec attention."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples dans un établissement ou un village du Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "À l'école, après la récréation, une élève remarque que plusieurs camarades vont manger sans se laver les mains. Elle leur propose d'utiliser le dispositif de lavage des mains avec du savon, sans éclabousser ni laisser couler l'eau inutilement. Si l'établissement manque de savon ou d'un point d'eau, les élèves en informent un enseignant ou le responsable, au lieu de cacher le problème. Ils gardent les latrines propres et se lavent les mains après leur utilisation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un village, après une journée de travail au champ ou au marché, un enfant se lave avant de mettre des habits propres pour aller en classe. La famille fait sécher le linge sur une corde propre, plutôt que sur le sol poussiéreux. Si l'eau est rare, elle organise son usage : elle réserve de l'eau propre aux gestes essentiels, sans boire une eau dont la qualité est inconnue. Avec les habitants et la commune, elle peut signaler un dépôt d'ordures près du point d'eau et participer à une action de salubrité. La propreté individuelle est plus efficace lorsque l'environnement est également entretenu."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode et comportement attendus"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Le matin, vérifier que le corps est propre, se brosser les dents et mettre des vêtements propres et adaptés.",
+    "2. Se laver les mains au savon avant de manger, après les toilettes et après une activité salissante. Bien rincer et sécher les mains.",
+    "3. Après le sport ou un travail qui fait transpirer, se laver si possible, se sécher et changer le linge mouillé.",
+    "4. Garder ses affaires personnelles propres et ne pas partager brosse à dents, serviette ou peigne.",
+    "5. Laver le linge sale, le faire sécher complètement et le ranger à l'écart des déchets et des animaux.",
+    "6. À l'école et dans le village, respecter les autres, ne pas gaspiller l'eau et signaler calmement un manque de savon, d'eau ou de latrines propres."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire qu'un parfum, une tenue neuve ou le simple fait de changer de chemise remplace la toilette et le lavage des vêtements. Le parfum ne nettoie pas la peau et peut irriter certaines personnes. Autre erreur : humilier un camarade qui manque d'eau ou de linge propre. Le bon comportement consiste à prendre soin de soi selon ses possibilités, à demander de l'aide avec respect et à contribuer à des solutions collectives."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : une bonne hygiène protège la santé, favorise la dignité et le respect mutuel. Elle repose sur des gestes réguliers : se laver, se brosser les dents, garder les mains et les ongles propres, changer et laver ses vêtements, puis les sécher correctement. Chacun agit selon ses moyens ; l'école, la famille et la commune ont aussi un rôle pour rendre l'eau, le savon et un cadre propre plus accessibles. On ne se moque jamais d'une personne : on l'aide avec discrétion."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le savon aide à éliminer les saletés et à limiter la transmission des microbes. Il faut se laver les mains avant de manger et après les toilettes.",
+   "question": "Quand faut-il particulièrement se laver les mains au savon ?",
+   "reponses": [
+    "Seulement au réveil",
+    "Avant de manger et après les toilettes",
+    "Uniquement lorsqu'elles sont visibles sales"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Une serviette personnelle limite le partage de microbes. Il faut aussi la garder propre et la faire sécher.",
+   "question": "Pourquoi est-il préférable d'utiliser sa propre serviette ?",
+   "reponses": [
+    "Pour limiter le partage de microbes",
+    "Pour éviter de se laver",
+    "Pour pouvoir la laisser au sol"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le linge doit sécher complètement dans un endroit propre et aéré. Le ranger humide peut provoquer de mauvaises odeurs et gêner la peau.",
+   "question": "Que faire du linge lavé ?",
+   "reponses": [
+    "Le ranger tout de suite, même mouillé",
+    "Le laisser dans la poussière",
+    "Le faire sécher complètement dans un endroit propre"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L'article 24 de la Convention relative aux droits de l'enfant porte notamment sur le droit à la santé et l'information concernant l'hygiène et la salubrité.",
+   "question": "Quel texte mentionne l'information des enfants sur l'hygiène et la salubrité ?",
+   "reponses": [
+    "Le Code de la route",
+    "La Convention relative aux droits de l'enfant",
+    "Le règlement intérieur d'une école seulement"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le respect consiste à ne pas humilier la personne et à chercher une aide ou une solution adaptée avec discrétion.",
+   "question": "Un camarade n'a pas de vêtements propres. Quel comportement convient ?",
+   "reponses": [
+    "Ne pas se moquer et chercher une aide avec respect",
+    "Le désigner devant toute la classe",
+    "Refuser de travailler avec lui"
+   ]
+  }
+ ]
+}

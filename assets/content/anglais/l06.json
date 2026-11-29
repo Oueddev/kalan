@@ -1,0 +1,273 @@
+{
+ "id": "anglais-6e-06",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "In my classroom",
+ "duree_min": 25,
+ "objectifs": [
+  "Connaître le vocabulaire anglais des objets et des personnes de la salle de classe.",
+  "Employer correctement a et an devant un nom au singulier.",
+  "Former et utiliser les noms au pluriel dans des phrases simples.",
+  "Désigner un objet proche ou éloigné avec this, that, these et those."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "In my classroom"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Vocabulary"
+  },
+  {
+   "type": "liste",
+   "texte": "Objectifs de la leçon",
+   "items": [
+    "Nommer correctement les objets et les personnes de la classe en anglais.",
+    "Choisir l’article et le pluriel appropriés pour désigner ces éléments.",
+    "Comprendre et employer quelques phrases utiles pour parler de sa salle de classe."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, nous apprenons le vocabulaire des objets, des personnes et des lieux que l’on trouve dans une salle de classe. Pour mémoriser un mot, regarde l’objet, écoute ou prononce le mot anglais, puis associe-le à son sens français. Essaie aussi de l’utiliser dans une phrase complète. En classe, tu peux montrer un objet et le nommer : cela t’aide à relier le mot à une situation réelle. Attention à bien distinguer les objets qui se ressemblent ou qui ont des noms proches en français."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Anglais",
+    "Pluriel",
+    "Français"
+   ],
+   "lignes": [
+    [
+     "a classroom",
+     "classrooms",
+     "une salle de classe"
+    ],
+    [
+     "a teacher",
+     "teachers",
+     "un professeur, une professeure"
+    ],
+    [
+     "a pupil",
+     "pupils",
+     "un élève, une élève"
+    ],
+    [
+     "a desk",
+     "desks",
+     "un bureau d’élève"
+    ],
+    [
+     "a chair",
+     "chairs",
+     "une chaise"
+    ],
+    [
+     "a book",
+     "books",
+     "un livre"
+    ],
+    [
+     "a notebook",
+     "notebooks",
+     "un cahier"
+    ],
+    [
+     "a pen",
+     "pens",
+     "un stylo"
+    ],
+    [
+     "a pencil",
+     "pencils",
+     "un crayon"
+    ],
+    [
+     "a ruler",
+     "rulers",
+     "une règle"
+    ],
+    [
+     "an eraser",
+     "erasers",
+     "une gomme"
+    ],
+    [
+     "a blackboard",
+     "blackboards",
+     "un tableau noir"
+    ],
+    [
+     "a piece of chalk",
+     "pieces of chalk",
+     "un morceau de craie"
+    ],
+    [
+     "a schoolbag",
+     "schoolbags",
+     "un sac d’école"
+    ],
+    [
+     "a door",
+     "doors",
+     "une porte"
+    ],
+    [
+     "a window",
+     "windows",
+     "une fenêtre"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règle : les noms et leurs articles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En anglais, un nom au singulier est généralement précédé d’un article. On utilise a devant un nom qui commence par un son consonne : a book signifie « un livre » et a chair signifie « une chaise ». On utilise an devant un son voyelle : an eraser signifie « une gomme ». Le choix dépend du son entendu au début du mot, et non seulement de sa première lettre. L’article a ou an ne s’emploie pas devant un nom pluriel. Pour parler de plusieurs objets, on ajoute le plus souvent s au nom : one pen, two pens, c’est-à-dire « un stylo, deux stylos ». Certains pluriels sont irréguliers ; par exemple, one person, two people signifie « une personne, deux personnes ». Il faut donc apprendre ces formes avec le vocabulaire."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Sens et emploi"
+   ],
+   "lignes": [
+    [
+     "a desk / an eraser",
+     "un bureau d’élève / une gomme ; singulier"
+    ],
+    [
+     "desks / erasers",
+     "des bureaux d’élève / des gommes ; pluriel"
+    ],
+    [
+     "this book",
+     "ce livre-ci ; objet proche"
+    ],
+    [
+     "that book",
+     "ce livre-là ; objet plus éloigné"
+    ],
+    [
+     "these books",
+     "ces livres-ci ; plusieurs objets proches"
+    ],
+    [
+     "those books",
+     "ces livres-là ; plusieurs objets éloignés"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les mots this et these désignent ce qui est proche de la personne qui parle : this s’emploie avec un seul objet, these avec plusieurs. That et those désignent ce qui est plus éloigné : that s’emploie au singulier et those au pluriel. Le nom qui suit doit correspondre à la forme choisie. Ces mots permettent de montrer précisément l’objet dont on parle."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour parler de la classe"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Observe l’objet ou la personne et retrouve le mot anglais dans le tableau de vocabulaire.",
+    "Décide si tu parles d’un seul élément ou de plusieurs. Pour plusieurs objets, vérifie le pluriel du nom.",
+    "Choisis l’article a ou an devant un nom singulier, mais ne mets pas cet article devant un pluriel.",
+    "Pour désigner un objet, construis une phrase simple avec This is… (« C’est… ») ou These are… (« Ce sont… »). Pour désigner plusieurs objets, These are est suivi d’un nom pluriel.",
+    "Pour poser une question sur un objet, utilise What is this? (« Qu’est-ce que c’est ? »). Réponds avec le nom en anglais, puis répète la phrase complète."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : This is a notebook. Traduction : « C’est un cahier. » Commentaire : on montre un seul cahier proche de soi. This désigne l’objet proche, is correspond au singulier, et a est placé devant notebook, qui commence par un son consonne. Ne dis pas This is notebook : dans cette phrase, le nom singulier a besoin de son article."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : These are two pencils. Traduction : « Ce sont deux crayons. » Commentaire : on parle de plusieurs objets proches. These va avec are, et pencils prend la marque du pluriel s. Le nombre two (« deux ») indique déjà qu’il y en a plusieurs ; on n’ajoute donc pas a devant pencils. Pour un seul crayon, on dirait This is a pencil. (« C’est un crayon. »)"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : What is that? It is an eraser. Traduction : « Qu’est-ce que c’est, là-bas ? C’est une gomme. » Commentaire : that indique un objet éloigné. Dans la réponse, it reprend cet objet au singulier. On choisit an devant eraser parce que le mot commence par un son voyelle. La question What is this? (« Qu’est-ce que c’est, ici ? ») s’emploie de la même manière pour un objet proche."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone"
+  },
+  {
+   "type": "attention",
+   "texte": "En français, on peut dire « le tableau » ou « les tableaux » en faisant entendre le déterminant et parfois la liaison. En anglais, il faut penser à marquer le pluriel du nom lorsqu’on parle de plusieurs objets : one book, two books (« un livre, deux livres »). Une erreur fréquente est d’oublier le s, par exemple en disant two book. Il faut aussi éviter de traduire directement « un » par a devant chaque mot : on écrit an eraser, et non a eraser, car le son initial est une voyelle. Enfin, ne confonds pas a pen, un stylo, avec a pencil, un crayon. Entraîne-toi à prononcer et à écrire chaque mot dans une phrase."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "a s’emploie devant un son consonne et an devant un son voyelle, au singulier.",
+    "Pour former la plupart des pluriels, on ajoute s au nom ; il n’y a pas de a ou an devant un nom pluriel.",
+    "This et that s’emploient au singulier ; these et those s’emploient au pluriel.",
+    "Apprends le mot anglais avec sa traduction et utilise-le dans une phrase complète."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est a chair, « une chaise ». Chair est un nom singulier qui commence par un son consonne ; on emploie donc a.",
+   "question": "Comment dit-on « une chaise » en anglais ?",
+   "reponses": [
+    "an chair",
+    "a chair",
+    "chairs"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est notebooks. Le mot est au pluriel : on ajoute s à notebook. On ne met pas a devant le pluriel.",
+   "question": "Quel est le pluriel de notebook ?",
+   "reponses": [
+    "a notebooks",
+    "notebookes",
+    "notebooks"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est an eraser. Eraser commence par un son voyelle, donc on choisit an et non a.",
+   "question": "Complète : This is … eraser. (« C’est une gomme. »)",
+   "reponses": [
+    "an",
+    "a",
+    "these"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est These are. These s’emploie pour plusieurs objets proches, et are convient avec le pluriel. Pencils porte également s.",
+   "question": "Complète : … two pencils. (« Ce sont deux crayons. »)",
+   "reponses": [
+    "This is",
+    "That is",
+    "These are"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est schoolbag. Ce mot signifie « sac d’école ». Schoolbag désigne un sac que l’élève emporte à l’école ; schoolbook signifie plutôt « livre scolaire ».",
+   "question": "Quel mot anglais signifie « sac d’école » ?",
+   "reponses": [
+    "blackboard",
+    "schoolbag",
+    "notebook"
+   ]
+  }
+ ]
+}

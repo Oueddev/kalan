@@ -1,0 +1,193 @@
+{
+ "id": "maths-6e-c4-l5",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogrammes particuliers et trapèze",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Périmètres et aires des parallélogrammes particuliers et du trapèze",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître un rectangle, un carré, un losange et un trapèze à partir de leurs propriétés.",
+  "Choisir et appliquer la formule de périmètre adaptée à chacune de ces figures.",
+  "Calculer une aire en utilisant les dimensions et la hauteur correspondantes.",
+  "Exprimer correctement un résultat avec une unité de longueur ou une unité carrée."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Périmètres et aires des parallélogrammes particuliers et du trapèze"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Parallélogrammes particuliers et trapèze ». Dans cette leçon, nous calculons le périmètre et l’aire du rectangle, du carré, du losange et du trapèze. Il faut distinguer ces deux mesures : le périmètre mesure le contour d’une figure, tandis que l’aire mesure la surface qu’elle occupe."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et vocabulaire"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un parallélogramme particulier est un quadrilatère qui possède des propriétés supplémentaires permettant de le reconnaître et de calculer ses dimensions. Le rectangle a quatre angles droits. Le losange a quatre côtés de même longueur. Le carré réunit ces deux propriétés : il a quatre angles droits et quatre côtés égaux. Un trapèze est un quadrilatère qui possède une paire de côtés opposés parallèles. Ces côtés parallèles sont appelés les bases du trapèze ; on note souvent B la grande base et b la petite base. La hauteur h d’un trapèze est la distance perpendiculaire entre ses deux bases."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Dans un rectangle, les côtés opposés sont de même longueur. Sa longueur et sa largeur désignent deux côtés consécutifs ; ce sont aussi deux dimensions perpendiculaires.",
+    "Dans un carré, les quatre côtés ont une même longueur c. Le carré est donc à la fois un rectangle et un losange.",
+    "Dans un losange, les côtés ont tous la même longueur c et les côtés opposés sont parallèles. Ses angles ne sont pas nécessairement droits. Pour calculer son aire, il faut connaître une base et la hauteur correspondante.",
+    "Dans un trapèze, les deux bases sont parallèles. Les deux autres côtés ne sont pas nécessairement parallèles. Sa hauteur est perpendiculaire aux bases, même si elle ne coïncide pas avec l’un des côtés obliques."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Formules de périmètre et d’aire"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Figure",
+    "Périmètre",
+    "Aire"
+   ],
+   "lignes": [
+    [
+     "Rectangle de longueur L et de largeur l",
+     "P = 2 × (L + l)",
+     "A = L × l"
+    ],
+    [
+     "Carré de côté c",
+     "P = 4 × c",
+     "A = c × c = c²"
+    ],
+    [
+     "Losange de côté c, base b et hauteur h correspondante",
+     "P = 4 × c",
+     "A = b × h"
+    ],
+    [
+     "Trapèze de bases B et b, de hauteur h",
+     "Somme des longueurs de ses quatre côtés",
+     "A = (B + b) × h ÷ 2"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour le losange, la base b utilisée dans la formule d’aire est la longueur d’un côté choisi ; h est la hauteur correspondant à cette base. La hauteur est la distance perpendiculaire entre les droites portant les bases. Elle n’est généralement pas égale à la longueur d’un côté oblique. Pour le trapèze, la formule d’aire revient à multiplier la hauteur par la moyenne des deux bases : (B + b) ÷ 2."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les unités doivent être adaptées au résultat. Un périmètre s’exprime en unités de longueur : mm, cm, m ou km. Une aire s’exprime en unités carrées : mm², cm², m² ou km². Les longueurs utilisées dans un même calcul doivent d’abord être exprimées dans la même unité. Par exemple, on ne multiplie pas directement une longueur en mètres par une autre en centimètres."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de calcul"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire attentivement la question : demande-t-elle le contour, donc le périmètre, ou la surface, donc l’aire ?",
+    "Reconnaître la figure et relever les dimensions utiles. Pour un trapèze, repérer les deux côtés parallèles et la distance perpendiculaire entre eux. Pour un losange, associer la hauteur à la base choisie.",
+    "Vérifier que les dimensions sont données dans une unité commune. Convertir avant le calcul si cela est nécessaire.",
+    "Choisir la formule adaptée, remplacer les lettres par les valeurs et effectuer les calculs en respectant les parenthèses.",
+    "Écrire le résultat avec son unité. Vérifier enfin que le résultat correspond à la grandeur demandée : unité simple pour un périmètre, unité carrée pour une aire."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 — Rectangle"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un jardin rectangulaire mesure 12 m de longueur et 7,5 m de largeur. Calculons son périmètre et son aire. Les dimensions sont déjà exprimées en mètres. Pour le périmètre : P = 2 × (L + l) = 2 × (12 + 7,5) = 2 × 19,5 = 39. Le contour du jardin mesure donc 39 m. Pour l’aire : A = L × l = 12 × 7,5 = 90. La surface du jardin est de 90 m². Le périmètre et l’aire n’ont pas la même unité, car ils ne mesurent pas la même chose."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 — Losange"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un losange a des côtés de 8 cm. La hauteur correspondant à une base de 8 cm mesure 6 cm. Calculons son périmètre et son aire. Comme les quatre côtés ont la même longueur, P = 4 × 8 = 32. Le périmètre vaut 32 cm. Pour l’aire, on utilise la base et sa hauteur correspondante : A = b × h = 8 × 6 = 48. L’aire vaut 48 cm². On ne remplace pas la hauteur par une autre longueur oblique du losange."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 — Trapèze"
+  },
+  {
+   "type": "exemple",
+   "texte": "Un trapèze a pour bases 14 cm et 8 cm, pour hauteur 5 cm, et ses côtés obliques mesurent 6 cm et 7 cm. Calculons son aire et son périmètre. Pour l’aire, A = (B + b) × h ÷ 2 = (14 + 8) × 5 ÷ 2 = 22 × 5 ÷ 2 = 110 ÷ 2 = 55. Son aire est 55 cm². Pour le périmètre, on additionne les quatre côtés, et non la hauteur : P = 14 + 8 + 6 + 7 = 35. Son périmètre est 35 cm."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : confondre la hauteur et un côté oblique. Dans un trapèze ou un losange incliné, un côté incliné n’est pas la hauteur, car la hauteur doit former un angle droit avec la base. Autre erreur : utiliser la formule d’aire pour obtenir un périmètre. L’aire du trapèze s’exprime en cm², mais son périmètre s’exprime en cm."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Rectangle : P = 2 × (L + l) ; A = L × l.",
+    "Carré : P = 4 × c ; A = c².",
+    "Losange : P = 4 × c ; A = base × hauteur correspondante.",
+    "Trapèze : P est la somme des quatre côtés ; A = (grande base + petite base) × hauteur ÷ 2.",
+    "Un périmètre s’exprime en unités de longueur et une aire en unités carrées."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le rectangle a pour périmètre P = 2 × (9 + 4) = 2 × 13 = 26 cm. La réponse correcte est donc 26 cm ; 36 cm est une aire mal calculée ou une confusion de formule.",
+   "question": "Un rectangle mesure 9 cm sur 4 cm. Quel est son périmètre ?",
+   "reponses": [
+    "13 cm",
+    "26 cm",
+    "36 cm²"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour un carré, l’aire est le carré de la longueur du côté : A = 5 × 5 = 25 cm². Le périmètre serait 4 × 5 = 20 cm, mais ce n’est pas ce qui est demandé.",
+   "question": "Quelle est l’aire d’un carré de côté 5 cm ?",
+   "reponses": [
+    "20 cm",
+    "10 cm²",
+    "25 cm²"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le périmètre d’un losange est la somme de ses quatre côtés égaux : P = 4 × 7 = 28 cm. La hauteur donnée sert au calcul de l’aire, pas du périmètre.",
+   "question": "Un losange a un côté de 7 cm et une hauteur de 4 cm. Quel est son périmètre ?",
+   "reponses": [
+    "28 cm",
+    "11 cm",
+    "28 cm²"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On utilise les bases et la hauteur : A = (10 + 6) × 3 ÷ 2 = 16 × 3 ÷ 2 = 48 ÷ 2 = 24 cm². La hauteur n’est pas ajoutée aux bases pour calculer l’aire.",
+   "question": "Un trapèze a pour bases 10 cm et 6 cm et pour hauteur 3 cm. Quelle est son aire ?",
+   "reponses": [
+    "48 cm²",
+    "24 cm²",
+    "19 cm²"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le périmètre est la somme des quatre côtés : 12 + 7 + 5 + 6 = 30 cm. La hauteur de 4 cm sert à calculer l’aire, pas à remplacer un côté dans le calcul du contour.",
+   "question": "Un trapèze a des bases de 12 cm et 7 cm, deux côtés de 5 cm et 6 cm, et une hauteur de 4 cm. Quel est son périmètre ?",
+   "reponses": [
+    "24 cm",
+    "28 cm",
+    "30 cm"
+   ]
+  }
+ ]
+}

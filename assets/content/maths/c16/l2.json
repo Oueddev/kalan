@@ -1,0 +1,162 @@
+{
+ "id": "maths-6e-c16-l2",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélépipède rectangle et cube",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Représentation en cavalière du parallélépipède rectangle",
+ "duree_min": 12,
+ "objectifs": [
+  "Identifier la face avant, les arêtes fuyantes et les arêtes cachées d’un parallélépipède rectangle.",
+  "Construire avec soin une représentation en cavalière respectant les conventions d’angle et de réduction.",
+  "Calculer une longueur représentée ou retrouver une dimension réelle à partir du coefficient de réduction."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Représentation en cavalière du parallélépipède rectangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Parallélépipède rectangle et cube. Dans cette leçon, nous apprenons à représenter sur une feuille un solide dont les trois dimensions ne peuvent pas toutes être dessinées en vraie grandeur."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître les différentes directions d’arêtes d’un parallélépipède rectangle.",
+    "Construire une représentation en cavalière en respectant ses conventions.",
+    "Calculer la longueur représentée d’une arête fuyante et retrouver la longueur réelle correspondante."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un parallélépipède rectangle est un solide qui possède six faces rectangulaires. Pour le représenter en perspective cavalière, on dessine une face choisie, appelée face avant, en vraie grandeur, puis on représente les arêtes de profondeur par des segments obliques, appelés arêtes fuyantes. Les arêtes fuyantes sont parallèles entre elles et leur longueur dessinée est réduite par rapport à leur longueur réelle. Dans la convention adoptée ici, elles font un angle de 45° avec l’horizontale et leur longueur est la moitié de la longueur réelle. Cette représentation donne une vue plane du solide : elle ne reproduit donc pas toutes les longueurs ni tous les angles du solide."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Propriétés et conventions"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Le parallélépipède rectangle possède trois dimensions : la longueur L, la hauteur H et la profondeur d. Il a douze arêtes, réparties en trois groupes de quatre arêtes parallèles. Dans chaque groupe, les quatre arêtes ont la même longueur réelle.",
+    "Les faces opposées sont des rectangles de mêmes dimensions et sont parallèles. Si la face avant est dessinée en vraie grandeur, ses côtés conservent leurs longueurs sur le dessin. La face arrière correspondante a les mêmes dimensions sur la représentation.",
+    "Les arêtes fuyantes sont parallèles entre elles, même si elles ne sont pas perpendiculaires aux autres arêtes sur la feuille. Dans la convention de cette leçon, elles sont inclinées à 45° et dessinées avec un coefficient de réduction k = 1/2.",
+    "Une arête cachée derrière une face visible se trace en pointillés. Les arêtes visibles se tracent en trait continu. Les arêtes parallèles du solide restent parallèles sur la représentation."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Méthode de construction"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Choisir la face avant et repérer ses dimensions. On peut nommer cette face ABCD, avec A en bas à gauche, B en bas à droite, C en haut à droite et D en haut à gauche.",
+    "Tracer le rectangle ABCD en vraie grandeur. Par exemple, si sa longueur est 8 cm et sa hauteur 5 cm, tracer un rectangle de 8 cm sur 5 cm.",
+    "Repérer la profondeur réelle d du solide, puis calculer la longueur p à dessiner pour chaque arête fuyante. Avec le coefficient k = 1/2, on calcule p = d × 1/2.",
+    "À partir de chacun des quatre sommets A, B, C et D, tracer un segment fuyant de longueur p, dans la même direction et avec la même inclinaison de 45°. Utiliser une règle et, si nécessaire, un rapporteur.",
+    "Nommer E, F, G et H les extrémités obtenues, respectivement à partir de A, B, C et D. Relier ces extrémités pour former la face arrière EFGH, en traçant ses côtés parallèlement aux côtés correspondants de ABCD.",
+    "Déterminer quelles arêtes seraient cachées par le solide vu depuis la position choisie. Les tracer en pointillés et laisser les autres en trait continu. Vérifier que les arêtes fuyantes ont toutes la même longueur dessinée et sont parallèles."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "La relation entre profondeur réelle et longueur représentée est : p = k × d = d ÷ 2. Inversement, si p est connue, d = p ÷ k = 2 × p."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Exemples rédigés"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Une boîte a une longueur de 8 cm, une hauteur de 5 cm et une profondeur de 6 cm. Construisons sa représentation en cavalière. La face avant est un rectangle de dimensions 8 cm et 5 cm : on trace donc ABCD avec AB = 8 cm et AD = 5 cm. La longueur dessinée de chaque arête fuyante vaut p = d ÷ 2 = 6 ÷ 2 = 3 cm. À partir de A, B, C et D, on trace quatre segments parallèles de 3 cm inclinés à 45°. On obtient E, F, G et H, puis on relie ces points pour former la face arrière. Enfin, on met en pointillés les arêtes cachées. Les arêtes de profondeur mesurent 6 cm dans la boîte, mais seulement 3 cm sur le dessin."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Sur une représentation réalisée avec le coefficient k = 1/2, une arête fuyante mesure 2,5 cm. Quelle est la profondeur réelle du solide ? On note p = 2,5 cm. La relation p = d ÷ 2 donne d = 2 × p. Ainsi, d = 2 × 2,5 = 5 cm. La profondeur réelle est donc de 5 cm. Il faut bien distinguer la mesure de l’arête sur la feuille, 2,5 cm, de sa longueur dans le solide, 5 cm."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. On veut représenter un cube dont chaque arête mesure 4,5 cm. La face avant est un carré de côté 4,5 cm. La profondeur réelle vaut aussi 4,5 cm, puisque toutes les arêtes du cube ont la même longueur. La longueur des fuyantes sur le dessin est p = 4,5 ÷ 2 = 2,25 cm. On trace donc le carré avant, puis des fuyantes parallèles de 2,25 cm à 45°. Même si le solide est un cube, les fuyantes paraissent plus courtes que les côtés du carré sur le dessin : c’est la convention de représentation, et non une erreur."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : mesurer une arête fuyante sur le dessin et annoncer directement cette mesure comme profondeur réelle. Avec le coefficient 1/2, il faut doubler la mesure du dessin pour retrouver la profondeur. Une autre erreur est de tracer les fuyantes avec des directions différentes. Elles doivent être parallèles et de même longueur représentée. Enfin, l’angle de 45° et la réduction de moitié sont des conventions choisies ici ; ils ne signifient pas que les arêtes de profondeur du solide font un angle réel de 45° avec la face avant."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La face avant est tracée en vraie grandeur.",
+    "Les arêtes fuyantes sont parallèles, inclinées à 45° et réduites de moitié dans la convention de cette leçon.",
+    "Si d est la profondeur réelle et p la longueur dessinée d’une fuyante : p = d ÷ 2 et d = 2 × p.",
+    "Les arêtes visibles sont en trait continu ; les arêtes cachées sont en pointillés."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La longueur dessinée est la moitié de la profondeur réelle : 10 ÷ 2 = 5 cm. La bonne réponse est donc 5 cm.",
+   "question": "La profondeur réelle d’un parallélépipède rectangle est 10 cm. Avec k = 1/2, quelle longueur faut-il donner à ses arêtes fuyantes ?",
+   "reponses": [
+    "5 cm",
+    "10 cm",
+    "20 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La face avant est dessinée en vraie grandeur. Ses côtés conservent donc leurs longueurs de 7 cm et 4 cm sur le dessin.",
+   "question": "Une face avant rectangulaire mesure 7 cm sur 4 cm. Quelles dimensions doit-elle avoir sur la représentation ?",
+   "reponses": [
+    "3,5 cm sur 2 cm",
+    "7 cm sur 4 cm",
+    "14 cm sur 8 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une arête cachée n’est pas visible depuis la position choisie. La convention est de la représenter en pointillés, contrairement aux arêtes visibles tracées en trait continu.",
+   "question": "Comment trace-t-on une arête cachée dans une représentation en cavalière ?",
+   "reponses": [
+    "En trait continu épais",
+    "En trait continu fin",
+    "En pointillés"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Pour un cube, la profondeur réelle est égale à l’arête, soit 6 cm. La longueur de la fuyante est 6 ÷ 2 = 3 cm.",
+   "question": "Un cube a des arêtes de 6 cm. Quelle est la longueur dessinée de ses arêtes fuyantes avec k = 1/2 ?",
+   "reponses": [
+    "3 cm",
+    "6 cm",
+    "12 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On retrouve la profondeur réelle en doublant la longueur représentée : d = 2 × 2,4 = 4,8 cm. La réponse correcte est 4,8 cm.",
+   "question": "Une arête fuyante mesure 2,4 cm sur le dessin. Quelle est la profondeur réelle avec k = 1/2 ?",
+   "reponses": [
+    "1,2 cm",
+    "4,8 cm",
+    "2,4 cm"
+   ]
+  }
+ ]
+}

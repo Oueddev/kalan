@@ -1,0 +1,154 @@
+{
+ "id": "geographie-6e-01",
+ "matiere": "Géographie",
+ "partie": "La géographie, science de l'espace",
+ "chapitre": "La géographie, science de l'espace",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La géographie : définition, objet et utilité",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la géographie et expliquer ce qu'elle étudie.",
+  "Localiser le Burkina Faso et citer quelques caractéristiques de son espace.",
+  "Lire les éléments essentiels d'une carte et d'un climatogramme.",
+  "Montrer, à partir d'exemples burkinabè, les relations entre les sociétés et leur milieu."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : La géographie, science de l'espace"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La géographie est la science qui étudie les espaces de la Terre, leur organisation et les relations entre les sociétés humaines et leur milieu. Elle observe où se trouvent les paysages, les habitants, les villes, les routes, les cultures ou les cours d'eau, puis cherche à comprendre pourquoi ils sont là et comment ils évoluent. L'espace géographique est donc un espace aménagé, utilisé et transformé par les êtres humains, mais aussi marqué par des éléments naturels comme le relief, le climat, les sols et les eaux. La géographie ne se limite pas à réciter des noms : elle apprend à décrire, localiser, comparer et expliquer."
+  },
+  {
+   "type": "titre",
+   "texte": "Ce que la géographie étudie et pourquoi elle est utile"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La géographie étudie d'abord les composantes physiques d'un espace : relief, climat, végétation, sols et eaux. Elle étudie aussi les composantes humaines : population, habitat, activités, transports et échanges. Ces éléments sont liés. Par exemple, la disponibilité de l'eau influence les cultures et l'installation des habitants ; en retour, les barrages, les champs et les villes modifient les paysages. Le géographe cherche donc à comprendre la répartition des phénomènes et les relations entre eux, pas seulement à les énumérer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier un espace, on choisit une échelle. À l'échelle locale, on peut observer un quartier ou un village ; à l'échelle nationale, on compare les régions du Burkina Faso ; à l'échelle mondiale, on situe le pays en Afrique et dans le monde. Un même phénomène peut changer selon l'échelle choisie. La géographie aide à se repérer, à comprendre les différences entre les lieux et à réfléchir aux besoins des populations. Elle est utile pour aménager les territoires, prévoir des équipements, protéger les ressources et mieux faire face aux risques, comme les inondations ou les sécheresses."
+  },
+  {
+   "type": "titre",
+   "texte": "Le Burkina Faso, un espace à observer"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso est un pays enclavé d'Afrique de l'Ouest : il n'a pas de littoral. Sa superficie est d'environ 274 200 km². Il est voisin du Mali au nord et à l'ouest, du Niger à l'est, du Bénin et du Togo au sud-est, du Ghana au sud et de la Côte d'Ivoire au sud-ouest. Ouagadougou est sa capitale. Son territoire comporte des plateaux et des plaines ; le point culminant, le Tena Kourou, atteint environ 749 mètres dans le sud-ouest. Ces repères permettent de situer le pays et de commencer à décrire son organisation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le climat n'est pas identique partout. Dans l'ensemble, les pluies sont plus abondantes vers le sud et le sud-ouest que dans le nord. Le nord connaît une saison des pluies généralement plus courte, surtout entre juin et septembre ; plus au sud, elle peut commencer plus tôt et se prolonger davantage. Ces périodes varient selon les années et les lieux : il faut donc éviter de les présenter comme des dates fixes. La saison sèche est plus longue dans le nord. Cette différence a des conséquences sur les cultures, les pâturages, la disponibilité de l'eau et les activités quotidiennes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le réseau hydrographique comprend notamment le Mouhoun, le Nakambé et le Nazinon. Ces cours d'eau appartiennent au système du fleuve Volta, qui se poursuit vers le Ghana. Leur débit varie selon les saisons ; certains tronçons et retenues permettent néanmoins des usages agricoles, domestiques ou énergétiques. Les habitants aménagent aussi l'espace avec des routes, des marchés, des champs, des barrages et des logements. Ces aménagements répondent à des besoins, mais peuvent transformer les milieux et créer des difficultés : concurrence pour l'eau, dégradation des sols ou extension des villes sur des terres agricoles."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une carte"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avant de lire une carte, repère son titre : il indique le sujet et l'espace représenté. Vérifie ensuite l'orientation, souvent donnée par une flèche du nord, puis lis la légende. Chaque couleur ou figuré y a une signification : une ligne peut représenter une route ou un cours d'eau, un point une ville, une surface une zone. Ne devine pas le sens des symboles : c'est la légende qui l'explique. Repère enfin l'échelle et la source, qui précisent la réduction utilisée et l'origine des informations. Une carte sélectionne des éléments ; elle ne montre jamais tout le territoire."
+  },
+  {
+   "type": "formule",
+   "texte": "L'échelle permet d'estimer une distance. À l'échelle 1 : 100 000, 1 cm sur la carte représente 100 000 cm sur le terrain, soit 1 km. Ainsi, 3 cm mesurés en ligne droite correspondent à 3 km sur le terrain. Cette mesure ne donne pas nécessairement la longueur d'un trajet par la route, qui peut être sinueux. Pour localiser un lieu, nomme d'abord l'espace concerné, puis indique sa position par rapport aux repères utiles : par exemple, au sud-ouest du Burkina Faso, près de la frontière ivoirienne."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme présente généralement, mois par mois, les précipitations et les températures d'une station. Commence par lire le nom de la station et la période étudiée. Repère les mois sur l'axe horizontal, puis les unités et les graduations de chaque axe vertical : les précipitations sont indiquées en millimètres et les températures en degrés Celsius. Les barres représentent souvent les pluies et une courbe les températures, mais il faut vérifier la légende. Lis les valeurs sans confondre les deux axes. Repère les mois les plus pluvieux et les moins pluvieux, puis calcule le total annuel des pluies en additionnant les douze valeurs mensuelles si on te le demande. Observe enfin les périodes de hausse ou de baisse des températures. Le document décrit une station et une période données : il ne faut pas le considérer comme une règle valable chaque année pour tout le pays."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple localisé 1 : Ouagadougou"
+  },
+  {
+   "type": "exemple",
+   "texte": "Ouagadougou se trouve au centre du Burkina Faso et en est la capitale. Sur une carte, on peut la repérer par un figuré ponctuel, puis étudier les axes routiers qui la relient aux autres villes. La croissance de l'espace urbain répond aux besoins de logements, de commerces, d'écoles et de services. Elle peut aussi étendre les constructions vers des espaces auparavant cultivés ou peu bâtis. Le géographe peut comparer une carte ancienne et une carte récente pour observer cette évolution, puis rechercher ses effets sur les déplacements, l'accès à l'eau et l'organisation des quartiers."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple localisé 2 : le barrage de Bagré"
+  },
+  {
+   "type": "exemple",
+   "texte": "Le barrage de Bagré se situe sur le Nakambé, dans la province du Boulgou, au sud-est du Burkina Faso. La retenue d'eau est utilisée pour produire de l'électricité et soutenir des activités comme l'irrigation et la pêche. Cet aménagement montre comment une société transforme un cours d'eau pour répondre à plusieurs besoins. Il faut aussi en étudier les conséquences : les usages de l'eau doivent être organisés et la mise en eau peut modifier les milieux et les activités des habitants. Une étude géographique confronte donc les avantages de l'aménagement à ses effets et aux besoins des différents usagers."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que la géographie consiste seulement à apprendre par cœur des capitales, des fleuves ou des définitions. Ces repères sont importants, mais il faut aussi savoir les localiser et expliquer les relations entre les lieux et les activités humaines. Il faut également éviter de dire que tout le Burkina Faso possède le même climat : les pluies et la durée des saisons varient selon les régions et les années."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la géographie étudie les espaces et les relations entre les sociétés et leur milieu. Pour les comprendre, on localise, on décrit, on compare et on explique à différentes échelles. Une carte se lit avec son titre, son orientation, sa légende, son échelle et sa source. Un climatogramme se lit avec ses axes, ses unités et la période étudiée. Au Burkina Faso, le climat, les cours d'eau et les aménagements varient selon les lieux."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La géographie étudie les espaces, leur organisation et les relations entre les sociétés humaines et leur milieu. Elle ne consiste pas seulement à réciter des noms.",
+   "question": "Que cherche principalement à étudier la géographie ?",
+   "reponses": [
+    "Uniquement les capitales et les frontières",
+    "Les espaces et les relations entre les sociétés et leur milieu",
+    "Uniquement les animaux sauvages"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le Burkina Faso est enclavé : il ne possède pas de littoral. Il est situé en Afrique de l'Ouest.",
+   "question": "Quelle affirmation décrit correctement le Burkina Faso ?",
+   "reponses": [
+    "C'est un pays côtier d'Afrique centrale",
+    "C'est une île d'Afrique de l'Ouest",
+    "C'est un pays enclavé d'Afrique de l'Ouest"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La légende explique la signification des couleurs et des figurés utilisés sur la carte. Il faut la lire avant d'interpréter les symboles.",
+   "question": "À quoi sert la légende d'une carte ?",
+   "reponses": [
+    "À expliquer les couleurs et les figurés",
+    "À indiquer la température de chaque mois",
+    "À donner automatiquement la distance d'un trajet"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "À l'échelle 1 : 100 000, 1 cm représente 100 000 cm, soit 1 km. Trois centimètres représentent donc 3 km en ligne droite.",
+   "question": "Sur une carte à l'échelle 1 : 100 000, que représentent 3 cm sur la carte ?",
+   "reponses": [
+    "300 m",
+    "3 km",
+    "30 km"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le barrage de Bagré est construit sur le Nakambé, dans la province du Boulgou. Cet exemple illustre l'aménagement d'un cours d'eau et la diversité de ses usages.",
+   "question": "Sur quel cours d'eau se trouve le barrage de Bagré ?",
+   "reponses": [
+    "Le Mouhoun",
+    "Le Nazinon",
+    "Le Nakambé"
+   ]
+  }
+ ]
+}

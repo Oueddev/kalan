@@ -1,0 +1,170 @@
+{
+ "id": "francais-6e-02",
+ "matiere": "Français",
+ "partie": "Lecture",
+ "chapitre": "Lecture",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Explication de texte : comment contracte-t-on le SIDA ?",
+ "duree_min": 8,
+ "objectifs": [
+  "Distinguer le VIH du SIDA.",
+  "Relever les informations essentielles d’un texte explicatif.",
+  "Répondre en citant ou en reformulant les éléments du texte.",
+  "Reconnaître les idées fausses sur la transmission du VIH."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Explication de texte : comment contracte-t-on le SIDA ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Lecture. Durée de lecture : environ 8 minutes."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Distinguer le VIH du SIDA et comprendre les principales voies de transmission.",
+    "Repérer le sujet, l’idée principale et les informations essentielles d’un texte explicatif.",
+    "Répondre à une question en s’appuyant sur le texte et en reformulant correctement.",
+    "Éviter les idées fausses et les paroles qui excluent les personnes vivant avec le VIH."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Texte support — Dans un centre de santé de Bobo-Dioulasso, une agente de santé répond aux questions d’élèves. Elle explique que le VIH est un virus qui attaque les défenses de l’organisme. Lorsqu’une personne vit longtemps avec le VIH sans être soignée, son organisme peut devenir très fragile : le stade avancé de l’infection est appelé SIDA. On ne contracte donc pas directement le SIDA : on peut être infecté par le VIH.\nLe virus se transmet surtout lors de rapports sexuels sans préservatif avec une personne qui a le VIH. Il peut aussi passer dans le sang si du matériel portant du sang contaminé est partagé ou utilisé sans être correctement stérilisé : par exemple, une aiguille ou un instrument de soin. Une transfusion réalisée dans un service de santé qui contrôle le sang est sécurisée. Le VIH peut également être transmis d’une mère à son enfant pendant la grossesse, l’accouchement ou l’allaitement, lorsque les mesures de prévention et le suivi médical ne sont pas assurés.\nEn revanche, on n’attrape pas le VIH en serrant la main d’une personne, en partageant un repas, une latrine ou une salle de classe. Les moustiques ne transmettent pas le virus. Une personne ne doit donc pas être rejetée à cause de son état de santé. Le dépistage et les conseils d’un personnel de santé permettent de connaître sa situation et d’être accompagné."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Rappel précis. Le VIH signifie virus de l’immunodéficience humaine. C’est le virus qui peut infecter une personne. Le SIDA signifie syndrome d’immunodéficience acquise : c’est un stade avancé de l’infection par le VIH, lorsque les défenses de l’organisme sont fortement affaiblies. Les deux mots ne désignent donc pas exactement la même chose. Une personne vivant avec le VIH n’a pas nécessairement le SIDA. Les traitements et le suivi médical aident à préserver sa santé et à empêcher l’infection d’évoluer."
+  },
+  {
+   "type": "liste",
+   "texte": "Règles pour bien expliquer le texte :",
+   "items": [
+    "Un texte explicatif donne des informations pour faire comprendre un sujet. Son titre annonce généralement ce sujet, mais il faut lire le texte pour en connaître les explications.",
+    "La réponse doit être justifiée par une information présente dans le texte. On peut reprendre quelques mots du passage, puis les reformuler avec ses propres mots.",
+    "Il faut distinguer ce qui est écrit clairement de ce que l’on déduit. Une déduction doit rester fidèle aux informations du texte.",
+    "Les connecteurs comme aussi, en revanche et donc organisent les idées : ils ajoutent une information, marquent une opposition ou présentent une conséquence.",
+    "Dans une explication, on ne transforme pas une possibilité en certitude et on ne remplace pas une information médicale par une rumeur."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode expliquée étape par étape :",
+   "items": [
+    "Étape 1 : Lire le texte entier afin d’en saisir le sujet général. Ici, il s’agit de la transmission du VIH et des contacts qui ne transmettent pas le virus.",
+    "Étape 2 : Repérer les mots importants. Dans le texte, VIH, SIDA, transmettre, sang, préservatif, prévention et dépistage sont des mots-clés. Chercher le sens d’un mot inconnu grâce à la phrase qui l’entoure.",
+    "Étape 3 : Relever les idées principales. Le texte présente d’abord la différence entre VIH et SIDA, puis les voies de transmission, et enfin les contacts sans risque et l’importance du respect.",
+    "Étape 4 : Relire le passage qui répond à la question. Pour savoir comment le VIH se transmet, on cherche les phrases qui nomment les situations concernées.",
+    "Étape 5 : Construire une réponse complète. Commencer par répondre directement, ajouter les précisions utiles et ne pas recopier tout le texte.",
+    "Étape 6 : Vérifier la réponse. Demander : est-elle exacte, compréhensible et appuyée sur le texte ? Ne révèle-t-elle pas une information personnelle sur quelqu’un ?"
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Question : Quel est le sujet du texte ?\nDémarche : le titre de la leçon parle du SIDA, mais le texte explique surtout comment le VIH se transmet et quels contacts ne le transmettent pas. Il précise aussi la différence entre le VIH et le SIDA.\nRéponse commentée : Le texte explique les voies de transmission du VIH, les situations sans risque et la différence entre le VIH et le SIDA. Cette réponse est meilleure que « le SIDA », trop vague, car elle reprend les principales idées du texte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Question : Cite deux situations dans lesquelles le VIH peut se transmettre.\nDémarche : dans le deuxième paragraphe, repérer les expressions qui indiquent les voies de transmission. Le texte en donne plusieurs ; il suffit d’en choisir deux et de les nommer précisément.\nRéponse commentée : Le VIH peut se transmettre lors d’un rapport sexuel sans préservatif avec une personne infectée et par le partage d’un instrument portant du sang contaminé qui n’a pas été correctement stérilisé. Cette réponse est précise : elle ne dit pas que tout rapport ou tout instrument transmet le virus."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — Question : Pourquoi ne faut-il pas éviter un camarade vivant avec le VIH ?\nDémarche : chercher les informations sur les contacts ordinaires. Le texte indique que le virus ne se transmet pas en partageant un repas ou une salle de classe. On peut rapprocher ces informations de la phrase qui demande de ne pas rejeter la personne.\nRéponse commentée : Il ne faut pas éviter ce camarade, car le VIH ne se transmet pas par le partage d’un repas ou d’une salle de classe. Il faut le traiter avec respect et ne pas l’exclure. La réponse s’appuie sur le texte et n’accuse personne."
+  },
+  {
+   "type": "tableau",
+   "texte": "Pour comparer les informations du texte :",
+   "entetes": [
+    "Le VIH peut se transmettre",
+    "Le VIH ne se transmet pas par ces contacts"
+   ],
+   "lignes": [
+    [
+     "Rapport sexuel sans préservatif avec une personne vivant avec le VIH.",
+     "Poignée de main, accolade ou présence dans la même classe."
+    ],
+    [
+     "Sang contaminé sur un matériel non stérilisé ou partagé.",
+     "Repas, latrine ou objets ordinaires partagés."
+    ],
+    [
+     "De la mère à l’enfant sans mesures de prévention et suivi médical.",
+     "Piqûre de moustique."
+    ]
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent : dire « on attrape le SIDA en partageant un repas » ou « toute personne vivant avec le VIH a le SIDA ». Ces phrases sont fausses. Le virus responsable est le VIH ; le SIDA est un stade avancé possible de l’infection. Un repas partagé, une poignée de main ou une piqûre de moustique ne transmettent pas le VIH. Il faut éviter les moqueries et les rumeurs. Seul un dépistage réalisé dans un cadre de santé permet de connaître son statut."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Le VIH est le virus ; le SIDA est un stade avancé de l’infection par ce virus.",
+    "Le VIH se transmet notamment par certains rapports sexuels sans préservatif, par du sang contaminé sur du matériel non stérilisé et de la mère à l’enfant sans mesures de prévention.",
+    "Le VIH ne se transmet pas par les gestes ordinaires de la vie en famille, à l’école ou au village.",
+    "Pour expliquer un texte, je repère les informations utiles, je réponds clairement et je justifie ma réponse sans inventer."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices QCM"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Réponse 2. Le VIH est le virus. Le SIDA est un stade avancé qui peut apparaître si l’infection par le VIH n’est pas soignée.",
+   "question": "Que désigne le VIH ?",
+   "reponses": [
+    "Un stade avancé de la maladie.",
+    "Le virus qui peut infecter une personne.",
+    "Un instrument de soin."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Réponse 1. Le texte indique qu’un rapport sexuel sans préservatif avec une personne vivant avec le VIH peut transmettre le virus. Un repas partagé ou une poignée de main ne le transmettent pas.",
+   "question": "Laquelle de ces situations peut transmettre le VIH ?",
+   "reponses": [
+    "Un rapport sexuel sans préservatif avec une personne vivant avec le VIH.",
+    "Le partage d’un repas.",
+    "Une poignée de main."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Réponse 3. Les moustiques ne transmettent pas le VIH. Cette information permet de corriger une idée fausse.",
+   "question": "Que dit le texte sur les moustiques ?",
+   "reponses": [
+    "Ils transmettent le virus à chaque piqûre.",
+    "Ils transmettent le virus seulement à l’école.",
+    "Ils ne transmettent pas le VIH."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Réponse 2. Le matériel portant du sang contaminé peut transmettre le VIH s’il est partagé ou utilisé sans stérilisation correcte. Il faut donc nommer cette condition dans une réponse précise.",
+   "question": "Dans quelle situation du texte le sang peut-il transmettre le VIH ?",
+   "reponses": [
+    "Quand on s’assoit dans la même salle.",
+    "Quand un matériel portant du sang contaminé est utilisé sans être correctement stérilisé.",
+    "Quand on partage une latrine."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Réponse 1. Le texte explique que les contacts ordinaires ne transmettent pas le VIH et demande de ne pas rejeter les personnes. Une bonne explication doit donc s’appuyer sur ces informations et respecter les personnes.",
+   "question": "Quelle réponse respecte le texte et les personnes vivant avec le VIH ?",
+   "reponses": [
+    "On ne doit pas exclure un camarade : le VIH ne se transmet pas dans la vie de classe ordinaire.",
+    "Il faut éviter toute personne qui a le VIH.",
+    "On peut savoir si un camarade a le VIH en le regardant."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "maths-6e-c4-l4",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélogrammes particuliers et trapèze",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le trapèze",
+ "duree_min": 25,
+ "objectifs": [
+  "Définir un trapèze et distinguer ses bases de ses côtés latéraux.",
+  "Reconnaître un trapèze à partir du parallélisme de ses côtés.",
+  "Identifier la hauteur et certaines formes particulières du trapèze.",
+  "Calculer un périmètre ou déterminer une longueur manquante."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le trapèze"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Parallélogrammes particuliers et trapèze ». Dans cette leçon, nous apprenons à reconnaître un trapèze, à utiliser ses propriétés et à calculer son périmètre. Pour nommer ses côtés, nous désignons toujours les sommets dans leur ordre autour du quadrilatère."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un trapèze est un quadrilatère qui possède une seule paire de côtés opposés parallèles. Par exemple, si ABCD est un trapèze et si AB est parallèle à CD, les côtés AB et CD forment cette paire. Dans cette leçon, on distingue donc le trapèze du parallélogramme, qui possède deux paires de côtés opposés parallèles. Les côtés parallèles d’un trapèze sont appelés ses bases ; les deux autres côtés sont appelés ses côtés latéraux."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés du trapèze"
+  },
+  {
+   "type": "liste",
+   "texte": "À partir de la définition, on peut retenir les propriétés suivantes.",
+   "items": [
+    "Si ABCD est un trapèze de bases AB et CD, alors AB ∥ CD. Le symbole ∥ signifie « est parallèle à ».",
+    "Les côtés latéraux sont AD et BC. Ils ne sont pas parallèles entre eux, selon la définition retenue ici.",
+    "La hauteur est la distance entre les droites qui portent les bases. Elle se mesure avec un segment perpendiculaire aux deux bases ; elle n’est pas nécessairement égale à la longueur d’un côté latéral.",
+    "Chaque côté latéral coupe les deux bases parallèles. Les deux angles intérieurs situés du même côté de ce côté latéral sont supplémentaires : leur somme vaut 180°."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Deux formes particulières sont utiles à reconnaître. Un trapèze rectangle possède un côté latéral perpendiculaire aux bases ; il a alors deux angles droits. Un trapèze isocèle possède deux côtés latéraux de même longueur. Dans ce cas, les angles adjacents à une même base sont égaux. Ces propriétés ne s’appliquent pas à tous les trapèzes : il faut d’abord vérifier qu’il s’agit bien de la forme particulière annoncée."
+  },
+  {
+   "type": "formule",
+   "texte": "Le périmètre d’un trapèze est la somme des longueurs de ses quatre côtés. Si ses bases mesurent a et b et ses côtés latéraux c et d, alors P = a + b + c + d. On exprime toutes les longueurs dans la même unité avant d’effectuer le calcul. Il n’existe pas de formule de périmètre qui permette d’omettre un côté."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode de reconnaissance et de calcul",
+   "items": [
+    "Pour reconnaître un trapèze, repérer les quatre côtés et vérifier quels côtés opposés sont parallèles.",
+    "Contrôler qu’il existe une seule paire de côtés opposés parallèles. Si les deux paires sont parallèles, le quadrilatère est un parallélogramme, pas un trapèze selon notre définition.",
+    "Nommer les bases et les côtés latéraux en respectant l’ordre des sommets.",
+    "Pour mesurer la hauteur, tracer ou repérer un segment perpendiculaire aux droites des bases ; ne pas confondre cette distance avec un côté oblique.",
+    "Pour calculer le périmètre, relever les quatre longueurs, les écrire avec la même unité, puis les additionner. Si une longueur manque, écrire d’abord l’égalité du périmètre et isoler la longueur recherchée."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Dans le quadrilatère ABCD, on sait que AB ∥ CD et que AD n’est pas parallèle à BC. On donne l’angle DAB = 105°. Montrons la nature de ABCD et calculons l’angle ADC. Les côtés AB et CD forment une paire de côtés opposés parallèles ; la seconde paire n’est pas parallèle. Donc ABCD est un trapèze de bases AB et CD. Les angles DAB et ADC sont intérieurs du même côté de la sécante AD : leur somme vaut 180°. Ainsi, angle ADC = 180° − 105° = 75°. L’angle ADC mesure 75°."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Un trapèze a des bases de 12 cm et 7 cm, et des côtés latéraux de 5 cm et 6 cm. Calculons son périmètre. On utilise les quatre côtés : P = 12 + 7 + 5 + 6. D’abord, 12 + 7 = 19 ; ensuite, 19 + 5 = 24 ; enfin, 24 + 6 = 30. Le périmètre est donc égal à 30 cm. Les deux bases seules ne suffisent pas pour calculer le périmètre."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un trapèze a pour bases 14 cm et 9 cm, pour premier côté latéral 6 cm et pour périmètre 37 cm. Calculons la longueur x de son autre côté latéral. L’égalité du périmètre donne 37 = 14 + 9 + 6 + x. La somme des longueurs connues vaut 14 + 9 + 6 = 29. On obtient donc 37 = 29 + x, puis x = 37 − 29 = 8. Le côté latéral recherché mesure 8 cm. Vérification : 14 + 9 + 6 + 8 = 37 cm."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Un dessin qui semble avoir des côtés parallèles ne suffit pas à prouver qu’un quadrilatère est un trapèze. Il faut une information géométrique : un codage de parallélisme, une propriété donnée ou une construction avec un instrument adapté. Autre confusion à éviter : la hauteur est perpendiculaire aux bases, tandis qu’un côté latéral peut être oblique. Enfin, ne pas oublier un côté dans le calcul du périmètre."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un trapèze possède une seule paire de côtés opposés parallèles. Ces côtés sont les bases ; les deux autres sont les côtés latéraux. La hauteur est la distance perpendiculaire entre les bases. Pour calculer le périmètre, on additionne les quatre côtés. Un trapèze rectangle a un côté latéral perpendiculaire aux bases ; un trapèze isocèle a deux côtés latéraux égaux."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un trapèze possède une seule paire de côtés opposés parallèles. Ici, les bases sont AB et CD ; l’information AD non parallèle à BC confirme qu’il n’y a pas une seconde paire parallèle.",
+   "question": "Dans ABCD, AB ∥ CD et AD n’est pas parallèle à BC. Quelle affirmation est correcte ?",
+   "reponses": [
+    "AB et BC sont les bases.",
+    "AB et CD sont les bases.",
+    "ABCD est un parallélogramme."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La hauteur est la distance entre les droites portant les bases. Elle est représentée par un segment perpendiculaire à ces deux droites ; un côté latéral oblique n’est pas la hauteur.",
+   "question": "Quelle caractéristique permet de reconnaître la hauteur d’un trapèze ?",
+   "reponses": [
+    "C’est toujours le côté latéral le plus long.",
+    "C’est un segment parallèle aux bases.",
+    "C’est un segment perpendiculaire aux bases."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On additionne les quatre côtés : 14 + 9 + 6 = 29. Le côté inconnu vaut 37 − 29 = 8 cm.",
+   "question": "Le périmètre d’un trapèze est 37 cm. Trois côtés mesurent 14 cm, 9 cm et 6 cm. Quelle est la longueur du quatrième côté ?",
+   "reponses": [
+    "8 cm",
+    "12 cm",
+    "22 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Dans un trapèze isocèle, les deux côtés latéraux sont de même longueur. Si l’un mesure 7 cm, l’autre mesure aussi 7 cm.",
+   "question": "Un trapèze isocèle a un côté latéral de 7 cm. Que peut-on affirmer de l’autre côté latéral ?",
+   "reponses": [
+    "Il mesure nécessairement 14 cm.",
+    "Il mesure 7 cm.",
+    "Il mesure nécessairement la même longueur qu’une base."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les angles DAB et ADC sont intérieurs du même côté de la sécante AD et leur somme vaut 180°. Donc angle ADC = 180° − 118° = 62°.",
+   "question": "Dans un trapèze ABCD de bases AB et CD, l’angle DAB mesure 118°. Quelle est la mesure de l’angle ADC ?",
+   "reponses": [
+    "118°",
+    "242°",
+    "62°"
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "classe": "6ème",
  "pays": "Burkina Faso",
- "version_contenu": "1.0",
+ "version_contenu": "3.0",
  "matieres": [
   {
    "id": "maths",
@@ -13,25 +13,145 @@
      "nom": "Numérique",
      "chapitres": [
       {
-       "id": "numeration",
-       "nom": "Numération décimale",
+       "id": "c5",
+       "nom": "Entiers et décimaux positifs, opérations",
        "lecons": [
         {
-         "id": "maths-6e-numeration-l1",
-         "titre": "Chiffres et nombres",
-         "fichier": "maths/numeration/l1.json",
+         "id": "maths-6e-c5-l1",
+         "titre": "Entiers naturels et décimaux positifs",
+         "fichier": "maths/c5/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c5-l2",
+         "titre": "Sens et techniques des opérations",
+         "fichier": "maths/c5/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c5-l3",
+         "titre": "Propriétés des opérations",
+         "fichier": "maths/c5/l3.json",
          "exercices": 5
         }
        ]
       },
       {
-       "id": "operations",
-       "nom": "Les quatre opérations",
+       "id": "c6",
+       "nom": "Comparaison et rangement",
        "lecons": [
         {
-         "id": "maths-6e-numeration-l2",
-         "titre": "Addition et soustraction",
-         "fichier": "maths/numeration/l2.json",
+         "id": "maths-6e-c6-l1",
+         "titre": "Comparaison de deux nombres",
+         "fichier": "maths/c6/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c6-l2",
+         "titre": "Approximation décimale et ordre de grandeur",
+         "fichier": "maths/c6/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c11",
+       "nom": "Fractions",
+       "lecons": [
+        {
+         "id": "maths-6e-c11-l1",
+         "titre": "Introduction aux fractions",
+         "fichier": "maths/c11/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c11-l2",
+         "titre": "Opérations sur les fractions",
+         "fichier": "maths/c11/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c12",
+       "nom": "Nombres relatifs",
+       "lecons": [
+        {
+         "id": "maths-6e-c12-l1",
+         "titre": "Introduction aux nombres relatifs",
+         "fichier": "maths/c12/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l2",
+         "titre": "Ensemble des entiers relatifs",
+         "fichier": "maths/c12/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l3",
+         "titre": "Ensemble des décimaux relatifs",
+         "fichier": "maths/c12/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l4",
+         "titre": "Rangement des nombres relatifs",
+         "fichier": "maths/c12/l4.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c12-l5",
+         "titre": "Addition de deux nombres relatifs",
+         "fichier": "maths/c12/l5.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c13",
+       "nom": "Relations et fonctions",
+       "lecons": [
+        {
+         "id": "maths-6e-c13-l1",
+         "titre": "Notions de relation et de fonction",
+         "fichier": "maths/c13/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c13-l2",
+         "titre": "Représentations d'une fonction",
+         "fichier": "maths/c13/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c14",
+       "nom": "Proportionnalité",
+       "lecons": [
+        {
+         "id": "maths-6e-c14-l1",
+         "titre": "Suites proportionnelles",
+         "fichier": "maths/c14/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l2",
+         "titre": "Représentations graphiques de la proportionnalité",
+         "fichier": "maths/c14/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l3",
+         "titre": "Quatrième proportionnelle",
+         "fichier": "maths/c14/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c14-l4",
+         "titre": "Situations de proportionnalité",
+         "fichier": "maths/c14/l4.json",
          "exercices": 5
         }
        ]
@@ -43,20 +163,268 @@
      "nom": "Géométrie",
      "chapitres": [
       {
-       "id": "droites",
-       "nom": "Droites, demi-droites, segments",
-       "lecons": []
-      }
-     ]
-    },
-    {
-     "id": "donnees",
-     "nom": "Organisation de données",
-     "chapitres": [
+       "id": "c1",
+       "nom": "Éléments de géométrie",
+       "lecons": [
+        {
+         "id": "maths-6e-c1-l1",
+         "titre": "Droites, demi-droites et segments",
+         "fichier": "maths/c1/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c1-l2",
+         "titre": "Positions relatives de deux droites",
+         "fichier": "maths/c1/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
       {
-       "id": "tableaux",
-       "nom": "Tableaux et diagrammes",
-       "lecons": []
+       "id": "c2",
+       "nom": "Angles",
+       "lecons": [
+        {
+         "id": "maths-6e-c2-l1",
+         "titre": "Mesure d'un angle",
+         "fichier": "maths/c2/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c2-l2",
+         "titre": "Bissectrice d'un angle",
+         "fichier": "maths/c2/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c2-l3",
+         "titre": "Vocabulaire des angles",
+         "fichier": "maths/c2/l3.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c3",
+       "nom": "Parallélogramme",
+       "lecons": [
+        {
+         "id": "maths-6e-c3-l1",
+         "titre": "Dessins et définitions du parallélogramme",
+         "fichier": "maths/c3/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l2",
+         "titre": "Propriétés du parallélogramme",
+         "fichier": "maths/c3/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l3",
+         "titre": "Formule de l'aire du parallélogramme",
+         "fichier": "maths/c3/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c3-l4",
+         "titre": "Activités de construction du parallélogramme",
+         "fichier": "maths/c3/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c4",
+       "nom": "Parallélogrammes particuliers et trapèze",
+       "lecons": [
+        {
+         "id": "maths-6e-c4-l1",
+         "titre": "Le rectangle",
+         "fichier": "maths/c4/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l2",
+         "titre": "Le carré",
+         "fichier": "maths/c4/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l3",
+         "titre": "Le losange",
+         "fichier": "maths/c4/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l4",
+         "titre": "Le trapèze",
+         "fichier": "maths/c4/l4.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c4-l5",
+         "titre": "Périmètres et aires des parallélogrammes particuliers et du trapèze",
+         "fichier": "maths/c4/l5.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c7",
+       "nom": "Triangle",
+       "lecons": [
+        {
+         "id": "maths-6e-c7-l1",
+         "titre": "Dessins et définitions du triangle",
+         "fichier": "maths/c7/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l2",
+         "titre": "Droites particulières du triangle",
+         "fichier": "maths/c7/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l3",
+         "titre": "Formule de l'aire du triangle",
+         "fichier": "maths/c7/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c7-l4",
+         "titre": "Activités de construction du triangle",
+         "fichier": "maths/c7/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c8",
+       "nom": "Cercle et disque",
+       "lecons": [
+        {
+         "id": "maths-6e-c8-l1",
+         "titre": "Construction du cercle et du disque",
+         "fichier": "maths/c8/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c8-l2",
+         "titre": "Périmètre du cercle et aire du disque",
+         "fichier": "maths/c8/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c9",
+       "nom": "Médiatrice",
+       "lecons": [
+        {
+         "id": "maths-6e-c9-l1",
+         "titre": "Définition de la médiatrice",
+         "fichier": "maths/c9/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l2",
+         "titre": "Propriétés de la médiatrice",
+         "fichier": "maths/c9/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l3",
+         "titre": "Médiatrice d'un triangle",
+         "fichier": "maths/c9/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c9-l4",
+         "titre": "Construction de la médiatrice à la règle et au compas",
+         "fichier": "maths/c9/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c10",
+       "nom": "Symétrie orthogonale",
+       "lecons": [
+        {
+         "id": "maths-6e-c10-l1",
+         "titre": "Figures symétriques",
+         "fichier": "maths/c10/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l2",
+         "titre": "Symétrique d'un point",
+         "fichier": "maths/c10/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l3",
+         "titre": "Axes de symétrie d'une figure",
+         "fichier": "maths/c10/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c10-l4",
+         "titre": "Figures usuelles admettant un axe de symétrie",
+         "fichier": "maths/c10/l4.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c15",
+       "nom": "Repérage dans le plan",
+       "lecons": [
+        {
+         "id": "maths-6e-c15-l1",
+         "titre": "Repérage sur la droite",
+         "fichier": "maths/c15/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c15-l2",
+         "titre": "Repérage dans le plan",
+         "fichier": "maths/c15/l2.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "c16",
+       "nom": "Parallélépipède rectangle et cube",
+       "lecons": [
+        {
+         "id": "maths-6e-c16-l1",
+         "titre": "Représentation en cavalière du cube",
+         "fichier": "maths/c16/l1.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l2",
+         "titre": "Représentation en cavalière du parallélépipède rectangle",
+         "fichier": "maths/c16/l2.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l3",
+         "titre": "Formules de volumes",
+         "fichier": "maths/c16/l3.json",
+         "exercices": 5
+        },
+        {
+         "id": "maths-6e-c16-l4",
+         "titre": "Construction de patrons",
+         "fichier": "maths/c16/l4.json",
+         "exercices": 5
+        }
+       ]
       }
      ]
     }
@@ -68,17 +436,35 @@
    "icone": "francais",
    "parties": [
     {
-     "id": "grammaire",
-     "nom": "Grammaire",
+     "id": "p0",
+     "nom": "Lecture",
      "chapitres": [
       {
-       "id": "phrase",
-       "nom": "La phrase",
+       "id": "p0-c",
+       "nom": "Lecture",
        "lecons": [
         {
-         "id": "francais-6e-phrase-l1",
-         "titre": "La phrase",
-         "fichier": "francais/grammaire/l1.json",
+         "id": "francais-6e-01",
+         "titre": "Explication de texte : lecture cursive de « La case de mon père », extrait de L'enfant noir de Camara Laye",
+         "fichier": "francais/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-02",
+         "titre": "Explication de texte : comment contracte-t-on le SIDA ?",
+         "fichier": "francais/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-17",
+         "titre": "Explication de texte : un texte de dialogue",
+         "fichier": "francais/l17.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-23",
+         "titre": "Explication de texte : un récit de voyage",
+         "fichier": "francais/l23.json",
          "exercices": 5
         }
        ]
@@ -86,13 +472,182 @@
      ]
     },
     {
-     "id": "conjugaison",
+     "id": "p1",
+     "nom": "Grammaire",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Grammaire",
+       "lecons": [
+        {
+         "id": "francais-6e-03",
+         "titre": "L'expansion du groupe nominal",
+         "fichier": "francais/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-07",
+         "titre": "L'expansion du groupe verbal",
+         "fichier": "francais/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-11",
+         "titre": "Discours direct et discours indirect",
+         "fichier": "francais/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-15",
+         "titre": "Les types de phrases",
+         "fichier": "francais/l15.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-18",
+         "titre": "Phrase simple et phrase complexe",
+         "fichier": "francais/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-22",
+         "titre": "La transformation passive",
+         "fichier": "francais/l22.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
      "nom": "Conjugaison",
      "chapitres": [
       {
-       "id": "present",
-       "nom": "Le présent de l’indicatif",
-       "lecons": []
+       "id": "p2-c",
+       "nom": "Conjugaison",
+       "lecons": [
+        {
+         "id": "francais-6e-04",
+         "titre": "Valeurs et emploi du présent de l'indicatif",
+         "fichier": "francais/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-08",
+         "titre": "Valeurs et emploi de l'imparfait",
+         "fichier": "francais/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-12",
+         "titre": "La forme pronominale",
+         "fichier": "francais/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-19",
+         "titre": "Les temps employés dans le discours direct",
+         "fichier": "francais/l19.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Orthographe",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Orthographe",
+       "lecons": [
+        {
+         "id": "francais-6e-05",
+         "titre": "L'accord de l'adjectif qualificatif",
+         "fichier": "francais/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-13",
+         "titre": "L'orthographe de « c'est », « ses », « s'est » et « ces »",
+         "fichier": "francais/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-16",
+         "titre": "L'orthographe de « ce », « se » et « ceux »",
+         "fichier": "francais/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-21",
+         "titre": "La ponctuation dans le dialogue",
+         "fichier": "francais/l21.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Vocabulaire",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Vocabulaire",
+       "lecons": [
+        {
+         "id": "francais-6e-06",
+         "titre": "Vocabulaire des objets et des cadres (lieux)",
+         "fichier": "francais/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-09",
+         "titre": "L'antonymie",
+         "fichier": "francais/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-14",
+         "titre": "Les indicateurs spatio-temporels dans le récit",
+         "fichier": "francais/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-20",
+         "titre": "La synonymie",
+         "fichier": "francais/l20.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "Expression écrite",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "Expression écrite",
+       "lecons": [
+        {
+         "id": "francais-6e-10",
+         "titre": "Production d'un texte descriptif",
+         "fichier": "francais/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "francais-6e-24",
+         "titre": "Caractéristiques et production d'un dialogue",
+         "fichier": "francais/l24.json",
+         "exercices": 5
+        }
+       ]
       }
      ]
     }
@@ -104,17 +659,191 @@
    "icone": "anglais",
    "parties": [
     {
-     "id": "greetings",
-     "nom": "Greetings and introductions",
+     "id": "p0",
+     "nom": "Speaking",
      "chapitres": [
       {
-       "id": "hello",
-       "nom": "Saying hello",
+       "id": "p0-c",
+       "nom": "Speaking",
        "lecons": [
         {
-         "id": "anglais-6e-greetings-l1",
-         "titre": "Greetings and introductions",
-         "fichier": "anglais/greetings/l1.json",
+         "id": "anglais-6e-01",
+         "titre": "Formal and informal greetings",
+         "fichier": "anglais/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-20",
+         "titre": "Time expressions with the simple past",
+         "fichier": "anglais/l20.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "Grammar",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Grammar",
+       "lecons": [
+        {
+         "id": "anglais-6e-02",
+         "titre": "The simple present of « to be » and « to have » (affirmative)",
+         "fichier": "anglais/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-03",
+         "titre": "Personal pronouns (subject)",
+         "fichier": "anglais/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-04",
+         "titre": "Possessive adjectives",
+         "fichier": "anglais/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-07",
+         "titre": "Possessive pronouns",
+         "fichier": "anglais/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-08",
+         "titre": "Demonstrative pronouns",
+         "fichier": "anglais/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-10",
+         "titre": "Prepositions of place",
+         "fichier": "anglais/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-12",
+         "titre": "Present progressive (affirmative)",
+         "fichier": "anglais/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-13",
+         "titre": "Present progressive (interrogative)",
+         "fichier": "anglais/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-15",
+         "titre": "Formation of the simple future",
+         "fichier": "anglais/l15.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-16",
+         "titre": "The simple future: different forms",
+         "fichier": "anglais/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-18",
+         "titre": "The simple past: different forms",
+         "fichier": "anglais/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-19",
+         "titre": "The simple past (affirmative)",
+         "fichier": "anglais/l19.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-21",
+         "titre": "The comparative of equality",
+         "fichier": "anglais/l21.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-22",
+         "titre": "The comparative of inferiority",
+         "fichier": "anglais/l22.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-23",
+         "titre": "The comparative of superiority",
+         "fichier": "anglais/l23.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Vocabulary",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Vocabulary",
+       "lecons": [
+        {
+         "id": "anglais-6e-05",
+         "titre": "My schoolbag",
+         "fichier": "anglais/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-06",
+         "titre": "In my classroom",
+         "fichier": "anglais/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-09",
+         "titre": "Cardinal numbers",
+         "fichier": "anglais/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-11",
+         "titre": "Days of the week",
+         "fichier": "anglais/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-14",
+         "titre": "Parts of the day",
+         "fichier": "anglais/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-17",
+         "titre": "Telling the time",
+         "fichier": "anglais/l17.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-24",
+         "titre": "Describing mood and physical appearance",
+         "fichier": "anglais/l24.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-25",
+         "titre": "The computer",
+         "fichier": "anglais/l25.json",
+         "exercices": 5
+        },
+        {
+         "id": "anglais-6e-26",
+         "titre": "Means of information",
+         "fichier": "anglais/l26.json",
          "exercices": 5
         }
        ]
@@ -129,17 +858,107 @@
    "icone": "svt",
    "parties": [
     {
-     "id": "milieu",
-     "nom": "Le milieu de vie",
+     "id": "p0",
+     "nom": "L'appareil végétatif",
      "chapitres": [
       {
-       "id": "sol",
-       "nom": "Le sol",
+       "id": "p0-c",
+       "nom": "L'appareil végétatif",
        "lecons": [
         {
-         "id": "svt-6e-sol-l1",
-         "titre": "Le sol",
-         "fichier": "svt/milieu/l1.json",
+         "id": "svt-6e-01",
+         "titre": "Définition et description de l'appareil végétatif",
+         "fichier": "svt/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-02",
+         "titre": "Les racines",
+         "fichier": "svt/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-03",
+         "titre": "Les tiges",
+         "fichier": "svt/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-04",
+         "titre": "Les feuilles : description de la feuille",
+         "fichier": "svt/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-05",
+         "titre": "Les feuilles : les différents types de feuilles",
+         "fichier": "svt/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La fleur",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La fleur",
+       "lecons": [
+        {
+         "id": "svt-6e-06",
+         "titre": "Organisation de la fleur : les organes protecteurs",
+         "fichier": "svt/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-07",
+         "titre": "Organisation de la fleur : les organes reproducteurs",
+         "fichier": "svt/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-08",
+         "titre": "Les différents types de fleurs",
+         "fichier": "svt/l08.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Le fruit et la graine",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Le fruit et la graine",
+       "lecons": [
+        {
+         "id": "svt-6e-09",
+         "titre": "Le fruit : description du fruit",
+         "fichier": "svt/l09.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-10",
+         "titre": "Les fruits secs",
+         "fichier": "svt/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-11",
+         "titre": "Les fruits charnus",
+         "fichier": "svt/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "svt-6e-12",
+         "titre": "Description et différents types de graines",
+         "fichier": "svt/l12.json",
          "exercices": 5
         }
        ]
@@ -154,17 +973,161 @@
    "icone": "technologie",
    "parties": [
     {
-     "id": "materiaux",
+     "id": "p0",
+     "nom": "Les objets techniques",
+     "chapitres": [
+      {
+       "id": "p0-c",
+       "nom": "Les objets techniques",
+       "lecons": [
+        {
+         "id": "technologie-6e-01",
+         "titre": "Objet naturel et objet technique",
+         "fichier": "technologie/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-02",
+         "titre": "Le besoin, la fonction d'usage et la fonction d'estime",
+         "fichier": "technologie/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-03",
+         "titre": "Le fonctionnement d'un objet technique : fonctions techniques et composants",
+         "fichier": "technologie/l03.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
      "nom": "Les matériaux",
      "chapitres": [
       {
-       "id": "materiaux",
+       "id": "p1-c",
        "nom": "Les matériaux",
        "lecons": [
         {
-         "id": "techno-6e-materiaux-l1",
-         "titre": "Les matériaux",
-         "fichier": "technologie/materiaux/l1.json",
+         "id": "technologie-6e-04",
+         "titre": "Les familles de matériaux",
+         "fichier": "technologie/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-05",
+         "titre": "Les propriétés des matériaux et leur choix",
+         "fichier": "technologie/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Les énergies",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Les énergies",
+       "lecons": [
+        {
+         "id": "technologie-6e-06",
+         "titre": "Les sources et les formes d'énergie",
+         "fichier": "technologie/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-07",
+         "titre": "Le stockage, la distribution et la transformation de l'énergie",
+         "fichier": "technologie/l07.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "L'évolution des objets techniques",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "L'évolution des objets techniques",
+       "lecons": [
+        {
+         "id": "technologie-6e-08",
+         "titre": "L'évolution des objets techniques dans le temps",
+         "fichier": "technologie/l08.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "La représentation technique",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "La représentation technique",
+       "lecons": [
+        {
+         "id": "technologie-6e-09",
+         "titre": "Le croquis et le dessin technique",
+         "fichier": "technologie/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "L'information et le numérique",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "L'information et le numérique",
+       "lecons": [
+        {
+         "id": "technologie-6e-10",
+         "titre": "L'ordinateur et ses périphériques",
+         "fichier": "technologie/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-11",
+         "titre": "Internet et la recherche de l'information",
+         "fichier": "technologie/l11.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "nom": "La réalisation",
+     "chapitres": [
+      {
+       "id": "p6-c",
+       "nom": "La réalisation",
+       "lecons": [
+        {
+         "id": "technologie-6e-12",
+         "titre": "L'atelier : outillage, mesures et sécurité",
+         "fichier": "technologie/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "technologie-6e-13",
+         "titre": "Concevoir et réaliser un objet technique : la démarche de projet",
+         "fichier": "technologie/l13.json",
          "exercices": 5
         }
        ]
@@ -179,17 +1142,83 @@
    "icone": "histoire",
    "parties": [
     {
-     "id": "prehistoire",
-     "nom": "La préhistoire",
+     "id": "p0",
+     "nom": "Introduction à l'histoire",
      "chapitres": [
       {
-       "id": "hommes",
-       "nom": "Les premiers hommes",
+       "id": "p0-c",
+       "nom": "Introduction à l'histoire",
        "lecons": [
         {
-         "id": "histoire-6e-premiers-hommes-l1",
-         "titre": "Les premiers hommes",
-         "fichier": "histoire/prehistoire/l1.json",
+         "id": "histoire-6e-01",
+         "titre": "Définition et sources de l'histoire",
+         "fichier": "histoire/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-02",
+         "titre": "Le temps historique",
+         "fichier": "histoire/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La préhistoire au Burkina Faso et en Afrique",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La préhistoire au Burkina Faso et en Afrique",
+       "lecons": [
+        {
+         "id": "histoire-6e-03",
+         "titre": "Le paléolithique au Burkina Faso et en Afrique",
+         "fichier": "histoire/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-04",
+         "titre": "Le néolithique au Burkina Faso et en Afrique",
+         "fichier": "histoire/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-05",
+         "titre": "La métallurgie ancienne au Burkina Faso et en Afrique",
+         "fichier": "histoire/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "Les civilisations anciennes",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "Les civilisations anciennes",
+       "lecons": [
+        {
+         "id": "histoire-6e-06",
+         "titre": "L'Égypte antique : présentation et évolution historique",
+         "fichier": "histoire/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-07",
+         "titre": "La civilisation égyptienne : société et organisation politique",
+         "fichier": "histoire/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "histoire-6e-08",
+         "titre": "Le christianisme",
+         "fichier": "histoire/l08.json",
          "exercices": 5
         }
        ]
@@ -204,17 +1233,89 @@
    "icone": "geographie",
    "parties": [
     {
-     "id": "bf",
-     "nom": "Le Burkina Faso",
+     "id": "p0",
+     "nom": "La géographie, science de l'espace",
      "chapitres": [
       {
-       "id": "relief",
-       "nom": "Le relief",
+       "id": "p0-c",
+       "nom": "La géographie, science de l'espace",
        "lecons": [
         {
-         "id": "geo-6e-relief-l1",
-         "titre": "Le relief du Burkina Faso",
-         "fichier": "geographie/bf/l1.json",
+         "id": "geographie-6e-01",
+         "titre": "La géographie : définition, objet et utilité",
+         "fichier": "geographie/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-02",
+         "titre": "Les domaines et branches de la géographie",
+         "fichier": "geographie/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "Le milieu naturel du Burkina Faso",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "Le milieu naturel du Burkina Faso",
+       "lecons": [
+        {
+         "id": "geographie-6e-03",
+         "titre": "Les types de reliefs et de sols du Burkina Faso",
+         "fichier": "geographie/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-04",
+         "titre": "Les zones climatiques du Burkina Faso",
+         "fichier": "geographie/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-05",
+         "titre": "Les types de végétation du Burkina Faso",
+         "fichier": "geographie/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-06",
+         "titre": "Les cours d'eau du Burkina Faso",
+         "fichier": "geographie/l06.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "La Terre et son repérage",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "La Terre et son repérage",
+       "lecons": [
+        {
+         "id": "geographie-6e-07",
+         "titre": "La Terre : forme et dimensions",
+         "fichier": "geographie/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-08",
+         "titre": "Orientation et localisation d'un point à la surface de la Terre",
+         "fichier": "geographie/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "geographie-6e-09",
+         "titre": "Les mouvements de la Terre et leurs conséquences",
+         "fichier": "geographie/l09.json",
          "exercices": 5
         }
        ]
@@ -229,17 +1330,221 @@
    "icone": "ecp",
    "parties": [
     {
-     "id": "citoyen",
-     "nom": "Le citoyen",
+     "id": "p0",
+     "nom": "La sécurité routière",
      "chapitres": [
       {
-       "id": "droits",
-       "nom": "Droits et devoirs",
+       "id": "p0-c",
+       "nom": "La sécurité routière",
        "lecons": [
         {
-         "id": "ecp-6e-droits-devoirs-l1",
-         "titre": "Droits et devoirs du citoyen",
-         "fichier": "ecp/citoyen/l1.json",
+         "id": "ecp-6e-01",
+         "titre": "La sécurité routière : définition, types de routes et parties de la route",
+         "fichier": "ecp/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-02",
+         "titre": "La signalisation routière",
+         "fichier": "ecp/l02.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-03",
+         "titre": "La circulation routière : les bonnes pratiques",
+         "fichier": "ecp/l03.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "La connaissance de l'établissement",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "La connaissance de l'établissement",
+       "lecons": [
+        {
+         "id": "ecp-6e-04",
+         "titre": "L'établissement scolaire : présentation et personnel",
+         "fichier": "ecp/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-05",
+         "titre": "Le règlement intérieur et les instances de l'établissement",
+         "fichier": "ecp/l05.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "L'hygiène",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "L'hygiène",
+       "lecons": [
+        {
+         "id": "ecp-6e-06",
+         "titre": "L'hygiène corporelle et vestimentaire",
+         "fichier": "ecp/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-07",
+         "titre": "L'hygiène du cadre de vie et la propreté",
+         "fichier": "ecp/l07.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Le civisme en milieu scolaire",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Le civisme en milieu scolaire",
+       "lecons": [
+        {
+         "id": "ecp-6e-08",
+         "titre": "Le civisme : définition et exemples en milieu scolaire",
+         "fichier": "ecp/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-09",
+         "titre": "L'importance de l'école et la gestion du temps",
+         "fichier": "ecp/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Les bonnes habitudes et les vertus",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Les bonnes habitudes et les vertus",
+       "lecons": [
+        {
+         "id": "ecp-6e-10",
+         "titre": "La solidarité et les bonnes relations interpersonnelles",
+         "fichier": "ecp/l10.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-11",
+         "titre": "L'éducation sociale et financière : gérer ses biens",
+         "fichier": "ecp/l11.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "nom": "L'administration locale",
+     "chapitres": [
+      {
+       "id": "p5-c",
+       "nom": "L'administration locale",
+       "lecons": [
+        {
+         "id": "ecp-6e-12",
+         "titre": "L'administration au niveau du village ou du secteur et de la commune",
+         "fichier": "ecp/l12.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-13",
+         "titre": "L'administration au niveau du département et de la province",
+         "fichier": "ecp/l13.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "nom": "Les droits et devoirs des enfants",
+     "chapitres": [
+      {
+       "id": "p6-c",
+       "nom": "Les droits et devoirs des enfants",
+       "lecons": [
+        {
+         "id": "ecp-6e-14",
+         "titre": "Les droits de l'enfant",
+         "fichier": "ecp/l14.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-15",
+         "titre": "Les droits de la petite fille et les devoirs de l'enfant",
+         "fichier": "ecp/l15.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "nom": "Les réseaux sociaux et la télévision",
+     "chapitres": [
+      {
+       "id": "p7-c",
+       "nom": "Les réseaux sociaux et la télévision",
+       "lecons": [
+        {
+         "id": "ecp-6e-16",
+         "titre": "Les réseaux sociaux : avantages et inconvénients",
+         "fichier": "ecp/l16.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-17",
+         "titre": "La télévision et les programmes télévisuels",
+         "fichier": "ecp/l17.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "nom": "Les problèmes d'environnement",
+     "chapitres": [
+      {
+       "id": "p8-c",
+       "nom": "Les problèmes d'environnement",
+       "lecons": [
+        {
+         "id": "ecp-6e-18",
+         "titre": "La notion d'environnement et la dégradation de l'environnement",
+         "fichier": "ecp/l18.json",
+         "exercices": 5
+        },
+        {
+         "id": "ecp-6e-19",
+         "titre": "Les mesures de lutte contre la dégradation de l'environnement",
+         "fichier": "ecp/l19.json",
          "exercices": 5
         }
        ]
@@ -254,17 +1559,143 @@
    "icone": "eps",
    "parties": [
     {
-     "id": "athletisme",
-     "nom": "Athlétisme",
+     "id": "p0",
+     "nom": "L'EPS et ses activités",
      "chapitres": [
       {
-       "id": "course",
-       "nom": "La course",
+       "id": "p0-c",
+       "nom": "L'EPS et ses activités",
        "lecons": [
         {
-         "id": "eps-6e-course-l1",
-         "titre": "La course",
-         "fichier": "eps/athletisme/l1.json",
+         "id": "eps-6e-01",
+         "titre": "L'éducation physique et sportive et les APSA",
+         "fichier": "eps/l01.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-02",
+         "titre": "L'association sportive et l'USSU-BF",
+         "fichier": "eps/l02.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "nom": "L'athlétisme",
+     "chapitres": [
+      {
+       "id": "p1-c",
+       "nom": "L'athlétisme",
+       "lecons": [
+        {
+         "id": "eps-6e-03",
+         "titre": "L'athlétisme et ses trois familles d'activités",
+         "fichier": "eps/l03.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-04",
+         "titre": "La course de vitesse",
+         "fichier": "eps/l04.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-05",
+         "titre": "La course d'endurance",
+         "fichier": "eps/l05.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-06",
+         "titre": "Les relais et les courses de haies",
+         "fichier": "eps/l06.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-07",
+         "titre": "Le saut en longueur",
+         "fichier": "eps/l07.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-08",
+         "titre": "Le saut en hauteur",
+         "fichier": "eps/l08.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-09",
+         "titre": "Les lancers : techniques et règles de sécurité",
+         "fichier": "eps/l09.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "nom": "La gymnastique au sol",
+     "chapitres": [
+      {
+       "id": "p2-c",
+       "nom": "La gymnastique au sol",
+       "lecons": [
+        {
+         "id": "eps-6e-10",
+         "titre": "La gymnastique au sol : éléments et enchaînements",
+         "fichier": "eps/l10.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "nom": "Les sports collectifs",
+     "chapitres": [
+      {
+       "id": "p3-c",
+       "nom": "Les sports collectifs",
+       "lecons": [
+        {
+         "id": "eps-6e-11",
+         "titre": "Le football et le handball",
+         "fichier": "eps/l11.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-12",
+         "titre": "Le basket-ball et le volley-ball",
+         "fichier": "eps/l12.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "nom": "Les valeurs du sport",
+     "chapitres": [
+      {
+       "id": "p4-c",
+       "nom": "Les valeurs du sport",
+       "lecons": [
+        {
+         "id": "eps-6e-13",
+         "titre": "Le fair-play, les règles et l'arbitrage",
+         "fichier": "eps/l13.json",
+         "exercices": 5
+        },
+        {
+         "id": "eps-6e-14",
+         "titre": "L'échauffement, la récupération et l'hygiène du sportif",
+         "fichier": "eps/l14.json",
          "exercices": 5
         }
        ]

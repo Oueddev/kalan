@@ -1,0 +1,127 @@
+{
+ "id": "maths-6e-c6-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Comparaison et rangement",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Comparaison de deux nombres",
+ "duree_min": 8,
+ "objectifs": [
+  "Employer les signes <, > et = pour comparer deux nombres.",
+  "Comparer des nombres décimaux en tenant compte de la valeur de chaque rang.",
+  "Ranger plusieurs nombres décimaux dans l’ordre demandé."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Comparaison de deux nombres"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître et écrire correctement une relation d’ordre entre deux nombres décimaux.",
+    "Comparer deux nombres en examinant leurs chiffres dans l’ordre des rangs.",
+    "Ranger plusieurs nombres décimaux dans l’ordre croissant ou décroissant."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Comparaison et rangement. Dans cette leçon, nous comparons des nombres entiers naturels et des nombres décimaux positifs, comme ceux utilisés pour exprimer une longueur, une masse ou un prix. Comparer permet de savoir lequel de deux nombres est le plus grand, lequel est le plus petit, ou si les deux représentent la même valeur. Cette étude sert aussi à ranger plusieurs nombres."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Comparer deux nombres a et b, c’est déterminer si a est inférieur à b, si a est supérieur à b, ou si a est égal à b. On écrit respectivement a < b, a > b ou a = b. Le signe < se lit « est inférieur à » et le signe > se lit « est supérieur à ». Par exemple, 12 < 15 signifie que 12 est inférieur à 15. Les deux signes pointent vers le plus petit nombre : dans 12 < 15, la pointe est du côté de 12."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Propriétés de la comparaison. Pour deux nombres a et b, une seule des trois relations a < b, a = b ou a > b est vraie. Si a < b et b < c, alors a < c : la comparaison se transmet. Deux écritures différentes peuvent désigner une même valeur : 6,4 = 6,40 = 6,400. Ajouter un ou plusieurs zéros à la droite de la partie décimale ne change donc pas le nombre. Sur une droite graduée, le nombre situé le plus à droite est le plus grand ; celui situé le plus à gauche est le plus petit. Ces propriétés aident à vérifier les comparaisons et à ranger des nombres."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour comparer deux nombres décimaux. On procède dans l’ordre, sans se laisser tromper par la longueur de leur écriture."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Comparer les parties entières, c’est-à-dire les chiffres situés à gauche de la virgule. Si elles sont différentes, le nombre ayant la plus grande partie entière est le plus grand. Par exemple, 13,02 > 12,98, car 13 > 12.",
+    "2. Si les parties entières sont égales, aligner les virgules. Comparer ensuite les chiffres des dixièmes, puis, si nécessaire, ceux des centièmes, des millièmes, et ainsi de suite.",
+    "3. Si les écritures n’ont pas le même nombre de chiffres après la virgule, compléter la plus courte par des zéros à droite jusqu’à obtenir le même nombre de chiffres. Cette transformation conserve la valeur.",
+    "4. Repérer le premier rang où les chiffres diffèrent. Le nombre qui porte le chiffre le plus grand à ce rang est le plus grand. Si aucun chiffre ne diffère après l’ajout de zéros, les nombres sont égaux.",
+    "5. Écrire la relation avec le signe convenable et la relire à voix haute pour vérifier que le signe est dans le bon sens."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Comparons 42,7 et 42,65. Les parties entières sont égales : elles valent 42. On écrit 42,7 sous la forme 42,70, car ajouter un zéro après le 7 ne change pas sa valeur. On compare alors 42,70 et 42,65. Les chiffres des dixièmes sont égaux : 7 et 6 ? Non : le chiffre des dixièmes de 42,70 est 7 et celui de 42,65 est 6. Dès ce premier rang différent, 7 > 6. Donc 42,70 > 42,65, et ainsi 42,7 > 42,65."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Comparons 8,09 et 8,9. Les parties entières sont égales et valent 8. Pour lire les chiffres au même rang, on écrit 8,09 et 8,90. Les chiffres des dixièmes sont 0 et 9. Comme 0 < 9, on a 8,09 < 8,90, donc 8,09 < 8,9. La comparaison s’arrête au premier rang différent : il est inutile de comparer les centièmes."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Rangeons 14,25 ; 14,205 ; 14,3 et 14,025 dans l’ordre croissant. Pour comparer facilement les nombres, on les écrit avec trois chiffres après la virgule : 14,250 ; 14,205 ; 14,300 ; 14,025. Ils ont tous la même partie entière, 14. Pour 14,025, le chiffre des dixièmes est 0 ; les autres en ont 2 ou 3 : 14,025 est donc le plus petit. Entre 14,205, 14,250 et 14,300, les dixièmes valent respectivement 2, 2 et 3. Le nombre 14,300 est donc le plus grand. Pour départager 14,205 et 14,250, les dixièmes sont égaux, mais les centièmes sont 0 et 5 : 14,205 < 14,250. Le rangement est donc : 14,025 < 14,205 < 14,25 < 14,3."
+  },
+  {
+   "type": "attention",
+   "texte": "Piège fréquent. Ne pas conclure qu’un nombre est plus grand parce qu’il possède davantage de chiffres après la virgule. Par exemple, 5,12 est supérieur à 5,9, car 5,12 s’écrit 5,12 et 5,9 s’écrit 5,90 ; au rang des dixièmes, 1 < 9, donc en réalité 5,12 < 5,9. Il faut comparer les chiffres à rang égal, et non compter les chiffres. Attention aussi à ne pas confondre les signes < et > : la pointe est toujours tournée vers le plus petit nombre."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Comparer, c’est décider entre <, = et >. Pour deux décimaux, on compare d’abord les parties entières. Si elles sont égales, on aligne les virgules, on complète éventuellement avec des zéros, puis on examine les chiffres dans l’ordre des rangs jusqu’au premier chiffre différent. Pour ranger des nombres, on applique cette comparaison deux à deux. Sur une droite graduée, le plus grand est le plus à droite."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On écrit 6,4 sous la forme 6,40. Les parties entières sont égales ; au rang des dixièmes, 4 > 3. Donc 6,4 > 6,35. La bonne réponse est b.",
+   "question": "Quelle comparaison est correcte ?",
+   "reponses": [
+    "6,4 < 6,35",
+    "6,4 > 6,35",
+    "6,4 = 6,35"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On complète 12,08 en 12,080. Les parties entières sont égales et les chiffres après la virgule sont identiques rang par rang. Les deux nombres ont donc la même valeur : 12,08 = 12,080. La bonne réponse est c.",
+   "question": "Quelle relation lie 12,08 et 12,080 ?",
+   "reponses": [
+    "12,08 < 12,080",
+    "12,08 > 12,080",
+    "12,08 = 12,080"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les parties entières sont différentes : 19 > 18. On peut donc conclure directement que 19,02 > 18,99, sans comparer les chiffres après la virgule. La bonne réponse est a.",
+   "question": "Choisis la comparaison exacte.",
+   "reponses": [
+    "19,02 > 18,99",
+    "19,02 < 18,99",
+    "19,02 = 18,99"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Écrivons les nombres avec deux chiffres après la virgule : 3,07 ; 3,70 ; 3,17. La partie entière est toujours 3. Les dixièmes sont 0, 7 et 1 : le plus petit est 3,07, puis vient 3,17, et enfin 3,70. La bonne réponse est b.",
+   "question": "Quel est le rangement croissant de 3,7 ; 3,07 et 3,17 ?",
+   "reponses": [
+    "3,17 < 3,07 < 3,7",
+    "3,07 < 3,17 < 3,7",
+    "3,7 < 3,07 < 3,17"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les parties entières sont égales. On compare les dixièmes : ils valent 2 et 2. On regarde alors les centièmes : 6 < 8. Donc 7,26 < 7,28. La bonne réponse est c.",
+   "question": "Que peut-on conclure en comparant 7,26 et 7,28 ?",
+   "reponses": [
+    "7,26 > 7,28",
+    "7,26 = 7,28",
+    "7,26 < 7,28"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "ecp-6e-15",
+ "matiere": "ECP",
+ "partie": "Les droits et devoirs des enfants",
+ "chapitre": "Les droits et devoirs des enfants",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les droits de la petite fille et les devoirs de l'enfant",
+ "duree_min": 60,
+ "objectifs": [
+  "Définir les droits et les devoirs de l’enfant.",
+  "Citer des droits de la petite fille et les textes qui les protègent.",
+  "Reconnaître des devoirs adaptés à la vie familiale, scolaire et communautaire.",
+  "Adopter un comportement respectueux et prudent, et demander de l’aide en cas de danger."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les droits de la petite fille et les devoirs de l'enfant"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Les droits et devoirs des enfants. En classe de 6e, nous apprenons à connaître les droits de chaque enfant, fille ou garçon, et à comprendre les responsabilités qui accompagnent la vie en famille, à l’école et dans la communauté."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Un enfant est une personne qui n’a pas encore atteint l’âge adulte. La Convention relative aux droits de l’enfant (CDE) considère généralement comme enfant tout être humain de moins de 18 ans. Un droit est une protection ou une possibilité reconnue à une personne. Un devoir est une responsabilité que l’on doit respecter envers soi-même, les autres et la collectivité. La petite fille bénéficie des mêmes droits que le petit garçon : être une fille ne justifie ni exclusion ni injustice."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les textes qui protègent l’enfant. La Constitution du Burkina Faso proclame, à son article 1, l’égalité des personnes en droits et en devoirs et interdit les discriminations, notamment celles fondées sur le sexe. Son article 18 reconnaît des droits sociaux et culturels, dont l’éducation et l’instruction. Les articles 23 et 24 protègent la famille, rappellent aux parents leur devoir d’éducation et d’entretien des enfants, et demandent aux enfants respect et assistance envers leurs parents. Le Burkina Faso a ratifié la CDE : ses articles 2 et 3 posent la non-discrimination et la prise en compte de l’intérêt supérieur de l’enfant ; les articles 19 et 28 concernent notamment sa protection contre les violences et son droit à l’éducation. Ces textes obligent d’abord les adultes et les pouvoirs publics à protéger l’enfant."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les principaux droits de la petite fille. Elle a droit à la vie, à la santé, à un nom et à une identité, à l’éducation, à la protection et au respect de sa dignité. Elle doit pouvoir apprendre, jouer, se reposer et exprimer son avis dans les situations qui la concernent, en tenant compte de son âge et de sa maturité. Elle a droit à la protection contre les mauvais traitements, l’exploitation et les travaux dangereux. À la maison comme à l’école, elle doit recevoir les mêmes encouragements qu’un garçon : avoir accès aux fournitures, participer aux activités et apprendre toutes les matières. Le droit à l’éducation ne signifie pas seulement être inscrite : il faut aussi pouvoir suivre les cours dans de bonnes conditions et sans être humiliée ou écartée parce qu’on est une fille."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les devoirs de l’enfant. À l’école, chaque élève doit respecter les enseignants et ses camarades, écouter les consignes, travailler avec sérieux, suivre le règlement intérieur et prendre soin du matériel commun. Il doit refuser les insultes, les bagarres, le harcèlement et les discriminations. En famille, l’enfant respecte ses parents et les autres membres de la famille et peut participer à des tâches adaptées à son âge, sans danger et sans être privé d’école ou de repos. Dans le village ou le quartier, il respecte les personnes, les lieux publics et l’environnement. Ces devoirs ne signifient pas qu’un enfant doit obéir à une demande dangereuse ou garder le silence face à une violence : il doit en parler à un adulte de confiance."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les institutions et la vie collective. Le Code général des collectivités territoriales, institué par la loi n° 055-2004/AN du 21 décembre 2004, organise les collectivités territoriales et leur participation au développement local, dans le cadre des compétences prévues par les textes. La commune peut ainsi contribuer aux équipements et services utiles à la population, notamment dans le domaine scolaire selon les compétences transférées. Les habitants peuvent participer à la vie de leur commune et protéger les biens communs ; les enfants le font à leur mesure, par exemple en gardant propre la cour de l’école. La CDE rappelle que les décisions concernant les enfants doivent prendre en compte leur intérêt supérieur. Les adultes et les autorités ont donc des responsabilités que les enfants ne peuvent pas remplacer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La sécurité sur la route est également importante. Le Code de la route du Burkina Faso, adopté par la loi n° 025-2008/AN du 8 mai 2008, fixe les règles de circulation pour les usagers. En allant à l’école, l’enfant doit respecter les panneaux et les indications des agents, marcher prudemment, rester sur le trottoir lorsqu’il existe et traverser avec attention à un endroit sûr. S’il n’y a pas de trottoir, il suit les consignes apprises et reste éloigné de la circulation. Il ne joue pas sur la chaussée et ne monte pas sur un véhicule sans respecter les consignes de sécurité. Les conducteurs ont eux aussi le devoir de protéger les usagers vulnérables, dont les enfants."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple dans un établissement. Dans une école de 6e d’un village, une élève veut répondre à une question, mais quelques camarades se moquent d’elle et disent que les filles ne doivent pas prendre la parole. Cette attitude est injuste : la Constitution garantit l’égalité et la CDE interdit la discrimination. L’enseignant doit faire cesser les moqueries et donner à chacun la possibilité de participer. L’élève peut expliquer calmement ce qui s’est passé et demander l’aide de l’enseignant ou du directeur. Les camarades ont le devoir de l’écouter et de la traiter avec respect. Tous les élèves ont aussi le devoir de garder les livres et les tables de la classe en bon état."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple dans un village. Une fille manque régulièrement les cours parce qu’on lui confie de longues tâches qui l’empêchent d’étudier. La famille doit organiser les travaux de façon à respecter son droit à l’éducation et à son repos. Elle peut parler à un parent de confiance ou à son enseignant. L’école peut chercher le dialogue avec la famille ; les responsables locaux peuvent être sollicités dans le cadre de leurs compétences. Une aide à la maison adaptée à l’âge est un devoir de solidarité, mais des tâches excessives, dangereuses ou qui empêchent la scolarité ne sont pas acceptables. Il ne revient pas à l’enfant de résoudre seul la situation."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode et comportement attendu. Pour agir correctement, l’élève peut suivre ces étapes :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Repérer le fait : s’agit-il d’une moquerie, d’un danger, d’une exclusion ou d’une règle non respectée ?",
+    "2. Nommer le droit ou le devoir concerné : égalité, éducation, sécurité, respect d’autrui ou protection des biens communs.",
+    "3. Réagir sans violence : expliquer calmement son désaccord et ne pas humilier l’autre en retour.",
+    "4. Demander de l’aide à un adulte de confiance — parent, enseignant ou responsable de l’établissement — surtout si le danger persiste.",
+    "5. Respecter les règles de sécurité et les décisions justes, puis participer à une solution qui protège toutes les personnes concernées."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente. Certains pensent qu’un enfant doit mériter ses droits en accomplissant d’abord tous ses devoirs, ou qu’une fille doit accepter une injustice par respect des adultes. C’est faux : les droits appartiennent à chaque enfant et ne disparaissent pas lorsqu’il commet une faute. Une faute peut être corrigée par une explication ou une mesure éducative juste, jamais par la violence, l’humiliation ou la privation injustifiée d’instruction. De même, respecter un adulte ne signifie pas cacher un danger : demander de l’aide est une conduite responsable."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la petite fille a les mêmes droits que le petit garçon. Elle a notamment droit à l’éducation, à la protection, au respect et à la participation. L’enfant respecte les autres, les règles justes et les biens communs, et contribue selon son âge à la vie familiale et scolaire. Les droits et les devoirs vont ensemble, mais les adultes et les autorités restent responsables de la protection de l’enfant."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La Constitution burkinabè affirme l’égalité en droits et en devoirs. Une fille ne peut donc pas être écartée d’une activité simplement parce qu’elle est une fille.",
+   "question": "Une élève peut-elle participer à une activité scolaire au même titre qu’un garçon ?",
+   "reponses": [
+    "Non, les activités sont réservées aux garçons.",
+    "Oui, elle a les mêmes droits et doit pouvoir participer.",
+    "Oui, mais seulement si les garçons l’y autorisent."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "L’enfant peut demander l’aide d’un adulte de confiance. Il ne doit ni se mettre en danger ni répondre par la violence.",
+   "question": "Que doit faire un élève victime de moqueries répétées à l’école ?",
+   "reponses": [
+    "Se venger en insultant ses camarades.",
+    "Se taire, car il doit toujours accepter les moqueries.",
+    "En parler calmement à un adulte de confiance."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les droits ne sont pas une récompense. Une faute doit être corrigée de façon éducative, sans violence ni humiliation.",
+   "question": "Un enfant qui a fait une faute perd-il son droit à l’éducation et à la protection ?",
+   "reponses": [
+    "Non, ses droits demeurent et sa faute peut être corrigée justement.",
+    "Oui, ses droits disparaissent jusqu’à ce qu’il obéisse.",
+    "Oui, mais seulement si ses parents le décident."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le Code de la route fixe des règles pour les usagers. L’enfant doit être prudent, respecter les signaux et traverser à un endroit sûr.",
+   "question": "Quel comportement convient à un enfant qui se rend à l’école à pied ?",
+   "reponses": [
+    "Jouer sur la chaussée s’il connaît le quartier.",
+    "Respecter les indications et traverser prudemment à un endroit sûr.",
+    "Courir derrière un véhicule pour gagner du temps."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une participation familiale adaptée à l’âge peut être une responsabilité, mais elle ne doit pas être dangereuse ni empêcher l’enfant d’aller à l’école ou de se reposer.",
+   "question": "Une tâche familiale empêche une élève d’aller régulièrement en classe. Quelle affirmation est juste ?",
+   "reponses": [
+    "C’est normal, car les tâches passent toujours avant l’école.",
+    "Elle doit régler seule le problème sans en parler.",
+    "La situation doit être discutée avec des adultes afin de protéger sa scolarité."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "anglais-6e-04",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Possessive adjectives",
+ "duree_min": 25,
+ "objectifs": [
+  "Reconnaître les adjectifs possessifs anglais et leur sens général.",
+  "Associer chaque possesseur à la forme correcte : my, your, his, her, its, our ou their.",
+  "Placer un adjectif possessif juste devant le nom qu’il accompagne.",
+  "Éviter les erreurs liées au genre du nom en français et distinguer its de it’s."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Possessive adjectives"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Dans cette leçon, nous étudions les adjectifs possessifs en anglais. Ils servent à indiquer à qui appartient une personne ou une chose, ou avec qui elle est en relation. On les rencontre souvent avant les noms de famille, les objets de la classe et les parties du corps. Il faut apprendre leur forme et leur place dans la phrase, car leur emploi ne correspond pas toujours directement à celui du français."
+  },
+  {
+   "type": "formule",
+   "texte": "Règle : un adjectif possessif se place immédiatement avant le nom qu’il accompagne. Il ne change pas selon que le nom est masculin ou féminin, singulier ou pluriel. En anglais, on choisit l’adjectif d’après le possesseur, c’est-à-dire la personne ou le groupe qui possède ou est lié à la chose, et non d’après le nom qui suit."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Possesseur",
+    "Adjectif possessif",
+    "Sens en français"
+   ],
+   "lignes": [
+    [
+     "I (je)",
+     "my",
+     "mon, ma, mes"
+    ],
+    [
+     "you (tu, vous)",
+     "your",
+     "ton, ta, tes ; votre, vos"
+    ],
+    [
+     "he (il)",
+     "his",
+     "son, sa, ses"
+    ],
+    [
+     "she (elle)",
+     "her",
+     "son, sa, ses"
+    ],
+    [
+     "it (il ou elle pour un animal ou une chose)",
+     "its",
+     "son, sa, ses"
+    ],
+    [
+     "we (nous)",
+     "our",
+     "notre, nos"
+    ],
+    [
+     "you (vous, plusieurs personnes)",
+     "your",
+     "votre, vos"
+    ],
+    [
+     "they (ils, elles)",
+     "their",
+     "leur, leurs"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le mot your s’utilise aussi bien quand on s’adresse à une seule personne que quand on s’adresse à plusieurs personnes. Le contexte permet de savoir si le français attendu est « ton » ou « votre ». De même, my peut correspondre à « mon », « ma » ou « mes » : il reste toujours my, même si le nom qui le suit est pluriel. On dit my book et my books. La terminaison du nom ne modifie pas l’adjectif possessif."
+  },
+  {
+   "type": "liste",
+   "texte": "Pour choisir la bonne forme, suis cette méthode. Premièrement, repère le possesseur : est-ce « je », « tu/vous », « il », « elle », « nous » ou « ils/elles » ? Deuxièmement, prends la forme correspondante dans le tableau. Troisièmement, place-la juste devant le nom. Enfin, vérifie que tu n’as pas ajouté un article comme a ou the devant l’adjectif possessif. En anglais standard, on ne met pas ces deux éléments ensemble devant le même nom : on dit my bag, et non the my bag."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : “I am a pupil. My school is in Ouagadougou.” Traduction : « Je suis un élève. Mon école est à Ouagadougou. » Commentaire : le possesseur est I (« je »), donc on choisit my. My se place immédiatement devant school. Même si le français dit « mon école », on ne traduit pas mot à mot en choisissant l’adjectif d’après le genre féminin d’« école » : my convient dans tous les cas."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : “Awa has a brother. Her brother is kind.” Traduction : « Awa a un frère. Son frère est gentil. » Commentaire : le possesseur est Awa, une fille ; on emploie donc her. Le nom brother désigne un garçon, mais cela ne commande pas le choix de her. Le choix dépend de la personne qui possède le lien familial, Awa, et non du genre du frère."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : “We have a classroom. Our classroom is clean.” Traduction : « Nous avons une salle de classe. Notre salle de classe est propre. » Commentaire : le possesseur est we (« nous »), donc il faut our. Le nom classroom est au singulier, mais cela ne change pas la forme. Si nous parlions de plusieurs salles, nous dirions aussi our classrooms."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : choisir her ou his en fonction du nom qui suit, comme on pourrait le faire en réfléchissant aux mots « son » et « sa » en français. En anglais, his renvoie à un possesseur masculin et her à un possesseur féminin. Ainsi, si une fille possède une voiture, on dira her car, même si car désigne un objet. Autre erreur à éviter : employer his ou her pour une chose sans possesseur humain précisé. Pour un animal ou un objet dont on parle avec it, on utilise généralement its : “The dog eats its food.” signifie « Le chien mange sa nourriture. »"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : les adjectifs possessifs sont my, your, his, her, its, our et their. Ils se placent devant un nom. Leur forme dépend du possesseur, pas du nom possédé. Ils ne s’emploient pas seuls : dans “This is my book” (« C’est mon livre »), book est nécessaire après my. Attention à ne pas confondre its, adjectif possessif sans apostrophe, avec it’s, forme contractée de it is (« c’est ») ou it has (« il/elle a »)."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est her : Awa est une fille, donc le possesseur correspond à she. Her se place devant name. On écrit “Her name is Awa.”, soit « Son prénom est Awa. »",
+   "question": "Complète : “Awa is a pupil. ___ name is Awa.” Quel adjectif possessif convient ?",
+   "reponses": [
+    "My",
+    "Her",
+    "Their"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est his, car le possesseur est Moussa, un garçon, qui correspond à he. La phrase est “Moussa has a bicycle. His bicycle is blue.”, soit « Moussa a un vélo. Son vélo est bleu. »",
+   "question": "Complète : “Moussa has a bicycle. ___ bicycle is blue.”",
+   "reponses": [
+    "His",
+    "Her",
+    "Our"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est “They love their school.” Their correspond à they (« ils/elles ») et se place devant school. Their ne varie pas selon que le nom est singulier ou pluriel.",
+   "question": "Quelle phrase est correctement complétée pour dire « Ils aiment leur école » ?",
+   "reponses": [
+    "They love they school.",
+    "They love them school.",
+    "They love their school."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est our, car le possesseur est we (« nous »). On dit “Our classroom is clean.” pour « Notre salle de classe est propre. » Il ne faut pas ajouter the devant our.",
+   "question": "Complète : “We have a classroom. ___ classroom is clean.”",
+   "reponses": [
+    "Their",
+    "Our",
+    "Your"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est its, car le possesseur est the dog, repris par it. Its s’écrit sans apostrophe. It’s signifie “it is” ou “it has” et ne peut pas accompagner le nom food dans cette phrase.",
+   "question": "Complète : “The dog is eating ___ food.”",
+   "reponses": [
+    "it's",
+    "her",
+    "its"
+   ]
+  }
+ ]
+}

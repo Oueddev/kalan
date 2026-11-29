@@ -1,0 +1,189 @@
+{
+ "id": "francais-6e-15",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les types de phrases",
+ "duree_min": 45,
+ "objectifs": [
+  "Reconnaître les quatre types de phrases.",
+  "Déterminer le type d’une phrase à partir de son sens et de sa construction.",
+  "Distinguer le type de la forme affirmative ou négative.",
+  "Employer les signes de ponctuation adaptés."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les types de phrases"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Grammaire\nNiveau : 6ème"
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître les quatre types de phrases.",
+    "Déterminer le type d’une phrase en observant son sens et sa construction.",
+    "Distinguer le type de phrase de sa forme affirmative ou négative.",
+    "Employer les signes de ponctuation adaptés."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une phrase est un ensemble de mots organisé qui exprime une idée complète. Elle commence par une majuscule et se termine par un signe de ponctuation. Le type de phrase indique l’intention de la personne qui parle ou qui écrit : donner une information, poser une question, donner une consigne ou exprimer une émotion. En français, on distingue quatre types de phrases : déclaratif, interrogatif, impératif et exclamatif. Pour reconnaître un type, il faut donc d’abord comprendre ce que la phrase veut faire, puis observer sa construction et sa ponctuation."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Type",
+    "Rôle et indices",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Déclaratif",
+     "Donne une information, raconte ou décrit. Il se termine généralement par un point.",
+     "Le car de Bobo-Dioulasso arrive à la gare."
+    ],
+    [
+     "Interrogatif",
+     "Pose une question. La question directe se termine par un point d’interrogation.",
+     "À quelle heure part le car ?"
+    ],
+    [
+     "Impératif",
+     "Exprime un ordre, une demande, un conseil ou une interdiction. Le verbe est souvent à l’impératif.",
+     "Attendez votre tour, s’il vous plaît."
+    ],
+    [
+     "Exclamatif",
+     "Exprime fortement une émotion, une admiration ou un étonnement. Il se termine par un point d’exclamation.",
+     "Comme ce jardin est magnifique !"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles à connaître"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La phrase déclarative apporte une information. Elle peut être affirmative ou négative : « Le marché ouvre tôt » et « Le marché n’ouvre pas tôt » sont toutes deux déclaratives. La phrase interrogative demande une réponse ou un renseignement. Dans une question directe, on peut employer l’intonation et le point d’interrogation, la formule est-ce que, ou l’inversion du sujet et du verbe : « Tu vas au marché ? », « Est-ce que tu vas au marché ? », « Vas-tu au marché ? ». Des mots comme qui, que, où, quand, pourquoi et comment précisent souvent la question.\n\nLa phrase impérative s’adresse à quelqu’un pour lui faire faire ou ne pas faire quelque chose. Son sujet n’est généralement pas exprimé : « Range tes cahiers. » On comprend que l’ordre s’adresse à tu, mais le pronom n’est pas écrit. À l’impératif, le verbe peut exprimer un conseil ou une demande polie : « Pensez à boire de l’eau, s’il vous plaît. » La phrase exclamative insiste sur un sentiment. Elle peut contenir des mots comme quel, quelle, comme ou que : « Quelle chaleur aujourd’hui ! »"
+  },
+  {
+   "type": "attention",
+   "texte": "Attention : le type n’est pas la forme. Le type précise l’intention de la phrase. La forme peut être affirmative ou négative. Ainsi, « Ne quittez pas la cour » est une phrase impérative de forme négative. « Nous ne prenons pas le car » est une phrase déclarative de forme négative. Il ne faut pas confondre ces deux classements."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour reconnaître le type d’une phrase"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire la phrase entièrement et chercher le sens qu’elle exprime. Ne se fier ni au premier mot ni au seul signe final.",
+    "Se demander quelle est l’intention : informer, demander une réponse, faire agir quelqu’un ou exprimer une émotion.",
+    "Observer la construction. Repérer le verbe, la présence éventuelle d’un sujet exprimé, un mot interrogatif ou une tournure comme est-ce que.",
+    "Vérifier la ponctuation : le point, le point d’interrogation ou le point d’exclamation aide à reconnaître le type, sans suffire toujours à lui seul.",
+    "Nommer le type, puis, si nécessaire, préciser la forme affirmative ou négative."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Les élèves de notre classe visitent le marché de Koudougou. » La phrase donne une information : elle raconte ce que font les élèves. Le verbe est visitent et le sujet est les élèves de notre classe. Il n’y a ni demande ni ordre ni émotion particulièrement exprimée. Le point final convient donc à une phrase déclarative. La phrase est affirmative, puisqu’elle ne contient pas de négation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Où le maraîcher vend-il ses tomates ? » On cherche ici un renseignement sur le lieu de vente. Le mot où annonce une question. Dans vend-il, le verbe vend est placé avant le pronom sujet il : c’est une inversion. Le point d’interrogation confirme qu’il s’agit d’une question directe. Le type est donc interrogatif. On pourrait répondre, par exemple : « Il vend ses tomates au marché. »"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « N’oubliez pas vos gourdes pendant le trajet ! » La phrase s’adresse à plusieurs personnes et leur demande de prendre leurs gourdes. Le verbe n’oubliez pas est à l’impératif et le sujet vous n’est pas écrit. La tournure négative indique ce qu’il ne faut pas oublier. Même si la phrase finit par un point d’exclamation, son intention principale est de donner une consigne : son type est impératif, et sa forme est négative. Comparons avec « Quelle longue route ! », qui exprime surtout un sentiment : cette phrase est exclamative."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège ou erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne classe pas automatiquement toute phrase terminée par un point d’exclamation comme exclamative. Une consigne peut aussi se terminer par ce signe : « Fermez le robinet ! » Le meilleur critère est l’intention. Si la phrase demande à quelqu’un d’agir, elle est impérative. Si elle exprime une émotion ou une admiration, elle est exclamative. De même, un point d’interrogation est un indice important, mais il faut vérifier que la phrase pose bien une question directe."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Déclaratif : on informe ; point.",
+    "Interrogatif : on pose une question directe ; point d’interrogation.",
+    "Impératif : on donne une consigne, un conseil ou une interdiction ; sujet souvent absent.",
+    "Exclamatif : on exprime une émotion ; point d’exclamation.",
+    "Le type dépend de l’intention. La forme affirmative ou négative est un classement différent."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La phrase informe sur l’heure de départ. Elle est donc déclarative. Elle ne pose pas de question et ne donne pas de consigne.",
+   "question": "Quel est le type de la phrase : « Le car part à sept heures. » ?",
+   "reponses": [
+    "Déclaratif",
+    "Interrogatif",
+    "Impératif"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le mot pourquoi demande une explication et le point d’interrogation marque une question directe. La phrase est interrogative.",
+   "question": "Quel est le type de la phrase : « Pourquoi le marché est-il animé ? » ?",
+   "reponses": [
+    "Exclamatif",
+    "Interrogatif",
+    "Déclaratif"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La phrase demande à quelqu’un de fermer le robinet. Fermez est à l’impératif et le sujet vous n’est pas écrit : le type est impératif.",
+   "question": "Quel est le type de la phrase : « Fermez le robinet après usage. » ?",
+   "reponses": [
+    "Déclaratif",
+    "Exclamatif",
+    "Impératif"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La phrase exprime l’admiration devant le jardin, renforcée par quel et le point d’exclamation. Elle est exclamative.",
+   "question": "Quel est le type de la phrase : « Quel beau jardin scolaire ! » ?",
+   "reponses": [
+    "Exclamatif",
+    "Impératif",
+    "Interrogatif"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La phrase interdit de partir et s’adresse à quelqu’un : elle est impérative. La présence de ne… pas indique sa forme négative. Elle ne devient pas exclamative simplement parce qu’elle se termine par un point d’exclamation.",
+   "question": "Comment classer « Ne traverse pas la route sans regarder ! » ?",
+   "reponses": [
+    "Phrase exclamative de forme négative",
+    "Phrase impérative de forme négative",
+    "Phrase déclarative de forme affirmative"
+   ]
+  }
+ ]
+}

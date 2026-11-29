@@ -1,0 +1,181 @@
+{
+ "id": "technologie-6e-09",
+ "matiere": "Technologie",
+ "partie": "La représentation technique",
+ "chapitre": "La représentation technique",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le croquis et le dessin technique",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir la représentation technique et expliquer son utilité.",
+  "Distinguer un croquis d’un dessin technique.",
+  "Reconnaître les vues de face, de côté et de dessus.",
+  "Analyser les principales parties d’un objet courant et appliquer des règles de sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : La représentation technique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans la vie quotidienne, nous voyons des objets fabriqués pour répondre à des besoins : se déplacer, moudre des céréales, s’éclairer ou communiquer. Pour fabriquer, réparer ou expliquer un objet, il faut pouvoir le représenter clairement. La représentation technique utilise des dessins et des signes compréhensibles par les personnes qui conçoivent, fabriquent ou entretiennent cet objet. Dans cette leçon, nous apprendrons à distinguer le croquis du dessin technique et à observer méthodiquement un objet courant."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La représentation technique est une manière de montrer un objet avec des traits, des formes, des vues et parfois des indications écrites ou chiffrées. Elle permet de décrire son aspect, ses dimensions et la disposition de ses différentes parties. Une représentation doit être lisible et assez précise pour que quelqu’un qui ne possède pas l’objet puisse comprendre ce qu’il observe. Elle ne remplace pas l’objet : elle en donne des informations utiles pour l’étudier, le fabriquer ou le réparer."
+  },
+  {
+   "type": "titre",
+   "texte": "Pourquoi représenter un objet ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un dessin aide à communiquer une idée sans devoir apporter l’objet en classe ou à l’atelier. Il permet de repérer les pièces, de comparer des formes et de préparer une fabrication. Par exemple, un réparateur peut examiner le dessin d’un vélo pour comprendre où se trouvent le guidon, la chaîne et les roues. Un artisan peut aussi représenter une charrette avant sa fabrication afin de prévoir la taille du plateau et la position des roues. Plus le travail demandé est précis, plus la représentation doit être soignée."
+  },
+  {
+   "type": "titre",
+   "texte": "Le croquis"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le croquis est un dessin rapide, souvent réalisé à main levée, c’est-à-dire sans règle ni instrument de mesure pour tracer chaque trait. Il sert à noter une idée ou à montrer les principales formes d’un objet. Il n’est pas forcément à l’échelle : les proportions peuvent être approximatives. Toutefois, un bon croquis reste compréhensible. Il présente les éléments importants, évite les traits inutiles et peut comporter des légendes. Avant de dessiner, on observe l’objet sous un angle qui permet de reconnaître ses principales parties."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, on peut faire le croquis d’un moulin à mil en montrant le moteur, la trémie où l’on verse les grains, le corps du moulin et la sortie de la farine. Le dessin n’a pas besoin de reproduire exactement chaque détail : il doit surtout rendre visibles les parties utiles à l’explication. Pour une lampe solaire, on peut représenter le panneau, le boîtier de la lampe et son support."
+  },
+  {
+   "type": "titre",
+   "texte": "Le dessin technique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le dessin technique est une représentation plus précise et organisée que le croquis. Il est généralement réalisé avec des instruments comme une règle, une équerre et un crayon bien taillé. Il respecte des conventions afin que plusieurs personnes puissent interpréter le dessin de la même manière. On choisit une ou plusieurs vues de l’objet : la vue de face montre l’objet regardé de devant, la vue de côté le montre de profil et la vue de dessus le montre vu d’en haut. Une vue ne montre pas toujours toutes les parties ; plusieurs vues peuvent donc être nécessaires."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les traits doivent rester nets et adaptés à leur fonction. Le contour visible d’une pièce est tracé par un trait continu. Les dimensions, lorsqu’elles sont demandées, sont indiquées par des lignes et des nombres lisibles. Une échelle précise le rapport entre la taille dessinée et la taille réelle : à l’échelle réelle, les deux tailles sont identiques ; sur un dessin réduit, l’objet est représenté plus petit. En classe, on peut d’abord apprendre à dessiner correctement les formes et à indiquer quelques dimensions simples, sans compliquer le travail par des normes avancées."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Représentation",
+    "But principal",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Croquis",
+     "Exprimer rapidement une idée ou observer un objet",
+     "Croquis à main levée d’un vélo"
+    ],
+    [
+     "Dessin technique",
+     "Donner des informations précises et organisées",
+     "Vues de face et de côté d’une charrette"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Schéma décrit en mots : vues d’un vélo"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Imagine une feuille posée horizontalement. En haut à gauche, dessine la vue de face du vélo : on distingue le guidon, la fourche et la roue avant. En dessous, dessine la vue de côté : les deux roues sont alignées, le cadre les relie, la selle est au-dessus et les pédales se trouvent au milieu. À droite, dessine la vue de dessus : le guidon apparaît en travers, tandis que le cadre et les roues sont vus dans leur longueur. Écris sous chaque dessin le nom de la vue. Ces vues représentent le même vélo, mais elles ne montrent pas les mêmes détails."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode d’analyse d’un objet"
+  },
+  {
+   "type": "liste",
+   "texte": "Pour analyser un dessin, suivre aussi un ordre : lire son titre, repérer les vues, identifier les traits et les légendes, puis comparer les différentes parties. Par exemple, sur le dessin d’une lampe solaire, vérifier si le panneau est représenté séparément du boîtier et si leur position est compréhensible. L’analyse ne consiste pas seulement à regarder : elle demande de décrire ce que l’on voit et d’expliquer à quoi cela sert.",
+   "items": [
+    "1. Identifier l’objet et son besoin : nommer l’objet et dire à quoi il sert. Un téléphone sert, par exemple, à communiquer ; une charrette sert au transport de charges.",
+    "2. Observer sans se précipiter : regarder l’objet de face, de côté et de dessus si cela est possible. Repérer sa forme générale, ses dimensions relatives et les parties qui attirent l’attention.",
+    "3. Décomposer l’objet : nommer ses principaux éléments et préciser leur rôle. Sur une moto, on peut reconnaître les roues, le guidon, la selle, le moteur et les freins. Ne pas confondre une partie visible avec la fonction de l’objet entier.",
+    "4. Choisir la représentation adaptée : faire un croquis si l’on veut expliquer rapidement une idée ; préparer un dessin plus précis si l’on doit communiquer des formes, des vues ou des dimensions.",
+    "5. Vérifier le résultat : demander si une autre personne peut reconnaître l’objet, comprendre les légendes et distinguer les vues. Ajouter une indication manquante ou corriger un trait ambigu."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité pendant l’observation et le dessin"
+  },
+  {
+   "type": "attention",
+   "texte": "On observe un objet posé dans une position stable et on garde son espace de travail rangé. Il ne faut pas démonter seul une moto, un moulin à mil ou un appareil électrique pour mieux le dessiner : certaines pièces peuvent être coupantes, lourdes ou dangereuses. Une lampe solaire ou un téléphone ne doivent pas être ouverts sans autorisation et sans l’aide d’un adulte compétent. Pour dessiner, on utilise les instruments correctement, on ne pointe pas un compas vers une personne et on range les outils après le travail."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire qu’un croquis doit être parfait et exactement à l’échelle. Ce n’est pas son rôle : il sert d’abord à faire comprendre une forme ou une idée. L’erreur inverse est de présenter un croquis approximatif comme un dessin technique précis. Pour éviter cette confusion, indique clairement le type de représentation et ajoute les vues, les légendes ou les dimensions nécessaires à la tâche. Ne surcharge pas non plus le dessin de détails qui empêchent de voir les éléments essentiels."
+  },
+  {
+   "type": "attention",
+   "texte": "Encadré À retenir : le croquis est rapide et peut être fait à main levée ; le dessin technique est précis et suit une organisation convenue. Une représentation sert à communiquer des informations sur un objet. Pour la lire ou la réaliser, on observe l’objet, on choisit les vues utiles, on nomme les parties importantes et on vérifie que le dessin est compréhensible. Le vélo, la moto, le moulin à mil, la lampe solaire, le téléphone et la charrette peuvent tous être étudiés de cette manière."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est le dessin rapide à main levée. Le croquis sert à communiquer une idée ou les formes principales ; il n’est pas nécessairement à l’échelle.",
+   "question": "Qu’est-ce qu’un croquis ?",
+   "reponses": [
+    "Un dessin toujours coté et réalisé avec précision",
+    "Un dessin rapide, souvent réalisé à main levée",
+    "Une photographie de l’objet"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est la vue de côté. Elle montre l’objet de profil. La vue de face et la vue de dessus donnent d’autres informations.",
+   "question": "Quelle vue montre un vélo observé de profil ?",
+   "reponses": [
+    "La vue de côté",
+    "La vue de dessus",
+    "La vue arrière uniquement"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est la trémie, car on y verse les grains avant leur passage dans le moulin. Le moteur fournit l’énergie nécessaire au fonctionnement.",
+   "question": "Dans un moulin à mil, quelle partie reçoit les grains ?",
+   "reponses": [
+    "La sortie de la farine",
+    "Le support du moulin",
+    "La trémie"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est de choisir une représentation précise et organisée. Un dessin technique doit être lisible et fournir les informations utiles, par exemple des vues ou des dimensions.",
+   "question": "Que doit-on privilégier pour communiquer précisément les formes d’une charrette à fabriquer ?",
+   "reponses": [
+    "Un croquis sans légende ni mesure",
+    "Un dessin technique avec les vues utiles",
+    "Un dessin décoratif qui ne montre qu’une roue"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est de ne pas démonter l’appareil sans autorisation ni aide compétente. Un appareil électrique peut présenter des risques ; on peut l’observer de l’extérieur pour le représenter.",
+   "question": "Que faut-il faire pour observer une lampe solaire en sécurité ?",
+   "reponses": [
+    "La garder intacte et ne pas l’ouvrir sans autorisation",
+    "Démonter immédiatement son boîtier",
+    "La manipuler près de l’eau pour mieux voir son fonctionnement"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "francais-6e-07",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "Grammaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'expansion du groupe verbal",
+ "duree_min": 20,
+ "objectifs": [
+  "Repérer le verbe conjugué, le sujet et les limites du groupe verbal.",
+  "Reconnaître les principales expansions du groupe verbal.",
+  "Distinguer COD, COI, complément circonstanciel et attribut du sujet.",
+  "Justifier une analyse en utilisant des questions et des manipulations simples."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Dans une phrase, le groupe verbal (GV) est organisé autour du verbe conjugué. Il peut se limiter à ce verbe ou être enrichi par un ou plusieurs éléments qui le complètent ou précisent son sens. Ces éléments sont les expansions du groupe verbal. Ils indiquent, par exemple, ce que fait le sujet, à qui il s’adresse, où, quand ou comment se déroule l’action. Ainsi, dans « Le cultivateur travaille », le GV est « travaille ». Dans « Le cultivateur travaille son champ avec soin », le GV est « travaille son champ avec soin » : « son champ » et « avec soin » apportent des précisions au verbe."
+  },
+  {
+   "type": "formule",
+   "texte": "Phrase simple : sujet + groupe verbal. Groupe verbal : verbe conjugué + une ou plusieurs expansions éventuelles."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier le GV, il faut d’abord repérer le verbe conjugué, puis reconnaître les mots ou groupes qui dépendent de lui. Le sujet n’appartient pas au GV. Dans « Les vendeuses proposent des mangues aux clients », « les vendeuses » est le sujet ; « proposent des mangues aux clients » est le GV. Les expansions ne sont pas toutes de même nature : certaines complètent directement le verbe, d’autres ajoutent une circonstance, et certaines donnent une qualité au sujet."
+  },
+  {
+   "type": "liste",
+   "texte": "Principales expansions du groupe verbal",
+   "items": [
+    "Le complément d’objet direct (COD) complète le verbe sans préposition. Il répond souvent à « qui ? » ou « quoi ? » après le verbe : « Elle prépare quoi ? Le tô. »",
+    "Le complément d’objet indirect (COI) complète le verbe à l’aide d’une préposition, souvent « à » ou « de ». On demande, par exemple, « à qui ? », « à quoi ? », « de qui ? » ou « de quoi ? » : « Il parle à qui ? À son voisin. »",
+    "Le complément circonstanciel (CC) indique une circonstance : le lieu, le temps, la manière ou la cause. Il est souvent déplaçable ou supprimable : « Il travaille le soir » ; « Le soir, il travaille. »",
+    "Avec un verbe d’état comme « être », « sembler », « devenir » ou « rester », l’attribut du sujet complète le GV et renseigne sur le sujet : « La cour reste propre. » « Propre » est attribut du sujet « la cour »."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour analyser une phrase, applique une démarche régulière. Ne commence pas par deviner la fonction d’un groupe à partir d’un seul mot : observe sa relation avec le verbe et son sens dans la phrase."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode d’analyse",
+   "items": [
+    "Lis la phrase et cherche le verbe conjugué. Tu peux changer le temps pour le vérifier : « vend » devient « vendait ».",
+    "Trouve le sujet en demandant « qui est-ce qui ? » ou « qu’est-ce qui ? » suivi du verbe. Écarte-le du GV.",
+    "Repère les groupes qui complètent le verbe. Pose les questions adaptées : « quoi ? », « à qui ? », « où ? », « quand ? », « comment ? ».",
+    "Vérifie la fonction. Un groupe sans préposition répondant à « quoi ? » est généralement COD ; un groupe introduit par une préposition et lié au verbe peut être COI. Un groupe de circonstance est souvent déplaçable ou supprimable.",
+    "Délimite le GV en réunissant le verbe et ses expansions. N’y ajoute pas le sujet."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : « Aïssata vend des galettes au marché chaque matin. » Le verbe conjugué est « vend ». Qui vend ? « Aïssata » : c’est le sujet. Le GV est donc « vend des galettes au marché chaque matin ». On demande « Aïssata vend quoi ? » : « des galettes » est le COD, sans préposition. « Au marché » indique le lieu de la vente ; « chaque matin » indique le temps. Ce sont des compléments circonstanciels. On peut dire « Chaque matin, Aïssata vend des galettes au marché » : le complément de temps a changé de place. Les expansions donnent ici l’objet de l’action, le lieu et le moment."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : « Les élèves répondent au maître avec respect après la récréation. » Le verbe est « répondent » et le sujet est « les élèves ». Le GV comprend « répondent au maître avec respect après la récréation ». Le verbe « répondre » se construit avec « à » : « au maître » répond à « à qui ? » et constitue un COI. On peut remplacer ce groupe par « lui » : « Les élèves lui répondent. » « Avec respect » indique la manière ; « après la récréation » indique le temps. Ces deux groupes sont des compléments circonstanciels. Ils précisent comment et quand les élèves répondent."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : « Après la pluie, le jardin devient vert. » Le verbe conjugué est « devient » ; le sujet est « le jardin ». Le GV est « devient vert ». Le verbe « devenir » est un verbe d’état : « vert » indique l’état du jardin et s’accorde avec le sujet. C’est un attribut du sujet, et non un COD. « Après la pluie » précise le moment ; on peut déplacer ce complément : « Le jardin devient vert après la pluie. » Le GV enrichi contient donc le verbe et son attribut ; le complément de temps peut être placé au début de la phrase."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à ne pas confondre préposition et fonction. Tous les groupes introduits par « à » ne sont pas des COI : dans « Les femmes vendent des légumes au marché », « au marché » indique le lieu et joue le rôle d’un complément circonstanciel. Il faut examiner le sens du groupe et la construction du verbe. Ne confonds pas non plus le sujet avec le GV : dans « Le berger conduit le troupeau », « le berger » est le sujet ; le GV est « conduit le troupeau ». Enfin, le verbe s’accorde avec son sujet, et non avec une expansion : « Les élèves lisent une histoire »."
+  },
+  {
+   "type": "liste",
+   "texte": "À retenir",
+   "items": [
+    "Le GV a pour noyau le verbe conjugué ; le sujet reste en dehors du GV.",
+    "Le COD est généralement sans préposition ; le COI est construit avec une préposition liée au verbe.",
+    "Le complément circonstanciel précise une circonstance et peut souvent être déplacé ou supprimé.",
+    "L’attribut, avec un verbe d’état, indique une caractéristique du sujet.",
+    "Les expansions enrichissent le sens de la phrase, mais l’accord du verbe se fait avec le sujet."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "« Prépare » est le verbe conjugué et forme le noyau du GV. « Aminata » est le sujet ; le GV complet est « prépare le repas dans la cour ».",
+   "question": "Dans « Aminata prépare le repas dans la cour », quel est le groupe verbal complet ?",
+   "reponses": [
+    "Aminata prépare",
+    "prépare le repas dans la cour",
+    "le repas dans la cour"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On demande « Le mécanicien répare quoi ? » : « la moto ». Ce groupe répond directement au verbe, sans préposition ; c’est le COD.",
+   "question": "Dans « Le mécanicien répare la moto », quelle est la fonction de « la moto » ?",
+   "reponses": [
+    "COD",
+    "COI",
+    "Complément de temps"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le verbe « écrit » se construit ici avec « à ». « À son frère » répond à « à qui ? » : c’est un COI. On peut dire « Elle lui écrit ».",
+   "question": "Dans « Fatou écrit à son frère », quelle est la fonction de « à son frère » ?",
+   "reponses": [
+    "COD",
+    "Complément de lieu",
+    "COI"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Le soir » indique quand les enfants jouent : c’est un complément circonstanciel de temps. On peut le placer au début : « Le soir, les enfants jouent. »",
+   "question": "Dans « Les enfants jouent au ballon le soir », quel groupe est un complément circonstanciel de temps ?",
+   "reponses": [
+    "au ballon",
+    "le soir",
+    "Les enfants"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "« Semblent » est un verbe d’état. « Fatigués » indique l’état des joueurs : c’est l’attribut du sujet « les joueurs », et non un COD.",
+   "question": "Dans « Les joueurs semblent fatigués après le match », quelle est la fonction de « fatigués » ?",
+   "reponses": [
+    "Attribut du sujet",
+    "COD",
+    "Complément circonstanciel de lieu"
+   ]
+  }
+ ]
+}

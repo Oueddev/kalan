@@ -1,0 +1,166 @@
+{
+ "id": "ecp-6e-09",
+ "matiere": "ECP",
+ "partie": "Le civisme en milieu scolaire",
+ "chapitre": "Le civisme en milieu scolaire",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'importance de l'école et la gestion du temps",
+ "duree_min": 55,
+ "objectifs": [
+  "Expliquer l’importance de l’école comme droit et comme lieu d’apprentissage de la vie en société.",
+  "Citer les responsabilités de l’élève pour respecter les personnes, les règles et le matériel scolaire.",
+  "Proposer une organisation réaliste du temps entre école, devoirs, responsabilités familiales, repos et loisirs.",
+  "Adopter des comportements prudents sur le trajet entre le domicile et l’établissement."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : Le civisme en milieu scolaire\n\nL’école est un lieu où l’on apprend à lire, à écrire et à compter, mais aussi à vivre avec les autres. Pour profiter de cet apprentissage, chaque élève doit respecter les règles communes et organiser son temps. La ponctualité, l’assiduité et le respect du travail scolaire sont des comportements civiques : ils permettent à chacun d’apprendre et contribuent à la bonne marche de l’établissement."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "formule",
+   "texte": "L’école est une institution où les enfants acquièrent des connaissances, des compétences et des valeurs qui les aident à devenir des personnes autonomes et responsables. Elle prépare à la vie en société : on y apprend notamment à écouter, à coopérer, à respecter les différences et à prendre soin des biens communs. Gérer son temps, c’est répartir les moments de la journée entre les activités nécessaires, en tenant compte de leur importance et de leur durée : école, travail personnel, tâches familiales, repos et loisirs."
+  },
+  {
+   "type": "titre",
+   "texte": "1. L’école est un droit et un bien commun"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Constitution du Burkina Faso reconnaît l’éducation parmi les droits sociaux et culturels. Son article 18 indique que l’éducation, l’instruction et la formation font partie des droits reconnus par la Constitution. La Convention relative aux droits de l’enfant (CDE), ratifiée par le Burkina Faso, précise à son article 28 le droit de l’enfant à l’éducation. Elle demande notamment aux États de rendre l’enseignement primaire obligatoire et gratuit pour tous. Son article 29 rappelle que l’éducation doit aider l’enfant à développer ses capacités et à se préparer à une vie responsable, dans le respect des autres.\n\nCes textes montrent que l’école n’est pas une faveur réservée à quelques enfants. Chaque enfant doit pouvoir apprendre, sans discrimination. En retour, l’élève a des responsabilités adaptées à son âge : se présenter en classe, participer aux activités, respecter les règles de l’établissement et ne pas empêcher ses camarades d’apprendre. Le droit à l’éducation ne signifie pas qu’un élève doit tout savoir immédiatement ; il lui donne la possibilité d’apprendre progressivement, avec l’aide des enseignants et de sa famille."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Code général des collectivités territoriales, institué par la loi n°055-2004/AN du 21 décembre 2004 et modifié depuis, organise la décentralisation et les responsabilités des collectivités, notamment des communes. Dans le cadre des compétences et des ressources que les textes leur attribuent, les collectivités contribuent au développement local et aux actions ou équipements éducatifs. La commune, l’État, les familles et la communauté scolaire peuvent donc avoir des rôles complémentaires. Cela ne veut pas dire que la commune est seule responsable de tout : chacun doit agir selon ses responsabilités."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’école est un bien commun parce que ses locaux, ses tables, ses livres et son matériel servent à beaucoup de personnes. Un élève civique ne casse pas une chaise, ne dessine pas sur les murs et ne gaspille pas l’eau. Il signale calmement une dégradation à un adulte. Il respecte aussi les autres élèves, y compris ceux qui apprennent plus lentement ou qui ont un handicap. Les moqueries, les insultes, les bagarres et l’exclusion nuisent au droit de chacun d’apprendre dans un climat favorable. La discipline doit rester compatible avec la dignité de l’enfant, comme le rappelle la CDE."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Pourquoi l’école et le temps sont-ils importants ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Aller régulièrement à l’école permet de suivre les leçons dans leur ordre. Une absence non expliquée peut faire manquer une notion nécessaire pour comprendre la suite. Être ponctuel permet de commencer le travail avec la classe et de ne pas déranger les autres. Être attentif, poser une question quand on ne comprend pas et refaire les exercices aident à progresser. L’école transmet aussi des savoirs utiles dans la vie quotidienne : lire une consigne, calculer une dépense, écrire une demande ou comprendre une information.\n\nBien gérer son temps aide l’élève à accomplir ses tâches sans se précipiter. Il peut préparer son sac, revoir une leçon, aider sa famille, se reposer et jouer. Le repos est important pour la santé et la concentration ; travailler très tard ou manquer de sommeil peut rendre l’apprentissage plus difficile. Les journées ne sont toutefois pas identiques pour tous. Certains élèves parcourent une longue distance, participent à des tâches familiales ou disposent de peu de lumière et d’un espace calme. Il faut donc prévoir un emploi du temps réaliste et demander de l’aide à un adulte si les contraintes empêchent d’étudier ou d’assister aux cours."
+  },
+  {
+   "type": "tableau",
+   "lignes": [
+    [
+     "Moment",
+     "Comportement utile"
+    ],
+    [
+     "Avant de partir",
+     "Vérifier son sac et partir assez tôt pour arriver à l’heure."
+    ],
+    [
+     "Après les cours",
+     "Se reposer, puis accomplir les tâches convenues avec la famille."
+    ],
+    [
+     "Temps d’étude",
+     "Relire une leçon et faire les exercices prioritaires dans un endroit disponible."
+    ],
+    [
+     "Avant de dormir",
+     "Préparer les affaires du lendemain et garder un temps de repos suffisant."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Des exemples dans un établissement et un village du Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une école d’un village, un élève sait qu’il lui faut marcher un certain temps pour rejoindre la classe. Il prépare son sac la veille et part suffisamment tôt. Sur le chemin, il reste attentif aux véhicules et aux motos. Le Code de la route du Burkina Faso organise la circulation et rappelle l’importance du respect des règles de sécurité. Pour traverser, l’élève s’arrête en un endroit où il voit bien la route, regarde des deux côtés et attend que le passage soit sûr. Il ne joue pas sur la chaussée et ne se laisse pas distraire en traversant."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un collège de Ouagadougou, une élève rentre chez elle après les cours. Elle doit aider à la maison et réviser. Elle note les devoirs dans son cahier de textes, commence par l’exercice à rendre le lendemain, puis demande à un adulte si une tâche familiale l’empêche de respecter son temps de travail. Elle ne copie pas le devoir d’une camarade : elle demande plutôt une explication. Dans une classe, un élève qui a terminé son travail peut aider un camarade en expliquant une méthode, sans se moquer de lui ni faire le travail à sa place."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode et comportement attendus"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La veille, noter les devoirs et préparer les fournitures nécessaires. Si l’on n’a pas de cahier de textes, demander à un camarade ou à l’enseignant de noter clairement le travail.",
+    "Classer les tâches : d’abord celles qui ont une échéance proche ou qui demandent le plus d’effort, sans oublier les tâches familiales importantes.",
+    "Prévoir des périodes de travail raisonnables et de courtes pauses. Pendant une révision, ranger si possible les objets qui distraient.",
+    "Après chaque leçon, relire ce qui a été appris et signaler à l’enseignant les difficultés. Réviser régulièrement est souvent plus efficace que tout apprendre la veille d’une évaluation.",
+    "Respecter l’heure de départ, les horaires de classe et les consignes de sécurité sur le trajet. Si un imprévu ou une difficulté réelle survient, en parler à un parent, à un enseignant ou à un responsable de l’établissement.",
+    "Réserver aussi du temps au repos, au jeu et à la vie familiale. Un emploi du temps doit pouvoir être adapté lorsqu’une maladie, une corvée imprévue ou une autre difficulté survient."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à croire que bien gérer son temps signifie étudier sans pause ou remplir chaque minute. Ce n’est pas vrai : le repos aide à rester en bonne santé et à mieux apprendre. Une autre erreur est de repousser tous les devoirs au dernier moment, puis de se coucher tard. Enfin, un élève ne doit pas cacher une absence ou une difficulté : il est préférable d’en expliquer la raison à un adulte afin de chercher une solution. La ponctualité ne doit pas non plus conduire à courir dangereusement sur la route."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nL’école est un droit reconnu par la Constitution du Burkina Faso et par la CDE. La fréquenter avec assiduité, respecter les personnes et préserver le matériel sont des comportements civiques. Bien gérer son temps consiste à organiser de façon réaliste l’école, les devoirs, les responsabilités familiales, le repos et les loisirs. Sur le chemin de l’établissement, la sécurité passe avant la précipitation."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. L’article 18 de la Constitution du Burkina Faso reconnaît l’éducation, l’instruction et la formation parmi les droits sociaux et culturels. Cela rappelle que l’éducation est un droit, et non une récompense réservée à certains enfants.",
+   "question": "Que reconnaît notamment l’article 18 de la Constitution du Burkina Faso ?",
+   "reponses": [
+    "Le droit de ne jamais respecter les règles de l’école.",
+    "L’éducation, l’instruction et la formation comme droits sociaux et culturels.",
+    "L’obligation pour chaque élève de travailler seul."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. L’article 28 de la CDE reconnaît le droit de l’enfant à l’éducation et demande notamment que l’enseignement primaire soit obligatoire et gratuit. L’élève doit pouvoir apprendre et suivre les activités scolaires.",
+   "question": "Que prévoit principalement l’article 28 de la Convention relative aux droits de l’enfant ?",
+   "reponses": [
+    "Le droit de l’enfant à l’éducation, avec un enseignement primaire obligatoire et gratuit.",
+    "Le droit de l’élève à choisir de ne jamais aller en classe.",
+    "L’interdiction pour les familles de s’intéresser à la scolarité."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. Préparer son sac la veille et partir assez tôt sont des gestes simples qui aident à être ponctuel. Courir sur la route met l’élève en danger et n’est pas une bonne façon de gérer son temps.",
+   "question": "Que devrait faire un élève qui doit marcher longtemps pour arriver à l’école ?",
+   "reponses": [
+    "Partir au dernier moment et courir sur la chaussée.",
+    "Jouer sur la route pour rendre le trajet plus agréable.",
+    "Préparer ses affaires la veille et partir suffisamment tôt."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Le Code général des collectivités territoriales organise la décentralisation et les responsabilités des collectivités. Les communes peuvent contribuer aux actions éducatives dans le cadre des compétences qui leur sont attribuées ; elles ne sont pas seules responsables de tout.",
+   "question": "Quel rôle général le Code général des collectivités territoriales reconnaît-il aux collectivités ?",
+   "reponses": [
+    "Remplacer toutes les familles dans l’éducation des enfants.",
+    "Participer au développement local et aux actions éducatives selon leurs compétences.",
+    "Décider que les élèves n’ont plus besoin de suivre les cours."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Organiser son temps, c’est prévoir les tâches scolaires et les autres responsabilités, mais aussi le repos et les loisirs. Travailler sans pause et dormir trop peu peut nuire à la santé et à la concentration.",
+   "question": "Quelle habitude montre une gestion équilibrée du temps ?",
+   "reponses": [
+    "Prévoir le travail, les responsabilités, le repos et les loisirs.",
+    "Reporter tous les devoirs jusqu’à la veille de l’évaluation.",
+    "Étudier toute la nuit pour ne jamais faire de pause."
+   ]
+  }
+ ]
+}

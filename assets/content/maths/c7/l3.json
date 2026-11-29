@@ -1,0 +1,128 @@
+{
+ "id": "maths-6e-c7-l3",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Triangle",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Formule de l'aire du triangle",
+ "duree_min": 15,
+ "objectifs": [
+  "Identifier la hauteur relative à une base choisie dans un triangle.",
+  "Calculer l’aire d’un triangle à partir d’une base et de sa hauteur correspondante.",
+  "Convertir les unités de longueur nécessaires et exprimer correctement une aire.",
+  "Déterminer une hauteur lorsqu’on connaît l’aire et la base."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Formule de l'aire du triangle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Triangle. Dans cette leçon, nous apprenons à calculer l’aire d’un triangle à partir d’une base et de la hauteur qui lui correspond. Le choix de ces deux mesures est essentiel : la hauteur doit être perpendiculaire à la base. On utilisera des longueurs mesurées ou données dans des unités cohérentes."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. L’aire d’un triangle est la mesure de la surface limitée par ses trois côtés. Pour calculer cette aire, on choisit un côté comme base, puis on considère la hauteur relative à cette base. Dans un triangle ABC, si [BC] est la base, la hauteur relative à [BC] est le segment [AH], où H est le pied de la perpendiculaire issue de A à la droite (BC). Ainsi, AH est perpendiculaire à (BC). La hauteur représente la distance de A à la droite qui porte la base."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés",
+   "items": [
+    "À chaque base correspond une hauteur précise : la hauteur est issue du sommet opposé à cette base et lui est perpendiculaire.",
+    "N’importe lequel des trois côtés peut être choisi comme base, mais il faut alors employer la hauteur correspondante. On ne peut pas associer une base à une hauteur relative à un autre côté.",
+    "La hauteur n’est pas toujours un côté du triangle. Dans un triangle obtus, son pied peut se trouver sur le prolongement de la base : la distance perpendiculaire reste bien la hauteur.",
+    "La base et la hauteur doivent être exprimées dans la même unité avant le calcul. L’aire s’exprime en unités d’aire, par exemple en cm², m² ou dm².",
+    "Pour une base et sa hauteur fixées, l’aire du triangle vaut la moitié du produit de ces deux longueurs."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Si b désigne la longueur de la base, h la longueur de la hauteur correspondante et A l’aire du triangle, alors : A = (b × h) ÷ 2. On peut aussi écrire A = b × h ÷ 2. Il faut effectuer le produit de la base par la hauteur, puis prendre la moitié du résultat. Si b et h sont en centimètres, A est en centimètres carrés. Cette formule calcule une aire, et non le périmètre du triangle."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode de calcul",
+   "items": [
+    "Repérer le triangle et choisir un côté comme base. Nommer clairement la longueur de cette base.",
+    "Repérer la hauteur relative à cette base. Vérifier qu’elle part du sommet opposé et qu’elle forme un angle droit avec la droite qui porte la base.",
+    "Vérifier les unités de longueur. Si elles sont différentes, convertir l’une des mesures pour exprimer base et hauteur dans une même unité.",
+    "Écrire la formule de l’aire du triangle, puis remplacer b et h par leurs valeurs avec leurs unités.",
+    "Calculer le produit, puis le diviser par 2. Écrire le résultat avec l’unité d’aire correspondante et vérifier qu’il répond à la question."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Un triangle a pour base 8 cm et pour hauteur relative à cette base 5 cm. Calculer son aire. Les deux longueurs sont déjà dans la même unité. On applique la formule : A = (b × h) ÷ 2. En remplaçant les valeurs, A = (8 × 5) ÷ 2 = 40 ÷ 2 = 20. L’aire est donc 20 cm². On écrit cm², car on a calculé une aire à partir de longueurs exprimées en centimètres."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. La base d’un triangle mesure 12 cm et sa hauteur correspondante mesure 0,5 dm. Calculer son aire en cm². Il faut d’abord convertir les unités : 1 dm = 10 cm, donc 0,5 dm = 5 cm. On a alors b = 12 cm et h = 5 cm. A = (12 × 5) ÷ 2 = 60 ÷ 2 = 30. L’aire du triangle est 30 cm². Il aurait été incorrect de multiplier directement 12 par 0,5, car les deux mesures n’étaient pas exprimées dans la même unité."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. L’aire d’un triangle est 24 cm² et une base mesure 8 cm. Déterminer la hauteur relative à cette base. On part de la formule A = (b × h) ÷ 2. En remplaçant A et b, on obtient 24 = (8 × h) ÷ 2, soit 24 = 4 × h. Donc h = 24 ÷ 4 = 6. La hauteur relative à la base de 8 cm mesure 6 cm. On peut vérifier : (8 × 6) ÷ 2 = 24 cm²."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, une erreur fréquente consiste à prendre un côté incliné pour la hauteur. Une longueur ne peut être utilisée comme hauteur que si elle est perpendiculaire à la base choisie et correspond au sommet opposé. Par exemple, si une base mesure 6 cm, un côté incliné de 5 cm ne donne pas à lui seul la hauteur : il faut connaître ou construire la distance perpendiculaire à la droite portant cette base. Une autre erreur est d’oublier la division par 2. Le produit base × hauteur donne le double de l’aire du triangle."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Pour calculer l’aire d’un triangle, on multiplie la longueur d’une base par la longueur de la hauteur relative à cette base, puis on divise par 2 : A = (b × h) ÷ 2. La hauteur est perpendiculaire à la base, même si elle tombe sur son prolongement. Avant de calculer, on met base et hauteur dans la même unité ; après le calcul, on exprime l’aire en unité carrée."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On applique A = (b × h) ÷ 2 : (10 × 6) ÷ 2 = 60 ÷ 2 = 30. L’aire est 30 cm².",
+   "question": "Un triangle a une base de 10 cm et une hauteur correspondante de 6 cm. Quelle est son aire ?",
+   "reponses": [
+    "60 cm²",
+    "30 cm²",
+    "16 cm²"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La hauteur est la distance perpendiculaire à la base, issue du sommet opposé. C’est donc la mesure de 4 cm qui convient ; le côté incliné de 5 cm n’est pas la hauteur.",
+   "question": "Pour une base donnée, quelle mesure faut-il utiliser comme hauteur ?",
+   "reponses": [
+    "La distance perpendiculaire à la base depuis le sommet opposé",
+    "N’importe quel côté incliné du triangle",
+    "La longueur du côté le plus grand"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On convertit d’abord 0,3 m en centimètres : 0,3 m = 30 cm. Alors A = (8 × 30) ÷ 2 = 120 cm².",
+   "question": "La base mesure 8 cm et la hauteur correspondante 0,3 m. Quelle est l’aire en cm² ?",
+   "reponses": [
+    "12 cm²",
+    "120 cm²",
+    "240 cm²"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Avec A = (b × h) ÷ 2, on a 35 = (10 × h) ÷ 2, donc 35 = 5h. Ainsi h = 35 ÷ 5 = 7 cm.",
+   "question": "Un triangle a une aire de 35 cm² et une base de 10 cm. Quelle est la hauteur relative à cette base ?",
+   "reponses": [
+    "3,5 cm",
+    "7 cm",
+    "70 cm"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On multiplie la base par la hauteur puis on divise par 2 : (9 × 6) ÷ 2 = 54 ÷ 2 = 27 cm².",
+   "question": "Quelle est l’aire d’un triangle dont la base mesure 9 cm et la hauteur correspondante 6 cm ?",
+   "reponses": [
+    "27 cm²",
+    "54 cm²",
+    "15 cm²"
+   ]
+  }
+ ]
+}

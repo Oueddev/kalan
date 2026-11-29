@@ -1,0 +1,208 @@
+{
+ "id": "anglais-6e-08",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Demonstrative pronouns",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître les quatre pronoms démonstratifs anglais.",
+  "Choisir la forme selon le nombre et la distance.",
+  "Employer is ou are correctement avec chaque pronom.",
+  "Distinguer un pronom démonstratif d’un déterminant qui accompagne un nom."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Demonstrative pronouns"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Dans cette leçon, nous allons apprendre à désigner des personnes, des animaux ou des objets en anglais, sans répéter leur nom. Les mots qui remplissent ce rôle sont les pronoms démonstratifs. Ils servent souvent quand nous montrons quelque chose du doigt, quand nous parlons d’un objet proche ou éloigné, ou quand nous distinguons une chose parmi plusieurs."
+  },
+  {
+   "type": "titre",
+   "texte": "Objectifs de la leçon"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître et employer les quatre pronoms démonstratifs : this, that, these et those.",
+    "Choisir la forme correcte selon le nombre et la distance.",
+    "Construire une phrase avec le pronom et accorder correctement le verbe.",
+    "Distinguer un pronom démonstratif d’un mot qui accompagne un nom."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règle générale"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Il existe quatre pronoms démonstratifs principaux. Le choix dépend de deux éléments : l’objet désigné est singulier ou pluriel, et il est proche ou éloigné du locuteur. This et these désignent généralement ce qui est près de la personne qui parle. That et those désignent généralement ce qui est plus loin. This et that s’emploient au singulier ; these et those s’emploient au pluriel."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Pronom",
+    "Nombre",
+    "Distance habituelle",
+    "Sens possible"
+   ],
+   "lignes": [
+    [
+     "this",
+     "singulier",
+     "proche",
+     "ceci, cela, celui-ci, celle-ci"
+    ],
+    [
+     "that",
+     "singulier",
+     "éloignée",
+     "cela, celui-là, celle-là"
+    ],
+    [
+     "these",
+     "pluriel",
+     "proche",
+     "ceux-ci, celles-ci, ces choses-ci"
+    ],
+    [
+     "those",
+     "pluriel",
+     "éloignée",
+     "ceux-là, celles-là, ces choses-là"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un pronom remplace un nom ou un groupe nominal ; il peut donc être employé seul, sans nom juste après lui. Par exemple, dans « This is a pen », le mot this désigne l’objet montré et remplace l’expression « this pen ». Le pronom peut désigner une chose, un animal ou une personne. En français, la traduction change selon le contexte et le genre du nom. En anglais, les formes this, that, these et those ne changent pas selon le masculin ou le féminin."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Attention à la différence entre le pronom et le mot qui accompagne un nom. Quand le mot démonstratif est suivi directement d’un nom, il ne le remplace pas : il le précise. Compare : « This is a book » signifie « C’est un livre » ; this est seul et fonctionne comme un pronom. « This book is new » signifie « Ce livre est neuf » ; this est suivi de book et accompagne le nom. Dans cette leçon, nous étudions surtout la première construction."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour choisir le bon pronom"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Demande-toi d’abord si tu désignes une seule chose ou plusieurs. Pour une seule chose, choisis this ou that. Pour plusieurs choses, choisis these ou those.",
+    "Demande-toi ensuite si les choses sont près ou loin de toi. Pour ce qui est près, choisis this au singulier ou these au pluriel. Pour ce qui est loin, choisis that au singulier ou those au pluriel.",
+    "Vérifie le verbe qui suit. This et that sont singuliers et s’emploient généralement avec is. These et those sont pluriels et s’emploient généralement avec are.",
+    "Lis enfin toute la phrase et vérifie que ton interlocuteur peut comprendre ce que le pronom désigne. Si nécessaire, montre l’objet ou nomme-le auparavant."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le choix de la distance est souvent physique : un cahier posé dans ta main est proche, tandis qu’un arbre de l’autre côté de la cour est éloigné. La distance peut aussi dépendre de la situation. Un objet peut être considéré comme proche parce que tu le tiens ou parce que tu en parles maintenant. Les pronoms ne donnent pas à eux seuls le nom de l’objet : le geste, l’image ou la conversation aide à comprendre."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples commentés"
+  },
+  {
+   "type": "exemple",
+   "texte": "« This is my pencil. » Traduction : « Voici mon crayon » ou « C’est mon crayon. » This désigne un seul crayon proche du locuteur. Le nom pencil n’est pas placé après this : le pronom remplace l’objet que le locuteur montre. Le verbe is est au singulier, comme le pronom this."
+  },
+  {
+   "type": "exemple",
+   "texte": "« That is our classroom. » Traduction : « Là-bas, c’est notre salle de classe. » That désigne une seule chose éloignée du locuteur ; par exemple, la salle se trouve au bout de la cour. Le verbe is convient parce que that est singulier. En français, on peut ajouter « là-bas » pour faire entendre l’idée de distance."
+  },
+  {
+   "type": "exemple",
+   "texte": "« These are ripe mangoes. » Traduction : « Ce sont des mangues mûres » ou « Voici des mangues mûres. » These désigne plusieurs mangues proches, par exemple celles qui sont dans un panier à côté du locuteur. Le verbe are est nécessaire, car these est pluriel. En anglais, on ne dit pas « these is »."
+  },
+  {
+   "type": "titre",
+   "texte": "Accord dans les phrases et les questions"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avec le verbe be, retiens l’association simple : this is, that is, these are, those are. Dans une question, le verbe se place avant le pronom : « What is this? » signifie « Qu’est-ce que c’est ? » et « What are those? » signifie « Qu’est-ce que c’est, là-bas ? » ou « Que sont ces choses-là ? » Pour répondre, on peut garder le même pronom : « Those are oranges. » signifie « Ce sont des oranges, là-bas. » Le verbe s’accorde toujours avec le pronom, même si le nom donné ensuite est différent."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente consiste à employer this devant plusieurs objets, parce que le français « ceci » ou « ça » ne montre pas toujours clairement le singulier ou le pluriel. On peut alors écrire « This are books ». Cette phrase est incorrecte : this est singulier, alors que are est pluriel. Il faut écrire « These are books », qui signifie « Ce sont des livres » ou « Voici des livres ». Pense aussi à ne pas ajouter un s à this pour former le pluriel : la forme plurielle correcte est these. Enfin, ne confonds pas those et these : ces deux formes sont plurielles, mais those indique normalement des choses plus éloignées."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "This : une chose proche. That : une chose éloignée.",
+    "These : plusieurs choses proches. Those : plusieurs choses éloignées.",
+    "Le pronom démonstratif est employé seul et remplace le nom désigné.",
+    "This et that s’accordent avec is ; these et those s’accordent avec are."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices : choisis la bonne réponse"
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La montre est proche et il n’y en a qu’une. On choisit donc this. La phrase complète est « This is my watch. » : this est singulier et s’accorde avec is.",
+   "question": "Tu montres une montre que tu tiens dans ta main. Complète : « ___ is my watch. »",
+   "reponses": [
+    "This",
+    "These",
+    "Those"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les arbres sont plusieurs et se trouvent loin du locuteur. La forme plurielle éloignée est those. On écrit « Those are tall trees. » Le pronom pluriel s’accorde avec are.",
+   "question": "Tu désignes plusieurs arbres au loin. Complète : « ___ are tall trees. »",
+   "reponses": [
+    "That",
+    "Those",
+    "This"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La question porte sur un seul objet proche. Il faut employer this avec le verbe singulier is. La question complète est « What is this? » : « Qu’est-ce que c’est ? »",
+   "question": "Tu demandes ce qu’est un objet proche de toi. Choisis la bonne question.",
+   "reponses": [
+    "What are this?",
+    "What is these?",
+    "What is this?"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les livres sont proches et il y en a plusieurs. These est le pronom pluriel qui désigne plusieurs choses proches. La phrase signifie « Ce sont mes livres » ou « Voici mes livres ». Are est correct avec these.",
+   "question": "Plusieurs livres sont posés près de toi. Complète : « ___ are my books. »",
+   "reponses": [
+    "These",
+    "That",
+    "This"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le mot demonstratif est suivi directement du nom bag. Il accompagne le nom et ne le remplace donc pas. Dans « ___ bag is heavy », on parle d’un seul sac proche : on choisit this. La phrase signifie « Ce sac est lourd. »",
+   "question": "Quel mot complète correctement cette phrase : « ___ bag is heavy. » Le sac est près du locuteur.",
+   "reponses": [
+    "These",
+    "Those",
+    "This"
+   ]
+  }
+ ]
+}

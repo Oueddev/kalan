@@ -1,0 +1,214 @@
+{
+ "id": "geographie-6e-07",
+ "matiere": "Géographie",
+ "partie": "La Terre et son repérage",
+ "chapitre": "La Terre et son repérage",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La Terre : forme et dimensions",
+ "duree_min": 55,
+ "objectifs": [
+  "Décrire la forme de la Terre et connaître quelques-unes de ses dimensions.",
+  "Expliquer le rôle de l’équateur, des parallèles, des méridiens et du méridien de Greenwich.",
+  "Localiser le Burkina Faso et quelques villes à l’aide de coordonnées géographiques.",
+  "Lire une carte et interpréter un climatogramme en tenant compte des légendes, des échelles et des unités."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La Terre et son repérage"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre est la planète sur laquelle nous vivons. Pour la représenter et situer un lieu à sa surface, les géographes utilisent le globe terrestre, les cartes et un réseau de lignes imaginaires. La Terre a une forme presque sphérique, légèrement aplatie aux pôles et renflée autour de l’équateur. On dit qu’elle est un sphéroïde. Cette forme explique que les cartes, qui sont planes, ne puissent pas représenter parfaitement toutes les distances et toutes les surfaces."
+  },
+  {
+   "type": "titre",
+   "texte": "1. La forme et les dimensions de la Terre"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre ressemble à une boule, mais elle n’est pas une sphère parfaite. Sa rotation contribue à son léger renflement à l’équateur. L’axe terrestre est une ligne imaginaire qui traverse la planète en passant par les pôles Nord et Sud. L’équateur est un autre cercle imaginaire, situé à égale distance des deux pôles, qui partage la Terre en deux hémisphères : l’hémisphère Nord et l’hémisphère Sud. Les pôles sont les deux extrémités de l’axe. Ces repères sont dessinés sur les globes et sur de nombreuses cartes."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mesure",
+    "Valeur approximative"
+   ],
+   "lignes": [
+    [
+     "Diamètre à l’équateur",
+     "12 756 km"
+    ],
+    [
+     "Diamètre entre les deux pôles",
+     "12 714 km"
+    ],
+    [
+     "Circonférence à l’équateur",
+     "40 075 km"
+    ],
+    [
+     "Circonférence passant par les pôles",
+     "40 008 km"
+    ],
+    [
+     "Superficie totale",
+     "510 millions de km²"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces chiffres sont arrondis : ils permettent de comparer les dimensions sans donner l’impression que la Terre est une sphère exacte. Environ 71 % de sa surface est recouverte d’eau et 29 % de terres émergées. La Terre est si vaste qu’on ne peut pas la représenter en vraie grandeur dans un cahier. Le globe conserve mieux sa forme générale, tandis que la carte permet de voir une région entière à plat. Toute carte est une représentation réduite ; elle déforme forcément un peu les formes, les distances ou les surfaces."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Le réseau qui permet de repérer un lieu"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour localiser précisément un lieu, on imagine sur le globe un quadrillage formé de parallèles et de méridiens. Les parallèles sont des cercles parallèles à l’équateur. L’équateur est le parallèle de référence, de latitude 0°. La latitude indique la distance angulaire d’un lieu par rapport à l’équateur : elle se lit en degrés vers le nord (N) ou vers le sud (S), de 0° à 90°. Les méridiens sont des demi-cercles imaginaires qui relient les deux pôles. Le méridien de Greenwich, près de Londres, est le méridien de référence, de longitude 0°. La longitude se mesure vers l’est (E) ou vers l’ouest (W), jusqu’à 180°."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour donner les coordonnées géographiques d’un lieu, on indique d’abord sa latitude, puis sa longitude. Il faut toujours préciser les degrés et les lettres N ou S, E ou W : une valeur seule ne permet pas de savoir de quel côté de l’équateur ou de Greenwich se trouve le lieu. Les parallèles et les méridiens sont des lignes imaginaires : ils ne sont pas visibles sur le terrain, mais ils forment un outil commun pour lire les globes et les cartes."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Lieu ou repère",
+    "Latitude",
+    "Longitude"
+   ],
+   "lignes": [
+    [
+     "Territoire du Burkina Faso (limites approximatives)",
+     "9°20′ N à 15°05′ N",
+     "5°30′ W à 2°24′ E"
+    ],
+    [
+     "Ouagadougou",
+     "environ 12°22′ N",
+     "environ 1°31′ W"
+    ],
+    [
+     "Bobo-Dioulasso",
+     "environ 11°11′ N",
+     "environ 4°18′ W"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso se trouve en Afrique de l’Ouest, dans l’hémisphère Nord, car toutes ses latitudes sont au nord de l’équateur. Il est traversé par le méridien de Greenwich : certaines parties sont à l’ouest de ce méridien et d’autres à l’est. Le pays est enclavé, c’est-à-dire qu’il n’a pas de littoral. Sa superficie est d’environ 274 200 km². Ses coordonnées extrêmes montrent qu’il s’étend sur plusieurs degrés de latitude et de longitude. Sur une carte de l’Afrique, on le repère au sud du Mali et au nord du Ghana, du Togo et du Bénin."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Méthode : lire une carte"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une carte sans confondre les informations, procède dans l’ordre :"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Lis le titre : il indique le sujet et souvent l’espace représenté. Vérifie aussi la date, si elle est donnée.",
+    "2. Repère l’orientation. Une flèche ou une rose des vents indique généralement le nord ; sans autre indication, le haut de la carte correspond souvent au nord.",
+    "3. Consulte la légende. Chaque couleur, trait ou symbole y est expliqué : une ligne peut représenter une frontière, une route ou un cours d’eau.",
+    "4. Observe l’échelle. À l’échelle 1 : 1 000 000, 1 cm sur la carte représente 1 000 000 cm sur le terrain, soit 10 km. Mesure une distance sur la carte puis convertis-la avec cette échelle.",
+    "5. Pour une localisation précise, repère le parallèle et le méridien qui se croisent au lieu recherché. Lis d’abord la latitude, puis la longitude, avec les lettres indiquant leur direction."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ne mesure pas une distance avant d’avoir vérifié l’échelle et l’unité. Sur une carte à petite échelle, un grand territoire est montré avec peu de détails ; sur une carte à grande échelle, une petite zone est représentée plus précisément. Par exemple, une carte du Burkina Faso permet de comparer les provinces ou les grandes routes, tandis qu’un plan de Ouagadougou montre plus finement des rues et des quartiers."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme, aussi appelé diagramme climatique, présente généralement les précipitations et les températures mensuelles d’une station météo. Avant de l’interpréter, lis son titre, le nom de la station, la période observée et les unités. Les mois sont disposés de janvier à décembre sur l’axe horizontal. Les précipitations sont souvent représentées par des barres et mesurées en millimètres ; la température moyenne est souvent une courbe mesurée en degrés Celsius. Les deux grandeurs peuvent avoir des échelles verticales différentes : il faut donc lire chacune sur le bon axe."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour l’interpréter, observe d’abord les mois où les barres sont hautes ou basses : cela montre la saison des pluies et la saison sèche. Repère ensuite les mois les plus chauds et les moins chauds sur la courbe. Tu peux calculer le total annuel des pluies en additionnant les douze valeurs mensuelles, ou estimer la température moyenne annuelle en faisant la moyenne des douze températures. Termine par une phrase qui relie les observations au lieu étudié. Un climatogramme décrit des moyennes : il ne prédit pas le temps qu’il fera un jour précis."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Ouagadougou : sur une carte du Burkina Faso portant les coordonnées, on situe la capitale vers 12°22′ N et 1°31′ W. Sa latitude la place nettement au nord de l’équateur ; sa longitude la place à l’ouest de Greenwich. Pour la retrouver, repère d’abord la latitude correspondante, puis la longitude, et vérifie leur croisement. Sur une carte muette, ajoute ensuite le nom de la ville sans le placer sur une frontière ou un cours d’eau."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Bobo-Dioulasso : cette ville du sud-ouest du Burkina Faso se situe vers 11°11′ N et 4°18′ W. Sur un climatogramme de la région, les précipitations sont généralement concentrées pendant la saison des pluies, tandis que plusieurs mois sont très secs. En comparant les normales climatiques des deux villes, Bobo-Dioulasso reçoit généralement davantage de pluie qu’Ouagadougou : l’ordre de grandeur est proche de 1 000 mm par an à Bobo et de 750 à 800 mm à Ouagadougou. Ces valeurs varient selon la période de référence et ne sont pas garanties chaque année. La comparaison illustre l’augmentation générale des pluies vers le sud-ouest du pays."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : inverser latitude et longitude, ou oublier les lettres N, S, E et W. Pour éviter cette erreur, retiens l’ordre « latitude, puis longitude » et repère d’abord l’équateur et Greenwich. Autre confusion à éviter : une carte est plane, mais la Terre est presque sphérique ; les lignes du quadrillage sont des repères imaginaires et non des routes tracées au sol."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — La Terre est presque sphérique, légèrement aplatie aux pôles. L’équateur sépare les hémisphères Nord et Sud ; Greenwich sert de référence pour la longitude. La latitude se mesure au nord ou au sud de l’équateur et la longitude à l’est ou à l’ouest de Greenwich. Pour lire une carte, utilise le titre, l’orientation, la légende et l’échelle. Pour lire un climatogramme, vérifie les axes et les unités avant de comparer températures et précipitations. Le Burkina Faso est situé dans l’hémisphère Nord et couvre environ 274 200 km²."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La Terre est légèrement aplatie aux pôles. Son diamètre équatorial, environ 12 756 km, est donc un peu plus grand que son diamètre polaire, environ 12 714 km.",
+   "question": "Quelle proposition décrit correctement la forme de la Terre ?",
+   "reponses": [
+    "C’est une sphère parfaite dont tous les diamètres sont identiques.",
+    "C’est une sphère légèrement aplatie aux pôles.",
+    "C’est un disque plat."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Toutes les latitudes du Burkina Faso sont au nord de l’équateur, entre environ 9°20′ N et 15°05′ N. Le pays se trouve donc dans l’hémisphère Nord.",
+   "question": "Dans quel hémisphère se trouve le Burkina Faso ?",
+   "reponses": [
+    "Dans l’hémisphère Nord.",
+    "Dans l’hémisphère Sud.",
+    "À cheval sur l’équateur."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les coordonnées s’écrivent d’abord avec la latitude, puis la longitude. Ouagadougou se situe approximativement à 12°22′ N et 1°31′ W.",
+   "question": "Quelles coordonnées correspondent à Ouagadougou ?",
+   "reponses": [
+    "1°31′ N, 12°22′ E.",
+    "12°22′ S, 1°31′ E.",
+    "12°22′ N, 1°31′ W."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "À l’échelle 1 : 1 000 000, 1 cm sur la carte correspond à 1 000 000 cm sur le terrain, soit 10 km. Il faut toujours utiliser l’échelle avant de convertir une distance.",
+   "question": "Sur une carte à l’échelle 1 : 1 000 000, que représente 1 cm ?",
+   "reponses": [
+    "1 km sur le terrain.",
+    "10 km sur le terrain.",
+    "100 km sur le terrain."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les barres de précipitations indiquent les quantités de pluie reçues pendant chaque mois. En les observant, on distingue les mois pluvieux et les mois secs ; la courbe des températures renseigne, elle, sur les variations de chaleur.",
+   "question": "Que permettent principalement de repérer les barres de précipitations d’un climatogramme ?",
+   "reponses": [
+    "Les mois pluvieux et les mois secs.",
+    "Les limites des pays voisins.",
+    "La distance entre deux villes."
+   ]
+  }
+ ]
+}

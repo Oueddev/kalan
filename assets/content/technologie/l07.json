@@ -1,0 +1,208 @@
+{
+ "id": "technologie-6e-07",
+ "matiere": "Technologie",
+ "partie": "Les énergies",
+ "chapitre": "Les énergies",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le stockage, la distribution et la transformation de l'énergie",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir le stockage, la distribution et la transformation de l’énergie.",
+  "Identifier les sources et les formes d’énergie dans des objets courants.",
+  "Décrire la chaîne énergétique d’un objet technique simple.",
+  "Appliquer des règles de sécurité lors de l’utilisation d’objets énergétiques."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les énergies"
+  },
+  {
+   "type": "titre",
+   "texte": "1. Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’énergie est ce qui permet à un objet ou à un être vivant d’agir, de se déplacer, de chauffer, d’éclairer ou de faire fonctionner un appareil. Elle provient d’une source et peut être transportée, stockée ou transformée. Le stockage consiste à garder de l’énergie pour l’utiliser plus tard. La distribution consiste à la conduire de la source jusqu’à l’organe qui en a besoin. La transformation est le changement d’une forme d’énergie en une autre. Dans un objet technique, ces trois opérations peuvent se succéder."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les sources et les formes d’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une source d’énergie est ce qui fournit l’énergie nécessaire à un fonctionnement. Au Burkina Faso, le Soleil est une source importante pour les lampes et les installations solaires. L’essence et le gasoil alimentent des moteurs. Les aliments fournissent de l’énergie au corps humain et aux animaux. La force du vent ou de l’eau peut aussi être utilisée dans certaines installations. Il faut distinguer la source de la forme d’énergie : le Soleil est une source, tandis que la lumière et la chaleur sont des formes d’énergie qu’il fournit."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme d’énergie",
+    "Ce qu’elle peut produire",
+    "Exemple courant"
+   ],
+   "lignes": [
+    [
+     "Mécanique",
+     "Mouvement ou déplacement",
+     "Roue d’un vélo, charrette en marche"
+    ],
+    [
+     "Électrique",
+     "Fonctionnement d’un circuit ou d’un appareil",
+     "Téléphone en charge, moteur électrique"
+    ],
+    [
+     "Chimique",
+     "Énergie contenue dans un combustible ou une batterie",
+     "Essence d’une moto, batterie d’une lampe solaire"
+    ],
+    [
+     "Thermique et lumineuse",
+     "Chaleur et lumière",
+     "Moteur chaud, lampe allumée"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Le stockage de l’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Stocker l’énergie permet de l’utiliser lorsque la source n’est plus disponible ou lorsque le besoin apparaît. Une batterie rechargeable emmagasine de l’énergie grâce à des réactions chimiques, puis fournit de l’énergie électrique à l’appareil. La batterie d’une lampe solaire se recharge pendant la journée grâce à l’électricité produite par son panneau. Le soir, elle alimente la lampe. Le téléphone portable possède également une batterie : il peut fonctionner sans être relié en permanence à une prise."
+  },
+  {
+   "type": "exemple",
+   "texte": "Un réservoir de moto conserve l’essence ou le gasoil, qui contiennent de l’énergie chimique. Le corps humain stocke aussi de l’énergie dans les aliments consommés, que les muscles utilisent ensuite. Cependant, toute énergie stockée n’est pas conservée indéfiniment : une batterie se décharge et un combustible peut s’épuiser. Il faut donc choisir un stockage adapté, vérifier son état et éviter le gaspillage."
+  },
+  {
+   "type": "titre",
+   "texte": "4. La distribution de l’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Après sa production ou son stockage, l’énergie doit parvenir jusqu’à la partie qui réalise le travail. Dans une installation électrique, des fils conduisent le courant vers une lampe ou un appareil. Dans un vélo, les jambes du cycliste font tourner les pédales ; la chaîne transmet le mouvement au pignon et à la roue arrière. Dans une charrette, l’effort de l’animal est transmis à la caisse par le harnais, puis les roues permettent le déplacement. Une courroie, un arbre ou des engrenages peuvent aussi transmettre un mouvement dans une machine."
+  },
+  {
+   "type": "exemple",
+   "texte": "Le dispositif de distribution doit être adapté à l’énergie transportée. Un fil électrique ne remplace pas une chaîne pour transmettre le mouvement d’un vélo. Une chaîne mal tendue peut patiner ou sortir des pignons ; un fil abîmé peut empêcher le courant de circuler et présenter un danger. Dans un moulin à mil, une courroie ou un arbre transmet la rotation du moteur aux pièces qui broient les grains."
+  },
+  {
+   "type": "titre",
+   "texte": "5. La transformation de l’énergie"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un objet transforme souvent une forme d’énergie en une autre pour répondre à un besoin. Sur une moto, la combustion du carburant libère de l’énergie chimique. Le moteur la transforme d’abord en chaleur, puis en mouvement mécanique qui entraîne la roue. Une partie de l’énergie chauffe le moteur et l’air ou produit du bruit : elle ne contribue pas directement au déplacement, mais elle est transférée à l’environnement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans un moulin à mil motorisé, le carburant ou l’électricité fait tourner un moteur. Le mouvement est transmis aux éléments de broyage, qui écrasent les grains. Le travail mécanique devient ainsi une farine plus fine. Pour un moulin manuel, c’est l’effort d’une personne qui fournit directement le mouvement. Sur un vélo, l’énergie chimique des aliments est utilisée par les muscles et devient un mouvement des pédales et des roues. Une lampe solaire transforme l’énergie lumineuse du Soleil en énergie électrique dans son panneau ; la batterie la stocke, puis la lampe transforme l’électricité en lumière. Un téléphone utilise l’électricité de sa batterie pour afficher des images, produire du son et transmettre des informations."
+  },
+  {
+   "type": "titre",
+   "texte": "6. Schéma décrit en mots"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour décrire le fonctionnement d’une lampe solaire, on peut suivre une chaîne avec des flèches : Soleil → panneau solaire → batterie → fils et circuit électrique → ampoule ou diode lumineuse → éclairage. Le panneau transforme la lumière en électricité, la batterie stocke cette énergie, le circuit la distribue, puis la diode transforme l’électricité en lumière. Pour une moto, la chaîne est : carburant dans le réservoir → moteur → transmission → roue → déplacement. Les flèches indiquent le sens du transfert ou de la transformation."
+  },
+  {
+   "type": "titre",
+   "texte": "7. Méthode d’analyse d’un objet"
+  },
+  {
+   "type": "liste",
+   "texte": "Pour étudier un objet technique, procède dans l’ordre. D’abord, nomme l’objet et précise le service rendu : éclairer, transporter, moudre ou communiquer. Ensuite, repère sa source d’énergie et indique sa forme au départ. Cherche s’il existe un élément de stockage, comme une batterie ou un réservoir. Identifie les pièces qui distribuent l’énergie, par exemple les fils, la chaîne ou la courroie. Repère enfin l’organe qui transforme l’énergie et le résultat obtenu. Termine en signalant les pertes possibles et les précautions nécessaires. Tu peux présenter tes observations sous la forme d’une chaîne : source → stockage éventuel → distribution → transformation → résultat."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Exemple d’analyse d’une lampe solaire : besoin, éclairer une cour ou une pièce ; source, Soleil ; stockage, batterie ; distribution, fils et circuit ; transformation finale, électricité en lumière ; résultat, éclairage le soir."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "8. Sécurité et bonne utilisation"
+  },
+  {
+   "type": "attention",
+   "texte": "Une énergie mal maîtrisée peut provoquer des blessures, des brûlures, un incendie ou une électrocution. Ne touche jamais un fil dénudé et ne répare pas un appareil électrique branché. Garde les batteries et les téléphones loin de l’eau et de la forte chaleur ; n’ouvre pas une batterie. L’essence et le gasoil sont inflammables : éloigne-les du feu et ne fume pas près d’un réservoir. Sur une moto ou près d’un moulin en fonctionnement, ne touche pas les pièces mobiles et respecte les consignes de l’adulte. Avant d’entretenir un appareil, il faut l’arrêter et, si possible, le débrancher. Une lampe solaire doit être posée de façon stable et son panneau exposé au Soleil sans obstruer les aérations des appareils."
+  },
+  {
+   "type": "titre",
+   "texte": "9. Erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une erreur fréquente consiste à confondre source, stockage, distribution et transformation. Dans une lampe solaire, le Soleil est la source, la batterie est le stockage, les fils distribuent l’électricité et la diode transforme l’électricité en lumière. Autre confusion : croire que l’énergie disparaît complètement quand un objet fonctionne. En réalité, elle se transforme ou se transfère ; une partie peut être dissipée sous forme de chaleur ou de bruit."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Encadré"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Une source fournit l’énergie ; un réservoir ou une batterie peut la stocker.",
+    "La distribution conduit l’énergie vers l’organe qui en a besoin.",
+    "La transformation change l’énergie d’une forme à une autre pour produire un effet utile.",
+    "Un objet peut réunir stockage, distribution et plusieurs transformations.",
+    "Pour analyser un objet, suis la chaîne de l’énergie et respecte les règles de sécurité."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La batterie est l’élément de stockage : elle conserve l’énergie pour éclairer lorsque le Soleil n’est plus présent.",
+   "question": "Dans une lampe solaire, quel élément stocke l’énergie pour l’éclairage du soir ?",
+   "reponses": [
+    "Le panneau solaire",
+    "La batterie",
+    "La diode lumineuse"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le panneau reçoit la lumière du Soleil et la transforme en énergie électrique. La batterie la stocke ensuite.",
+   "question": "Quel est le rôle principal du panneau solaire pendant la journée ?",
+   "reponses": [
+    "Transformer la lumière en électricité",
+    "Distribuer le carburant",
+    "Produire directement le mouvement des roues"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Dans un vélo, la chaîne transmet le mouvement des pédales au pignon et à la roue arrière.",
+   "question": "Quelle pièce transmet le mouvement des pédales vers la roue arrière d’un vélo ?",
+   "reponses": [
+    "Le réservoir",
+    "La batterie",
+    "La chaîne"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le carburant contient une énergie chimique que le moteur transforme en chaleur, puis en mouvement mécanique.",
+   "question": "Quelle forme d’énergie est stockée dans l’essence d’une moto ?",
+   "reponses": [
+    "L’énergie lumineuse",
+    "L’énergie chimique",
+    "L’énergie sonore"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il faut arrêter le moulin avant d’intervenir et ne jamais toucher ses pièces mobiles lorsqu’il fonctionne.",
+   "question": "Quelle précaution faut-il prendre avant d’entretenir un moulin à mil ?",
+   "reponses": [
+    "L’arrêter et éviter les pièces mobiles",
+    "Verser de l’eau sur le moteur en marche",
+    "Retirer la courroie pendant qu’il tourne"
+   ]
+  }
+ ]
+}

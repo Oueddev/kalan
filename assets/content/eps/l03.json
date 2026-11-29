@@ -1,0 +1,207 @@
+{
+ "id": "eps-6e-03",
+ "matiere": "EPS",
+ "partie": "L'athlétisme",
+ "chapitre": "L'athlétisme",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'athlétisme et ses trois familles d'activités",
+ "duree_min": 60,
+ "objectifs": [
+  "Nommer les trois familles de l'athlétisme et donner des exemples d'activités.",
+  "Réaliser un départ de course, un saut en longueur et un lancer avec une technique de base.",
+  "Appliquer les règles simplifiées de départ, d'appel, de mesure et de lancer.",
+  "Assumer les rôles d'athlète, de juge ou d'arbitre en respectant la sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "L'athlétisme et ses trois familles d'activités"
+  },
+  {
+   "type": "titre",
+   "texte": "Partie : L'athlétisme"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L'athlétisme est un ensemble d'activités physiques qui consiste à courir, sauter et lancer. Il permet de mesurer des performances comme le temps, la distance ou la hauteur, mais aussi de progresser selon ses capacités. En 6ème, l'objectif n'est pas seulement d'être le plus rapide ou le plus fort : chacun apprend à maîtriser son corps, à respecter les règles, à s'entraîner régulièrement et à encourager ses camarades. On peut pratiquer dans une cour ou sur un terrain dégagé, avec du matériel simple et adapté."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement : les trois familles"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les courses développent la vitesse, l'endurance ou la capacité à franchir des obstacles. Une course de vitesse se déroule sur une courte distance ; une course de durée demande de gérer son allure et son souffle. Les sauts cherchent à atteindre une distance ou une hauteur en prenant un appel contrôlé. Les lancers consistent à envoyer un engin le plus loin possible dans une direction autorisée. Dans toutes ces activités, la performance s'améliore grâce à une technique correcte, des essais répétés et une récupération suffisante."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Famille",
+    "Exemples en 6ème",
+    "Ce qui est observé"
+   ],
+   "lignes": [
+    [
+     "Courses",
+     "Vitesse, relais, course de durée",
+     "Temps, régularité, respect du parcours"
+    ],
+    [
+     "Sauts",
+     "Longueur, hauteur",
+     "Distance ou hauteur, appel valide"
+    ],
+    [
+     "Lancers",
+     "Balle souple, médecine-ball léger",
+     "Distance, direction et sécurité"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Règles de base"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au départ d'une course, les coureurs attendent derrière la ligne et ne partent qu'au signal du starter. Partir avant le signal constitue un faux départ ; dans une compétition officielle, il peut entraîner la disqualification. Le coureur doit suivre le parcours, ne pas gêner volontairement les autres et franchir l'arrivée sans ralentir avant la ligne. Pour un saut en longueur, un essai est valide si l'appel est fait avant la ligne de faute ; on mesure ensuite depuis cette ligne jusqu'à la marque la plus proche laissée dans la zone de réception. En lancer, l'engin doit tomber dans le secteur délimité. En compétition, les concours prévoient généralement trois essais par athlète ; on retient le meilleur essai valide. En classe, l'enseignant peut adapter le nombre d'essais au temps disponible."
+  },
+  {
+   "type": "titre",
+   "texte": "Technique de course de vitesse, étape par étape"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Se placer derrière la ligne, un pied légèrement en avant, le regard orienté vers l'avant. Les départs debout conviennent aux apprentissages.",
+    "2. À la consigne « À vos marques », rester immobile et concentré. Au signal, pousser fortement sur le sol et lancer les bras dans le sens de la course.",
+    "3. Pendant les premiers mètres, incliner légèrement le buste puis se redresser progressivement. Garder les épaules relâchées, regarder devant soi et balancer les bras d'avant en arrière.",
+    "4. Courir jusqu'après la ligne d'arrivée, puis ralentir progressivement dans une zone libre. Ne pas s'arrêter brutalement ni couper la trajectoire d'un autre coureur."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour le saut en longueur, commencer par une course d'élan courte et contrôlée. Repérer la zone d'appel, accélérer progressivement, puis poser le pied d'appel près de la ligne sans la dépasser. Au dernier appui, pousser vers l'avant et légèrement vers le haut ; les bras accompagnent l'impulsion. En l'air, ramener les jambes vers l'avant. À la réception, fléchir les genoux et avancer le buste pour éviter de tomber en arrière. Sortir du sautoir par l'avant ou sur le côté, sans revenir sur la trace, afin de ne pas fausser la mesure."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour un lancer scolaire avec une balle souple, se placer derrière la ligne, les pieds écartés et le côté opposé au bras lanceur tourné vers la cible. Tenir la balle près de l'épaule, regarder la zone de chute, avancer le pied opposé au bras lanceur et tourner doucement le tronc. Pousser la balle vers l'avant et vers le haut, sans viser une personne. Garder l'équilibre après le geste. Un lancer de poids officiel se pousse depuis l'épaule ; il ne se lance pas comme une balle. Au collège, l'enseignant choisit un engin léger et une forme adaptée au niveau des élèves."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et organisation"
+  },
+  {
+   "type": "attention",
+   "texte": "Avant la séance, l'enseignant vérifie le sol, retire les pierres et délimite les couloirs, la zone de réception et le secteur de lancer avec des lignes à la craie, des cordes ou des repères visibles. Les élèves s'échauffent : marche puis course légère, mobilisation des bras et des jambes, accélérations progressives. Pour les lancers, un seul élève lance à la fois ; les autres attendent derrière une limite, face au lanceur, jamais dans le secteur. Personne ne ramasse un engin avant le signal donné par l'enseignant ou le juge. On utilise des balles souples, jamais des pierres, des bâtons pointus ou des objets cassants. En cas de douleur, on arrête l'effort et on prévient l'adulte."
+  },
+  {
+   "type": "titre",
+   "texte": "Rôles de l'élève"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Comme athlète, l'élève écoute les consignes, réalise ses essais, respecte les autres et cherche à progresser sans tricher. Comme juge, il vérifie un point précis : départ correct, appel non dépassé, réception dans la zone ou chute de l'engin dans le secteur. Il annonce clairement « valide » ou « faute », puis relève le temps ou la distance avec l'accord de l'enseignant. Comme arbitre, il aide à faire respecter les règles communes, organise l'ordre de passage et signale les incidents. L'arbitre élève ne met personne en danger et ne remplace pas l'enseignant, qui tranche en cas de désaccord. Les rôles tournent pour que chacun apprenne à pratiquer et à observer."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples de séances avec peu de matériel"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans une cour d'école au Burkina Faso, une séance peut durer environ une heure. Après l'échauffement, diviser la classe en petits groupes et installer trois ateliers : course sur 30 mètres entre deux lignes tracées à la craie, saut en longueur dans une zone de sable ou sur un sol souple, lancer de balle souple vers un secteur marqué par deux cordes. Une montre ou un téléphone de l'enseignant peut chronométrer ; sinon, on compare les passages à l'aide d'un juge qui compte régulièrement. Les groupes changent d'atelier au signal. Prévoir ensuite une courte course de durée, à allure modérée, puis un retour au calme en marchant et en respirant tranquillement. Les distances et le nombre d'essais sont adaptés à la place disponible et à l'état du terrain."
+  },
+  {
+   "type": "titre",
+   "texte": "Exercices d'apprentissage"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Départs : par groupes de deux, partir au signal de la voix ou d'un claquement de mains et courir 15 à 20 mètres. Un camarade observe si le départ est anticipé ; changer les rôles après chaque passage.",
+    "Course : courir sur 30 mètres en gardant les bras actifs, puis recommencer en cherchant à rester relâché. Le juge chronomètre si le matériel est disponible et note les progrès, sans se moquer des écarts.",
+    "Saut : faire trois bonds d'élan faciles, puis un saut en longueur avec une course d'élan courte. Le juge observe l'appel et la réception ; l'athlète essaie de ne pas tomber en arrière.",
+    "Lancer : avec une balle souple, faire des lancers à tour de rôle dans le secteur. Le juge attend la chute, indique le point de repère et aide à mesurer avec des pas ou une corde.",
+    "Course de durée : courir ou alterner course et marche pendant quelques minutes à allure permettant de parler. L'objectif est de terminer sans s'épuiser, pas de dépasser les autres."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente est de chercher la performance en lançant ou en sautant sans écouter les consignes. Au lancer, cela expose les camarades au danger ; au saut, une course d'élan trop rapide peut faire dépasser la ligne ou provoquer une mauvaise réception. Il faut d'abord maîtriser le geste à vitesse modérée, respecter l'ordre de passage, puis augmenter progressivement l'effort. On ne compare pas les élèves entre eux : chacun compare ses résultats à ses propres essais précédents."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "items": [
+    "L'athlétisme comprend les courses, les sauts et les lancers.",
+    "On respecte le signal de départ, le parcours, les lignes et le secteur de chute.",
+    "Une bonne technique et la régularité comptent autant que la performance.",
+    "L'élève peut être athlète, juge ou arbitre ; la sécurité reste prioritaire."
+   ]
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Les trois familles sont les courses, les sauts et les lancers. Chacune développe des qualités et des gestes différents.",
+   "question": "Quelles sont les trois familles de l'athlétisme ?",
+   "reponses": [
+    "Les courses, les jeux et la gymnastique",
+    "Les courses, les sauts et les lancers",
+    "Les sauts, la danse et la natation"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Il faut attendre le signal pour partir. Partir avant constitue un faux départ et peut être sanctionné en compétition officielle.",
+   "question": "Que doit faire un coureur au départ ?",
+   "reponses": [
+    "Attendre le signal du starter",
+    "Partir dès qu'il voit un camarade bouger",
+    "Franchir la ligne avant le signal"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "En saut en longueur, dépasser la ligne d'appel rend l'essai non valide. L'athlète doit également réceptionner dans la zone prévue.",
+   "question": "Quand un saut en longueur est-il considéré comme valide ?",
+   "reponses": [
+    "Quand l'athlète court le plus vite possible",
+    "Quand il retombe debout, même après avoir dépassé la ligne",
+    "Quand l'appel est fait avant la ligne de faute et que la réception a lieu dans la zone"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Personne ne va chercher l'engin pendant la série de lancers. On attend le signal de l'adulte ou du juge pour aller le ramasser.",
+   "question": "Quand peut-on ramasser les balles après un atelier de lancer ?",
+   "reponses": [
+    "Dès que le premier élève a lancé",
+    "Après le signal donné par l'enseignant ou le juge",
+    "Pendant qu'un autre élève se prépare à lancer"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le juge observe une règle précise et annonce si l'essai est valide. Le respect des règles protège l'équité entre les athlètes.",
+   "question": "Quel est le rôle principal du juge dans un atelier ?",
+   "reponses": [
+    "Observer une règle et relever le résultat",
+    "Réaliser tous les essais à la place des athlètes",
+    "Modifier le résultat pour aider son équipe"
+   ]
+  }
+ ]
+}

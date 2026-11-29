@@ -1,0 +1,161 @@
+{
+ "id": "geographie-6e-08",
+ "matiere": "Géographie",
+ "partie": "La Terre et son repérage",
+ "chapitre": "La Terre et son repérage",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Orientation et localisation d'un point à la surface de la Terre",
+ "duree_min": 60,
+ "objectifs": [
+  "Employer les directions principales et intermédiaires pour décrire une position.",
+  "Utiliser le titre, la légende, l’orientation et l’échelle pour lire une carte.",
+  "Repérer un lieu à l’aide de sa latitude et de sa longitude.",
+  "Lire un climatogramme en distinguant les précipitations et les températures."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Orientation et localisation d'un point à la surface de la Terre"
+  },
+  {
+   "type": "titre",
+   "texte": "La Terre et son repérage"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Orienter, c’est déterminer les directions autour de soi ou sur une représentation de la Terre. Localiser un point, c’est indiquer précisément où il se trouve. On peut le situer par rapport à des lieux connus, par des directions, ou grâce à des coordonnées géographiques. Pour se repérer correctement, il faut donc observer la carte, utiliser ses indications et savoir lire le réseau de lignes imaginaires qui quadrille le globe."
+  },
+  {
+   "type": "titre",
+   "texte": "1. S’orienter sur la Terre et sur une carte"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La Terre est presque sphérique. Le globe terrestre en donne une représentation proche de sa forme, tandis qu’une carte représente tout ou partie de sa surface sur une feuille plane. Pour s’orienter, on utilise quatre directions principales : le nord, le sud, l’est et l’ouest. Entre elles se trouvent les directions intermédiaires : nord-est, sud-est, sud-ouest et nord-ouest. Une boussole indique le nord magnétique ; sur une carte, une flèche ou une rose des vents précise souvent le nord. Le haut de la carte correspond fréquemment au nord, mais il faut vérifier cette indication au lieu de le supposer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut également s’orienter à partir de repères connus. Par exemple, dire qu’un village se trouve à l’est d’une ville donne une direction, mais ne suffit pas toujours à le localiser avec précision. Une carte fournit plusieurs informations complémentaires : son titre indique le sujet et l’espace représenté ; la légende explique les signes et les couleurs ; l’échelle permet de comparer les distances sur la carte et sur le terrain ; les noms de lieux et les limites aident à identifier les espaces. Il faut examiner ces éléments avant de répondre à une question."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Repérer un point par ses coordonnées géographiques"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour situer avec précision un lieu à la surface du globe, on utilise des lignes imaginaires. Les parallèles entourent la Terre d’ouest en est. L’équateur est le parallèle de référence, situé à 0° de latitude ; il sépare l’hémisphère Nord de l’hémisphère Sud. La latitude indique la distance angulaire d’un point par rapport à l’équateur. Elle se mesure en degrés vers le nord (N) ou vers le sud (S), de 0° à 90°."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les méridiens sont des demi-cercles qui relient les deux pôles. Le méridien de Greenwich est le méridien de référence, à 0° de longitude. La longitude indique la position d’un point à l’est (E) ou à l’ouest (W) de Greenwich ; elle se mesure jusqu’à 180°. La latitude et la longitude se croisent en un point unique. On donne généralement les coordonnées dans cet ordre : d’abord la latitude, puis la longitude. Les lettres N, S, E ou W sont indispensables pour éviter toute confusion."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso se trouve en Afrique de l’Ouest. C’est un pays sans accès à la mer, d’une superficie d’environ 274 200 km². Son territoire s’étend approximativement de 9°20′ à 15°05′ de latitude nord et de 5°30′ de longitude ouest à 2°25′ de longitude est. Ces valeurs montrent que le pays se situe entièrement au nord de l’équateur et qu’il est traversé par le méridien de Greenwich. Il partage ses frontières avec le Mali, le Niger, le Bénin, le Togo, le Ghana et la Côte d’Ivoire."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Méthode : lire une carte"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Commencer par lire le titre pour savoir quel espace et quel thème sont représentés. Vérifier ensuite la date, si elle est indiquée, car une carte peut montrer une situation à une période donnée.",
+    "Repérer le nord à l’aide de la flèche ou de la rose des vents. Se servir des directions pour décrire la position : au nord, au sud-ouest, à l’est d’un autre lieu, etc.",
+    "Consulter la légende avant d’interpréter les couleurs, les traits et les symboles. Un trait peut représenter une frontière ou une route : seule la légende permet de le savoir.",
+    "Pour trouver un point, repérer les noms et les lignes du quadrillage, s’il existe. Lire les coordonnées en indiquant d’abord la latitude, puis la longitude, avec leurs directions.",
+    "Utiliser l’échelle seulement si l’on demande une distance. Par exemple, avec une échelle graphique, comparer la distance entre deux lieux sur la carte à la longueur de référence indiquée."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "4. Méthode : lire un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un climatogramme, aussi appelé diagramme climatique, présente les conditions moyennes du climat d’une station météorologique. Il représente généralement les mois de janvier à décembre sur l’axe horizontal, les précipitations en millimètres par des barres et les températures en degrés Celsius par une courbe. Les deux grandeurs n’ont pas la même unité : il faut donc lire chacune sur son axe et vérifier les graduations. Un climatogramme décrit des moyennes calculées sur plusieurs années, et non le temps qu’il fait un jour précis."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire le nom de la station et sa localisation : un diagramme de Ouagadougou ne décrit pas automatiquement tout le Burkina Faso.",
+    "Repérer les mois sur l’axe horizontal, puis lire la hauteur des barres sur l’échelle des précipitations et la courbe sur celle des températures.",
+    "Comparer les mois : repérer la période la plus chaude, les mois les plus arrosés et ceux où les pluies sont faibles ou absentes.",
+    "Décrire le rythme de l’année en formulant une phrase complète. Au Burkina Faso, la saison des pluies se situe généralement au cours des mois les plus chauds ; sa durée et les quantités de pluie varient selon les régions et les années."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Si le document est un diagramme ombrothermique, il peut indiquer une période sèche avec la règle P < 2T : P correspond aux précipitations mensuelles en millimètres et T à la température moyenne mensuelle en degrés Celsius. Cette règle ne doit être appliquée que si le diagramme utilise les échelles prévues pour cette comparaison. Il faut toujours lire le titre, les axes et la légende avant de tirer une conclusion."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — Ouagadougou. La capitale du Burkina Faso se situe approximativement à 12°22′ N et 1°31′ W. Pour interpréter cette localisation, on lit d’abord 12°22′ N : la ville est au nord de l’équateur. Puis on lit 1°31′ W : elle est à l’ouest du méridien de Greenwich. Sur une carte du pays, on peut aussi la repérer dans la partie centrale du territoire. Les coordonnées précisent ainsi la position, tandis que l’expression « au centre du Burkina Faso » donne une indication relative."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — Bobo-Dioulasso. Cette ville du sud-ouest du Burkina Faso se situe approximativement à 11°10′ N et 4°17′ W. Elle est donc au nord de l’équateur et à l’ouest de Greenwich. Pour comparer son climat à celui de Ouagadougou, on repère les deux stations sur leurs climatogrammes, puis on compare les barres de précipitations mois par mois. En général, la saison pluvieuse est plus longue et les précipitations annuelles sont plus abondantes à Bobo-Dioulasso. Les valeurs exactes dépendent toutefois de la période de mesure et des années étudiées."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : inverser latitude et longitude, ou oublier les lettres qui accompagnent les degrés. Écrire seulement « 12°22′, 1°31′ » ne précise pas de quel côté de l’équateur ni de Greenwich se trouve le point. Les coordonnées de Ouagadougou s’écrivent dans l’ordre : 12°22′ N, puis 1°31′ W. De même, une barre élevée sur un climatogramme signifie beaucoup de précipitations, pas une température élevée : la température se lit sur la courbe et son propre axe."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Pour s’orienter, je repère les directions et le nord de la carte. Pour lire une carte, j’utilise son titre, sa légende et, si nécessaire, son échelle. Pour localiser précisément un point, je lis sa latitude puis sa longitude, avec N ou S et E ou W. Pour étudier un climatogramme, je distingue les barres de précipitations de la courbe des températures et je tiens compte de la station représentée. Le Burkina Faso est en Afrique de l’Ouest, au nord de l’équateur, et s’étend de part et d’autre du méridien de Greenwich."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La latitude se mesure à partir de l’équateur et s’exprime au nord ou au sud. La longitude se mesure à partir du méridien de Greenwich.",
+   "question": "Quelle ligne imaginaire sert de référence pour mesurer la latitude ?",
+   "reponses": [
+    "Le méridien de Greenwich",
+    "L’équateur",
+    "Le tropique du Cancer"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les coordonnées sont données ici dans l’ordre latitude puis longitude. N indique le nord de l’équateur et W l’ouest de Greenwich.",
+   "question": "Quelle écriture donne les coordonnées approximatives de Ouagadougou dans le bon ordre ?",
+   "reponses": [
+    "12°22′ N, 1°31′ W",
+    "1°31′ W, 12°22′ N",
+    "12°22′ S, 1°31′ E"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La légende explique la signification des signes, des couleurs et des traits. Il faut la consulter avant d’interpréter les symboles.",
+   "question": "Sur une carte, où vérifie-t-on ce que représente un trait ou une couleur ?",
+   "reponses": [
+    "Dans le titre uniquement",
+    "Sur la flèche du nord",
+    "Dans la légende"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Les barres représentent généralement les précipitations, mesurées en millimètres. La température se lit généralement sur une courbe et sur une échelle en degrés Celsius.",
+   "question": "Sur un climatogramme courant, que représentent les barres ?",
+   "reponses": [
+    "La direction du vent",
+    "Les précipitations",
+    "La latitude de la station"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le Burkina Faso se trouve entièrement au nord de l’équateur et de part et d’autre du méridien de Greenwich : une partie de ses longitudes est ouest et une autre est est.",
+   "question": "Quelle affirmation décrit correctement la position du Burkina Faso ?",
+   "reponses": [
+    "Il est au nord de l’équateur et traversé par le méridien de Greenwich.",
+    "Il est au sud de l’équateur et entièrement à l’est de Greenwich.",
+    "Il est au nord de l’équateur et entièrement à l’ouest de Greenwich."
+   ]
+  }
+ ]
+}

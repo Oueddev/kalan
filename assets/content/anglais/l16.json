@@ -1,0 +1,180 @@
+{
+ "id": "anglais-6e-16",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The simple future: different forms",
+ "duree_min": 12,
+ "objectifs": [
+  "Reconnaître les principales formes anglaises employées pour parler du futur.",
+  "Choisir entre will, be going to, le présent continu et le présent simple selon la situation.",
+  "Former correctement des phrases affirmatives, négatives et interrogatives au futur.",
+  "Éviter les erreurs fréquentes après will et dans la construction be going to."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Grammar"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En anglais, on peut parler d’un événement futur de plusieurs façons. Le choix dépend surtout de ce que l’on veut exprimer : une décision prise au moment où l’on parle, une intention déjà formée, un rendez-vous organisé ou un horaire officiel. En français, nous utilisons souvent le futur avec « je ferai » ou « je vais faire ». En anglais, il ne faut donc pas traduire mécaniquement : on choisit la forme qui convient à la situation."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Les formes principales"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour former le futur avec will, on utilise will suivi de la base verbale, c’est-à-dire le verbe sans to et sans terminaison. Cette forme ne change pas selon le sujet : I will go, he will go, they will go. À la forme négative, on ajoute not après will. À la forme interrogative, will se place avant le sujet."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avec be going to, on conjugue be au présent (am, is ou are), puis on ajoute going to et la base verbale. À la forme négative, not se place après am, is ou are. Pour poser une question, on place am, is ou are avant le sujet. Avec le présent en be + verbe-ing, on conjugue également be ; cette forme ressemble à un présent, mais le contexte indique que l’action est prévue dans le futur."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Construction affirmative",
+    "Construction négative",
+    "Construction interrogative",
+    "Emploi principal"
+   ],
+   "lignes": [
+    [
+     "will",
+     "Sujet + will + base verbale",
+     "Sujet + will not + base verbale",
+     "Will + sujet + base verbale ?",
+     "Décision immédiate, promesse, prédiction fondée sur une opinion"
+    ],
+    [
+     "be going to",
+     "Sujet + am/is/are + going to + base verbale",
+     "Sujet + am/is/are + not + going to + base verbale",
+     "Am/Is/Are + sujet + going to + base verbale ?",
+     "Intention déjà décidée ou prédiction avec un indice visible"
+    ],
+    [
+     "Présent continu",
+     "Sujet + am/is/are + verbe-ing",
+     "Sujet + am/is/are + not + verbe-ing",
+     "Am/Is/Are + sujet + verbe-ing ?",
+     "Rendez-vous ou arrangement déjà organisé"
+    ],
+    [
+     "Présent simple",
+     "Sujet + verbe ; he/she/it + verbe-s",
+     "Sujet + do/does not + base verbale",
+     "Do/Does + sujet + base verbale ?",
+     "Horaire officiel ou programme fixe"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour will, la forme contractée est souvent utilisée à l’oral : I will devient I’ll, et will not devient won’t. Pour be going to, on entend parfois gonna dans un anglais très familier, mais il faut écrire going to dans un devoir. Avec le présent simple, on parle d’un horaire établi, par exemple celui d’un bus, d’un cours ou d’une cérémonie. À la troisième personne du singulier, le verbe prend généralement -s à l’affirmative ; dans une question ou une négation avec does, il reprend sa base sans -s."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Comment choisir la bonne forme"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Demande-toi d’abord si l’action est future. Des repères comme tomorrow (demain), next week (la semaine prochaine), tonight (ce soir) ou soon (bientôt) aident à situer l’action, mais ils ne suffisent pas à choisir la forme.",
+    "Si tu décides au moment de parler, si tu proposes ton aide, si tu promets quelque chose ou si tu exprimes une prévision personnelle, choisis généralement will.",
+    "Si tu avais déjà l’intention d’agir avant de parler, choisis be going to. Cette forme convient aussi lorsqu’un indice présent permet d’annoncer ce qui va arriver.",
+    "Si les personnes ont déjà convenu d’un rendez-vous et organisé les détails, le présent continu est souvent le meilleur choix.",
+    "Si l’événement figure dans un horaire fixe ou un programme officiel, utilise le présent simple."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La méthode est donc simple : repère le sujet, choisis la forme selon la situation, puis construis correctement la phrase. Dans une question avec will, place will en première position. Avec be going to ou le présent continu, fais passer am, is ou are devant le sujet. Enfin, vérifie le verbe : après will et going to, garde la base verbale ; après be dans le présent continu, ajoute -ing. Pour un horaire au présent simple, pense à do ou does dans les questions et les négations."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Exemples expliqués"
+  },
+  {
+   "type": "exemple",
+   "texte": "I will help you with your bag. — Je vais t’aider avec ton sac. La personne décide de proposer son aide au moment où elle voit le sac. On emploie donc will, suivi de help, qui reste à la base. On ne dit pas will to help et on n’ajoute pas -s, même si le sujet est he ou she."
+  },
+  {
+   "type": "exemple",
+   "texte": "Look at those clouds! It is going to rain. — Regarde ces nuages ! Il va pleuvoir. Les nuages sont un indice visible dans le présent ; le locuteur prévoit une conséquence proche. On choisit be going to. Le sujet it demande is, puis le verbe rain reste à la base après going to."
+  },
+  {
+   "type": "exemple",
+   "texte": "We are visiting our aunt in Bobo-Dioulasso on Saturday. — Nous rendons visite à notre tante à Bobo-Dioulasso samedi. La visite est organisée et le jour est fixé ; il s’agit d’un arrangement. Le présent continu are visiting exprime donc le futur. Are s’accorde avec we, et visiting prend la terminaison -ing."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Erreur fréquente d’un élève francophone"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur courante consiste à mettre deux marques de construction après will, par exemple à écrire will to go ou will going. Après will, le verbe doit toujours être à la base : will go. Une autre erreur est d’oublier le verbe be dans be going to : on ne peut pas dire I going to study ; il faut dire I am going to study. En français, « je vais étudier » contient déjà une forme de aller. En anglais, am, is ou are est indispensable dans cette construction."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : will + base verbale pour une décision immédiate, une promesse ou une opinion sur l’avenir ; am/is/are + going to + base verbale pour une intention ou un indice présent ; am/is/are + verbe-ing pour un arrangement ; présent simple pour un horaire fixe. Les mots tomorrow ou next week indiquent le temps, mais c’est le sens de la situation qui permet de choisir la forme. Dans les questions, pense à déplacer l’auxiliaire devant le sujet."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La réponse correcte est will help. La phrase présente une offre spontanée : le locuteur décide d’aider au moment où il parle. Après will, help reste à la base verbale, sans to et sans -ing.",
+   "question": "Complète : I ___ you with these books. (Je vais t’aider avec ces livres : je propose mon aide maintenant.)",
+   "reponses": [
+    "will help",
+    "am going to helping",
+    "helps"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La réponse correcte est is going to rain. Le sujet it est à la troisième personne du singulier, donc on emploie is. Les nuages visibles justifient la prévision. Après going to, rain reste à la base.",
+   "question": "Complète : Look at the clouds! It ___ soon. (Regarde les nuages ! Il va bientôt pleuvoir.)",
+   "reponses": [
+    "will raining",
+    "is going to rain",
+    "are going to rain"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse correcte est will call. Le locuteur promet d’appeler sa mère ce soir. Avec will, on utilise la base call. Dans la négation, won’t signifie will not.",
+   "question": "Complète : I promise I ___ my mother tonight. (Je promets que j’appellerai ma mère ce soir.)",
+   "reponses": [
+    "am call",
+    "will to call",
+    "will call"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La réponse correcte est are meeting. Le rendez-vous est prévu et organisé pour samedi ; le présent continu convient. Avec we, on conjugue be sous la forme are, puis on ajoute -ing à meet.",
+   "question": "Choisis la forme qui convient : We ___ our friends on Saturday. (Nous retrouvons nos amis samedi ; le rendez-vous est organisé.)",
+   "reponses": [
+    "are meeting",
+    "will meeting",
+    "meets"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La réponse correcte est leaves. Un horaire officiel est exprimé au présent simple, même si l’événement est futur. The bus correspond à he/she/it : le verbe prend -s. On ne choisit pas will pour présenter un horaire fixe.",
+   "question": "Complète selon un horaire de transport : The bus ___ at seven tomorrow. (Le bus part demain à sept heures.)",
+   "reponses": [
+    "will leaves",
+    "leave",
+    "leaves"
+   ]
+  }
+ ]
+}

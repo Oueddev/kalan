@@ -1,0 +1,164 @@
+{
+ "id": "anglais-6e-19",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "The simple past (affirmative)",
+ "duree_min": 9,
+ "objectifs": [
+  "Reconnaître quand une phrase affirmative parle d’une action terminée dans le passé.",
+  "Former le simple past des verbes réguliers en appliquant les règles d’orthographe principales.",
+  "Employer correctement quelques verbes irréguliers fréquents, dont go, have et see.",
+  "Construire des phrases affirmatives au passé et utiliser was ou were avec le verbe be."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "The simple past (affirmative)"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar. Dans cette leçon, nous apprenons à raconter en anglais une action qui a commencé et s’est terminée dans le passé. On utilise le simple past pour parler, par exemple, d’une visite au marché hier, d’un match terminé ou d’un voyage effectué l’année dernière. La forme affirmative permet de dire ce qui s’est passé. Elle s’emploie avec un verbe régulier, qui reçoit une terminaison particulière, ou avec un verbe irrégulier, dont la forme passée doit être apprise."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire : dans une phrase affirmative, on place généralement le sujet avant le verbe au passé, puis le complément. Avec la plupart des verbes, la forme passée est la même pour toutes les personnes : I, you, he, she, it, we et they. Il n’y a donc pas de terminaison différente pour « il » ou « nous », comme cela arrive souvent en français. Le verbe be est une exception importante : il devient was avec I, he, she et it, et were avec you, we et they."
+  },
+  {
+   "type": "formule",
+   "texte": "Sujet + verbe au simple past + complément + repère de temps passé."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le contexte indique souvent que l’action est passée. Parmi les repères fréquents, on trouve yesterday (« hier »), last week (« la semaine dernière »), last month (« le mois dernier »), last year (« l’année dernière ») et two days ago (« il y a deux jours »). Le repère peut être au début ou à la fin de la phrase. Il aide à comprendre le moment de l’action, mais il ne change pas la forme du verbe. On ne met pas automatiquement un repère de temps si le contexte est déjà clair."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Sujet",
+    "Verbe régulier : play",
+    "Verbe irrégulier : go",
+    "Verbe be"
+   ],
+   "lignes": [
+    [
+     "I",
+     "played",
+     "went",
+     "was"
+    ],
+    [
+     "You",
+     "played",
+     "went",
+     "were"
+    ],
+    [
+     "He / She / It",
+     "played",
+     "went",
+     "was"
+    ],
+    [
+     "We / They",
+     "played",
+     "went",
+     "were"
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour former le passé d’un verbe régulier, on ajoute généralement -ed à la base : work devient worked et visit devient visited. Si le verbe se termine déjà par e, on ajoute seulement -d : live devient lived. Si un verbe se termine par consonne + y, le y devient i avant -ed : study devient studied. Avec une voyelle avant y, on garde le y : play devient played. Quelques verbes courts doublent leur consonne finale : stop devient stopped. Ces changements d’orthographe concernent la forme écrite ; le verbe reste au passé quelle que soit la personne."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les verbes irréguliers ne suivent pas ces règles. Il faut apprendre leur forme passée, qui peut être très différente : go devient went, have devient had, eat devient ate, see devient saw et come devient came. On ne peut pas fabriquer ces formes en ajoutant -ed. Pour bien les retenir, apprends ensemble la base et le passé, puis utilise-les dans une phrase. Dans un dictionnaire ou une liste de verbes, la forme passée est souvent indiquée après la base."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode pour construire une phrase",
+   "items": [
+    "1. Repère le sujet de la phrase : qui fait l’action ?",
+    "2. Identifie le verbe principal et vérifie s’il est régulier ou irrégulier.",
+    "3. Écris le verbe au passé : ajoute la terminaison correcte pour un verbe régulier ou choisis sa forme apprise pour un verbe irrégulier.",
+    "4. Ajoute le complément et, si nécessaire, un repère de temps comme yesterday.",
+    "5. Relis la phrase : elle doit présenter une action passée et affirmative. Dans une phrase affirmative ordinaire, on n’ajoute pas did devant le verbe."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Awa visited her grandmother yesterday. Traduction : Awa a rendu visite à sa grand-mère hier. Commentaire : le sujet est Awa et le verbe de départ est visit. C’est un verbe régulier ; on ajoute -ed pour obtenir visited. Le complément her grandmother précise la personne visitée, et yesterday situe l’action dans le passé. Le verbe ne change pas même si le sujet est une seule personne."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. We played football after school. Traduction : Nous avons joué au football après l’école. Commentaire : le sujet we est suivi de played, la forme passée régulière de play. Comme play se termine par une voyelle suivie de y, on garde le y et on ajoute -ed. En français, on utilise ici « avons joué » ; en anglais, la phrase n’a pas besoin d’un auxiliaire dans cette forme affirmative."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. They went to the market last Saturday. Traduction : Ils sont allés au marché samedi dernier. Commentaire : le sujet they est suivi de went, forme passée irrégulière de go. Il serait incorrect d’écrire goed, car go ne prend pas -ed. Le repère last Saturday (« samedi dernier ») précise quand ils sont allés au marché. La forme went reste la même avec I, you, he, we ou they, sauf pour le verbe be."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : ajouter une terminaison différente selon le sujet, ou traduire mot à mot la conjugaison française. On peut être tenté d’écrire he plays pour dire « il a joué », parce que plays existe au présent, ou de mettre une marque supplémentaire après le verbe au passé. Pourtant, à l’affirmatif, on écrit he played, comme I played ou they played. Attention aussi à la confusion entre le présent et le passé : yesterday demande normalement une forme passée pour raconter une action terminée. Enfin, ne confonds pas les verbes ordinaires et be : on dit she was, mais she visited."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le simple past affirmatif parle d’une action achevée dans le passé. La structure de base est sujet + verbe au passé + complément. Pour un verbe régulier, on ajoute généralement -ed, avec quelques changements d’orthographe. Pour un verbe irrégulier, on apprend la forme passée. La plupart des verbes ont une seule forme pour tous les sujets ; be donne was ou were. Dans une phrase affirmative, on écrit directement le verbe au passé, sans did."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est visited : visit est régulier et prend -ed. La phrase signifie « Ils ont rendu visite à leur oncle hier ». On n’ajoute pas de s à visited après they.",
+   "question": "Complète : They ___ their uncle yesterday. (Ils ont rendu visite à leur oncle hier.)",
+   "reponses": [
+    "visit",
+    "visited",
+    "visits"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est went. Go est irrégulier et son passé est went, non goed. La phrase signifie « Nous sommes allés à l’école lundi dernier ».",
+   "question": "Complète : We ___ to school last Monday. (Nous sommes allés à l’école lundi dernier.)",
+   "reponses": [
+    "goed",
+    "go",
+    "went"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est played. Play se termine par une voyelle suivie de y ; on garde y et on ajoute -ed. La phrase signifie « Mariam a joué au football hier ».",
+   "question": "Choisis la forme correcte : Mariam ___ football yesterday. (Mariam a joué au football hier.)",
+   "reponses": [
+    "played",
+    "plays",
+    "play"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est were : avec they, le passé de be est were. La phrase signifie « Ils étaient au marché samedi dernier ». Was s’emploie notamment avec he, she et it.",
+   "question": "Complète avec le passé de be : They ___ at the market last Saturday. (Ils étaient au marché samedi dernier.)",
+   "reponses": [
+    "was",
+    "were",
+    "are"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est studied. Study se termine par consonne + y : le y devient i et on ajoute -ed. La phrase signifie « Il a étudié l’anglais hier soir ». Studied est identique avec tous les sujets.",
+   "question": "Complète : He ___ English yesterday evening. (Il a étudié l’anglais hier soir.)",
+   "reponses": [
+    "studyed",
+    "studies",
+    "studied"
+   ]
+  }
+ ]
+}

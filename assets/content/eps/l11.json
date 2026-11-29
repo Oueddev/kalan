@@ -1,0 +1,150 @@
+{
+ "id": "eps-6e-11",
+ "matiere": "EPS",
+ "partie": "Les sports collectifs",
+ "chapitre": "Les sports collectifs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le football et le handball",
+ "duree_min": 45,
+ "objectifs": [
+  "Expliquer les buts et quelques règles essentielles du football et du handball.",
+  "Réaliser une passe, un contrôle ou une réception, un dribble et un tir adaptés à chaque activité.",
+  "Coopérer en attaque et en défense en se démarquant et en respectant les autres.",
+  "Assumer à tour de rôle les rôles d’athlète, de juge et d’arbitre en sécurité."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les sports collectifs"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le football et le handball sont des sports collectifs d’opposition. Deux équipes cherchent à marquer davantage de buts que l’adversaire en envoyant le ballon dans son but, tout en protégeant le leur. Pour réussir, il faut coopérer, se démarquer, se déplacer vers les espaces libres et respecter les règles. Le football se joue principalement avec les pieds ; le gardien peut utiliser les mains dans sa surface de réparation. Au handball, les joueurs progressent et tirent avec les mains. En classe de 6ème, on apprend les gestes de base, le jeu loyal et les règles essentielles. L’enseignant peut réduire le terrain, le nombre de joueurs et la durée pour que chacun participe."
+  },
+  {
+   "type": "titre",
+   "texte": "Principes communs"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une équipe attaque lorsqu’elle possède le ballon et défend lorsqu’elle l’a perdu. Le porteur de balle doit regarder autour de lui, choisir entre progresser, passer ou tirer. Ses partenaires se rendent disponibles sans rester regroupés autour de lui. Les défenseurs se placent entre leur but et les attaquants, sans pousser ni frapper. Après une perte de balle, chacun réagit rapidement : le plus proche gêne la progression adverse et les autres protègent les espaces dangereux. La communication doit rester simple et respectueuse : appeler un partenaire, annoncer « seul » ou prévenir d’un danger."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles essentielles du football"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans les compétitions officielles adultes, chaque équipe aligne onze joueurs, gardien compris, et le match dure deux périodes de 45 minutes. Les dimensions du terrain et la durée peuvent varier selon les catégories. En classe, des équipes réduites et des périodes plus courtes sont préférables. Le match commence par un coup d’envoi au centre. Un but est marqué lorsque le ballon franchit entièrement la ligne de but entre les poteaux et sous la barre. Si le ballon sort par une ligne de touche, il est rendu par une touche : le joueur tient le ballon à deux mains et le lance depuis derrière et au-dessus de la tête, les pieds au sol ou sur la ligne. S’il sort derrière le but, une sortie de but ou un corner est accordé selon le dernier joueur qui l’a touché. Les fautes comprennent notamment pousser, retenir, faire trébucher ou toucher volontairement le ballon de la main. Elles donnent lieu à un coup franc ; une faute grave dans la surface peut donner un penalty. Le hors-jeu, règle à découvrir progressivement, sanctionne un attaquant qui, au moment où un partenaire lui passe le ballon, est plus près de la ligne de but adverse que le ballon et l’avant-dernier adversaire, puis prend part à l’action. Le gardien peut prendre le ballon à la main dans sa surface, mais pas ailleurs."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles essentielles du handball"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "En compétition officielle, une équipe comporte sept joueurs sur le terrain, dont un gardien ; les adultes jouent deux périodes de 30 minutes. Le terrain officiel mesure 40 mètres sur 20, avec une zone de but tracée à 6 mètres. À l’école, on peut jouer à cinq ou six par équipe sur un espace plus petit. Un joueur de champ peut tenir le ballon au maximum trois secondes et faire trois pas sans dribbler. Il peut dribbler, puis passer ou tirer, mais ne doit pas reprendre le ballon à deux mains après avoir arrêté son dribble. Seul le gardien peut entrer dans sa zone de but. Un joueur peut sauter vers le but et tirer, à condition de lâcher le ballon avant de retomber dans cette zone. Les contacts dangereux, les poussées, les tirages de maillot et les coups sont interdits. Selon la situation, l’arbitre accorde une remise en jeu, un jet franc ou un jet de 7 mètres lorsqu’une occasion manifeste de but a été irrégulièrement empêchée. Les changements se font par la zone prévue, sans gêner le jeu."
+  },
+  {
+   "type": "titre",
+   "texte": "Techniques à apprendre étape par étape"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au football, pour faire une passe au sol : 1. regarder le partenaire et l’espace ; 2. poser le pied d’appui à côté du ballon, orienté vers la cible ; 3. frapper le milieu du ballon avec l’intérieur du pied ; 4. accompagner le geste vers le partenaire ; 5. se déplacer aussitôt pour proposer une nouvelle solution. Pour contrôler une passe, amortir le ballon avec l’intérieur du pied, le garder près de soi et lever la tête. Pour tirer, viser avant de frapper ; le pied d’appui est placé près du ballon et le corps reste équilibré. Le débutant privilégie la précision plutôt que la force."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au handball, pour faire une passe : 1. tenir le ballon à deux mains, puis le placer près de l’épaule ; 2. se tourner légèrement vers le partenaire ; 3. avancer le pied opposé au bras lanceur ; 4. lancer en accompagnant le ballon du bras et du poignet ; 5. viser la poitrine du partenaire. Pour recevoir, regarder le ballon, présenter les mains devant soi et amortir en ramenant les bras vers le corps. Pour dribbler, pousser le ballon vers le sol avec les doigts et le contrôler à côté du corps, sans le frapper à pleine main. Pour tirer, prendre une impulsion équilibrée, viser un espace libre et lancer sans entrer dans la zone de but."
+  },
+  {
+   "type": "titre",
+   "texte": "Séances et exercices d’apprentissage"
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple de séance de football de 45 minutes : 8 minutes de marche, course légère et mobilisation des articulations ; 10 minutes de passes en binômes ; 10 minutes de conduite du ballon entre des repères ; 12 minutes de match à effectif réduit ; 5 minutes de retour au calme et de bilan. Exemple de séance de handball de 45 minutes : même échauffement ; 10 minutes de passes et réceptions en binômes ; 10 minutes de dribble puis de tir sans opposition ; 12 minutes de jeu à cinq contre cinq ; 5 minutes de bilan. Avec peu de matériel, utiliser un ballon adapté et des bouteilles en plastique vides, posées au sol, comme repères. Des équipes de trois ou quatre permettent de multiplier les touches de balle. Sans buts, deux bouteilles peuvent matérialiser chaque poteau ; les joueurs tirent à tour de rôle et ramènent le ballon en marchant."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Exercice de football : par deux, se passer le ballon à cinq mètres. Après chaque passe, reculer d’un pas si la réception est réussie ; recommencer plus près si le ballon s’échappe. Compter les passes réussies en une minute.",
+    "Exercice de handball : par groupes de trois, A passe à B, qui contrôle et passe à C ; après sa passe, chaque élève change de place. Réaliser d’abord sans défense, puis avec un défenseur qui gêne sans contact.",
+    "Petit jeu : trois attaquants essaient d’atteindre une ligne ou de marquer dans un but contre deux défenseurs. Changer les rôles toutes les deux minutes. L’objectif est de faire au moins une passe avant de tirer."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Rôles, sécurité et erreur fréquente"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’élève athlète s’échauffe, applique les consignes, participe en attaque et en défense et respecte adversaires et partenaires. Le juge peut compter les buts, vérifier les limites du terrain ou chronométrer ; il note les résultats sans favoriser une équipe. L’arbitre fait respecter les règles, signale les sorties et les fautes, puis explique calmement sa décision. Ces rôles tournent afin que chacun apprenne à jouer et à observer. Avant la séance, vérifier que le sol ne comporte ni trous, ni pierres, ni objets coupants ; délimiter une aire sans obstacle. Porter des chaussures attachées, retirer bijoux et objets dangereux, ne pas tirer volontairement sur un camarade et ne pas plonger sur un sol dur. Respecter les consignes de l’enseignant, boire régulièrement et éviter les efforts intenses aux heures les plus chaudes. Arrêter l’activité en cas de douleur, de malaise ou de forte fatigue."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : courir tous vers le ballon. Cette grappe gêne les passes, augmente les collisions et laisse le but découvert. Le joueur sans ballon doit s’écarter, regarder le porteur et se placer dans un espace libre. En défense, il faut protéger l’accès au but et garder une distance permettant d’intervenir sans pousser. Au handball, ne pas confondre trois pas autorisés et une course illimitée ; au football, ne pas tenter de récupérer le ballon en frappant les jambes de l’adversaire."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : on marque en coopérant et en respectant les règles. Au football, la passe se joue surtout avec l’intérieur du pied ; au handball, on utilise des passes à la main, le dribble et le tir. Au handball, retenir trois secondes et trois pas sans dribbler. Dans les deux sports, se démarquer, observer, jouer sans violence et accepter les décisions de l’arbitre. À l’école, l’effectif, le terrain et la durée sont adaptés pour apprendre en sécurité."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La touche se joue avec les deux mains, depuis derrière et au-dessus de la tête. Un coup de pied n’est pas la remise en jeu prévue lorsque le ballon franchit la ligne de touche.",
+   "question": "Au football, comment effectuer une touche correctement ?",
+   "reponses": [
+    "Avec un pied, en frappant le ballon au sol.",
+    "Avec les deux mains, depuis derrière et au-dessus de la tête.",
+    "En faisant rouler le ballon depuis le milieu du terrain."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Un joueur de champ au handball peut garder le ballon trois secondes au maximum et faire trois pas sans dribbler. Il doit ensuite passer, tirer ou dribbler.",
+   "question": "Au handball, combien de pas peut-on faire au maximum sans dribbler ?",
+   "reponses": [
+    "Trois pas.",
+    "Cinq pas.",
+    "Autant de pas que l’on veut."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Pour une passe au sol précise, l’intérieur du pied est une surface adaptée. Le pied d’appui près du ballon aide à viser et à garder l’équilibre.",
+   "question": "Quelle partie du pied utilise-t-on généralement pour une passe au sol précise ?",
+   "reponses": [
+    "Le talon.",
+    "La pointe du pied uniquement.",
+    "L’intérieur du pied."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’arbitre veille à l’application des règles et signale les fautes ou sorties. Il doit rester impartial et expliquer calmement ses décisions.",
+   "question": "Quel est le rôle principal de l’arbitre ?",
+   "reponses": [
+    "Choisir l’équipe qui doit gagner.",
+    "Faire respecter les règles de manière impartiale.",
+    "Jouer à la place d’un joueur blessé."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les espaces libres permettent de recevoir une passe et d’avancer. S’écarter réduit les attroupements et les risques de collision.",
+   "question": "Que doit faire un joueur sans ballon pour aider son équipe ?",
+   "reponses": [
+    "Se déplacer vers un espace libre et proposer une solution.",
+    "Rester collé au porteur du ballon.",
+    "Se placer devant son propre gardien sans regarder le jeu."
+   ]
+  }
+ ]
+}

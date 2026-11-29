@@ -1,0 +1,129 @@
+{
+ "id": "maths-6e-c11-l1",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Fractions",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Introduction aux fractions",
+ "duree_min": 25,
+ "objectifs": [
+  "Identifier le numérateur et le dénominateur d’une fraction et respecter la condition de définition.",
+  "Utiliser des fractions égales pour simplifier ou transformer une fraction.",
+  "Calculer une fraction simple d’une quantité en suivant une méthode ordonnée.",
+  "Comparer des fractions en les écrivant au même dénominateur."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Introduction aux fractions"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans le chapitre officiel « Fractions », on étudie des écritures qui permettent de représenter un quotient, une part d’une unité ou une quantité. Une fraction peut être inférieure, égale ou supérieure à 1. Il est donc important de lire correctement ses deux termes et de connaître les propriétés qui permettent de transformer ou de comparer des fractions. Les calculs présentés ci-dessous s’appuient sur les nombres entiers et les fractions positives."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Soient a et b deux entiers naturels, avec b différent de 0. L’écriture a/b est une fraction. Le nombre a est le numérateur ; le nombre b est le dénominateur. La fraction a/b représente le quotient de a par b. Le dénominateur indique en combien de parts égales l’unité est partagée ; le numérateur indique le nombre de ces parts considérées. Par exemple, dans 3/5, le numérateur est 3 et le dénominateur est 5. Une fraction n’est pas toujours une quantité inférieure à 1 : 7/4 est supérieure à 1, car son numérateur est plus grand que son dénominateur."
+  },
+  {
+   "type": "formule",
+   "texte": "Pour a entier naturel et b entier naturel non nul : a/b = a ÷ b. Le dénominateur ne peut jamais être égal à 0. En effet, un quotient par zéro n’est pas défini."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés des fractions",
+   "items": [
+    "Pour tout b non nul, 0/b = 0. Pour tout a non nul, a/a = 1.",
+    "Une fraction ne change pas de valeur si l’on multiplie son numérateur et son dénominateur par un même entier non nul : a/b = (a × k)/(b × k).",
+    "On peut simplifier une fraction en divisant son numérateur et son dénominateur par un même diviseur non nul. Par exemple, cette opération permet d’écrire une fraction avec des termes plus petits.",
+    "Lorsque deux fractions ont le même dénominateur, la plus grande est celle qui a le plus grand numérateur. Ainsi, 5/9 est supérieur à 4/9.",
+    "Pour comparer deux fractions de dénominateurs différents, on peut les écrire avec un même dénominateur, puis comparer leurs numérateurs.",
+    "La fraction a/b est supérieure à 1 lorsque a est supérieur à b ; elle est égale à 1 lorsque a = b, si b est non nul."
+   ]
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode : calculer une fraction d’une quantité. La méthode consiste à partager d’abord la quantité totale selon le dénominateur, puis à prendre le nombre de parts indiqué par le numérateur. Elle s’écrit : a/b de N = (N ÷ b) × a, lorsque le partage donne un résultat entier.",
+   "items": [
+    "Repérer la quantité totale N et la fraction a/b à calculer.",
+    "Vérifier que le dénominateur b est non nul. Pour un calcul simple, vérifier aussi que N peut être partagé en b parts entières égales.",
+    "Calculer la valeur d’une part : effectuer N ÷ b.",
+    "Calculer la valeur des a parts demandées : multiplier le résultat précédent par a.",
+    "Écrire le résultat avec son unité, puis vérifier qu’il est raisonnable : une fraction inférieure à 1 donne une quantité inférieure à la quantité totale."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Un sac contient 32 kg de riz. Calculons 5/8 de cette masse. Le dénominateur 8 indique que l’on partage les 32 kg en 8 parts égales : 32 ÷ 8 = 4 kg par part. Le numérateur 5 indique que l’on prend 5 de ces parts : 4 × 5 = 20 kg. Donc 5/8 de 32 kg vaut 20 kg. Le résultat est inférieur à 32 kg, ce qui convient puisque 5/8 est inférieur à 1."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Simplifions la fraction 18/24. Le numérateur et le dénominateur sont divisibles par 6. On effectue les deux divisions : 18 ÷ 6 = 3 et 24 ÷ 6 = 4. Ainsi, 18/24 = 3/4. Cette égalité est correcte car les deux termes ont été divisés par le même nombre non nul. On peut vérifier la transformation : 3 × 6 = 18 et 4 × 6 = 24."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Comparons 7/10 et 2/3. Les dénominateurs 10 et 3 sont différents. On cherche un dénominateur commun : 30 est un multiple de 10 et de 3. Pour obtenir 30 au dénominateur de la première fraction, on multiplie ses deux termes par 3 : 7/10 = 21/30. Pour la seconde, on multiplie ses deux termes par 10 : 2/3 = 20/30. Les deux fractions ont maintenant le même dénominateur et 21 > 20. Donc 7/10 > 2/3."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention à l’erreur fréquente : inverser le numérateur et le dénominateur, ou ne transformer qu’un seul des deux termes. Par exemple, 18/24 ne devient pas 18/4 lorsqu’on simplifie par 6. Il faut diviser les deux termes : 18/24 = 3/4. De même, 3/5 et 5/3 ne représentent pas la même quantité : les rôles du numérateur et du dénominateur sont différents. Enfin, une écriture comme 4/0 n’est pas une fraction définie."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Une fraction a la forme a/b, avec b différent de 0. a est le numérateur et b le dénominateur. Multiplier ou diviser les deux termes par un même nombre non nul conserve la valeur de la fraction. Pour comparer des fractions, on les met au même dénominateur. Pour calculer a/b d’une quantité, on partage par b puis on prend a parts. Toujours conserver les unités et vérifier le sens du résultat."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Dans la fraction 7/12, le nombre placé au-dessus est le numérateur 7 et celui placé au-dessous est le dénominateur 12. La bonne réponse est donc 12.",
+   "question": "Dans la fraction 7/12, quel est le dénominateur ?",
+   "reponses": [
+    "7",
+    "12",
+    "19"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Pour passer de 2/3 à un dénominateur égal à 6, on multiplie le numérateur et le dénominateur par 2 : (2 × 2)/(3 × 2) = 4/6. La bonne réponse est 4/6.",
+   "question": "Quelle fraction est égale à 2/3 ?",
+   "reponses": [
+    "4/6",
+    "2/6",
+    "3/2"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "On calcule d’abord 40 ÷ 5 = 8, puis 8 × 3 = 24. Ainsi, 3/5 de 40 vaut 24.",
+   "question": "Combien vaut 3/5 de 40 ?",
+   "reponses": [
+    "8",
+    "15",
+    "24"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On écrit les fractions au même dénominateur : 3/4 = 6/8. Comme 6/8 est supérieur à 5/8, on a 3/4 > 5/8.",
+   "question": "Quelle comparaison est correcte ?",
+   "reponses": [
+    "5/8 > 3/4",
+    "3/4 > 5/8",
+    "5/8 = 3/4"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le dénominateur d’une fraction doit être non nul. L’écriture 9/0 n’est donc pas définie comme fraction. En revanche, 0/9 vaut 0 et 9/9 vaut 1.",
+   "question": "Quelle écriture n’est pas une fraction définie ?",
+   "reponses": [
+    "0/9",
+    "9/9",
+    "9/0"
+   ]
+  }
+ ]
+}

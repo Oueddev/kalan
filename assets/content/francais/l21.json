@@ -1,0 +1,162 @@
+{
+ "id": "francais-6e-21",
+ "matiere": "Français",
+ "partie": "Orthographe",
+ "chapitre": "Orthographe",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La ponctuation dans le dialogue",
+ "duree_min": 25,
+ "objectifs": [
+  "Reconnaître les paroles rapportées directement dans un dialogue.",
+  "Employer les deux-points et les guillemets pour introduire et encadrer un échange.",
+  "Marquer chaque changement de locuteur par un tiret et une nouvelle ligne.",
+  "Choisir correctement la ponctuation finale et respecter les majuscules et les espaces."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Partie du programme : Orthographe"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition et rappel"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un dialogue est un échange de paroles entre deux personnes ou plusieurs personnages. Dans un récit, l’auteur peut rapporter directement les paroles prononcées : le lecteur entend alors les personnages parler. La ponctuation permet de reconnaître le début et la fin du dialogue, de savoir quand un personnage prend la parole et de comprendre si ses paroles expriment une question, un ordre, une joie ou une autre intention. Elle aide donc à éviter les confusions entre les paroles et le récit."
+  },
+  {
+   "type": "titre",
+   "texte": "Règles de ponctuation du dialogue"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Quand une phrase annonce les paroles, elle se termine généralement par deux-points. Exemple : Le directeur annonce aux élèves :",
+    "On place les guillemets ouvrants « au début du dialogue et les guillemets fermants » à la fin de l’ensemble de l’échange.",
+    "On place un tiret long (—) au début de chaque nouvelle prise de parole. Chaque réplique commence à la ligne. Le premier tiret se place après le guillemet ouvrant.",
+    "On ne met pas un nouveau tiret à chaque phrase : le tiret marque le changement de personne qui parle. Une même personne peut donc prononcer plusieurs phrases dans une seule réplique.",
+    "À l’intérieur d’une réplique, on utilise la ponctuation qui convient : le point pour terminer une phrase déclarative, le point d’interrogation pour une question et le point d’exclamation pour un ordre ou une émotion forte. La ponctuation finale de la dernière réplique se place avant le guillemet fermant."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une réplique commence par une majuscule. À l’intérieur, on garde les règles habituelles : pas d’espace avant la virgule ni le point, mais une espace après ; en français, on laisse une espace avant et après les signes doubles comme ? ! et : . Le tiret de dialogue est plus long que le trait d’union de mots tels que « peut-être ». Si aucune phrase n’annonce le dialogue, on peut commencer directement par les guillemets et le tiret."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode pour ponctuer un dialogue"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repère les paroles prononcées et les personnages qui les disent. Ne confonds pas les paroles avec les indications du récit, par exemple « Awa entre dans la cour ».",
+    "Cherche la phrase qui annonce l’échange. Si elle est complète et introduit les paroles, place deux-points à la fin. Si elle n’existe pas, ne fabrique pas de deux-points.",
+    "Mets les guillemets ouvrants au début de l’échange, puis place un tiret au début de la première réplique.",
+    "Chaque fois que le personnage qui parle change, va à la ligne et commence par un tiret. Conserve ensemble les phrases prononcées par la même personne.",
+    "Choisis la ponctuation selon le sens de chaque phrase, vérifie les majuscules et les espaces, puis ferme les guillemets après la ponctuation de la dernière réplique. Relis le dialogue pour vérifier que l’on peut identifier les interlocuteurs."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : un salut et une question"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au portail de l’école, Issa salue Awa : « — Bonjour, Awa ! — Bonjour, Issa. Où vas-tu ? — Je vais au marché de Koudougou avec ma mère. »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Commentaire : la phrase « Issa salue Awa » annonce les paroles ; les deux-points introduisent donc le dialogue. Les guillemets encadrent tout l’échange. Le premier tiret indique la réplique d’Issa, le deuxième celle d’Awa et le troisième le retour à Issa. Le point d’exclamation exprime un salut enthousiaste. Dans la réplique d’Awa, le point sépare le salut de la question ; le point d’interrogation montre qu’elle demande où va Issa. La dernière phrase est déclarative : elle se termine par un point, placé avant le guillemet fermant."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : une question et une consigne à la maison"
+  },
+  {
+   "type": "exemple",
+   "texte": "À la maison, Maman demande : « — As-tu rempli les bidons au forage ? — Oui, Maman, j’ai aidé mon frère. — Alors, range-les près de la cuisine. »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Commentaire : les deux-points suivent la phrase qui annonce la question. La première réplique se termine par un point d’interrogation, car Maman attend une réponse. Dans la deuxième, la virgule sépare le mot d’adresse « Maman » du reste de la phrase. Le troisième tiret marque un nouveau changement de locuteur : Maman donne une consigne. Cette consigne est une phrase impérative, mais elle se termine ici par un point, car elle est prononcée calmement. Un ordre ne se termine pas toujours par un point d’exclamation."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : distinguer les paroles du récit"
+  },
+  {
+   "type": "exemple",
+   "texte": "Au marché, le vendeur interpelle un client : « — Bonjour, monsieur ! — Bonjour. Combien coûte ce sac de maïs ? — Il coûte cinq mille francs. »"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Commentaire : les mots « Au marché, le vendeur interpelle un client » appartiennent au récit et ne sont pas prononcés par le vendeur. Ils sont suivis de deux-points, puis le dialogue commence entre guillemets. Les tirets montrent l’alternance entre le vendeur, le client et de nouveau le vendeur. La question sur le prix prend un point d’interrogation ; la réponse, qui donne un renseignement, prend un point. Le contexte de la vie quotidienne aide à comprendre l’échange, mais c’est la ponctuation qui organise les paroles."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège fréquent"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur courante consiste à mettre un tiret au début de chaque phrase, même lorsque le même personnage continue de parler. Le tiret ne signifie pas « nouvelle phrase » : il signale « nouvelle personne qui parle ». Autre erreur : oublier le guillemet fermant ou placer la ponctuation finale après celui-ci. Pour vérifier, demande-toi à chaque ligne : « Est-ce qu’un autre personnage prend la parole ? » Si la réponse est non, ne mets pas de nouveau tiret."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : deux-points après la phrase qui annonce les paroles ; guillemets autour de l’échange ; tiret à chaque changement de locuteur ; ponctuation choisie selon le sens ; guillemet fermant après le signe final."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La phrase qui annonce les paroles est suivie de deux-points. Les guillemets et le tiret permettent ensuite de délimiter le dialogue et d’indiquer la première réplique.",
+   "question": "Quelle ponctuation convient dans cette phrase : Le maître demande ___ « — Qui a nettoyé la classe ? »",
+   "reponses": [
+    "Une virgule",
+    "Deux-points",
+    "Un point d’interrogation"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le tiret marque un changement de locuteur. Comme Awa continue de parler, on ne commence pas une nouvelle réplique et on ne remet pas de tiret.",
+   "question": "Awa dit : « — J’ai fini mes devoirs. Je peux aller au terrain. » Faut-il un tiret avant « Je peux » ?",
+   "reponses": [
+    "Oui, car toute nouvelle phrase commence par un tiret",
+    "Oui, car Awa pose une question",
+    "Non, car Awa n’a pas changé de locuteur"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La phrase demande une information. Le point d’interrogation exprime cette question et se place avant le guillemet fermant, à la fin de la dernière réplique.",
+   "question": "Quel signe termine la question « Où est le car pour Bobo-Dioulasso » dans un dialogue ?",
+   "reponses": [
+    "Le point d’interrogation",
+    "Le point",
+    "La virgule"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le tiret long annonce la prise de parole d’un personnage. Le trait d’union est plus court et sert notamment à relier les éléments de certains mots composés.",
+   "question": "Quel signe place-t-on au début de la réplique d’un nouveau personnage ?",
+   "reponses": [
+    "Un trait d’union",
+    "Un tiret long",
+    "Deux-points"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le signe final appartient à la dernière réplique. Il vient donc avant le guillemet fermant, qui clôt ensuite l’ensemble du dialogue.",
+   "question": "Dans « — Je rentre au village. », où place-t-on le point final ?",
+   "reponses": [
+    "Après le guillemet fermant",
+    "Avant le guillemet ouvrant",
+    "Avant le guillemet fermant"
+   ]
+  }
+ ]
+}

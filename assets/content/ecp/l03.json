@@ -1,0 +1,141 @@
+{
+ "id": "ecp-6e-03",
+ "matiere": "ECP",
+ "partie": "La sécurité routière",
+ "chapitre": "La sécurité routière",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La circulation routière : les bonnes pratiques",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir la circulation routière et expliquer l’utilité de la sécurité routière.",
+  "Citer les principaux textes burkinabè et internationaux qui soutiennent la protection des usagers.",
+  "Appliquer une méthode prudente pour marcher et traverser une voie.",
+  "Adopter un comportement responsable comme piéton ou passager."
+ ],
+ "blocs": [
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre : La sécurité routière"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La circulation routière est le déplacement des piétons, des animaux et des véhicules sur les routes et les voies publiques. La sécurité routière désigne l’ensemble des règles et des comportements qui permettent d’éviter les accidents ou d’en réduire les conséquences. Elle concerne chacun : le conducteur, le passager, le cycliste, le motocycliste et le piéton. Un élève est souvent piéton ou passager ; il doit donc connaître les risques et adopter des gestes prudents. Respecter les règles protège sa vie et celle des autres. Ce n’est pas seulement éviter une sanction : c’est faire preuve de responsabilité et de solidarité."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Les textes qui fondent la sécurité routière"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Burkina Faso, la circulation est encadrée par la loi n° 025-2008/AN du 8 mai 2008 portant Code de la route. Ce texte organise l’usage des voies, fixe des règles pour les usagers et prévoit le respect des signaux et des indications des agents chargés de la circulation. Les panneaux, les feux et les consignes d’un agent ne sont donc pas de simples conseils : les usagers doivent les respecter. La Constitution du Burkina Faso protège notamment la sécurité et l’intégrité physique des personnes. Son article 2 donne un fondement important au devoir de ne pas mettre autrui en danger. La Convention relative aux droits de l’enfant, ratifiée par le Burkina Faso, reconnaît à chaque enfant le droit inhérent à la vie et demande que sa survie et son développement soient protégés (article 6). Elle reconnaît aussi son droit à la santé (article 24). Ces droits appellent une vigilance particulière des adultes et des autorités. Enfin, le Code général des collectivités territoriales, institué par la loi n° 055-2004/AN du 21 décembre 2004 et modifié, organise les collectivités territoriales et leurs responsabilités dans la gestion des affaires locales et des infrastructures relevant de leurs compétences. Les communes peuvent ainsi participer, avec les services compétents, à l’aménagement et à la sécurisation des voies locales. Chaque citoyen doit aussi signaler un danger et adopter une conduite prudente."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Se déplacer à pied en sécurité"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Avant de partir, l’élève choisit un itinéraire sûr et prévoit assez de temps pour ne pas courir. Il marche sur le trottoir lorsqu’il y en a un. En l’absence de trottoir, il avance au bord de la voie, autant que possible face aux véhicules qui arrivent, en restant attentif. Il évite de jouer, de se bousculer ou de porter des écouteurs qui l’empêchent d’entendre la circulation. Pour traverser, il s’arrête à un endroit où il voit bien et où les conducteurs peuvent le voir. Il regarde à gauche, à droite, puis encore à gauche, écoute et attend que la voie soit libre. Il traverse ensuite directement, sans courir ni s’arrêter au milieu. Si un passage pour piétons est présent, il l’utilise, tout en vérifiant que les véhicules s’arrêtent réellement. Un feu vert pour piétons autorise à traverser, mais ne dispense pas de regarder. Il ne faut jamais surgir entre deux véhicules stationnés : les conducteurs peuvent ne pas apercevoir l’enfant à temps."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Être passager ou partager la route"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un passager monte et descend du côté où il ne risque pas d’être heurté par la circulation, lorsque cela est possible. En voiture, il s’attache avec la ceinture si le véhicule en est équipé et suit les consignes du conducteur. À moto, il porte un casque adapté, correctement attaché, et garde une position stable. Il ne distrait pas le conducteur, ne fait pas de gestes dangereux et ne demande pas une vitesse excessive. Il ne monte pas sur une charge ou dans un véhicule manifestement surchargé. Les conducteurs doivent réduire leur vitesse près des écoles, des marchés et des lieux très fréquentés, respecter les panneaux et les feux, éviter le téléphone et ne jamais conduire après avoir consommé de l’alcool. Les cyclistes et les conducteurs de charrette doivent aussi rester attentifs, maintenir leur engin en bon état et laisser de la place aux autres usagers. La route est un espace partagé : personne ne doit s’en croire propriétaire."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples au Burkina Faso"
+  },
+  {
+   "type": "exemple",
+   "texte": "À la sortie d’un collège de Ouagadougou, des élèves se précipitent vers la chaussée pour rejoindre un vendeur situé en face. La bonne conduite consiste à attendre le groupe, à rejoindre un passage sûr et à traverser seulement lorsque les véhicules sont arrêtés et que la voie est libre. Un camarade ne doit pas pousser les autres ni les appeler en courant depuis l’autre côté. Dans un village, une route peut être empruntée par des motos, des vélos, des charrettes, des animaux et des véhicules. Un élève qui accompagne un troupeau ou se rend à l’école reste attentif, évite de marcher au milieu de la chaussée et avertit un adulte si un animal ou un obstacle crée un danger. Près d’un car ou d’un camion, il s’éloigne : le conducteur peut ne pas voir une personne placée dans un angle mort."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode à appliquer avant de traverser"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "1. Je m’arrête à un endroit visible, loin du bord immédiat de la chaussée.",
+    "2. Je cherche un passage pour piétons ou un endroit dégagé où traverser.",
+    "3. Je regarde des deux côtés, j’écoute et j’évalue la distance et la vitesse des véhicules.",
+    "4. J’attends que les véhicules soient arrêtés ou que la voie soit réellement libre.",
+    "5. Je traverse sans courir, en ligne directe, tout en continuant à regarder.",
+    "6. Si je ne suis pas sûr, je n’avance pas : je demande l’aide d’un adulte ou d’un agent."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Une erreur fréquente est de traverser parce qu’un camarade l’a fait, parce qu’un véhicule semble encore loin ou parce que le feu autorise le passage. La présence d’autres personnes ne garantit pas que la traversée est sûre. Un véhicule peut arriver rapidement, ne pas respecter le signal ou ne pas voir un piéton. Il faut donc vérifier soi-même, rester attentif jusqu’à l’autre côté et ne jamais jouer à se défier sur la chaussée. En cas d’accident ou de danger, on prévient immédiatement un adulte, un responsable de l’établissement ou les services compétents ; on ne se met pas soi-même en danger en intervenant."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le piéton aussi est un usager de la route. Je respecte le Code de la route, les panneaux, les feux et les agents. Je reste visible et attentif, je traverse après avoir vérifié que la voie est libre et je protège les autres par mon comportement. La prudence, le respect et l’entraide préviennent les accidents."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est 2. Il faut s’arrêter, regarder et écouter avant de traverser, puis vérifier que la voie est libre. Courir ou suivre un camarade sans vérifier expose à un accident.",
+   "question": "Que doit faire un élève avant de traverser une route ?",
+   "reponses": [
+    "Courir derrière le premier camarade qui traverse.",
+    "S’arrêter, regarder des deux côtés, écouter et attendre que la voie soit libre.",
+    "Regarder seulement le feu, sans observer les véhicules."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est 1. Le trottoir est l’espace prévu pour les piétons lorsqu’il existe. Marcher au milieu de la chaussée ou jouer près des véhicules augmente le risque de collision.",
+   "question": "Lorsqu’un trottoir est disponible, où le piéton doit-il marcher ?",
+   "reponses": [
+    "Sur le trottoir, en restant attentif.",
+    "Au milieu de la chaussée pour être mieux vu.",
+    "Sur la chaussée en jouant avec ses camarades."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est 3. Un casque correctement attaché protège la tête en cas de chute. Le passager doit aussi éviter de distraire le conducteur et ne pas accepter une conduite dangereuse.",
+   "question": "Quel comportement est prudent pour un passager à moto ?",
+   "reponses": [
+    "Parler au conducteur jusqu’à ce qu’il se retourne.",
+    "Se tenir debout pour mieux voir la route.",
+    "Porter un casque adapté et correctement attaché."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est 2. Le Code de la route encadre la circulation et les usagers doivent respecter les panneaux, les feux et les indications des agents. Un signal n’est pas une décoration.",
+   "question": "Quel énoncé décrit correctement le rôle du Code de la route ?",
+   "reponses": [
+    "Il concerne uniquement les conducteurs de voitures.",
+    "Il organise la circulation et impose aux usagers de respecter les signaux et les règles.",
+    "Il donne seulement des conseils facultatifs aux piétons."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est 1. L’enfant a droit à la protection de sa vie et de sa santé. La prudence de chacun, ainsi que l’action des adultes et des autorités, contribuent à protéger ces droits.",
+   "question": "Quel droit de l’enfant est directement protégé par la prévention des accidents de la route ?",
+   "reponses": [
+    "Le droit à la vie et à la santé.",
+    "Le droit de traverser sans regarder.",
+    "Le droit de jouer sur toutes les chaussées."
+   ]
+  }
+ ]
+}

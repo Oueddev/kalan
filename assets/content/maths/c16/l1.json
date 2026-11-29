@@ -1,0 +1,136 @@
+{
+ "id": "maths-6e-c16-l1",
+ "matiere": "Mathématiques",
+ "partie": "Géométrie",
+ "chapitre": "Parallélépipède rectangle et cube",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Représentation en cavalière du cube",
+ "duree_min": 12,
+ "objectifs": [
+  "Définir une représentation en cavalière et reconnaître les arêtes fuyantes.",
+  "Énoncer les propriétés de parallélisme et de réduction des longueurs.",
+  "Construire une représentation de cube en respectant l’échelle et le coefficient donnés.",
+  "Vérifier un dessin et repérer les erreurs de construction."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Représentation en cavalière du cube"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : « Parallélépipède rectangle et cube ». Un cube est un solide de l’espace ; sa représentation en cavalière permet d’en montrer les trois dimensions sur une feuille plane. Le dessin est une représentation conventionnelle : il respecte certaines relations géométriques, mais les longueurs dessinées ne sont pas toutes celles du solide. Pour les exemples de cette leçon, on adopte la convention habituelle : les arêtes fuyantes sont parallèles, inclinées à 45° et réduites de moitié. Si un exercice indique un autre angle ou un autre coefficient, c’est cette indication qu’il faut suivre."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une représentation en cavalière du cube est un dessin plan obtenu en représentant une face du cube par un carré, à l’échelle choisie, et les arêtes qui s’éloignent de cette face par des segments obliques appelés arêtes fuyantes. Ces arêtes fuyantes sont parallèles entre elles et leur longueur sur le dessin est réduite selon un coefficient donné. La représentation est une projection parallèle : des arêtes parallèles dans le cube restent parallèles sur le dessin. On ne cherche donc pas à faire converger les arêtes comme dans une photographie en perspective."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On peut nommer la face carrée de devant ABCD, dans l’ordre de ses sommets, puis nommer E, F, G et H les sommets correspondants de la face arrière. Les arêtes fuyantes sont alors [AE], [BF], [CG] et [DH]. Cette notation permet de décrire précisément la construction et les parallélismes, sans confondre une arête du solide avec son image sur la feuille."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "La face de devant est représentée par un carré : ses côtés opposés sont parallèles et ses quatre côtés ont la même longueur sur le dessin.",
+    "Les quatre arêtes fuyantes sont parallèles entre elles et ont la même longueur dessinée. Elles partent des sommets correspondants de la face de devant.",
+    "La face arrière se construit en reliant les extrémités des fuyantes dans le même ordre. Ses côtés parallèles à la face de devant sont dessinés à la même échelle que les côtés de celle-ci.",
+    "Dans la convention habituelle, si un côté du carré de devant mesure L sur le dessin, chaque fuyante mesure L ÷ 2. Le coefficient de réduction vaut alors k = 1/2.",
+    "Les arêtes cachées sont représentées en pointillés lorsque la consigne ou la convention du dessin le demande. Les arêtes visibles sont tracées en trait plein."
+   ]
+  },
+  {
+   "type": "formule",
+   "texte": "Si le côté du carré de devant mesure L sur le dessin et si le coefficient de réduction des fuyantes est k, la longueur dessinée d’une arête fuyante est d = k × L. Le coefficient k compare deux longueurs du dessin : longueur de la fuyante divisée par longueur du côté du carré. Si le cube a une arête réelle de longueur a et si le dessin est réalisé à l’échelle s sur la face de devant, alors L = s × a et d = k × s × a. Il faut distinguer l’échelle s du dessin et le coefficient k de réduction des fuyantes."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de construction"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Lire les données : relever la longueur de l’arête du cube, l’échelle éventuelle, l’angle des fuyantes et leur coefficient de réduction. Ne pas supposer une valeur si l’énoncé en donne une autre.",
+    "Calculer la longueur du côté du carré de devant. Si le dessin est à l’échelle 1, ce côté a la longueur de l’arête réelle ; à l’échelle s, il mesure s fois cette longueur.",
+    "Tracer le carré ABCD avec soin, en utilisant une règle et une équerre. Respecter la longueur calculée pour chacun de ses côtés.",
+    "Calculer la longueur d’une fuyante avec d = k × L. Les quatre fuyantes auront cette même longueur.",
+    "À partir de A, B, C et D, tracer les quatre segments de fuyante, parallèles entre eux, avec l’angle et le sens choisis. Les extrémités obtenues sont respectivement E, F, G et H.",
+    "Relier E à F, F à G, G à H et H à E. Vérifier les parallélismes, les longueurs prévues et la correspondance des sommets. Terminer en distinguant les traits pleins des pointillés si des arêtes sont cachées."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Construire une représentation d’un cube d’arête 4 cm, à l’échelle 1, avec des fuyantes réduites de moitié. Le côté du carré de devant mesure L = 4 cm. Le calcul de la longueur d’une fuyante donne d = 1/2 × 4 = 2 cm. On trace donc ABCD, carré de côté 4 cm. À partir de ses quatre sommets, on trace dans une même direction quatre segments parallèles de 2 cm, inclinés à 45°. On nomme leurs extrémités E, F, G et H, puis on relie E-F-G-H-E. Les côtés de la face arrière parallèles à ceux de devant mesurent 4 cm sur le dessin ; les quatre segments obliques, eux, mesurent 2 cm. Ils figurent pourtant des arêtes de même longueur réelle que les autres : leur réduction est une convention de représentation."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Sur un dessin, le côté du carré de devant mesure 6 cm et le coefficient de réduction des fuyantes est 1/2. On calcule d = 1/2 × 6 = 3 cm. Chacune des quatre fuyantes doit donc mesurer 3 cm, ni 6 cm ni une longueur choisie séparément. Pour contrôler le dessin, on mesure les quatre segments obliques : ils doivent avoir la même longueur et rester parallèles. Si l’une mesure 2,8 cm, le tracé n’est pas exact et doit être corrigé."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. Un cube a une arête réelle de 8 cm. On réalise le carré de devant à l’échelle 1/2 et on réduit les fuyantes de moitié. Le côté dessiné vaut L = 1/2 × 8 = 4 cm. La longueur d’une fuyante vaut ensuite d = 1/2 × 4 = 2 cm. Les deux calculs ne doivent pas être confondus : l’échelle réduit d’abord l’arête réelle pour obtenir le côté de la face dessinée ; le coefficient de réduction s’applique ensuite à ce côté pour obtenir la longueur des fuyantes. Le carré de devant mesure donc 4 cm de côté et chaque arête fuyante 2 cm."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention — Une erreur fréquente consiste à dessiner les arêtes fuyantes avec la même longueur que les côtés du carré. Le cube possède bien douze arêtes de même longueur dans l’espace, mais la représentation en cavalière réduit conventionnellement les fuyantes. Une autre erreur est de tracer ces segments dans des directions différentes : ils doivent être parallèles et de même longueur. Enfin, mesurer une fuyante sur le dessin ne donne pas directement la longueur réelle de l’arête du cube ; il faut connaître le coefficient de réduction et, si nécessaire, l’échelle."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le cube est représenté à partir d’une face carrée. Les arêtes qui s’éloignent de cette face sont des fuyantes : elles sont parallèles et de même longueur sur le dessin. Avec la convention courante, elles sont inclinées à 45° et mesurent la moitié du côté de la face. Pour construire ou vérifier le dessin, on calcule d’abord les longueurs, puis on contrôle le carré, le parallélisme des fuyantes et le tracé des arêtes cachées."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Avec le coefficient k = 1/2, la longueur de la fuyante vaut d = 1/2 × 8 = 4 cm. La bonne réponse est donc 4 cm.",
+   "question": "Le côté du carré de devant mesure 8 cm. Avec une réduction des fuyantes de moitié, quelle est la longueur d’une fuyante ?",
+   "reponses": [
+    "2 cm",
+    "4 cm",
+    "8 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les arêtes fuyantes sont parallèles entre elles et de même longueur dans la représentation. Elles ne partent pas dans des directions différentes.",
+   "question": "Quelle propriété doivent vérifier les quatre arêtes fuyantes d’un cube représenté en cavalière ?",
+   "reponses": [
+    "Elles sont perpendiculaires deux à deux.",
+    "Elles ont toutes une longueur différente.",
+    "Elles sont parallèles et de même longueur."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On applique d = k × L : d = 1/2 × 5 = 2,5 cm. Les fuyantes doivent donc mesurer 2,5 cm.",
+   "question": "Un côté du carré de devant mesure 5 cm. Le coefficient de réduction est 1/2. Quelle longueur faut-il donner à chaque fuyante ?",
+   "reponses": [
+    "2,5 cm",
+    "5 cm",
+    "10 cm"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "À l’échelle 1/2, le côté dessiné de la face vaut 8 × 1/2 = 4 cm. La fuyante vaut ensuite 4 × 1/2 = 2 cm. Il faut appliquer successivement l’échelle, puis le coefficient de réduction.",
+   "question": "Un cube d’arête 8 cm est dessiné à l’échelle 1/2. Les fuyantes sont réduites de moitié. Quelle est leur longueur sur le dessin ?",
+   "reponses": [
+    "4 cm",
+    "8 cm",
+    "2 cm"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Dans cette représentation, les longueurs des fuyantes sont réduites par convention. Elles ne sont donc pas forcément égales aux côtés du carré de devant sur le dessin, même si les arêtes du cube ont la même longueur réelle.",
+   "question": "Quelle affirmation est correcte pour une représentation en cavalière d’un cube ?",
+   "reponses": [
+    "Toutes les arêtes sont nécessairement dessinées avec la même longueur.",
+    "Les arêtes fuyantes peuvent être plus courtes sur le dessin que les côtés de la face de devant.",
+    "Les arêtes fuyantes doivent converger vers un même point."
+   ]
+  }
+ ]
+}

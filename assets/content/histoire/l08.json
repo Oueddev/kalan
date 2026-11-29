@@ -1,0 +1,176 @@
+{
+ "id": "histoire-6e-08",
+ "matiere": "Histoire",
+ "partie": "Les civilisations anciennes",
+ "chapitre": "Les civilisations anciennes",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le christianisme",
+ "duree_min": 50,
+ "objectifs": [
+  "Définir le christianisme et présenter ses croyances principales.",
+  "Situer les débuts du christianisme et distinguer les repères de 313 et de 380.",
+  "Reconnaître des exemples de christianisme ancien en Afrique et les distinguer de son implantation au Burkina Faso.",
+  "Lire une date et identifier ce qu’une source historique permet de connaître."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le christianisme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Les civilisations anciennes"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le christianisme est une religion monothéiste : ses fidèles croient en un Dieu unique. Il est né au Ier siècle de notre ère dans la province romaine de Judée, à l’est de la mer Méditerranée. Il se fonde sur l’enseignement de Jésus, appelé Jésus-Christ par les chrétiens. Le mot « Christ » signifie « oint » et correspond au titre de Messie. Selon la foi chrétienne, Jésus est le Fils de Dieu, il a été crucifié puis est ressuscité. Les chrétiens suivent la Bible, composée de l’Ancien Testament et du Nouveau Testament. Ce dernier rassemble notamment les Évangiles, qui racontent la vie et les paroles de Jésus. Comme toute religion, le christianisme est aussi vécu de différentes façons selon les communautés et les époques."
+  },
+  {
+   "type": "titre",
+   "texte": "Repères chronologiques"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Date",
+    "Événement"
+   ],
+   "lignes": [
+    [
+     "Vers 30-33 ap. J.-C.",
+     "Jésus est exécuté à Jérusalem sous l’autorité romaine. Les dates exactes sont discutées par les historiens."
+    ],
+    [
+     "Ier siècle ap. J.-C.",
+     "Les disciples diffusent le message de Jésus et les premiers textes chrétiens sont rédigés."
+    ],
+    [
+     "313",
+     "L’accord de Milan reconnaît aux chrétiens la liberté de pratiquer leur religion dans l’Empire romain."
+    ],
+    [
+     "Vers 330-360",
+     "Le christianisme se développe dans le royaume africain d’Aksoum, sous le roi Ezana."
+    ],
+    [
+     "380",
+     "Un édit fait du christianisme nicéen la religion officielle de l’Empire romain."
+    ],
+    [
+     "VIe siècle",
+     "Le christianisme s’établit dans plusieurs royaumes de Nubie, au sud de l’Égypte."
+    ],
+    [
+     "Début du XXe siècle",
+     "Des missionnaires ouvrent des postes et des écoles dans le territoire correspondant aujourd’hui au Burkina Faso."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "1. La naissance d’une nouvelle religion. Jésus vit dans une région dominée par Rome, où se rencontrent des peuples, des langues et des croyances diverses. Il est juif et s’adresse d’abord à ses contemporains. Il prêche notamment l’amour de Dieu et du prochain, le pardon, la justice et l’attention aux pauvres. Après sa mort, ses disciples affirment qu’il est ressuscité. Ils annoncent alors que Jésus est le Messie et que son message s’adresse à tous les peuples. Les premières communautés chrétiennes apparaissent en Judée, puis dans d’autres villes de l’Empire romain. Les historiens étudient les Évangiles, les lettres des premiers chrétiens, mais aussi les inscriptions et les témoignages d’auteurs non chrétiens. Ces sources n’ont pas toutes le même but : un texte religieux exprime une foi, tandis qu’un document administratif renseigne surtout sur le pouvoir et ses décisions."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "2. La diffusion et les transformations. Les disciples voyagent pour transmettre leur foi. Les routes de l’Empire romain et l’usage du grec dans une grande partie de la Méditerranée orientale facilitent les échanges. Des communautés se forment notamment à Antioche, à Alexandrie et à Rome. Au début, les autorités romaines se méfient parfois des chrétiens, qui refusent certains rites liés aux dieux de Rome et au culte de l’empereur. Il y a des périodes de persécution, mais elles ne sont ni constantes ni identiques partout. En 313, l’accord de Milan autorise la pratique du christianisme : il ne transforme pas immédiatement tous les habitants en chrétiens. En 380, le pouvoir impérial favorise officiellement une forme du christianisme. Des évêques dirigent les communautés, des églises sont construites et la religion acquiert une place importante dans la vie politique et sociale. Les anciennes pratiques religieuses ne disparaissent toutefois pas d’un jour à l’autre."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples africains"
+  },
+  {
+   "type": "exemple",
+   "texte": "L’Afrique participe très tôt à l’histoire du christianisme. En Égypte, Alexandrie devient un grand centre d’enseignement chrétien. Dans l’Afrique du Nord antique, des communautés existent à Carthage et dans d’autres villes. Augustin, évêque d’Hippone au IVe siècle, est l’un des auteurs chrétiens les plus connus de cette région ; Hippone se trouve dans l’actuelle Algérie. Plus au sud, le royaume d’Aksoum, dans la région de l’actuelle Éthiopie et de l’Érythrée, adopte le christianisme au IVe siècle. La Nubie, le long du Nil, connaît elle aussi des royaumes chrétiens à partir du VIe siècle. Ces exemples montrent que le christianisme est présent en Afrique dès l’Antiquité. Il ne faut donc pas dire qu’il est arrivé sur le continent uniquement avec les colonisateurs européens."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple burkinabè"
+  },
+  {
+   "type": "exemple",
+   "texte": "Il faut distinguer l’histoire ancienne du christianisme en Afrique de celle du territoire qui est aujourd’hui le Burkina Faso. Les sources ne montrent pas de grands royaumes chrétiens anciens dans cet espace. Le christianisme s’y implante beaucoup plus tard, surtout à partir de la fin du XIXe siècle et du début du XXe siècle. Des missionnaires, notamment catholiques, fondent des postes et des écoles ; des communautés chrétiennes se développent aussi grâce à l’engagement de populations locales. Cette histoire se déroule à l’époque coloniale, mais elle ne signifie pas que toute la population adopte la même religion. Aujourd’hui, des chrétiens vivent au Burkina Faso aux côtés de musulmans et de personnes attachées aux religions traditionnelles. L’étude de ces évolutions aide à comprendre la diversité religieuse et culturelle du pays."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une date et une source"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Pour lire une date, repère d’abord si elle est avant ou après Jésus-Christ. Les dates de notre ère se comptent à partir du Ier siècle. Pour trouver le siècle, ajoute mentalement un rang : les années 301 à 400 appartiennent au IVe siècle. Ainsi, 313 ap. J.-C. se situe au IVe siècle.",
+    "Pour placer plusieurs dates, range-les dans l’ordre et demande-toi ce qui change entre elles. En 313, la pratique chrétienne est autorisée dans l’Empire romain ; en 380, une forme du christianisme devient religion officielle. Ce ne sont pas deux événements identiques.",
+    "Pour étudier une source, identifie sa nature (texte, inscription, objet, bâtiment), son auteur si on le connaît, sa date et son contexte. Lis ensuite ce qu’elle apprend et ses limites.",
+    "Exemple : l’accord de Milan est une source juridique. Il renseigne sur une décision des empereurs en faveur de la liberté de culte. À lui seul, il ne prouve pas que tous les habitants de l’Empire sont devenus chrétiens en 313."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente : croire que 313 est la date où le christianisme devient la religion officielle de l’Empire romain. En 313, il est autorisé ; c’est en 380 qu’il devient officiellement privilégié par le pouvoir impérial. Autre erreur : confondre l’ancienneté du christianisme en Afrique avec son implantation plus tardive au Burkina Faso."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — Le christianisme naît au Ier siècle en Judée autour de la vie et de l’enseignement de Jésus. Il se diffuse dans l’Empire romain, puis dans différentes régions d’Afrique dès l’Antiquité. L’accord de 313 autorise sa pratique dans l’Empire ; en 380, une forme du christianisme devient religion officielle. Au Burkina Faso actuel, son implantation est beaucoup plus tardive, principalement à partir de la fin du XIXe siècle et du début du XXe siècle."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "313 appartient au IVe siècle : les années 301 à 400 forment le IVe siècle. Il ne faut pas confondre le nombre des centaines avec le numéro du siècle.",
+   "question": "À quel siècle appartient l’année 313 ap. J.-C. ?",
+   "reponses": [
+    "Au IIIe siècle",
+    "Au IVe siècle",
+    "Au Ve siècle"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’accord de Milan reconnaît la liberté de pratiquer le christianisme dans l’Empire romain. Il ne fait pas du christianisme la religion officielle : cette étape est associée à l’année 380.",
+   "question": "Que se passe-t-il en 313 dans l’Empire romain ?",
+   "reponses": [
+    "La pratique du christianisme est autorisée.",
+    "Jésus naît à Rome.",
+    "Le christianisme est introduit pour la première fois en Afrique."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Aksoum est un royaume africain situé dans la région de l’actuelle Éthiopie et de l’Érythrée. Il adopte le christianisme au IVe siècle.",
+   "question": "Quel royaume africain adopte le christianisme au IVe siècle ?",
+   "reponses": [
+    "Le royaume de Nubie",
+    "Le royaume de Carthage",
+    "Le royaume d’Aksoum"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une source juridique comme l’accord de Milan renseigne sur une décision des autorités. Elle ne permet pas, à elle seule, de connaître les croyances de tous les habitants.",
+   "question": "Que peut apprendre l’historien en étudiant l’accord de Milan ?",
+   "reponses": [
+    "Que tous les habitants de l’Empire sont devenus chrétiens en 313.",
+    "Que les empereurs ont reconnu une liberté de culte aux chrétiens.",
+    "Que les chrétiens ont fondé le royaume d’Aksoum."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le christianisme est présent dans plusieurs régions africaines dès l’Antiquité, mais son implantation au Burkina Faso actuel est bien plus tardive, surtout à partir de la fin du XIXe siècle et du début du XXe siècle.",
+   "question": "Quelle affirmation sur l’histoire du christianisme au Burkina Faso est correcte ?",
+   "reponses": [
+    "Son implantation y est surtout tardive, principalement à partir de la fin du XIXe et du début du XXe siècle.",
+    "Il était la religion de tous les anciens royaumes du territoire.",
+    "Il est arrivé en Afrique seulement au XXe siècle."
+   ]
+  }
+ ]
+}

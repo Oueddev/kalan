@@ -1,0 +1,179 @@
+{
+ "id": "geographie-6e-06",
+ "matiere": "Géographie",
+ "partie": "Le milieu naturel du Burkina Faso",
+ "chapitre": "Le milieu naturel du Burkina Faso",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les cours d'eau du Burkina Faso",
+ "duree_min": 55,
+ "objectifs": [
+  "Définir un cours d’eau, un affluent et un bassin versant.",
+  "Identifier les trois grands bassins versants du Burkina Faso et quelques cours d’eau importants.",
+  "Relier le régime des cours d’eau aux pluies et aux saisons.",
+  "Lire une carte hydrographique et interpréter un climatogramme simple."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les cours d'eau du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Le milieu naturel du Burkina Faso"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Définir un cours d’eau et distinguer les principales parties de son bassin versant.",
+    "Localiser les grands bassins et les cours d’eau importants du Burkina Faso.",
+    "Expliquer les liens entre les pluies, l’écoulement des eaux et les activités humaines.",
+    "Lire une carte hydrographique et interpréter un climatogramme simple."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un cours d’eau est un écoulement naturel d’eau qui suit un chemin appelé lit. Un cours d’eau important est souvent appelé rivière ou fleuve. La rivière reçoit parfois l’eau de cours d’eau plus petits, ses affluents. Elle coule depuis une source ou une zone de naissance vers un endroit où elle rejoint un autre cours d’eau, un lac ou la mer. Le bassin versant d’un cours d’eau est l’ensemble du territoire dont les eaux s’écoulent vers lui et ses affluents. Une ligne de partage des eaux, souvent située sur un relief, sépare deux bassins versants."
+  },
+  {
+   "type": "titre",
+   "texte": "Développement organisé"
+  },
+  {
+   "type": "titre",
+   "texte": "1. Des cours d’eau soumis au climat et au relief"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso est un pays enclavé d’Afrique de l’Ouest. Son climat est tropical, avec une saison des pluies et une saison sèche. Les pluies sont inégalement réparties : elles sont généralement plus abondantes et la saison humide plus longue dans le sud-ouest que dans le nord, qui appartient à la zone sahélienne. Dans une grande partie du pays, les pluies tombent surtout entre mai ou juin et septembre ou octobre. Elles alimentent les rivières, les mares et les retenues d’eau. Pendant la longue saison sèche, de nombreux petits cours d’eau cessent de couler ou ne gardent que des mares isolées."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le relief du pays est constitué surtout de plateaux peu élevés et de plaines. L’eau s’écoule des terrains plus hauts vers les terrains plus bas. La direction de l’écoulement dépend donc du relief, mais aussi de la position des lignes de partage des eaux. À cause des pluies variables, beaucoup de rivières ont un débit irrégulier : leur débit, c’est-à-dire la quantité d’eau qui passe en un lieu pendant un temps donné, augmente pendant la saison des pluies et diminue ensuite. Quelques cours d’eau du sud-ouest, notamment le Mouhoun et la Comoé, conservent généralement de l’eau plus longtemps que les rivières du nord. Il ne faut cependant pas confondre un lit qui reste visible avec un écoulement permanent."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les grands bassins et les principaux cours d’eau"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les eaux du Burkina Faso se répartissent entre trois grands bassins versants internationaux. Le bassin de la Volta occupe environ 63 % du territoire, celui du Niger près de 30 %, et celui de la Comoé environ 7 %. Ces proportions sont des ordres de grandeur. Elles indiquent vers quel grand réseau les eaux s’écoulent, et non la quantité d’eau présente toute l’année."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le bassin de la Volta rassemble notamment les réseaux du Mouhoun et du Nakanbé. Le Mouhoun, appelé Volta Noire dans son cours inférieur, draine une partie importante de l’ouest et du sud-ouest. Le Nakanbé, souvent nommé Volta Blanche dans son cours inférieur, traverse le centre du pays et s’écoule vers le Ghana. La Pendjari et d’autres cours d’eau du sud-est appartiennent également à ce grand bassin. Au Ghana, les eaux de ces rivières rejoignent le réseau de la Volta avant de poursuivre leur chemin vers le golfe de Guinée."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le bassin du Niger concerne surtout le nord et l’est du pays. Des cours d’eau comme le Gorouol, la Sirba et la Tapoa y conduisent les eaux vers le fleuve Niger, situé hors du Burkina Faso. Plusieurs de leurs tronçons sont saisonniers. Au sud-ouest, la Comoé et son affluent la Léraba forment le principal réseau du bassin de la Comoé. La rivière Comoé traverse le secteur de Banfora avant de poursuivre son cours vers la Côte d’Ivoire. Ainsi, les eaux du Burkina Faso ne s’écoulent pas toutes dans la même direction : elles rejoignent différents réseaux au-delà des frontières nationales."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Des eaux utiles, mais à gérer"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les cours d’eau et les retenues permettent des usages importants : abreuvement des animaux, pêche, irrigation des champs, activités domestiques et, dans certains aménagements, production d’électricité. Les barrages et les petites retenues stockent une partie de l’eau de la saison des pluies pour l’utiliser plus tard. Ils ne font pas disparaître les variations saisonnières et ne remplacent pas une gestion prudente. L’eau doit aussi être protégée contre les déchets, les pollutions et l’envasement, qui réduit la capacité des retenues. Les sécheresses et les pluies parfois violentes rendent la disponibilité de l’eau variable d’une année à l’autre."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une carte hydrographique et un climatogramme"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une carte hydrographique, commence par observer son titre : il précise le territoire représenté. Repère ensuite l’orientation, l’échelle et la légende. La légende explique les symboles : un trait bleu épais représente souvent un cours d’eau principal, un trait plus fin un affluent, tandis qu’un symbole particulier peut signaler un barrage ou une retenue. Vérifie toujours la légende de la carte utilisée, car les conventions peuvent varier. Repère les limites du Burkina Faso et les noms des régions ou des villes qui t’aident à te situer. Suis ensuite le cours d’eau de son amont, près de sa source, vers son aval, en direction de son embouchure ou de sa confluence. Les flèches, si elles existent, indiquent le sens de l’écoulement. Une carte est une représentation à échelle réduite : les distances mesurées dessus ne sont pas les distances réelles."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour interpréter un climatogramme, lis d’abord le nom du lieu et la période étudiée. L’axe horizontal présente les mois. Les barres représentent généralement les précipitations mensuelles, en millimètres ; la courbe représente souvent la température moyenne, en degrés Celsius. Vérifie les unités et les échelles des axes, qui peuvent être différentes. Repère les mois les plus pluvieux et les mois les plus secs, puis décris l’évolution au cours de l’année. Au Burkina Faso, un climatogramme montre habituellement une période humide et une période sèche. On peut en déduire que les cours d’eau sont davantage alimentés pendant les pluies. Toutefois, la réponse d’une rivière n’est pas toujours immédiate : une partie de l’eau s’infiltre ou reste stockée dans le sol et les retenues."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple localisé 1 : le Nakanbé et le barrage de Bagré"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans le Centre-Est, le barrage de Bagré est aménagé sur le Nakanbé, près de Bagré. La retenue recueille une partie des eaux de cette rivière et sert notamment à l’irrigation, à la pêche et à la production d’électricité. Cet exemple montre l’intérêt de stocker l’eau de la saison des pluies pour différents usages. Pour le situer sur une carte, repère le Centre-Est, puis le cours du Nakanbé et le symbole du barrage. La retenue reste liée au rythme des pluies et doit être gérée en tenant compte des besoins des populations et des activités en aval."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple localisé 2 : la Comoé près de Banfora"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans le sud-ouest, la rivière Comoé traverse le secteur de Banfora, dans la région des Cascades. Les cascades de Karfiguéla se trouvent sur cette rivière, à proximité de la ville. La Comoé et la Léraba drainent une partie de cette région plus arrosée que le nord du pays, et leurs eaux se dirigent ensuite vers la Côte d’Ivoire. Cet exemple permet de relier une rivière à des lieux précis, au relief et aux pluies, mais aussi à des activités comme l’agriculture et le tourisme."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Ne dis pas que toutes les rivières du Burkina Faso coulent toute l’année, ni que toutes se dirigent vers le même fleuve. Beaucoup ont un écoulement saisonnier, et le pays appartient à trois grands bassins. Pour déterminer la direction d’un cours d’eau, ne te fie pas seulement à sa position sur la page : utilise les flèches de la carte, le relief ou les indications de la légende."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "Le Burkina Faso possède trois grands bassins versants internationaux : Volta (environ 63 % du territoire), Niger (près de 30 %) et Comoé (environ 7 %). Le Mouhoun et le Nakanbé appartiennent au bassin de la Volta ; la Comoé et la Léraba forment le réseau du sud-ouest. Les pluies, plus abondantes dans le sud-ouest que dans le nord, alimentent les cours d’eau de façon inégale. Beaucoup de rivières ont un débit saisonnier. Une carte hydrographique aide à localiser les cours d’eau et à suivre leur sens d’écoulement ; un climatogramme aide à comparer les pluies et les températures au fil des mois."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Un cours d’eau est un écoulement naturel qui suit un lit. Un canal est aménagé par les humains et une retenue est un espace où l’eau est stockée.",
+   "question": "Qu’est-ce qu’un cours d’eau ?",
+   "reponses": [
+    "Un réservoir construit pour stocker l’eau.",
+    "Un écoulement naturel qui suit un lit.",
+    "Une ligne qui sépare deux pays."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le bassin de la Volta couvre environ 63 % du territoire burkinabè. Les bassins du Niger et de la Comoé couvrent respectivement près de 30 % et environ 7 %.",
+   "question": "Quel grand bassin versant occupe la plus grande partie du Burkina Faso ?",
+   "reponses": [
+    "Le bassin de la Comoé.",
+    "Le bassin du Niger.",
+    "Le bassin de la Volta."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le barrage de Bagré est aménagé sur le Nakanbé, dans le Centre-Est. La retenue sert notamment à l’irrigation, à la pêche et à la production d’électricité.",
+   "question": "Sur quel cours d’eau se trouve le barrage de Bagré ?",
+   "reponses": [
+    "Le Nakanbé.",
+    "La Comoé.",
+    "Le Gorouol."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Sur un climatogramme, les barres indiquent généralement les précipitations mensuelles et la courbe les températures moyennes. Il faut vérifier les unités et la légende.",
+   "question": "Sur un climatogramme, que représentent généralement les barres ?",
+   "reponses": [
+    "La direction du vent chaque mois.",
+    "Les précipitations mensuelles.",
+    "La longueur des rivières."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Non : de nombreux cours d’eau du Burkina Faso ont un écoulement saisonnier. Leur débit augmente avec les pluies, puis diminue pendant la saison sèche. Le Mouhoun et la Comoé gardent généralement de l’eau plus longtemps que beaucoup de cours d’eau du nord.",
+   "question": "Quelle affirmation sur les cours d’eau du Burkina Faso est juste ?",
+   "reponses": [
+    "Toutes les rivières coulent toute l’année.",
+    "Toutes les rivières se dirigent vers le Niger.",
+    "Beaucoup de rivières ont un débit saisonnier."
+   ]
+  }
+ ]
+}

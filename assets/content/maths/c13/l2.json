@@ -1,0 +1,169 @@
+{
+ "id": "maths-6e-c13-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Relations et fonctions",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Représentations d'une fonction",
+ "duree_min": 45,
+ "objectifs": [
+  "Reconnaître une fonction et son ensemble de définition.",
+  "Calculer l’image d’un nombre à partir d’une formule.",
+  "Lire et compléter un tableau de valeurs.",
+  "Associer des couples de coordonnées au graphique d’une fonction."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Représentations d'une fonction"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Relations et fonctions. Une fonction peut être décrite par une phrase, une formule, un tableau de valeurs ou un graphique. Ces représentations montrent comment les nombres d’un ensemble de départ sont associés à leurs images. Il faut savoir passer d’une représentation à une autre et lire correctement les informations données."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Définition. Une fonction f définie sur un ensemble D associe à chaque nombre x de D un unique nombre, appelé image de x par f et noté f(x). Le nombre x est alors un antécédent de f(x). L’ensemble D est l’ensemble de définition : il précise les nombres auxquels la règle de la fonction s’applique. On peut écrire f : x ↦ f(x)."
+  },
+  {
+   "type": "liste",
+   "texte": "Propriétés à connaître",
+   "items": [
+    "À chaque élément de D correspond une seule image. Si une valeur de départ reçoit deux images différentes, la relation ne définit pas une fonction.",
+    "Deux nombres de départ différents peuvent avoir la même image. Une image peut donc posséder plusieurs antécédents.",
+    "Un nombre qui n’appartient pas à D n’a pas d’image par cette fonction, sauf si la fonction est définie ailleurs.",
+    "Pour une fonction donnée par un tableau, chaque colonne associe un nombre de départ à son image. Pour son graphique, chaque point a pour coordonnées (x ; f(x))."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les principales représentations. Une phrase décrit la règle avec des mots : par exemple, associer à un nombre son double augmenté de 1. Une formule donne le calcul à effectuer : f(x) = 2x + 1. Un tableau présente plusieurs nombres et leurs images. Un graphique représente les couples (x ; f(x)) dans un repère : x se lit sur l’axe horizontal et f(x) sur l’axe vertical. Une représentation ne donne pas toujours toutes les valeurs de la fonction : un tableau de quelques valeurs, par exemple, ne permet pas de connaître automatiquement les autres."
+  },
+  {
+   "type": "liste",
+   "texte": "Méthode",
+   "items": [
+    "Étape 1. Repérer la fonction étudiée, sa règle et son ensemble de définition. Vérifier que le nombre demandé appartient à cet ensemble.",
+    "Étape 2. Pour calculer une image f(a), remplacer x par a dans la formule, puis effectuer les calculs en respectant les priorités opératoires.",
+    "Étape 3. Inscrire chaque valeur de départ sur la première ligne du tableau et l’image correspondante juste en dessous. Vérifier que les colonnes restent associées.",
+    "Étape 4. Pour construire le graphique, placer dans le repère chaque point de coordonnées (x ; f(x)). Choisir une échelle adaptée et respecter l’ordre des coordonnées.",
+    "Étape 5. Pour chercher un antécédent d’un nombre b, chercher le ou les nombres x tels que f(x) = b. Dans un tableau, repérer b sur la ligne des images et lire la valeur correspondante au-dessus."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1. Soit g définie sur D = {0 ; 1 ; 2 ; 3} par g(x) = 2x + 1. Calculons les images. g(0) = 2 × 0 + 1 = 1 ; g(1) = 2 × 1 + 1 = 3 ; g(2) = 2 × 2 + 1 = 5 ; g(3) = 2 × 3 + 1 = 7. Le tableau rassemble ces résultats. Pour représenter g par des points, on place (0 ; 1), (1 ; 3), (2 ; 5) et (3 ; 7). Ici, le domaine est limité aux quatre nombres indiqués : le graphique de cette fonction est donc constitué de ces quatre points."
+  },
+  {
+   "type": "tableau",
+   "texte": "Tableau de valeurs de g",
+   "entetes": [
+    "x",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "lignes": [
+    [
+     "g(x)",
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2. Une fonction h est donnée sur D = {−2 ; −1 ; 0 ; 1 ; 2} par le tableau ci-dessous. On lit h(−1) = 1 : l’image de −1 est 1. Pour chercher les antécédents de 1, on repère 1 dans la ligne des images : il apparaît sous −1 et sous 1. Les antécédents de 1 sont donc −1 et 1. En revanche, 3 n’apparaît pas dans la ligne des images ; il n’a aucun antécédent dans D. Les points du graphique sont (−2 ; 4), (−1 ; 1), (0 ; 0), (1 ; 1) et (2 ; 4)."
+  },
+  {
+   "type": "tableau",
+   "texte": "Tableau de valeurs de h",
+   "entetes": [
+    "x",
+    "−2",
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "lignes": [
+    [
+     "h(x)",
+     "4",
+     "1",
+     "0",
+     "1",
+     "4"
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3. La fonction k est définie sur D = {0 ; 1 ; 2 ; 3 ; 4} par k(x) = 3x + 2. Cherchons l’image de 3 et les antécédents de 14. Pour l’image, k(3) = 3 × 3 + 2 = 9 + 2 = 11. Pour l’antécédent de 14, on cherche x dans D tel que 3x + 2 = 14. On soustrait 2 aux deux membres : 3x = 12, donc x = 4. Vérification : k(4) = 3 × 4 + 2 = 12 + 2 = 14. Ainsi, 11 est l’image de 3 et 4 est un antécédent de 14."
+  },
+  {
+   "type": "attention",
+   "texte": "Attention, erreur fréquente. Dans un couple de coordonnées (x ; f(x)), la première valeur est le nombre de départ et la seconde est son image. Les inverser donne un autre point. De plus, chercher l’image de 4 signifie calculer f(4), tandis que chercher un antécédent de 4 signifie trouver x tel que f(x) = 4. Ces deux questions ne sont pas équivalentes."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir. Une fonction associe une image unique à chaque nombre de son ensemble de définition. La notation f(a) désigne l’image de a. Dans un tableau, on lit une image sous le nombre de départ ; dans un graphique, on lit l’ordonnée du point d’abscisse donnée. Pour trouver un antécédent, on recherche le nombre de départ qui donne l’image demandée. Plusieurs antécédents sont possibles."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On remplace x par 2 : f(2) = 3 × 2 + 1 = 7. L’image de 2 est donc 7.",
+   "question": "La fonction f est définie par f(x) = 3x + 1. Quelle est l’image de 2 ?",
+   "reponses": [
+    "5",
+    "7",
+    "6"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Dans un couple (x ; f(x)), la première coordonnée est le nombre de départ. Pour x = 1, l’image vaut 4 : le point est (1 ; 4).",
+   "question": "Un tableau indique f(1) = 4. Quel point appartient au graphique de f ?",
+   "reponses": [
+    "(1 ; 4)",
+    "(4 ; 1)",
+    "(1 ; 1)"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La valeur 2 apparaît sous −1 et sous 2 dans la ligne des images. Les deux antécédents de 2 sont donc −1 et 2.",
+   "question": "Voici un tableau : x vaut −1, 0, 2 et f(x) vaut 2, 0, 2. Quels sont les antécédents de 2 ?",
+   "reponses": [
+    "2 seulement",
+    "0 et 2",
+    "−1 et 2"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "On calcule f(0) = 2 × 0 − 3 = −3. Il faut remplacer x par 0, et non chercher un nombre qui donne 0.",
+   "question": "La fonction f est définie par f(x) = 2x − 3. Quelle est l’image de 0 ?",
+   "reponses": [
+    "3",
+    "−3",
+    "−1"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On cherche x tel que 2x + 1 = 9. Alors 2x = 8 et x = 4. Vérification : 2 × 4 + 1 = 9.",
+   "question": "La fonction g est définie par g(x) = 2x + 1. Quel nombre a pour image 9 ?",
+   "reponses": [
+    "4",
+    "5",
+    "8"
+   ]
+  }
+ ]
+}

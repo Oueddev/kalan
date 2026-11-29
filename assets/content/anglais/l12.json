@@ -1,0 +1,165 @@
+{
+ "id": "anglais-6e-12",
+ "matiere": "Anglais",
+ "partie": "Grammar",
+ "chapitre": "Grammar",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Present progressive (affirmative)",
+ "duree_min": 8,
+ "objectifs": [
+  "Reconnaître une action en cours exprimée au present progressive.",
+  "Choisir correctement am, is ou are selon le sujet.",
+  "Former le participe en -ing en respectant les principales règles d’orthographe.",
+  "Construire et comprendre des phrases affirmatives simples au present progressive."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Present progressive (affirmative)"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Grammar\nDans cette leçon, tu vas apprendre à construire des phrases affirmatives au present progressive. Cette forme sert surtout à dire qu’une action est en train de se passer au moment où l’on parle. Tu apprendras à choisir la bonne forme de be, à ajouter -ing au verbe et à vérifier ta phrase. Les situations proposées sont proches de la vie quotidienne des élèves au Burkina Faso."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle claire\nPour former une phrase affirmative au present progressive, on utilise le sujet, puis la forme appropriée du verbe be au présent, puis le verbe principal terminé par -ing. Le verbe be est indispensable : il change selon le sujet. Le verbe principal, lui, reste sous sa forme en -ing. La structure est la même pour une action qui se déroule maintenant ou pour une situation temporaire autour du moment présent.\n\nEn français, on traduit souvent cette forme par être en train de. Toutefois, la traduction naturelle peut être simplement un présent français. Par exemple, I am eating peut se traduire par Je suis en train de manger ou Je mange. Le contexte nous aide à comprendre que l’action est en cours."
+  },
+  {
+   "type": "formule",
+   "texte": "Sujet + am / is / are + verbe en -ing"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Sujet",
+    "Forme de be",
+    "Verbe en -ing",
+    "Phrase affirmative"
+   ],
+   "lignes": [
+    [
+     "I",
+     "am",
+     "working",
+     "I am working."
+    ],
+    [
+     "You",
+     "are",
+     "reading",
+     "You are reading."
+    ],
+    [
+     "He / She / It",
+     "is",
+     "playing",
+     "She is playing."
+    ],
+    [
+     "We",
+     "are",
+     "studying",
+     "We are studying."
+    ],
+    [
+     "They",
+     "are",
+     "singing",
+     "They are singing."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour choisir be, retiens bien les correspondances : I va avec am ; he, she et it vont avec is ; you, we et they vont avec are. You peut désigner une personne ou plusieurs personnes, mais il se construit toujours avec are. Dans une phrase affirmative, on peut aussi rencontrer des formes contractées à l’oral ou dans les dialogues : I’m, she’s, we’re. Pour apprendre la règle, commence par maîtriser les formes complètes."
+  },
+  {
+   "type": "liste",
+   "texte": "La terminaison du verbe",
+   "items": [
+    "Pour la plupart des verbes, ajoute simplement -ing : read devient reading ; play devient playing.",
+    "Si le verbe se termine par un e muet, enlève le e avant d’ajouter -ing : make devient making ; write devient writing.",
+    "Pour certains verbes courts terminés par consonne-voyelle-consonne, double la consonne finale : run devient running ; sit devient sitting.",
+    "Pour un verbe terminé par ie, remplace ie par y avant -ing : lie devient lying."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour construire une phrase\n1. Repère la personne ou les personnes qui font l’action : c’est le sujet.\n2. Choisis la forme de be qui correspond à ce sujet : am, is ou are.\n3. Prends le verbe qui exprime l’action et ajoute -ing en respectant son orthographe.\n4. Relis ta phrase : après le sujet, il doit y avoir be, puis le verbe en -ing. Vérifie aussi que be s’accorde avec le sujet.\n\nExemple de démarche : avec the boys et play, the boys correspond à they, donc on choisit are ; play devient playing. On obtient The boys are playing. Pour parler d’une action habituelle, comme Je joue au football tous les jours, on utilise généralement le present simple et non le present progressive. Le mot now peut aider à reconnaître une action en cours, mais il n’est pas obligatoire."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 : The pupils are playing football in the schoolyard. — Les élèves sont en train de jouer au football dans la cour de l’école.\nCommentaire : The pupils désigne plusieurs élèves ; on peut le remplacer par they. Il faut donc employer are. Le verbe play prend -ing et devient playing. La phrase décrit une activité en cours dans la cour de l’école."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 : The teacher is writing on the board. — Le professeur est en train d’écrire au tableau.\nCommentaire : The teacher est une seule personne. On utilise donc is. Le verbe write se termine par un e muet : on enlève ce e, puis on ajoute -ing. On écrit writing et non writeing."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 : I am helping my sister with her homework. — Je suis en train d’aider ma sœur à faire ses devoirs.\nCommentaire : Avec I, on utilise toujours am. Le verbe help suit la règle générale et devient helping. L’action se passe au moment dont on parle ; en français, la traduction peut aussi être J’aide ma sœur à faire ses devoirs."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone\nOn oublie parfois le verbe be parce qu’en français on peut dire simplement Je joue. Il ne faut pas traduire mot à mot en écrivant I playing. Cette phrase est incorrecte : le verbe en -ing ne peut pas être seul dans le present progressive. Il faut écrire I am playing. Une autre erreur consiste à garder le verbe principal sans -ing, par exemple She is cook. Il faut écrire She is cooking. Enfin, ne choisis pas be au hasard : He are working est incorrect, car he va avec is. Écris donc He is working."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir\nLe present progressive affirmatif exprime principalement une action en cours. Sa construction est sujet + am, is ou are + verbe en -ing. I s’emploie avec am ; he, she et it avec is ; you, we et they avec are. N’oublie ni be ni la terminaison -ing. Pense enfin à vérifier l’orthographe du verbe : playing, writing, running ou lying."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est are playing. The children signifie les enfants ; c’est un sujet pluriel, que l’on peut remplacer par they. On choisit donc are, puis on ajoute -ing à play. La phrase signifie Les enfants sont en train de jouer dans la cour.",
+   "question": "Choisis la phrase correcte : The children ___ in the yard.",
+   "reponses": [
+    "is playing",
+    "are playing",
+    "am playing"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est am reading. Avec le sujet I, on utilise am. Le verbe read prend simplement -ing. La phrase signifie Je suis en train de lire un livre.",
+   "question": "Complète : I ___ a book now.",
+   "reponses": [
+    "am reading",
+    "is reading",
+    "are reading"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est is writing. She est un sujet singulier à la troisième personne : il faut donc is. Le e muet de write disparaît avant l’ajout de -ing : writing. La phrase signifie Elle est en train d’écrire une lettre.",
+   "question": "Choisis la bonne forme : She ___ a letter.",
+   "reponses": [
+    "are writing",
+    "am writing",
+    "is writing"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est running. Avec les verbes courts comme run, on double la consonne finale avant d’ajouter -ing. We correspond à are. La phrase complète We are running signifie Nous sommes en train de courir.",
+   "question": "Quelle phrase est correcte ?",
+   "reponses": [
+    "We is runing.",
+    "We are running.",
+    "We am running."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est is cooking. My mother est une seule personne et peut être remplacé par she ; on choisit donc is. Le verbe cook prend -ing sans changement particulier. La phrase signifie Ma mère est en train de cuisiner.",
+   "question": "Complète : My mother ___ dinner.",
+   "reponses": [
+    "is cooking",
+    "are cooking",
+    "am cooking"
+   ]
+  }
+ ]
+}

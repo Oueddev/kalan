@@ -1,0 +1,215 @@
+{
+ "id": "histoire-6e-06",
+ "matiere": "Histoire",
+ "partie": "Les civilisations anciennes",
+ "chapitre": "Les civilisations anciennes",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "L'Égypte antique : présentation et évolution historique",
+ "duree_min": 50,
+ "objectifs": [
+  "Situer l’Égypte antique en Afrique et expliquer l’importance du Nil.",
+  "Identifier les grandes périodes et quelques repères de l’histoire égyptienne.",
+  "Décrire l’organisation du royaume et des aspects de la société égyptienne.",
+  "Lire une date et dégager des informations ainsi que des limites d’une source historique."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Partie : Les civilisations anciennes"
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’Égypte antique est une civilisation qui s’est développée pendant plusieurs millénaires dans le nord-est de l’Afrique, autour du fleuve Nil. Une civilisation est une société organisée qui possède notamment des activités économiques, des formes de pouvoir, des croyances, des techniques et des moyens de transmettre ses connaissances. L’Égypte antique n’a pas été un royaume immuable : elle a connu des périodes de puissance, des crises, des changements de dynasties et des conquêtes. Son histoire est connue grâce à des sources écrites, comme les inscriptions et les papyrus, mais aussi grâce aux vestiges archéologiques : temples, tombes, objets, outils et bâtiments."
+  },
+  {
+   "type": "titre",
+   "texte": "Repères chronologiques"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Date approximative",
+    "Repère historique"
+   ],
+   "lignes": [
+    [
+     "Vers 3100 av. J.-C.",
+     "Unification de la Haute et de la Basse-Égypte."
+    ],
+    [
+     "Vers 2700-2200 av. J.-C.",
+     "Ancien Empire ; grands monuments funéraires, dont les pyramides."
+    ],
+    [
+     "Vers 2050-1650 av. J.-C.",
+     "Moyen Empire ; réorganisation et développement du royaume."
+    ],
+    [
+     "Vers 1550-1070 av. J.-C.",
+     "Nouvel Empire ; période de puissance et d’expansion."
+    ],
+    [
+     "525 av. J.-C.",
+     "Conquête de l’Égypte par les Perses."
+    ],
+    [
+     "332 av. J.-C.",
+     "Alexandre le Grand conquiert l’Égypte."
+    ],
+    [
+     "30 av. J.-C.",
+     "L’Égypte devient une province de l’Empire romain."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Le Nil, base de la vie et des échanges"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Nil traverse une région largement désertique et coule du sud vers le nord jusqu’à la mer Méditerranée. Au nord, il forme un delta, vaste territoire où le fleuve se divise en plusieurs bras. Les anciens Égyptiens appelaient généralement Haute-Égypte la vallée située au sud et Basse-Égypte la région du delta, au nord. Ces noms s’expliquent par le cours du fleuve, et non par l’altitude des pays au sens courant."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chaque année, les eaux du Nil montaient et déposaient sur les terres une boue fertile. Les agriculteurs cultivaient notamment des céréales et du lin. Ils creusaient et entretenaient des canaux pour conduire l’eau vers les champs. Les récoltes fournissaient la nourriture, mais aussi des réserves que les autorités pouvaient prélever pour nourrir les travailleurs, les soldats et les habitants des villes. Les crues n’étaient toutefois pas toujours identiques : trop faibles ou trop fortes, elles pouvaient causer des difficultés."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le fleuve était aussi une grande voie de communication. Les bateaux transportaient des personnes, des récoltes, des pierres et d’autres marchandises. Le désert rendait les déplacements terrestres difficiles, mais il ne coupait pas l’Égypte du reste de l’Afrique et des régions voisines. Des échanges existaient notamment avec la Nubie, au sud, et avec les territoires de la Méditerranée orientale. Le Nil favorisait donc l’agriculture, les transports et l’unité du royaume."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Un royaume dirigé par le pharaon"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Vers 3100 av. J.-C., les deux régions de Haute et de Basse-Égypte furent réunies sous un même pouvoir. Cette unification est souvent associée au roi Narmer ; des auteurs anciens évoquent aussi un souverain nommé Ménès. Les dates et les récits de cette époque restent en partie discutés par les historiens. Le roi égyptien portait le titre de pharaon. Il dirigeait le royaume, commandait l’armée et faisait construire des édifices. Les Égyptiens lui attribuaient une fonction religieuse et le considéraient comme un garant de l’ordre entre les humains et les dieux."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le pharaon s’appuyait sur une administration. Des responsables, dont le vizir, supervisaient les affaires du royaume. Les scribes savaient écrire et calculer ; ils notaient des récoltes, des impôts, des travaux ou des décisions. Leur savoir était précieux, car peu de personnes maîtrisaient l’écriture. La majorité de la population vivait de l’agriculture. Des artisans travaillaient le bois, la pierre, le métal et les tissus. Des prêtres entretenaient les temples et accomplissaient les rites. La société était donc composée de groupes aux activités et aux pouvoirs différents."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Les grandes étapes de l’évolution historique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pendant l’Ancien Empire, le pouvoir royal était fort. Les pyramides furent construites comme monuments funéraires de certains pharaons. Elles demandaient une organisation importante : il fallait réunir des ouvriers, préparer des matériaux, transporter des blocs et distribuer des vivres. Elles témoignent des capacités de l’État, mais ne permettent pas, à elles seules, de connaître toute la vie des Égyptiens. Après cette période, le royaume traversa des crises et son autorité se divisa."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au Moyen Empire, le pouvoir fut réorganisé et le royaume retrouva une certaine stabilité. Au Nouvel Empire, l’Égypte connut une nouvelle période de puissance. Des souverains menèrent des campagnes militaires et étendirent leur influence au sud, en Nubie, ainsi qu’au Proche-Orient. Ramsès II, célèbre pharaon du XIIIe siècle av. J.-C., fit bâtir ou agrandir de grands monuments. D’autres règnes furent marqués par des changements religieux, comme celui d’Akhenaton. Ces exemples montrent que le pouvoir et les croyances pouvaient évoluer."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "À partir du Ier millénaire av. J.-C., l’Égypte connut de nouvelles divisions et plusieurs dominations étrangères. Les Perses la conquirent en 525 av. J.-C. Alexandre le Grand y entra en 332 av. J.-C. Après sa mort, une dynastie d’origine macédonienne, les Ptolémées, gouverna le pays. Cléopâtre VII fut la dernière souveraine de cette dynastie. En 30 av. J.-C., après sa défaite face à Rome, l’Égypte fut intégrée à l’Empire romain. La civilisation égyptienne se transforma au fil des conquêtes ; elle ne disparut pas d’un seul coup."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Écritures, croyances et réalisations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les Égyptiens utilisaient plusieurs formes d’écriture. Les hiéroglyphes, signes figuratifs, apparaissent sur les temples, les tombes et les monuments. D’autres écritures, plus rapides, servaient à rédiger des documents. Les scribes écrivaient notamment sur du papyrus, fabriqué à partir d’une plante qui poussait au bord du Nil. Les Égyptiens honoraient de nombreux dieux et croyaient à une vie après la mort. Les tombes et les objets funéraires nous renseignent sur ces croyances, mais aussi sur les pratiques des élites. Les temples, les statues et les œuvres d’art montrent la maîtrise de techniques complexes."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemples africains et burkinabè"
+  },
+  {
+   "type": "exemple",
+   "texte": "L’Égypte antique est une civilisation africaine, mais elle n’est pas la seule société ancienne du continent. Au sud de l’Égypte, la Nubie a abrité des royaumes puissants, notamment celui de Koush, qui entretenait des relations de commerce, de guerre et d’influence avec les pharaons. Plus à l’ouest, Carthage fut une importante cité d’Afrique du Nord autour de la Méditerranée. Ces sociétés avaient leurs histoires et leurs caractéristiques propres : il ne faut pas les confondre ni les réduire à l’histoire de l’Égypte."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, les vestiges de métallurgie du fer, notamment dans la région de Korsimoro, témoignent de savoir-faire anciens. Certains ateliers de réduction du minerai y sont datés de plusieurs siècles après l’apogée des pharaons. Les ruines de Loropéni, souvent datées entre le XIe et le XIXe siècle, rappellent aussi l’existence de sociétés et d’échanges liés notamment à l’or dans la région. Ces sites ne sont pas des monuments égyptiens et ne datent pas de la même époque. Les étudier permet de comprendre que l’histoire africaine est riche, diverse et présente dans les territoires burkinabè."
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode : lire une date et une source"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour lire une date, repérez d’abord si elle est située avant ou après Jésus-Christ : av. J.-C. signifie avant Jésus-Christ, et ap. J.-C. après Jésus-Christ. Sur une frise, les dates av. J.-C. deviennent plus anciennes quand leur nombre augmente : 500 av. J.-C. précède 300 av. J.-C. L’ordre va donc de 500 à 300, puis vers l’an 1. Pour une date ap. J.-C., les nombres augmentent dans le sens du temps. Il n’existe pas d’année zéro dans cette manière de compter. Pour situer un siècle, les années 1 à 100 appartiennent au Ier siècle, et les années 101 à 200 au IIe siècle. Les dates de l’Antiquité sont souvent approximatives."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour étudier une source, demandez-vous de quel type de document il s’agit : texte, inscription, objet, monument ou image. Cherchez, si elles sont connues, sa date, son auteur ou son commanditaire, son lieu et son usage. Ensuite, relevez ce qu’elle permet d’apprendre et ce qu’elle ne révèle pas. Par exemple, une inscription commandée par un pharaon peut célébrer une victoire et renseigner sur le pouvoir royal ; elle ne raconte pas nécessairement le point de vue des populations vaincues. Un objet archéologique apporte des indices, mais il faut le comparer à d’autres sources pour l’interpréter."
+  },
+  {
+   "type": "titre",
+   "texte": "Erreur fréquente"
+  },
+  {
+   "type": "attention",
+   "texte": "Il est faux de croire que l’Égypte antique se résume aux pyramides ou qu’elle appartient à l’Asie parce qu’elle est proche du Proche-Orient. Elle se situe au nord-est de l’Afrique. Il faut également éviter de placer toutes les sociétés africaines à la même époque : les périodes de l’Égypte, de Koush, de Korsimoro et de Loropéni ne se confondent pas. Comparer leurs dates et leurs sources permet de reconnaître à la fois leurs liens et leurs différences."
+  },
+  {
+   "type": "titre",
+   "texte": "À retenir"
+  },
+  {
+   "type": "attention",
+   "texte": "L’Égypte antique est une civilisation africaine organisée autour du Nil. Son unité politique commence vers 3100 av. J.-C. et son histoire connaît plusieurs périodes, des crises et des conquêtes. Le pharaon gouverne avec l’aide d’une administration ; l’agriculture, l’écriture, les échanges et les croyances jouent un rôle essentiel. Les sources écrites et archéologiques permettent de reconstituer cette histoire, à condition de les examiner avec méthode. D’autres sociétés africaines, anciennes ou plus récentes, possèdent leurs propres histoires, notamment au Burkina Faso."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le Nil coule du sud vers le nord. La Haute-Égypte se trouve donc dans la vallée méridionale, tandis que la Basse-Égypte correspond au delta septentrional.",
+   "question": "Où se trouve la Haute-Égypte ?",
+   "reponses": [
+    "Dans le delta, au nord",
+    "Dans la vallée, au sud",
+    "Sur les rives de la mer Méditerranée uniquement"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’unification des régions de Haute et de Basse-Égypte est située vers 3100 av. J.-C. Il s’agit d’un repère approximatif.",
+   "question": "Vers quelle date situe-t-on l’unification de l’Égypte ?",
+   "reponses": [
+    "Vers 3100 av. J.-C.",
+    "Vers 30 av. J.-C.",
+    "Vers 500 ap. J.-C."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les scribes maîtrisaient l’écriture et le calcul. Ils pouvaient tenir des registres administratifs, par exemple sur les récoltes, les travaux ou les impôts.",
+   "question": "Quel était notamment le rôle des scribes ?",
+   "reponses": [
+    "Commander toutes les armées à la place du pharaon",
+    "Construire seuls les pyramides",
+    "Écrire et tenir des documents pour l’administration"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Loropéni et les vestiges de métallurgie de Korsimoro témoignent de l’histoire du Burkina Faso. Ils ne sont ni des monuments égyptiens ni de la même période que les pyramides.",
+   "question": "Que nous apprennent les vestiges de Loropéni et de Korsimoro ?",
+   "reponses": [
+    "Que le Burkina Faso faisait partie de l’Égypte antique",
+    "Que des sociétés et des savoir-faire anciens ont existé au Burkina Faso",
+    "Que toutes les sociétés africaines vivaient à la même époque"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "En remontant le temps avant Jésus-Christ, le nombre augmente : 500 av. J.-C. est antérieur à 300 av. J.-C. Il faut donc placer 500 avant 300 sur une frise allant du passé vers le présent.",
+   "question": "Quelle date est la plus ancienne ?",
+   "reponses": [
+    "500 av. J.-C.",
+    "300 av. J.-C.",
+    "Les deux dates sont identiques"
+   ]
+  }
+ ]
+}

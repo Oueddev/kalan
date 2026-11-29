@@ -1,0 +1,149 @@
+{
+ "id": "maths-6e-c14-l3",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Proportionnalité",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Quatrième proportionnelle",
+ "duree_min": 12,
+ "objectifs": [
+  "Définir la quatrième proportionnelle et respecter l’ordre des valeurs données.",
+  "Utiliser l’égalité des produits en croix pour calculer une valeur inconnue.",
+  "Résoudre des situations de proportionnalité et exprimer le résultat avec son unité.",
+  "Vérifier un calcul et repérer les erreurs de correspondance."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Quatrième proportionnelle"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Chapitre officiel : Proportionnalité. Dans une situation de proportionnalité, trois valeurs connues permettent souvent de déterminer une quatrième valeur. Cette recherche doit respecter l’ordre des valeurs correspondantes : une erreur d’ordre conduit à un calcul exact, mais à une réponse fausse."
+  },
+  {
+   "type": "titre",
+   "texte": "Définition"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Soient a, b et c trois nombres, avec a non nul. La quatrième proportionnelle à a, b et c, dans cet ordre, est le nombre x qui vérifie l’égalité a/b = c/x. Les nombres a et b occupent les deux premières places de la proportion ; c occupe la troisième place et x la quatrième. Dans le cadre des situations concrètes de cette leçon, les valeurs sont généralement positives et les dénominateurs sont non nuls."
+  },
+  {
+   "type": "titre",
+   "texte": "Propriétés"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Dans une proportion, le produit des termes placés aux extrémités est égal au produit des termes placés au milieu. Ainsi, a/b = c/x équivaut à a × x = b × c.",
+    "Pour calculer la quatrième proportionnelle, on utilise donc x = (b × c)/a, à condition que a soit non nul. Cette formule donne une valeur unique.",
+    "Dans un tableau de proportionnalité, les valeurs d’une même ligne correspondent aux valeurs de l’autre ligne placées dans la même colonne. Si l’on multiplie une valeur par un nombre pour passer d’une colonne à une autre, on multiplie aussi sa valeur correspondante par ce même nombre.",
+    "Une proportion peut être vérifiée en comparant les produits en croix. Cette vérification permet de contrôler le calcul, mais elle ne remplace pas l’identification correcte des valeurs qui se correspondent."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Méthode de calcul"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Repérer les trois valeurs connues et la valeur cherchée. Dans un tableau, lire les lignes et les colonnes pour ne pas mélanger les correspondances.",
+    "Écrire la proportion en conservant l’ordre choisi. Pour une quatrième proportionnelle à a, b et c, écrire a/b = c/x.",
+    "Appliquer la propriété des produits en croix : a × x = b × c.",
+    "Isoler x : x = (b × c)/a. Effectuer le calcul et préciser l’unité de la réponse lorsque la situation en comporte une.",
+    "Vérifier le résultat en le remplaçant dans la proportion ou en contrôlant les produits en croix. Examiner aussi si la valeur obtenue est cohérente avec la situation."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 1 : calcul direct"
+  },
+  {
+   "type": "exemple",
+   "texte": "Cherchons la quatrième proportionnelle à 4, 7 et 10. On doit respecter l’ordre donné : 4/7 = 10/x. Les produits en croix donnent 4 × x = 7 × 10, donc 4x = 70. En divisant les deux membres par 4, on obtient x = 70/4 = 17,5. La quatrième proportionnelle est 17,5. Contrôle : 4 × 17,5 = 70 et 7 × 10 = 70 ; les produits sont égaux."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 2 : prix d’une quantité"
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un même magasin, 6 kg de riz coûtent 4 800 F CFA. Quel est le prix de 9 kg, si le prix est proportionnel à la masse achetée ? On appelle x le prix recherché. Les masses 6 kg et 9 kg se correspondent respectivement aux prix 4 800 F CFA et x. On écrit 6/9 = 4 800/x. Les produits en croix donnent 6x = 9 × 4 800 = 43 200. Ainsi, x = 43 200/6 = 7 200. Les 9 kg coûtent 7 200 F CFA. Le résultat est cohérent : 9 kg représentent une masse supérieure à 6 kg, donc le prix est supérieur à 4 800 F CFA. Vérification : 6 × 7 200 = 43 200 et 9 × 4 800 = 43 200."
+  },
+  {
+   "type": "titre",
+   "texte": "Exemple 3 : distance sur une carte"
+  },
+  {
+   "type": "exemple",
+   "texte": "Sur une carte, 3 cm représentent 15 km dans la réalité. Quelle distance réelle x représentent 7 cm, si l’échelle est la même ? Les longueurs sur la carte correspondent aux distances réelles : 3 cm correspondent à 15 km et 7 cm à x km. On écrit 3/7 = 15/x. Les produits en croix donnent 3x = 7 × 15 = 105, donc x = 105/3 = 35. Les 7 cm représentent 35 km. L’unité de x est le kilomètre, puisque x désigne une distance réelle. Le contrôle donne 3 × 35 = 105 et 7 × 15 = 105."
+  },
+  {
+   "type": "titre",
+   "texte": "Piège fréquent"
+  },
+  {
+   "type": "attention",
+   "texte": "Il ne faut pas placer les nombres dans la proportion au hasard. Pour 4, 7 et 10, la quatrième proportionnelle est définie ici par 4/7 = 10/x, et non par 4/10 = 7/x. Cette dernière égalité change la place des valeurs et correspond à une autre recherche. Avant de calculer, nommer les grandeurs et vérifier les correspondances. Il faut aussi éviter d’oublier l’unité : un prix ne s’exprime pas en kilogrammes, et une distance réelle ne s’exprime pas en centimètres sur la carte."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : si a/b = c/x, alors a × x = b × c et x = (b × c)/a, avec a non nul. La réussite dépend d’abord du bon ordre des valeurs correspondantes. Après le calcul, écrire l’unité et contrôler le résultat dans la proportion."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "On écrit 5/8 = 15/x. Les produits en croix donnent 5x = 8 × 15 = 120, donc x = 120/5 = 24. La bonne réponse est 24.",
+   "question": "Quelle est la quatrième proportionnelle à 5, 8 et 15, dans cet ordre ?",
+   "reponses": [
+    "18",
+    "24",
+    "40"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les correspondances sont 4 m avec 2 600 F CFA et 10 m avec x F CFA. On écrit 4/10 = 2 600/x. Alors 4x = 26 000 et x = 26 000/4 = 6 500 F CFA.",
+   "question": "Quatre mètres de tissu coûtent 2 600 F CFA. Quel est le prix de 10 m au même tarif proportionnel ?",
+   "reponses": [
+    "5 200 F CFA",
+    "6 000 F CFA",
+    "6 500 F CFA"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "On utilise l’ordre donné : 3/12 = 5/x. Les produits en croix donnent 3x = 60, d’où x = 60/3 = 20. La quatrième proportionnelle vaut 20.",
+   "question": "Dans l’égalité 3/12 = 5/x, quelle est la valeur de x ?",
+   "reponses": [
+    "20",
+    "4",
+    "15"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La proportion à écrire est 2/5 = 8/x. Donc 2x = 40 et x = 20. La proposition 2/8 = 5/x ne conserve pas l’ordre des trois nombres de la question.",
+   "question": "Quelle égalité permet de chercher la quatrième proportionnelle à 2, 5 et 8, dans cet ordre ?",
+   "reponses": [
+    "2/8 = 5/x",
+    "2/5 = 8/x",
+    "5/2 = 8/x"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les valeurs correspondantes sont 7 et 18, puis 21 et x. Comme 21 = 3 × 7, la valeur correspondante est x = 3 × 18 = 54. On peut aussi écrire 7/21 = 18/x et vérifier que 7x = 378.",
+   "question": "Dans un tableau de proportionnalité, 7 correspond à 18 et 21 correspond à x. Quelle est la valeur de x ?",
+   "reponses": [
+    "36",
+    "42",
+    "54"
+   ]
+  }
+ ]
+}

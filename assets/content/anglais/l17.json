@@ -1,0 +1,169 @@
+{
+ "id": "anglais-6e-17",
+ "matiere": "Anglais",
+ "partie": "Vocabulary",
+ "chapitre": "Vocabulary",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Telling the time",
+ "duree_min": 12,
+ "objectifs": [
+  "Demander l’heure et comprendre une réponse simple en anglais.",
+  "Employer correctement o’clock, past, to, quarter et half.",
+  "Lire une heure numérique en choisissant l’heure de départ ou l’heure suivante.",
+  "Distinguer midi, minuit et les moments de la journée."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Telling the time"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Partie : Vocabulary. Dans cette leçon, tu vas apprendre à demander l’heure, à la lire et à la dire en anglais. Savoir dire l’heure est utile pour parler de la journée, des cours, des repas et des rendez-vous. En anglais, on ne traduit pas toujours mot à mot les expressions françaises : il faut repérer les mots qui indiquent si les minutes sont passées ou s’il reste du temps avant l’heure suivante."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Règle générale : pour demander l’heure, on dit What time is it? ou What’s the time? Ces deux questions signifient « Quelle heure est-il ? ». Pour répondre, on commence généralement par It is ou sa forme courte It’s, qui signifie « Il est ». Les mots past et to sont essentiels. Past indique les minutes écoulées après l’heure annoncée. To indique les minutes qui manquent avant l’heure suivante. On nomme donc l’heure qui vient de commencer avec past, mais l’heure qui va commencer avec to. Pour une heure exacte, on utilise o’clock après le nombre de l’heure. Le mot hour ne s’ajoute pas dans cette construction."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme",
+    "Construction",
+    "Exemple anglais",
+    "Sens en français"
+   ],
+   "lignes": [
+    [
+     "Heure exacte",
+     "It’s + heure + o’clock",
+     "It’s seven o’clock.",
+     "Il est sept heures."
+    ],
+    [
+     "Minutes après l’heure",
+     "It’s + minutes + past + heure",
+     "It’s ten past six.",
+     "Il est six heures dix."
+    ],
+    [
+     "Un quart après",
+     "It’s quarter past + heure",
+     "It’s quarter past six.",
+     "Il est six heures quinze."
+    ],
+    [
+     "Une demi-heure après",
+     "It’s half past + heure",
+     "It’s half past six.",
+     "Il est six heures trente."
+    ],
+    [
+     "Minutes avant l’heure suivante",
+     "It’s + minutes + to + heure suivante",
+     "It’s ten to seven.",
+     "Il est sept heures moins dix."
+    ],
+    [
+     "Un quart avant",
+     "It’s quarter to + heure suivante",
+     "It’s quarter to seven.",
+     "Il est six heures quarante-cinq."
+    ],
+    [
+     "Midi et minuit",
+     "noon = midi ; midnight = minuit",
+     "It’s noon.",
+     "Il est midi."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Méthode pour lire une heure : regarde d’abord les minutes. Si elles sont exactement à zéro, dis l’heure suivie de o’clock. Si elles sont comprises entre une et trente, dis le nombre de minutes, puis past, puis l’heure affichée. À quinze minutes, tu peux employer quarter past ; à trente minutes, half past. Si les minutes sont comprises entre trente et une et cinquante-neuf, calcule combien de minutes il reste avant l’heure suivante : dis ce nombre, puis to, puis l’heure suivante. À quarante-cinq minutes, tu peux utiliser quarter to. Par exemple, pour 8:50, il reste dix minutes avant neuf heures : on dit ten to nine, et non fifty past eight. La lecture avec past ou to est une manière courante d’exprimer l’heure ; les nombres seuls, comme eight fifty, sont aussi utilisés, notamment pour lire un horaire numérique."
+  },
+  {
+   "type": "liste",
+   "texte": "Pour t’aider, imagine que l’heure est une route entre deux nombres : pendant la première moitié, tu avances après le nombre de départ ; pendant la deuxième moitié, tu comptes le chemin restant jusqu’au nombre suivant.",
+   "items": [
+    "Étape 1 : repère l’heure et les minutes sur l’horloge ou l’affichage.",
+    "Étape 2 : décide si tu es dans la première moitié de l’heure (past) ou après la demi-heure (to).",
+    "Étape 3 : avec past, garde l’heure affichée ; avec to, passe à l’heure suivante et compte les minutes qui restent.",
+    "Étape 4 : ajoute It’s au début pour répondre. Pour préciser le moment de la journée, tu peux ajouter in the morning (le matin), in the afternoon (l’après-midi) ou in the evening (le soir)."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 1 — It’s three o’clock. Traduction : « Il est trois heures. » Commentaire : les minutes sont à zéro, donc l’heure est exacte. On place o’clock après three. Il ne faut pas dire three hours pour traduire « trois heures » dans cette réponse : en anglais, la formule usuelle est It’s three o’clock."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 2 — It’s quarter past eight. Traduction : « Il est huit heures quinze » ou « Il est huit heures et quart. » Commentaire : quarter signifie « quart ». Past indique que le quart d’heure est déjà passé après huit heures. On conserve donc eight, l’heure affichée, et on dit quarter past eight. Cette expression correspond à 8:15."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple 3 — It’s twenty to five. Traduction : « Il est cinq heures moins vingt », c’est-à-dire 4:40. Commentaire : il ne reste que vingt minutes avant cinq heures. Le mot to annonce l’heure suivante, five. Même si l’horloge affiche quatre heures, on dit l’heure qui approche. Pour vérifier, ajoute vingt minutes à 4:40 : tu arrives bien à 5:00."
+  },
+  {
+   "type": "attention",
+   "texte": "Erreur fréquente d’un élève francophone : traduire chaque mot de la phrase française, par exemple dire It is eight hours ou It is eight and half pour « Il est huit heures et demie ». Ces formes ne sont pas la manière normale de dire l’heure. Il faut dire It’s half past eight. Autre confusion : après la demi-heure, certains élèves gardent l’heure déjà passée. Pour 6:50, on ne dit pas ten to six, car six heures est déjà passée ; il reste dix minutes avant seven. Il faut dire It’s ten to seven. Enfin, pense à commencer la réponse par It’s, et non par Is, qui appartient à la question."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — What time is it? signifie « Quelle heure est-il ? ». Pour répondre, commence par It’s. O’clock s’emploie pour une heure exacte ; past veut dire que les minutes sont passées après l’heure ; to signifie qu’elles manquent avant l’heure suivante. Quarter correspond à quinze minutes et half à trente minutes. À 12:00, noon signifie midi et midnight signifie minuit. Pour préciser le matin ou l’après-midi, on peut employer a.m. et p.m. : 7 a.m. correspond à sept heures du matin ; 7 p.m. à sept heures du soir. Dans les phrases avec ces abréviations, on ne met généralement pas o’clock après le nombre."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "À 9:00, les minutes sont à zéro : on dit l’heure suivie de o’clock. La réponse correcte est It’s nine o’clock. It’s nine past nine évoquerait des minutes après neuf heures, et It’s nine to nine ne convient pas à une heure exacte.",
+   "question": "Quelle phrase correspond à 9:00 ?",
+   "reponses": [
+    "It’s nine past nine.",
+    "It’s nine o’clock.",
+    "It’s nine to nine."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "À 2:15, quinze minutes sont passées après deux heures. On peut dire quarter past two : quarter signifie un quart et past indique que ces minutes sont après l’heure. Quarter to two désignerait 1:45.",
+   "question": "Comment dit-on 2:15 en utilisant quarter ?",
+   "reponses": [
+    "It’s quarter past two.",
+    "It’s quarter to two.",
+    "It’s half past two."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "À 10:30, une demi-heure est passée après dix heures. Half past ten signifie « dix heures et demie ». Quarter past ten correspond à 10:15 et ten to eleven à 10:50.",
+   "question": "Quelle expression correspond à 10:30 ?",
+   "reponses": [
+    "It’s quarter past ten.",
+    "It’s ten to eleven.",
+    "It’s half past ten."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "À 4:45, il reste un quart d’heure avant cinq heures. Il faut donc employer quarter to et nommer l’heure suivante : quarter to five. Quarter past four correspond à 4:15.",
+   "question": "Comment dit-on 4:45 ?",
+   "reponses": [
+    "It’s quarter past four.",
+    "It’s quarter to five.",
+    "It’s half past five."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "What time is it? est la question correcte pour demander l’heure. What time signifie « quelle heure » et is it forme la question « est-il ». It’s time is it n’a pas l’ordre des mots d’une question anglaise.",
+   "question": "Quelle question signifie « Quelle heure est-il ? » ?",
+   "reponses": [
+    "What time is it?",
+    "It’s what time?",
+    "What is time it?"
+   ]
+  }
+ ]
+}
