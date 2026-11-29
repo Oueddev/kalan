@@ -97,6 +97,17 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                             color: Theme.of(context).colorScheme.onSurfaceVariant,
                           ),
                         ),
+                        const SizedBox(height: 3),
+                        Text(
+                          'Rédigé d’après le programme actuel du Burkina Faso.',
+                          style: TextStyle(
+                            fontSize: 9,
+                            color: Theme.of(context)
+                                .colorScheme
+                                .onSurfaceVariant
+                                .withOpacity(0.8),
+                          ),
+                        ),
                       ],
                     ),
                   ),

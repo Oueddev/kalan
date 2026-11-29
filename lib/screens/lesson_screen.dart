@@ -115,7 +115,31 @@ class _LessonScreenState extends State<LessonScreen> {
             builder: (context, snap) {
               if (snap.hasError) {
                 return Center(
-                  child: Text('Leçon indisponible : ${snap.error}'),
+                  child: Padding(
+                    padding: const EdgeInsets.all(28),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Icon(Icons.cloud_off_rounded,
+                            size: 34, color: kAmber),
+                        const SizedBox(height: 12),
+                        Text(
+                          '${snap.error}',
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(fontSize: 13.5, height: 1.5),
+                        ),
+                        const SizedBox(height: 16),
+                        OutlinedButton.icon(
+                          onPressed: () => setState(() {
+                            _future = ContentRepository.lesson(
+                                widget.entry.lecon.fichier);
+                          }),
+                          icon: const Icon(Icons.refresh_rounded, size: 16),
+                          label: const Text('Réessayer'),
+                        ),
+                      ],
+                    ),
+                  ),
                 );
               }
               if (!snap.hasData) {
@@ -251,6 +275,20 @@ class _LessonScreenState extends State<LessonScreen> {
             ],
             const SizedBox(height: 8),
             for (final b in l.blocs) _bloc(context, b, taille),
+            const SizedBox(height: 28),
+            Divider(color: Theme.of(context).dividerTheme.color),
+            const SizedBox(height: 10),
+            Text(
+              'Rédigé d’après le programme actuel du Burkina Faso. Contenu original Kalan, structure officielle du MENAPLN.',
+              style: TextStyle(
+                fontSize: 9,
+                height: 1.5,
+                color: Theme.of(context)
+                    .colorScheme
+                    .onSurfaceVariant
+                    .withOpacity(0.75),
+              ),
+            ),
           ],
         );
       },

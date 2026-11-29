@@ -30,8 +30,12 @@ jobs:
           cp -r /tmp/base/android .
           cp /tmp/base/.metadata .
 
-      - name: App label
-        run: sed -i 's/android:label="kalan"/android:label="Kalan"/' android/app/src/main/AndroidManifest.xml
+      - name: App label et accès réseau
+        run: |
+          M=android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:label="kalan"/android:label="Kalan"/' $M
+          sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <application#' $M
+          grep -c "permission.INTERNET" $M
 
       - run: flutter pub get
 
@@ -39,18 +43,20 @@ jobs:
         run: dart run flutter_launcher_icons
 
       - name: Build APK
-        run: flutter build apk --release
+        run: flutter build apk --release --split-per-abi
 
       - name: Publish APK on main
         run: |
-          cp build/app/outputs/flutter-apk/app-release.apk kalan-1.0.0.apk
+          OUT=build/app/outputs/flutter-apk
+          cp $OUT/app-arm64-v8a-release.apk kalan-1.1.0-arm64.apk
+          cp $OUT/app-armeabi-v7a-release.apk kalan-1.1.0-arm32.apk
           git config user.name "kalan-bot"
           git config user.email "bot@kalan.app"
-          git add kalan-1.0.0.apk
-          git commit -m "build: APK 1.0.0 [skip ci]" || true
+          git add kalan-1.1.0-arm64.apk kalan-1.1.0-arm32.apk
+          git commit -m "build: APK 1.1.0 [skip ci]" || true
           git push || true
 
       - uses: actions/upload-artifact@v4
         with:
           name: kalan-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: build/app/outputs/flutter-apk/*.apk

@@ -5,16 +5,76 @@ import '../repository.dart';
 import '../theme.dart';
 import 'lesson_screen.dart';
 
-class SubjectScreen extends StatelessWidget {
+class SubjectScreen extends StatefulWidget {
   final Subject subject;
   const SubjectScreen({super.key, required this.subject});
 
   @override
+  State<SubjectScreen> createState() => _SubjectScreenState();
+}
+
+class _SubjectScreenState extends State<SubjectScreen> {
+  bool _enCours = false;
+
+  int get _total => widget.subject.parties.fold(
+      0,
+      (s, p) =>
+          s + p.chapitres.fold(0, (a, c) => a + c.lecons.length));
+
+  Future<void> _telecharger() async {
+    if (_enCours || _total == 0) return;
+    setState(() => _enCours = true);
+    final progression = ValueNotifier<int>(0);
+    showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Téléchargement'),
+        content: ValueListenableBuilder<int>(
+          valueListenable: progression,
+          builder: (c, v, _) => Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('${widget.subject.nom} — $v / $_total leçons'),
+              const SizedBox(height: 12),
+              LinearProgressIndicator(
+                value: _total == 0 ? 0 : v / _total,
+                minHeight: 6,
+                backgroundColor: kMint,
+                valueColor: const AlwaysStoppedAnimation<Color>(kGreenDark),
+              ),
+              const SizedBox(height: 12),
+              const Text(
+                'Tu peux continuer à lire pendant le téléchargement.',
+                style: TextStyle(fontSize: 11.5),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+    final recues = await ContentRepository.telechargerMatiere(
+      widget.subject,
+      (fait, total) => progression.value = fait,
+    );
+    if (!mounted) return;
+    Navigator.of(context, rootNavigator: true).pop();
+    progression.dispose();
+    setState(() => _enCours = false);
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('$recues leçons disponibles hors ligne.')),
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
-      animation: ProgressStore.instance,
+      animation: Listenable.merge(
+        [ProgressStore.instance, ContentRepository.cacheChange],
+      ),
       builder: (context, _) => Scaffold(
-        appBar: AppBar(title: Text(subject.nom)),
+        appBar: AppBar(title: Text(widget.subject.nom)),
         body: ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
           children: [
@@ -28,7 +88,7 @@ class SubjectScreen extends StatelessWidget {
                     color: kMint,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  child: SvgPicture.asset('assets/icons/${subject.icone}.svg'),
+                  child: SvgPicture.asset('assets/icons/${widget.subject.icone}.svg'),
                 ),
                 const SizedBox(width: 14),
                 Expanded(
@@ -36,7 +96,7 @@ class SubjectScreen extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '${subject.nbLecons} leçon${subject.nbLecons > 1 ? 's' : ''}',
+                        '${widget.subject.nbLecons} leçon${widget.subject.nbLecons > 1 ? 's' : ''}',
                         style: const TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.w700,
@@ -44,7 +104,7 @@ class SubjectScreen extends StatelessWidget {
                       ),
                       const SizedBox(height: 2),
                       Text(
-                        '${subject.parties.length} partie${subject.parties.length > 1 ? 's' : ''} · 6ème',
+                        '${widget.subject.parties.length} partie${widget.subject.parties.length > 1 ? 's' : ''} · 6ème',
                         style: TextStyle(
                           fontSize: 12,
                           color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -53,10 +113,33 @@ class SubjectScreen extends StatelessWidget {
                     ],
                   ),
                 ),
+                if (_total > 0)
+                  OutlinedButton.icon(
+                    onPressed: _enCours ? null : _telecharger,
+                    icon: _enCours
+                        ? const SizedBox(
+                            width: 14,
+                            height: 14,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : const Icon(Icons.download_rounded, size: 16),
+                    label: const Text(
+                      'Hors ligne',
+                      style: TextStyle(fontSize: 11.5),
+                    ),
+                  ),
               ],
             ),
-            const SizedBox(height: 18),
-            for (final p in subject.parties) ...[
+            const SizedBox(height: 6),
+            Text(
+              'Rédigé d’après le programme actuel du Burkina Faso.',
+              style: TextStyle(
+                fontSize: 9.5,
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(height: 14),
+            for (final p in widget.subject.parties) ...[
               Padding(
                 padding: const EdgeInsets.only(top: 10, bottom: 8),
                 child: Text(
@@ -125,8 +208,7 @@ class SubjectScreen extends StatelessWidget {
                             ],
                           ),
                         ),
-                      for (final l in c.lecons)
-                        _ligneLecon(context, c, l),
+                      for (final l in c.lecons) _ligneLecon(context, c, l),
                       const SizedBox(height: 6),
                     ],
                   ),
@@ -160,17 +242,32 @@ class SubjectScreen extends StatelessWidget {
         l.titre,
         style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
       ),
-      subtitle: Text(
-        score >= 0
-            ? '${l.nbExercices} exercices · score $score/${ProgressStore.instance.totalQ(l.id)}'
-            : '${l.nbExercices} exercices',
-        style: const TextStyle(fontSize: 11.5),
+      subtitle: Row(
+        children: [
+          Text(
+            score >= 0
+                ? '${l.nbExercices} exercices · score $score/${ProgressStore.instance.totalQ(l.id)}'
+                : '${l.nbExercices} exercices',
+            style: const TextStyle(fontSize: 11.5),
+          ),
+          const SizedBox(width: 6),
+          FutureBuilder<bool>(
+            future: ContentRepository.enCache(l.fichier),
+            builder: (context, snap) => Icon(
+              snap.data == false
+                  ? Icons.cloud_download_outlined
+                  : Icons.offline_pin_outlined,
+              size: 12,
+              color: snap.data == false ? kAmber : kGreenDark,
+            ),
+          ),
+        ],
       ),
       trailing: const Icon(Icons.chevron_right_rounded, size: 20),
       onTap: () {
         final entry = LessonEntry(
-          subject,
-          subject.parties.firstWhere((p) => p.chapitres.contains(c)),
+          widget.subject,
+          widget.subject.parties.firstWhere((p) => p.chapitres.contains(c)),
           c,
           l,
         );

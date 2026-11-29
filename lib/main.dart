@@ -10,6 +10,7 @@ Future<void> main() async {
   kDark.value = prefs.getBool('dark') ?? false;
   kBodySize.value = prefs.getDouble('body') ?? 17;
   await ProgressStore.init();
+  ContentRepository.rafraichirEnFond();
   runApp(const KalanApp());
 }
 
