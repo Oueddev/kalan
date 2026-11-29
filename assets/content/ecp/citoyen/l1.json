@@ -1,0 +1,192 @@
+{
+ "id": "ecp-6e-droits-devoirs-l1",
+ "matiere": "ECP",
+ "partie": "Le citoyen",
+ "chapitre": "Droits et devoirs",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Droits et devoirs du citoyen",
+ "duree_min": 15,
+ "objectifs": [
+  "Définir simplement le citoyen.",
+  "Citer des droits fondamentaux et donner un exemple de chacun.",
+  "Reconnaître les principaux devoirs du citoyen.",
+  "Expliquer pourquoi il faut respecter les lois, les biens publics et les différences."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Droits et devoirs du citoyen"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans une société, chacun a des droits et des devoirs. Les droits protègent les personnes. Les devoirs aident tous les habitants à vivre ensemble dans la paix et le respect."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Qui est citoyen ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un citoyen est une personne qui appartient à un pays par sa nationalité. Il a des droits et doit respecter les lois et les règles de la vie commune. Un enfant peut être citoyen. Certains droits politiques, comme le droit de voter, s’exercent à l’âge prévu par la loi."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, un élève burkinabè est citoyen. Il a des droits, même s’il est encore trop jeune pour voter."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les droits fondamentaux"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les droits fondamentaux sont des libertés et des protections importantes pour chaque personne. Ils s’appliquent sans discrimination. Chacun doit respecter les droits des autres."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Droit",
+    "Ce qu’il permet",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Droit à l’éducation",
+     "Apprendre et aller à l’école",
+     "Une élève peut suivre les cours dans son école."
+    ],
+    [
+     "Droit à la santé",
+     "Recevoir des soins et être protégé",
+     "Un enfant malade peut être accompagné dans un centre de santé."
+    ],
+    [
+     "Liberté d’expression",
+     "Donner son avis dans le respect des autres et des lois",
+     "Un élève peut proposer une idée pendant une discussion en classe."
+    ],
+    [
+     "Droit à l’égalité",
+     "Être traité avec la même dignité que les autres",
+     "Les filles et les garçons peuvent participer aux activités de la classe."
+    ],
+    [
+     "Droit à la sécurité",
+     "Être protégé contre les violences",
+     "Un enfant doit pouvoir demander de l’aide s’il est en danger."
+    ]
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Avoir une liberté ne signifie pas pouvoir faire tout ce que l’on veut. Par exemple, on peut donner son avis, mais pas insulter ou menacer une autre personne."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Les devoirs du citoyen"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un devoir est une obligation ou une responsabilité envers les autres et le pays. Les devoirs permettent de protéger les personnes et de maintenir la paix."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Respecter les lois du Burkina Faso et les règles de la vie commune.",
+    "Respecter les droits, les opinions et la dignité des autres.",
+    "Protéger l’environnement et garder les lieux propres.",
+    "Prendre soin des biens publics.",
+    "Participer aux actions utiles à la communauté.",
+    "Contribuer aux impôts lorsque la loi l’exige."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Les élèves peuvent participer au nettoyage de la cour de leur école. Ils ne jettent pas les déchets par terre et ne cassent pas le matériel."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Respecter les lois et les biens publics"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La loi fixe des règles qui s’appliquent à tous. Elle protège les personnes et organise la vie dans le pays. Les biens publics appartiennent à la collectivité. Ils sont utilisés par de nombreuses personnes : routes, écoles, centres de santé, forages ou jardins publics."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au marché, chacun respecte les règles de circulation et les autres usagers. À l’école, un élève prend soin des tables et des livres, car d’autres élèves les utiliseront après lui."
+  },
+  {
+   "type": "attention",
+   "texte": "Dégrader un bien public prive la communauté de son usage et peut coûter cher à réparer. Si un bien est abîmé, il faut prévenir un adulte ou une personne responsable."
+  },
+  {
+   "type": "titre",
+   "texte": "5. La tolérance et le vivre-ensemble"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La tolérance consiste à respecter les différences d’opinion, de langue, de culture ou de religion. Elle ne signifie pas que l’on doit être d’accord avec tout. On peut ne pas avoir le même avis et se parler avec calme, sans violence ni moquerie."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un groupe de classe, les élèves peuvent choisir des activités différentes. Ils écoutent les propositions de chacun et cherchent une solution qui convient au groupe."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Chaque citoyen a des droits et des devoirs. Je respecte les lois, les droits des autres et les biens publics. La tolérance et le dialogue aident à vivre ensemble dans la paix."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. Un citoyen appartient à un pays par sa nationalité. Il a des droits et des devoirs. Un enfant peut donc être citoyen.",
+   "question": "Qui est un citoyen ?",
+   "reponses": [
+    "Une personne qui peut faire tout ce qu’elle veut.",
+    "Une personne qui appartient à un pays par sa nationalité.",
+    "Une personne qui habite seulement dans une grande ville."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. Le droit à l’éducation permet d’apprendre et d’aller à l’école. Les autres propositions décrivent des comportements qui ne respectent pas les droits.",
+   "question": "Quel exemple montre le droit à l’éducation ?",
+   "reponses": [
+    "Empêcher un camarade d’entrer en classe.",
+    "Refuser de partager le matériel scolaire.",
+    "Pouvoir suivre les cours dans son école."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La bonne réponse est a. Les biens publics sont utilisés par la communauté. Les garder en bon état est un devoir de chacun.",
+   "question": "Que doit faire un élève avec le matériel de son école ?",
+   "reponses": [
+    "En prendre soin pour que d’autres élèves puissent aussi l’utiliser.",
+    "L’emporter chez lui sans demander.",
+    "Le casser s’il ne lui plaît pas."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "La bonne réponse est b. La tolérance permet de respecter les différences et de discuter sans violence, même quand on n’est pas d’accord.",
+   "question": "Comment montrer de la tolérance envers un camarade ?",
+   "reponses": [
+    "Se moquer de son opinion.",
+    "Écouter son avis sans l’insulter.",
+    "L’empêcher de parler."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La bonne réponse est c. Les lois organisent la vie commune et s’appliquent à tous. Elles contribuent à protéger les personnes.",
+   "question": "Pourquoi faut-il respecter les lois ?",
+   "reponses": [
+    "Pour permettre à chacun d’agir sans règle.",
+    "Pour réserver les règles aux adultes seulement.",
+    "Pour protéger les personnes et organiser la vie dans le pays."
+   ]
+  }
+ ]
+}

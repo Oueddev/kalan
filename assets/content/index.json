@@ -1,0 +1,277 @@
+{
+ "classe": "6ème",
+ "pays": "Burkina Faso",
+ "version_contenu": "1.0",
+ "matieres": [
+  {
+   "id": "maths",
+   "nom": "Mathématiques",
+   "icone": "mathematiques",
+   "parties": [
+    {
+     "id": "numerique",
+     "nom": "Numérique",
+     "chapitres": [
+      {
+       "id": "numeration",
+       "nom": "Numération décimale",
+       "lecons": [
+        {
+         "id": "maths-6e-numeration-l1",
+         "titre": "Chiffres et nombres",
+         "fichier": "maths/numeration/l1.json",
+         "exercices": 5
+        }
+       ]
+      },
+      {
+       "id": "operations",
+       "nom": "Les quatre opérations",
+       "lecons": [
+        {
+         "id": "maths-6e-numeration-l2",
+         "titre": "Addition et soustraction",
+         "fichier": "maths/numeration/l2.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "geometrie",
+     "nom": "Géométrie",
+     "chapitres": [
+      {
+       "id": "droites",
+       "nom": "Droites, demi-droites, segments",
+       "lecons": []
+      }
+     ]
+    },
+    {
+     "id": "donnees",
+     "nom": "Organisation de données",
+     "chapitres": [
+      {
+       "id": "tableaux",
+       "nom": "Tableaux et diagrammes",
+       "lecons": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francais",
+   "nom": "Français",
+   "icone": "francais",
+   "parties": [
+    {
+     "id": "grammaire",
+     "nom": "Grammaire",
+     "chapitres": [
+      {
+       "id": "phrase",
+       "nom": "La phrase",
+       "lecons": [
+        {
+         "id": "francais-6e-phrase-l1",
+         "titre": "La phrase",
+         "fichier": "francais/grammaire/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "conjugaison",
+     "nom": "Conjugaison",
+     "chapitres": [
+      {
+       "id": "present",
+       "nom": "Le présent de l’indicatif",
+       "lecons": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anglais",
+   "nom": "Anglais",
+   "icone": "anglais",
+   "parties": [
+    {
+     "id": "greetings",
+     "nom": "Greetings and introductions",
+     "chapitres": [
+      {
+       "id": "hello",
+       "nom": "Saying hello",
+       "lecons": [
+        {
+         "id": "anglais-6e-greetings-l1",
+         "titre": "Greetings and introductions",
+         "fichier": "anglais/greetings/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "svt",
+   "nom": "SVT",
+   "icone": "svt",
+   "parties": [
+    {
+     "id": "milieu",
+     "nom": "Le milieu de vie",
+     "chapitres": [
+      {
+       "id": "sol",
+       "nom": "Le sol",
+       "lecons": [
+        {
+         "id": "svt-6e-sol-l1",
+         "titre": "Le sol",
+         "fichier": "svt/milieu/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technologie",
+   "nom": "Technologie",
+   "icone": "technologie",
+   "parties": [
+    {
+     "id": "materiaux",
+     "nom": "Les matériaux",
+     "chapitres": [
+      {
+       "id": "materiaux",
+       "nom": "Les matériaux",
+       "lecons": [
+        {
+         "id": "techno-6e-materiaux-l1",
+         "titre": "Les matériaux",
+         "fichier": "technologie/materiaux/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "nom": "Histoire",
+   "icone": "histoire",
+   "parties": [
+    {
+     "id": "prehistoire",
+     "nom": "La préhistoire",
+     "chapitres": [
+      {
+       "id": "hommes",
+       "nom": "Les premiers hommes",
+       "lecons": [
+        {
+         "id": "histoire-6e-premiers-hommes-l1",
+         "titre": "Les premiers hommes",
+         "fichier": "histoire/prehistoire/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geographie",
+   "nom": "Géographie",
+   "icone": "geographie",
+   "parties": [
+    {
+     "id": "bf",
+     "nom": "Le Burkina Faso",
+     "chapitres": [
+      {
+       "id": "relief",
+       "nom": "Le relief",
+       "lecons": [
+        {
+         "id": "geo-6e-relief-l1",
+         "titre": "Le relief du Burkina Faso",
+         "fichier": "geographie/bf/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecp",
+   "nom": "ECP",
+   "icone": "ecp",
+   "parties": [
+    {
+     "id": "citoyen",
+     "nom": "Le citoyen",
+     "chapitres": [
+      {
+       "id": "droits",
+       "nom": "Droits et devoirs",
+       "lecons": [
+        {
+         "id": "ecp-6e-droits-devoirs-l1",
+         "titre": "Droits et devoirs du citoyen",
+         "fichier": "ecp/citoyen/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eps",
+   "nom": "EPS",
+   "icone": "eps",
+   "parties": [
+    {
+     "id": "athletisme",
+     "nom": "Athlétisme",
+     "chapitres": [
+      {
+       "id": "course",
+       "nom": "La course",
+       "lecons": [
+        {
+         "id": "eps-6e-course-l1",
+         "titre": "La course",
+         "fichier": "eps/athletisme/l1.json",
+         "exercices": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

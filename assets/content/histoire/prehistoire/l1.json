@@ -1,0 +1,139 @@
+{
+ "id": "histoire-6e-premiers-hommes-l1",
+ "matiere": "Histoire",
+ "partie": "La préhistoire",
+ "chapitre": "Les premiers hommes",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les premiers hommes",
+ "duree_min": 12,
+ "objectifs": [
+  "Situer l’origine de notre espèce et comprendre le rôle des découvertes africaines.",
+  "Distinguer les grandes périodes de l’âge de la pierre.",
+  "Décrire les activités des humains chasseurs-cueilleurs et l’usage du feu et des outils.",
+  "Expliquer le lien entre agriculture, élevage et sédentarisation."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les premiers hommes"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les premiers humains ont vécu bien avant l’invention de l’écriture. Pour connaître leur histoire, les chercheurs étudient les fossiles, les outils et les traces d’anciens habitats."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les plus anciens ancêtres de la lignée humaine connus ont vécu en Afrique, il y a plusieurs millions d’années. Notre espèce, appelée Homo sapiens, apparaît en Afrique il y a environ 300 000 ans. Elle s’est ensuite répandue dans d’autres régions du monde. Plusieurs espèces humaines ont existé au cours du temps."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La préhistoire est la période qui précède l’invention de l’écriture. Les spécialistes distinguent des périodes selon les outils et les modes de vie. Leurs dates peuvent varier d’une région à l’autre."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Période",
+    "Outils et techniques",
+    "Mode de vie"
+   ],
+   "lignes": [
+    [
+     "Paléolithique, ou âge de la pierre taillée",
+     "Éclats de pierre, galets aménagés, bifaces ; outils en bois ou en os",
+     "Chasse, pêche et cueillette. Les groupes se déplacent souvent pour trouver de la nourriture."
+    ],
+    [
+     "Mésolithique, dans certaines régions",
+     "Outils de pierre plus petits et variés",
+     "Les groupes s’adaptent aux ressources de leur milieu. La chasse, la pêche et la cueillette restent importantes."
+    ],
+    [
+     "Néolithique, ou âge de la pierre polie",
+     "Outils polis, comme des haches ; poteries dans de nombreuses régions",
+     "Dans plusieurs régions, l’agriculture et l’élevage se développent. Des villages apparaissent."
+    ]
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pendant longtemps, les humains vivent de la chasse, de la pêche et de la cueillette. Ils chassent des animaux, pêchent dans les cours d’eau et récoltent des fruits, des graines, des tubercules ou du miel. Les ressources changent selon les saisons et les milieux. Les groupes se déplacent pour suivre le gibier ou trouver de la nourriture."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : dans une zone de savane, un groupe peut changer de campement lorsque les animaux s’éloignent ou que les fruits deviennent rares. Il utilise ce que la nature offre autour de lui."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les premiers outils sont souvent fabriqués en pierre. Les humains cassent ou taillent la pierre pour obtenir des bords tranchants. Ils s’en servent pour couper la viande, travailler les peaux ou façonner du bois. Ils utilisent aussi des matériaux comme l’os et le bois. Avec le temps, les techniques deviennent plus variées. Au Néolithique, certaines pierres sont polies pour fabriquer des outils résistants, comme des haches."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "La maîtrise du feu transforme la vie quotidienne. Le feu apporte de la chaleur et de la lumière. Il aide aussi à cuire les aliments et à éloigner certains animaux. Les humains ont appris à l’utiliser progressivement. Les traces anciennes ne permettent pas de fixer une seule date précise pour cette maîtrise."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Plus tard, dans plusieurs régions, des groupes commencent à cultiver des plantes et à élever des animaux. Ils peuvent alors rester plus longtemps au même endroit. Ils construisent des habitats regroupés en villages et stockent parfois des récoltes. Ce mode de vie plus stable est appelé sédentarisation. Il ne remplace pas partout et d’un seul coup la vie nomade : certaines populations continuent longtemps à se déplacer."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemples africains : à Olduvai, en Tanzanie, des chercheurs ont découvert des fossiles et des outils de pierre très anciens. À Jebel Irhoud, au Maroc, des fossiles témoignent de la présence ancienne d’Homo sapiens. Au Mali, le site d’Ounjougou conserve des traces d’occupations humaines et de changements de modes de vie au fil du temps. Ces découvertes aident à comprendre la longue histoire humaine en Afrique."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Les premiers ancêtres humains connus ont vécu en Afrique. Homo sapiens apparaît en Afrique il y a environ 300 000 ans. Durant l’âge de la pierre, les humains fabriquent des outils de plus en plus variés. Ils vivent longtemps de chasse, de pêche et de cueillette, et apprennent à maîtriser le feu. Dans plusieurs régions, l’agriculture et l’élevage favorisent ensuite la sédentarisation et la formation de villages."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Homo sapiens apparaît en Afrique il y a environ 300 000 ans. Les fossiles découverts dans plusieurs régions du continent aident à étudier cette origine.",
+   "question": "Où notre espèce, Homo sapiens, apparaît-elle ?",
+   "reponses": [
+    "En Amérique",
+    "En Afrique",
+    "En Europe"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Au Paléolithique, les humains vivent surtout de chasse, de pêche et de cueillette. Ils se déplacent souvent pour trouver des ressources.",
+   "question": "Comment vivent généralement les groupes du Paléolithique ?",
+   "reponses": [
+    "Ils chassent, pêchent et cueillent en se déplaçant souvent.",
+    "Ils vivent tous dans de grandes villes.",
+    "Ils travaillent uniquement dans des mines."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le Néolithique est associé, dans plusieurs régions, à des outils en pierre polie. L’agriculture et l’élevage se développent aussi.",
+   "question": "Quelle technique caractérise notamment le Néolithique ?",
+   "reponses": [
+    "La fabrication de machines électriques",
+    "L’écriture sur papier",
+    "Le polissage de certains outils en pierre"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le feu sert à se chauffer, à s’éclairer et à cuire les aliments. Il peut aussi aider à éloigner certains animaux.",
+   "question": "À quoi le feu sert-il aux premiers humains ?",
+   "reponses": [
+    "À fabriquer des livres",
+    "À se chauffer et à cuire des aliments",
+    "À construire des routes"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La sédentarisation correspond à une installation plus durable en un même lieu. Dans plusieurs régions, elle accompagne le développement de l’agriculture et de l’élevage.",
+   "question": "Que signifie le mot « sédentarisation » ?",
+   "reponses": [
+    "Le fait de s’installer durablement en un même lieu",
+    "Le fait de voyager chaque jour vers un nouveau pays",
+    "Le fait d’abandonner tous les outils"
+   ]
+  }
+ ]
+}

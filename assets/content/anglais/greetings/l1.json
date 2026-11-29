@@ -1,0 +1,181 @@
+{
+ "id": "anglais-6e-greetings-l1",
+ "matiere": "Anglais",
+ "partie": "Greetings and introductions",
+ "chapitre": "Saying hello",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Greetings and introductions",
+ "duree_min": 15,
+ "objectifs": [
+  "Distinguer les salutations formelles des salutations informelles.",
+  "Employer une salutation adaptée au moment de la journée.",
+  "Demander le nom d’une personne et répondre en anglais.",
+  "Se présenter et répondre poliment lors d’une première rencontre."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Greetings and introductions — Salutations et présentations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Dans cette leçon, tu apprends à saluer une personne, à demander son nom et à te présenter en anglais. Tu peux utiliser ces phrases en classe ou lorsque tu rencontres quelqu’un à Ouagadougou, à Bobo-Dioulasso ou dans ton village."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Reconnaître des salutations formelles et informelles.",
+    "Demander le nom d’une personne et répondre à cette question.",
+    "Te présenter avec une phrase simple en anglais.",
+    "Répondre poliment à une salutation ou à une présentation."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. Saluer quelqu’un"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "On choisit une salutation selon le moment de la journée et la personne à qui l’on parle. Les salutations formelles sont utiles avec un adulte, un enseignant ou une personne que l’on ne connaît pas. Les salutations informelles sont utilisées avec les amis et les proches."
+  },
+  {
+   "type": "exemple",
+   "texte": "Salutations formelles : Good morning, sir. — Bonjour, monsieur. Good morning, ma’am. — Bonjour, madame. Good afternoon. — Bonjour, ou bon après-midi. Good evening. — Bonsoir. Pour prendre des nouvelles, on peut demander : How are you? — Comment allez-vous ?"
+  },
+  {
+   "type": "exemple",
+   "texte": "Salutations informelles : Hello! — Bonjour ! Hi! — Salut ! How are you? — Comment vas-tu ? How are you doing? — Comment ça va ?"
+  },
+  {
+   "type": "attention",
+   "texte": "Good night signifie généralement « bonne nuit ». On l’utilise surtout quand on quitte quelqu’un le soir ou avant de dormir, et non pour saluer une personne que l’on rencontre."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Demander le nom et se présenter"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour demander le nom d’une personne, tu peux dire What is your name? ou, de façon plus courante, What’s your name? Ces deux phrases signifient « Quel est ton nom ? » ou « Comment t’appelles-tu ? ». Pour répondre, utilise My name is… ou I am…"
+  },
+  {
+   "type": "exemple",
+   "texte": "What’s your name? — Comment t’appelles-tu ? My name is Awa. — Je m’appelle Awa. I am Moussa. — Je suis Moussa. Nice to meet you. — Ravi(e) de te rencontrer. Nice to meet you too. — Ravi(e) de te rencontrer aussi."
+  },
+  {
+   "type": "exemple",
+   "texte": "Petit dialogue : Awa: Good morning, sir. — Bonjour, monsieur. Teacher: Good morning. How are you? — Bonjour. Comment vas-tu ? Awa: I’m fine, thank you. And you? — Je vais bien, merci. Et vous ? Teacher: I’m fine, thank you. — Je vais bien, merci. Awa: What’s your name? — Comment vous appelez-vous ? Teacher: My name is Mr. Traoré. — Je m’appelle Monsieur Traoré. Awa: Nice to meet you. — Ravi(e) de vous rencontrer. Teacher: Nice to meet you too. — Ravi de vous rencontrer aussi."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Tableau récapitulatif"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Situation",
+    "Phrase en anglais",
+    "Traduction en français"
+   ],
+   "lignes": [
+    [
+     "Saluer le matin, de façon formelle",
+     "Good morning, sir.",
+     "Bonjour, monsieur."
+    ],
+    [
+     "Saluer une personne de façon formelle",
+     "Good afternoon, ma’am.",
+     "Bonjour, madame."
+    ],
+    [
+     "Saluer de façon informelle",
+     "Hi!",
+     "Salut !"
+    ],
+    [
+     "Demander des nouvelles",
+     "How are you?",
+     "Comment allez-vous ? / Comment vas-tu ?"
+    ],
+    [
+     "Demander le nom",
+     "What’s your name?",
+     "Comment t’appelles-tu ?"
+    ],
+    [
+     "Se présenter",
+     "My name is Awa.",
+     "Je m’appelle Awa."
+    ],
+    [
+     "Dire qu’on est heureux de rencontrer quelqu’un",
+     "Nice to meet you.",
+     "Ravi(e) de te rencontrer."
+    ],
+    [
+     "Répondre à une salutation",
+     "I’m fine, thank you.",
+     "Je vais bien, merci."
+    ]
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Good morning, Good afternoon et Good evening servent à saluer à différents moments de la journée. Hi et Hello sont des salutations informelles. Pour demander le nom, dis What’s your name? Pour te présenter, dis My name is… ou I am… Après How are you?, tu peux répondre I’m fine, thank you. N’oublie pas le point d’interrogation dans une question écrite."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Good morning signifie « bonjour » le matin. C’est la bonne salutation pour accueillir formellement une personne le matin.",
+   "question": "Tu rencontres ton enseignant le matin. Que peux-tu dire ?",
+   "reponses": [
+    "Good night, sir.",
+    "Good morning, sir.",
+    "Hi, buddy!"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "What’s your name? signifie « Comment t’appelles-tu ? ». Cette phrase sert à demander le nom d’une personne.",
+   "question": "Que signifie What’s your name?",
+   "reponses": [
+    "Comment t’appelles-tu ?",
+    "Comment vas-tu ?",
+    "Où habites-tu ?"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "My name is Awa signifie « Je m’appelle Awa ». C’est une réponse correcte quand on demande ton nom.",
+   "question": "Quelle phrase complète correctement la réponse ? What’s your name? — …",
+   "reponses": [
+    "I’m fine, thank you.",
+    "Good afternoon.",
+    "My name is Awa."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "I’m fine, thank you signifie « Je vais bien, merci ». C’est une réponse polie à How are you?",
+   "question": "On te demande How are you? Quelle réponse convient ?",
+   "reponses": [
+    "What’s your name?",
+    "I’m fine, thank you.",
+    "Nice to meet you."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Nice to meet you too signifie « Ravi(e) de te rencontrer aussi ». Cette réponse convient après Nice to meet you.",
+   "question": "Une personne te dit Nice to meet you. Que peux-tu répondre ?",
+   "reponses": [
+    "Nice to meet you too.",
+    "Good night.",
+    "My name is thank you."
+   ]
+  }
+ ]
+}

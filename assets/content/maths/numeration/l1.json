@@ -1,0 +1,175 @@
+{
+  "id": "maths-6e-numeration-l1",
+  "matiere": "Mathématiques",
+  "partie": "Numérique",
+  "chapitre": "Numération décimale",
+  "classe": "6ème",
+  "pays": "BF",
+  "titre": "Chiffres et nombres",
+  "duree_min": 25,
+  "objectifs": [
+    "Distinguer un chiffre d'un nombre",
+    "Lire et écrire un nombre entier en chiffres et en lettres",
+    "Déterminer la valeur d'un chiffre selon sa position",
+    "Décomposer un nombre entier"
+  ],
+  "blocs": [
+    {
+      "type": "titre",
+      "texte": "1. Chiffre et nombre"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Il n'existe que dix chiffres : 0, 1, 2, 3, 4, 5, 6, 7, 8 et 9. Avec ces dix signes, on peut écrire tous les nombres. Un chiffre est donc un symbole, alors qu'un nombre exprime une quantité."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Dans le nombre 5 243, le chiffre 4 et le chiffre 2 sont différents, mais le nombre 5 243 est unique. Ne confonds pas : 7 est un chiffre, 7 000 est un nombre."
+    },
+    {
+      "type": "titre",
+      "texte": "2. La numération décimale de position"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Notre système est décimal : chaque position vaut dix fois la position située à sa droite. Les chiffres sont groupés par trois, ce sont les classes."
+    },
+    {
+      "type": "tableau",
+      "entetes": [
+        "Classe des millions",
+        "Classe des milliers",
+        "Classe des unités"
+      ],
+      "lignes": [
+        [
+          "c",
+          "d",
+          "u",
+          "c",
+          "d",
+          "u",
+          "c",
+          "d",
+          "u"
+        ],
+        [
+          "",
+          "",
+          "3",
+          "4",
+          "0",
+          "5",
+          "0",
+          "7",
+          "2"
+        ]
+      ]
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Dans 3 405 072, le chiffre 4 occupe le rang des centaines de mille : il vaut 400 000."
+    },
+    {
+      "type": "titre",
+      "texte": "3. Lire et écrire un nombre"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "On lit le nombre classe par classe, en partant de la gauche, puis on ajoute le nom de la classe sauf pour les unités."
+    },
+    {
+      "type": "exemple",
+      "texte": "3 405 072 se lit : trois millions quatre cent cinq mille soixante-douze."
+    },
+    {
+      "type": "titre",
+      "texte": "4. Décomposer un nombre"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Décomposer, c'est écrire le nombre comme une somme de ses valeurs de position."
+    },
+    {
+      "type": "formule",
+      "texte": "3 405 072 = 3 × 1 000 000 + 4 × 100 000 + 5 × 1 000 + 7 × 10 + 2"
+    },
+    {
+      "type": "titre",
+      "texte": "À retenir"
+    },
+    {
+      "type": "liste",
+      "items": [
+        "Dix chiffres suffisent pour écrire tous les nombres.",
+        "Chaque position vaut dix fois celle de droite.",
+        "On groupe les chiffres par trois : unités, milliers, millions.",
+        "La valeur d'un chiffre dépend de sa position dans le nombre."
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "question": "Dans le nombre 47 308, quelle est la valeur du chiffre 7 ?",
+      "reponses": [
+        "7",
+        "700",
+        "7 000",
+        "70 000"
+      ],
+      "bonne": 2,
+      "correction": "Le 7 occupe le rang des unités de mille : il vaut 7 000."
+    },
+    {
+      "question": "Écris en chiffres : deux cent quatre mille trente-cinq.",
+      "reponses": [
+        "204 035",
+        "240 035",
+        "2 435",
+        "204 350"
+      ],
+      "bonne": 0,
+      "correction": "Deux cent quatre mille = 204 000, et trente-cinq = 35. On obtient 204 035."
+    },
+    {
+      "question": "Combien y a-t-il de centaines dans 3 400 ?",
+      "reponses": [
+        "3",
+        "34",
+        "340",
+        "3 400"
+      ],
+      "bonne": 1,
+      "correction": "3 400 = 34 × 100. Il y a donc 34 centaines."
+    },
+    {
+      "question": "Quelle est l'écriture en lettres de 1 080 006 ?",
+      "reponses": [
+        "Un million quatre-vingt mille six",
+        "Un million huit cent mille six",
+        "Un million quatre-vingt-six",
+        "Dix-huit mille six"
+      ],
+      "bonne": 0,
+      "correction": "1 080 006 : un million, quatre-vingt mille, six."
+    },
+    {
+      "question": "Décompose 9 507.",
+      "reponses": [
+        "9 × 1 000 + 5 × 100 + 7",
+        "9 × 10 000 + 5 × 100 + 7",
+        "9 × 1 000 + 5 × 10 + 7",
+        "9 × 100 + 5 × 10 + 7"
+      ],
+      "bonne": 0,
+      "correction": "9 507 = 9 milliers + 5 centaines + 7 unités, soit 9 × 1 000 + 5 × 100 + 7."
+    }
+  ],
+  "source": {
+    "curricula": "Curricula post-primaire 1er sous-cycle (6e), champ Sciences-Maths-Technologies, MENAPLN/DGREIP",
+    "chapitre_officiel": "Chapitre 1 : Numération décimale",
+    "lecon_officielle": "Leçon 1 : chiffres et nombres"
+  },
+  "version": "1.0",
+  "date": "2026-11-28"
+}

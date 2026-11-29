@@ -1,0 +1,159 @@
+{
+ "id": "maths-6e-numeration-l2",
+ "matiere": "Mathématiques",
+ "partie": "Numérique",
+ "chapitre": "Les quatre opérations",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les quatre opérations : addition et soustraction",
+ "duree_min": 15,
+ "objectifs": [
+  "Reconnaître si une situation demande une addition ou une soustraction.",
+  "Employer correctement les mots terme, somme et différence.",
+  "Calculer une addition et une soustraction en alignant les chiffres par rang.",
+  "Vérifier une soustraction à l’aide d’une addition."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "1. Comprendre l’addition et la soustraction"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’addition sert à réunir des quantités ou à ajouter une quantité. La soustraction sert à retirer une quantité ou à comparer deux quantités. Les calculs de cette leçon portent sur des nombres naturels."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au marché, Awa achète 28 mangues le matin et 17 l’après-midi. Elle a acheté 28 + 17 = 45 mangues. Si elle avait 63 mangues et en donnait 18, il lui en resterait 63 − 18 = 45."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Le vocabulaire des opérations"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Il est utile de nommer les nombres et le résultat d’un calcul. Le mot « terme » s’emploie pour les nombres que l’on additionne."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Mot",
+    "Signification",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Terme",
+     "Chacun des nombres que l’on additionne.",
+     "Dans 24 + 13, 24 et 13 sont les termes."
+    ],
+    [
+     "Somme",
+     "Résultat d’une addition.",
+     "24 + 13 = 37 ; 37 est la somme."
+    ],
+    [
+     "Différence",
+     "Résultat d’une soustraction.",
+     "24 − 13 = 11 ; 11 est la différence."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Poser et calculer"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Pour calculer en colonnes, aligne les unités sous les unités, les dizaines sous les dizaines, les centaines sous les centaines, et ainsi de suite. Dans une addition, on reporte un chiffre au rang supérieur quand une colonne atteint 10. Dans une soustraction, on regroupe une unité d’un rang supérieur si le chiffre du nombre de départ est trop petit."
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans 2 758 + 946, on commence par les unités : 8 + 6 = 14. On écrit 4 unités et on reporte 1 dizaine. En poursuivant les colonnes, on obtient 3 704."
+  },
+  {
+   "type": "formule",
+   "texte": "2 758 + 946 = 3 704"
+  },
+  {
+   "type": "exemple",
+   "texte": "Pour calculer 4 302 − 1 786, on regroupe les unités nécessaires en partant d’un rang supérieur. On peut écrire 4 302 comme 3 milliers, 12 centaines, 9 dizaines et 12 unités. On soustrait alors chaque colonne et on trouve 2 516."
+  },
+  {
+   "type": "formule",
+   "texte": "4 302 − 1 786 = 2 516"
+  },
+  {
+   "type": "titre",
+   "texte": "4. Vérifier son calcul"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’addition et la soustraction permettent de vérifier l’une l’autre. Pour vérifier une soustraction, on additionne la différence et le nombre retiré. On doit retrouver le nombre de départ. On peut aussi estimer le résultat pour voir s’il est raisonnable."
+  },
+  {
+   "type": "exemple",
+   "texte": "Pour vérifier 4 302 − 1 786 = 2 516, on additionne 2 516 et 1 786. On retrouve 4 302. La soustraction est donc vérifiée."
+  },
+  {
+   "type": "formule",
+   "texte": "2 516 + 1 786 = 4 302"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir — L’addition réunit ou augmente des quantités ; son résultat est une somme. La soustraction retire ou compare des quantités ; son résultat est une différence. Aligne bien les chiffres par rang. Vérifie une soustraction avec une addition. Dans les calculs sur les nombres naturels, le nombre de départ d’une soustraction doit être supérieur ou égal au nombre retiré."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "236 + 487 = 723. On peut additionner les unités, puis les dizaines et les centaines, en reportant si une colonne atteint 10.",
+   "question": "Calcule 236 + 487.",
+   "reponses": [
+    "713",
+    "723",
+    "733"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "1 000 − 368 = 632. La vérification donne 632 + 368 = 1 000.",
+   "question": "Quelle est la différence de 1 000 et 368 ?",
+   "reponses": [
+    "642",
+    "632",
+    "732"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le résultat d’une addition s’appelle la somme. Dans cet exemple, la somme est 63.",
+   "question": "Dans 38 + 25 = 63, comment appelle-t-on le résultat ?",
+   "reponses": [
+    "Un terme",
+    "Une somme",
+    "Une différence"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "704 − 268 = 436. On vérifie en additionnant : 436 + 268 = 704.",
+   "question": "Calcule 704 − 268.",
+   "reponses": [
+    "426",
+    "436",
+    "446"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Il faut calculer 2 000 − 1 250. Le résultat est 750, car 1 250 + 750 = 2 000.",
+   "question": "Quelle quantité faut-il ajouter à 1 250 pour obtenir 2 000 ?",
+   "reponses": [
+    "650",
+    "750",
+    "850"
+   ]
+  }
+ ]
+}

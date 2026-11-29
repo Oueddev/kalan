@@ -1,0 +1,192 @@
+{
+ "id": "svt-6e-sol-l1",
+ "matiere": "SVT",
+ "partie": "Le milieu de vie",
+ "chapitre": "Le sol",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le sol",
+ "duree_min": 12,
+ "objectifs": [
+  "Décrire la composition du sol.",
+  "Identifier les principales couches du sol.",
+  "Expliquer le rôle de quelques êtres vivants et les fonctions du sol.",
+  "Reconnaître des causes de dégradation et proposer des moyens de protection."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le sol"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le sol est la couche meuble qui recouvre une grande partie de la surface de la Terre. Il se forme lentement à partir des roches et des restes d’êtres vivants. Au Burkina Faso, on le cultive pour produire, par exemple, du mil, du sorgho et du maïs."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Décrire les principaux éléments qui composent le sol.",
+    "Reconnaître les grandes couches d’un sol.",
+    "Expliquer le rôle des êtres vivants et l’importance du sol.",
+    "Citer des causes de dégradation du sol et des moyens de le protéger."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "1. De quoi le sol est-il composé ?"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le sol contient des éléments minéraux issus des roches, comme le sable, le limon et l’argile. Il contient aussi de l’eau, de l’air et de la matière organique. La matière organique vient des restes de plantes et d’animaux, en partie transformés en humus. Le sol abrite également de nombreux êtres vivants."
+  },
+  {
+   "type": "exemple",
+   "texte": "Après une pluie, une poignée de terre peut contenir de l’eau et de l’air entre ses grains. On peut aussi y trouver des débris de feuilles et de petites racines."
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les couches du sol"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Couche",
+    "Description simple"
+   ],
+   "lignes": [
+    [
+     "Couche de surface",
+     "Elle peut contenir des feuilles mortes et de l’humus. Elle est souvent riche en êtres vivants."
+    ],
+    [
+     "Sol supérieur",
+     "Il contient des matières minérales, de l’humus et des racines. Beaucoup de plantes y puisent leur eau et leurs éléments nutritifs."
+    ],
+    [
+     "Sol inférieur",
+     "Il contient généralement moins d’humus et moins de racines. On y trouve davantage de fragments de roche."
+    ],
+    [
+     "Roche mère",
+     "C’est la roche dure ou peu transformée située sous le sol."
+    ]
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "Les couches ne sont pas toujours faciles à distinguer. Leur épaisseur et leur aspect changent selon le lieu, le climat et les activités humaines."
+  },
+  {
+   "type": "titre",
+   "texte": "3. Les êtres vivants du sol"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Les vers de terre creusent des galeries et mélangent la terre.",
+    "Les termites et les fourmis déplacent des particules et creusent des galeries.",
+    "Les champignons et les bactéries décomposent une partie des restes d’êtres vivants.",
+    "Les racines des plantes traversent le sol et y prélèvent de l’eau."
+   ]
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Ces êtres vivants participent à la transformation de la matière organique. Leurs galeries peuvent aussi aider l’eau et l’air à circuler dans le sol."
+  },
+  {
+   "type": "titre",
+   "texte": "4. Le rôle du sol"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Il permet aux plantes de s’enraciner et leur fournit de l’eau et des éléments nutritifs.",
+    "Il sert de lieu de vie à de nombreux animaux et organismes minuscules.",
+    "Il peut retenir et filtrer une partie de l’eau de pluie.",
+    "Il est important pour l’agriculture, l’élevage et certaines constructions."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans un champ de sorgho, les racines s’ancrent dans le sol et y prélèvent l’eau nécessaire à la croissance de la plante."
+  },
+  {
+   "type": "titre",
+   "texte": "5. La dégradation et la protection du sol"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un sol est dégradé lorsqu’il perd une partie de sa fertilité ou est emporté par l’eau ou le vent. La disparition de la végétation, les feux de brousse, le surpâturage et certaines pratiques agricoles peuvent accélérer cette dégradation. Les déchets et les produits polluants peuvent aussi nuire au sol."
+  },
+  {
+   "type": "exemple",
+   "texte": "Au Burkina Faso, les fortes pluies peuvent entraîner la terre sur une pente. Le vent peut aussi emporter les particules fines quand le sol reste nu."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Garder ou rétablir une couverture végétale en plantant des arbres et en protégeant les herbes.",
+    "Aménager les champs avec des cordons pierreux ou des demi-lunes pour ralentir le ruissellement.",
+    "Apporter du compost et éviter de laisser le sol nu trop longtemps.",
+    "Limiter le surpâturage et prévenir les feux de brousse.",
+    "Ne pas jeter de déchets ni de produits polluants sur le sol."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : le sol est un mélange de particules minérales, d’eau, d’air et de matière organique. Il contient des êtres vivants et possède plusieurs couches. Il nourrit les plantes, abrite des organismes et contribue à retenir l’eau. L’érosion, les feux et certaines activités humaines le dégradent. La végétation, le compost et les aménagements adaptés aident à le protéger."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le sol contient des particules minérales, de l’eau, de l’air, de la matière organique et des êtres vivants. Il n’est donc pas composé uniquement de sable.",
+   "question": "Quels éléments trouve-t-on dans le sol ?",
+   "reponses": [
+    "Seulement des roches et du sable",
+    "Des particules minérales, de l’eau, de l’air, de la matière organique et des êtres vivants",
+    "Seulement de l’eau et des racines"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "La roche mère se trouve sous les couches de sol. Elle est dure ou peu transformée.",
+   "question": "Quelle couche se trouve généralement sous le sol inférieur ?",
+   "reponses": [
+    "La couche de feuilles mortes",
+    "L’humus",
+    "La roche mère"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les vers de terre creusent des galeries et mélangent la terre. Cela contribue à la circulation de l’air et de l’eau.",
+   "question": "Quel est un rôle des vers de terre ?",
+   "reponses": [
+    "Creuser des galeries et mélanger la terre",
+    "Empêcher les plantes de s’enraciner",
+    "Transformer la roche en eau"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le ruissellement peut entraîner la terre vers le bas d’une pente. C’est une forme d’érosion.",
+   "question": "Que peut provoquer une forte pluie sur un sol nu et en pente ?",
+   "reponses": [
+    "La création immédiate d’une nouvelle couche d’humus",
+    "L’emportement de la terre par l’eau",
+    "La disparition de toute l’eau du sol"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Les cordons pierreux ralentissent l’écoulement de l’eau sur les pentes. Ils aident ainsi à limiter l’érosion du sol.",
+   "question": "Quelle action aide à protéger un champ contre le ruissellement ?",
+   "reponses": [
+    "Brûler les herbes chaque année",
+    "Laisser le bétail brouter sans limite",
+    "Installer des cordons pierreux"
+   ]
+  }
+ ]
+}

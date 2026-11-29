@@ -1,0 +1,156 @@
+{
+ "id": "francais-6e-phrase-l1",
+ "matiere": "Français",
+ "partie": "Grammaire",
+ "chapitre": "La phrase",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La phrase",
+ "duree_min": 10,
+ "objectifs": [
+  "Reconnaître une phrase et ses signes à l’écrit.",
+  "Distinguer la phrase verbale de la phrase non verbale.",
+  "Utiliser la majuscule au début d’une phrase.",
+  "Choisir un signe de ponctuation adapté au sens de la phrase."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La phrase"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une phrase est un groupe de mots qui a un sens. À l’écrit, elle commence par une majuscule et se termine par un signe de ponctuation."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "La majuscule se met au début de la phrase.",
+    "Le point, le point d’interrogation ou le point d’exclamation peut terminer une phrase.",
+    "La virgule marque souvent une petite pause à l’intérieur d’une phrase."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : Awa apporte du mil au marché. La phrase commence par la majuscule A et se termine par un point."
+  },
+  {
+   "type": "titre",
+   "texte": "La phrase verbale"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une phrase verbale contient un verbe conjugué. Le verbe indique souvent ce que fait une personne ou ce qui se passe."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : Les enfants jouent sous le karité. Le verbe conjugué est jouent."
+  },
+  {
+   "type": "titre",
+   "texte": "La phrase non verbale"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une phrase non verbale ne contient pas de verbe conjugué. Elle peut exprimer une émotion, un souhait ou un ordre."
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : Quelle belle récolte ! Cette phrase n’a pas de verbe conjugué."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Type de phrase",
+    "Caractéristique",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Phrase verbale",
+     "Elle contient un verbe conjugué.",
+     "Le vendeur pèse les mangues."
+    ],
+    [
+     "Phrase non verbale",
+     "Elle ne contient pas de verbe conjugué.",
+     "Bon voyage !"
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "La ponctuation et la majuscule"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Le point (.) termine généralement une phrase qui donne une information.",
+    "Le point d’interrogation (?) termine une question.",
+    "Le point d’exclamation (!) exprime souvent une émotion ou un ordre.",
+    "La virgule (,) sépare des mots ou des groupes de mots. Elle ne termine généralement pas la phrase.",
+    "La première lettre de la phrase est une majuscule."
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemples : Le car part à huit heures. Où vas-tu ? Comme cette calebasse est jolie !"
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Une phrase a un sens. À l’écrit, elle commence par une majuscule et se termine par un signe de ponctuation. Elle est verbale si elle contient un verbe conjugué. Elle est non verbale si elle n’en contient pas."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "La phrase « Les enfants jouent sous le karité. » contient le verbe conjugué « jouent ». C’est donc une phrase verbale.",
+   "question": "Quelle phrase est verbale ?",
+   "reponses": [
+    "Les enfants jouent sous le karité.",
+    "Bon voyage !",
+    "Quelle belle étoffe !"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "« Quelle belle récolte ! » ne contient aucun verbe conjugué. C’est une phrase non verbale.",
+   "question": "Quelle phrase est non verbale ?",
+   "reponses": [
+    "Le cultivateur récolte le maïs.",
+    "Quelle belle récolte !",
+    "La pluie tombe sur le village."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Une question se termine par un point d’interrogation. Il faut aussi mettre une majuscule au début : « Où vas-tu ? »",
+   "question": "Quelle phrase est correctement ponctuée ?",
+   "reponses": [
+    "Où vas-tu.",
+    "Où vas-tu !",
+    "Où vas-tu ?"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "La phrase commence par une majuscule à « Le » et se termine par un point. Elle est correctement écrite.",
+   "question": "Quelle phrase commence par une majuscule et se termine par un point ?",
+   "reponses": [
+    "Le marché ouvre tôt.",
+    "le marché ouvre tôt.",
+    "Le marché ouvre tôt ?"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le point d’exclamation termine « Attention au vélo ! ». Il exprime ici un avertissement.",
+   "question": "Quel signe termine cette phrase : « Attention au vélo ___ » ?",
+   "reponses": [
+    "Le point (.)",
+    "Le point d’exclamation (!)",
+    "Le point d’interrogation (?)"
+   ]
+  }
+ ]
+}

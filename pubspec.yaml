@@ -1,0 +1,40 @@
+name: kalan
+description: Kalan - cours, lecons et exercices hors ligne pour le Burkina Faso
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/img/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/img/doodle.jpg
+    - assets/img/app_icon.png
+    - assets/icons/
+    - assets/content/index.json
+    - assets/content/maths/numeration/
+    - assets/content/francais/grammaire/
+    - assets/content/anglais/greetings/
+    - assets/content/svt/milieu/
+    - assets/content/technologie/materiaux/
+    - assets/content/histoire/prehistoire/
+    - assets/content/geographie/bf/
+    - assets/content/ecp/citoyen/
+    - assets/content/eps/athletisme/

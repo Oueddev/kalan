@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B5D3B"/><stop offset="1" stop-color="#3DDC84"/></linearGradient></defs>
+<g transform="rotate(0 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(45 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(90 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(135 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(180 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(225 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(270 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g><g transform="rotate(315 40 40)"><rect x="35.5" y="20" width="9" height="11" rx="2.5" fill="url(#g)"/></g>
+<path d="M27 40 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 Z M34.5 40 a5.5 5.5 0 1 0 11 0 a5.5 5.5 0 1 0 -11 0 Z" fill="url(#g)" fill-rule="evenodd"/>
+<rect x="54" y="54" width="24" height="24" rx="4" fill="url(#g)"/>
+<rect x="60" y="60" width="12" height="12" rx="2" fill="#F7F6F1"/>
+<path d="M60 54 V47 M67 54 V47 M74 54 V47 M60 78 V85 M67 78 V85 M74 78 V85 M54 60 H47 M54 67 H47 M54 74 H47 M78 60 H85 M78 67 H85 M78 74 H85" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+</svg>

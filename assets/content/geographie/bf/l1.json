@@ -1,0 +1,184 @@
+{
+ "id": "geo-6e-relief-l1",
+ "matiere": "Géographie",
+ "partie": "Le Burkina Faso",
+ "chapitre": "Le relief",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Le relief du Burkina Faso",
+ "duree_min": 8,
+ "objectifs": [
+  "Situer le Burkina Faso en Afrique de l’Ouest et nommer ses pays voisins.",
+  "Reconnaître les principales formes de relief du pays.",
+  "Nommer le point culminant du Burkina Faso et donner son altitude approximative.",
+  "Expliquer simplement le lien entre le relief, les cours d’eau et le climat."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Le relief du Burkina Faso"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le relief désigne les formes de la surface de la Terre : plaines, plateaux, collines et monts. Au Burkina Faso, il est surtout composé de vastes plateaux peu élevés et de terrains doucement ondulés. L’altitude moyenne du pays est d’environ 400 mètres."
+  },
+  {
+   "type": "titre",
+   "texte": "1. Situation géographique"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le Burkina Faso se trouve en Afrique de l’Ouest. C’est un pays sans accès à la mer. Il partage ses frontières avec six pays : le Mali, le Niger, le Bénin, le Togo, le Ghana et la Côte d’Ivoire."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Au nord et à l’ouest : le Mali.",
+    "À l’est : le Niger.",
+    "Au sud et au sud-est : le Bénin, le Togo, le Ghana et la Côte d’Ivoire."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "2. Les principales formes de relief"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le relief du Burkina Faso est généralement bas et peu accidenté. Les plaines et les plateaux occupent de grandes surfaces. Les collines et les reliefs rocheux sont plus visibles dans certaines régions, surtout à l’ouest, au sud-ouest et au sud-est."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Forme de relief",
+    "Description",
+    "Exemples au Burkina Faso"
+   ],
+   "lignes": [
+    [
+     "Plaines",
+     "Terrains bas et presque plats, parfois le long des cours d’eau.",
+     "Plaines et vallées du nord, de l’est et du sud."
+    ],
+    [
+     "Plateaux",
+     "Surfaces plus élevées, assez planes ou doucement ondulées.",
+     "Plateau central autour de Ouagadougou ; plateaux de l’ouest et du sud-ouest."
+    ],
+    [
+     "Collines",
+     "Petites hauteurs isolées, aux pentes arrondies ou rocheuses.",
+     "Collines de l’ouest et reliefs du Gobnangou, au sud-est."
+    ],
+    [
+     "Monts et pics rocheux",
+     "Hauteurs localisées ; le pays ne possède pas de hautes chaînes de montagnes.",
+     "Tena Kourou et pics de Sindou, dans le sud-ouest."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "3. Le point culminant"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le point le plus élevé du Burkina Faso est le Tena Kourou, dans le sud-ouest. Il atteint environ 750 mètres d’altitude. Les pics de Sindou sont aussi des reliefs rocheux remarquables de cette région, mais ils ne sont pas le point culminant du pays."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Relief repère",
+    "Localisation",
+    "Information à retenir"
+   ],
+   "lignes": [
+    [
+     "Tena Kourou",
+     "Sud-ouest du Burkina Faso",
+     "Point culminant du pays : environ 750 mètres."
+    ],
+    [
+     "Pics de Sindou",
+     "Près de Sindou, dans le sud-ouest",
+     "Formations rocheuses qui rendent le paysage reconnaissable."
+    ]
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "4. Les fleuves et le relief"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Les cours d’eau suivent les pentes et vont des terrains plus élevés vers des terrains plus bas. Ils creusent parfois des vallées dans les plateaux. Le Mouhoun, le Nakambé, le Nazinon et la Comoé comptent parmi les principaux cours d’eau du pays."
+  },
+  {
+   "type": "exemple",
+   "texte": "Par exemple, après de fortes pluies, l’eau descend des pentes vers les vallées. Les terrains bas situés près des cours d’eau peuvent alors être inondés."
+  },
+  {
+   "type": "titre",
+   "texte": "5. Le relief et le climat"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Le relief du Burkina Faso est trop peu élevé pour former de grandes barrières de montagnes. Il n’explique donc pas à lui seul les différences de climat. Le pays est en général plus sec au nord et plus arrosé au sud. Cette différence dépend surtout de la position du pays et des pluies saisonnières. Les cours d’eau ont davantage d’eau pendant la saison des pluies et leur débit baisse souvent en saison sèche."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : Le Burkina Faso est un pays d’Afrique de l’Ouest sans accès à la mer. Son relief est surtout formé de plateaux bas et ondulés, avec des plaines, des collines et quelques sommets rocheux. Le Tena Kourou, à environ 750 mètres, est son point culminant. Les pentes orientent l’écoulement des cours d’eau, tandis que le climat est généralement plus sec au nord et plus arrosé au sud."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "Le Burkina Faso se trouve en Afrique de l’Ouest. Il est enclavé, c’est-à-dire qu’il n’a pas de côte maritime.",
+   "question": "Où se trouve le Burkina Faso ?",
+   "reponses": [
+    "En Afrique centrale, au bord de l’océan.",
+    "En Afrique de l’Ouest, sans accès à la mer.",
+    "En Afrique du Nord, au bord de la Méditerranée."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Les plateaux bas et doucement ondulés occupent une grande partie du pays. Le relief est généralement peu accidenté.",
+   "question": "Quelle forme de relief occupe une grande partie du Burkina Faso ?",
+   "reponses": [
+    "Des plateaux peu élevés et ondulés.",
+    "De très hautes montagnes.",
+    "Des plages et des dunes côtières."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le Tena Kourou, dans le sud-ouest, est le point culminant du Burkina Faso. Son altitude est d’environ 750 mètres.",
+   "question": "Quel est le point culminant du Burkina Faso ?",
+   "reponses": [
+    "Le plateau central.",
+    "Les pics de Sindou.",
+    "Le Tena Kourou."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’eau suit généralement la pente : elle descend des hauteurs vers les terrains plus bas et peut creuser des vallées.",
+   "question": "Comment le relief oriente-t-il souvent l’écoulement des cours d’eau ?",
+   "reponses": [
+    "Les cours d’eau remontent toujours les pentes.",
+    "Les cours d’eau vont des terrains élevés vers les terrains plus bas.",
+    "Les cours d’eau s’écoulent uniquement sur les sommets."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le nord du Burkina Faso est généralement plus sec que le sud. Le relief peu élevé ne crée pas de grandes barrières montagneuses ; les pluies varient surtout selon la position du pays et les saisons.",
+   "question": "Quelle affirmation décrit le mieux le climat et le relief du Burkina Faso ?",
+   "reponses": [
+    "Le nord est généralement plus sec que le sud, et le relief ne forme pas de hautes barrières.",
+    "Le sud est toujours plus sec que le nord à cause de hautes montagnes.",
+    "Le pays a le même climat partout, car il est entouré par la mer."
+   ]
+  }
+ ]
+}

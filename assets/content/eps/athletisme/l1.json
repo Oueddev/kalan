@@ -1,0 +1,170 @@
+{
+ "id": "eps-6e-course-l1",
+ "matiere": "EPS",
+ "partie": "Athlétisme",
+ "chapitre": "La course",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "La course",
+ "duree_min": 8,
+ "objectifs": [
+  "Distinguer la course de vitesse de la course de fond.",
+  "Réaliser un échauffement simple avant de courir.",
+  "Adopter un départ, une foulée et une respiration adaptés à l’effort.",
+  "Récupérer après la course et respecter les règles de sécurité et d’hygiène."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "La course"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Courir, c’est se déplacer rapidement ou pendant un certain temps en utilisant ses jambes et ses bras. En EPS, on apprend à courir efficacement tout en respectant les autres et sa santé."
+  },
+  {
+   "type": "titre",
+   "texte": "Les deux formes de course"
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Course",
+    "But",
+    "Conseil principal"
+   ],
+   "lignes": [
+    [
+     "Course de vitesse",
+     "Parcourir une courte distance le plus rapidement possible.",
+     "Partir vivement et accélérer jusqu’à la ligne d’arrivée."
+    ],
+    [
+     "Course de fond",
+     "Courir sur une distance plus longue ou pendant un temps plus long.",
+     "Garder une allure régulière et éviter de partir trop vite."
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Dans la cour ou sur un terrain dégagé, un élève peut faire une course de vitesse sur une courte ligne droite. Pour une course de fond, il court plusieurs tours à une allure qu’il peut maintenir."
+  },
+  {
+   "type": "titre",
+   "texte": "S’échauffer avant de courir"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "L’échauffement prépare le corps à l’effort. Il dure environ 8 à 10 minutes et commence doucement."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Marcher, puis trottiner tranquillement pendant quelques minutes.",
+    "Mobiliser les chevilles, les genoux, les épaules et les bras sans gestes brusques.",
+    "Faire quelques mouvements dynamiques, puis de courtes accélérations progressives.",
+    "Suivre les consignes de l’enseignant et ne pas commencer par un sprint."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Le départ et la foulée"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Au départ, place un pied devant l’autre et reste attentif au signal. Au signal, pousse sur tes jambes et commence à courir. Pour une course de vitesse, accélère sans te jeter vers l’avant. Pour une course de fond, pars calmement."
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une foulée est un pas de course. Garde le buste droit ou légèrement incliné, regarde devant toi et laisse les bras pliés accompagner le mouvement. Pose le pied sans frapper le sol. Fais des pas adaptés à ta vitesse : une foulée trop longue peut te fatiguer ou te déséquilibrer."
+  },
+  {
+   "type": "titre",
+   "texte": "Respirer pendant la course"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Respire régulièrement et ne bloque pas ta respiration. Laisse l’air entrer par le nez ou la bouche, puis sortir naturellement. Si tu cours longtemps, ralentis si tu es trop essoufflé. Chacun doit trouver un rythme qui lui convient."
+  },
+  {
+   "type": "titre",
+   "texte": "Récupérer après l’effort"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Après la course, ne t’arrête pas brusquement. Marche quelques minutes pour aider ton corps à retrouver son calme. Respire tranquillement et bois quelques petites gorgées d’eau. Si tu as mal, si tu te sens très faible ou étourdi, préviens immédiatement l’enseignant."
+  },
+  {
+   "type": "titre",
+   "texte": "Sécurité et hygiène"
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Cours sur un terrain dégagé et vérifie qu’il n’y a pas d’objet dangereux sur le parcours.",
+    "Respecte ton couloir ou ton espace. Ne pousse pas et ne coupe pas la route aux autres.",
+    "Arrête-toi et avertis l’enseignant en cas de douleur ou de malaise.",
+    "Porte une tenue confortable et des chaussures bien attachées.",
+    "Bois de l’eau avant et après l’effort. S’il fait très chaud, suis les consignes de l’enseignant, cherche l’ombre pendant les pauses et ne cours pas sous un soleil fort sans autorisation.",
+    "Après l’activité, lave-toi et change les vêtements mouillés dès que possible."
+   ]
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : la course de vitesse demande un départ rapide et une accélération jusqu’à l’arrivée. La course de fond demande une allure régulière. Avant de courir, échauffe-toi. Pendant l’effort, garde une foulée maîtrisée et respire régulièrement. Après la course, marche pour récupérer. Respecte les règles de sécurité et les consignes de l’enseignant."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 1,
+   "correction": "La course de vitesse se fait sur une courte distance et demande de courir rapidement jusqu’à la ligne d’arrivée.",
+   "question": "Quel est le but principal d’une course de vitesse ?",
+   "reponses": [
+    "Courir le plus longtemps possible sans s’arrêter.",
+    "Parcourir une courte distance le plus rapidement possible.",
+    "Marcher doucement jusqu’à la ligne d’arrivée."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "En course de fond, une allure régulière aide à garder de l’énergie pendant toute la course. Partir trop vite peut fatiguer rapidement.",
+   "question": "Comment faut-il commencer une course de fond ?",
+   "reponses": [
+    "En sprintant dès le départ.",
+    "En s’arrêtant après quelques pas.",
+    "À une allure que l’on peut maintenir."
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "L’échauffement prépare progressivement le corps. Il comprend par exemple un trot léger et des mouvements dynamiques avant les accélérations.",
+   "question": "Que faut-il faire avant de courir vite ?",
+   "reponses": [
+    "S’échauffer progressivement.",
+    "S’asseoir jusqu’au signal de départ.",
+    "Commencer directement par un sprint."
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Une foulée maîtrisée et des bras qui accompagnent le mouvement aident à courir sans perdre l’équilibre. Il faut aussi regarder devant soi.",
+   "question": "Quelle attitude aide à garder une bonne foulée ?",
+   "reponses": [
+    "Regarder ses pieds et tendre les bras.",
+    "Garder le buste stable, regarder devant soi et accompagner le mouvement avec les bras.",
+    "Faire les pas les plus longs possible."
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Après l’effort, marcher quelques minutes permet de récupérer progressivement. Il faut aussi prévenir l’enseignant en cas de douleur ou de malaise.",
+   "question": "Que faire juste après une course ?",
+   "reponses": [
+    "S’allonger immédiatement au milieu du parcours.",
+    "Repartir en sprint sans pause.",
+    "Marcher quelques minutes et respirer tranquillement."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "techno-6e-materiaux-l1",
+ "matiere": "Technologie",
+ "partie": "Les matériaux",
+ "chapitre": "Les matériaux",
+ "classe": "6ème",
+ "pays": "BF",
+ "titre": "Les matériaux",
+ "duree_min": 8,
+ "objectifs": [
+  "Distinguer les matériaux naturels des matériaux transformés.",
+  "Nommer des propriétés du bois, du métal, du plastique, du verre et de l’argile.",
+  "Associer un matériau à un usage courant au Burkina Faso.",
+  "Choisir un matériau selon les propriétés recherchées."
+ ],
+ "blocs": [
+  {
+   "type": "titre",
+   "texte": "Les matériaux"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un matériau est une matière utilisée pour fabriquer un objet. Un banc peut être en bois. Une bouteille peut être en verre ou en plastique. Le choix du matériau dépend de ses propriétés et de l’usage prévu."
+  },
+  {
+   "type": "titre",
+   "texte": "Matériaux naturels et matériaux transformés"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Un matériau naturel vient de la nature. Il peut être nettoyé, coupé ou façonné avant son utilisation. Le bois vient des arbres. L’argile se trouve dans le sol. Un matériau artificiel est fabriqué par l’être humain à partir de matières naturelles. Le verre est souvent fabriqué avec du sable chauffé. Le plastique est souvent fabriqué à partir du pétrole. Le métal vient d’un minerai extrait du sol, puis il est transformé."
+  },
+  {
+   "type": "liste",
+   "items": [
+    "Matériaux naturels : bois et argile.",
+    "Matériaux transformés : métal, plastique et verre."
+   ]
+  },
+  {
+   "type": "titre",
+   "texte": "Les propriétés et les usages"
+  },
+  {
+   "type": "paragraphe",
+   "texte": "Une propriété décrit la manière dont un matériau se comporte. Il peut être dur ou souple, léger ou lourd, transparent ou opaque. Il peut aussi résister à la chaleur, à l’eau ou aux chocs. Ces propriétés aident à choisir le bon matériau pour fabriquer un objet."
+  },
+  {
+   "type": "tableau",
+   "entetes": [
+    "Matériau",
+    "Origine",
+    "Propriétés",
+    "Exemples d’usages"
+   ],
+   "lignes": [
+    [
+     "Bois",
+     "Naturelle : il vient des arbres.",
+     "Assez léger et facile à travailler. Il peut brûler et être attaqué par les termites.",
+     "Banc, porte, manche d’outil."
+    ],
+    [
+     "Argile",
+     "Naturelle : on la trouve dans le sol.",
+     "Molle et façonnable quand elle est humide. Elle durcit après séchage ou cuisson.",
+     "Canari, pot, brique."
+    ],
+    [
+     "Métal",
+     "Extrait d’un minerai, puis transformé.",
+     "Dur et solide. Il conduit la chaleur. Le fer peut rouiller.",
+     "Daba, marmite, vélo."
+    ],
+    [
+     "Plastique",
+     "Transformé par l’être humain, souvent à partir du pétrole.",
+     "Léger, imperméable et facile à mouler. Il peut fondre ou brûler près du feu.",
+     "Seau, bidon, bassine."
+    ],
+    [
+     "Verre",
+     "Transformé par l’être humain, souvent à partir de sable chauffé.",
+     "Transparent et imperméable, mais fragile aux chocs.",
+     "Bouteille, fenêtre."
+    ]
+   ]
+  },
+  {
+   "type": "exemple",
+   "texte": "Exemple : pour fabriquer une daba, on utilise un métal solide pour la lame. Le manche peut être en bois, car le bois se tient facilement à la main."
+  },
+  {
+   "type": "attention",
+   "texte": "À retenir : un matériau est choisi selon ses propriétés et l’usage de l’objet. Le bois et l’argile sont naturels. Le plastique et le verre sont fabriqués par l’être humain. Le métal vient d’un minerai naturel, mais il est extrait et transformé. Il faut tenir le verre avec soin et éloigner le plastique du feu."
+  }
+ ],
+ "exercices": [
+  {
+   "bonne": 0,
+   "correction": "Le bois vient des arbres. C’est donc un matériau naturel.",
+   "question": "Quel matériau vient des arbres ?",
+   "reponses": [
+    "Le bois",
+    "Le verre",
+    "Le plastique"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "L’argile se trouve dans le sol et peut être façonnée. Le verre et le plastique sont fabriqués par l’être humain.",
+   "question": "Quel matériau est naturel ?",
+   "reponses": [
+    "Le plastique",
+    "L’argile",
+    "Le verre"
+   ]
+  },
+  {
+   "bonne": 2,
+   "correction": "Le verre laisse passer la lumière. Il convient donc pour une fenêtre, mais il peut se casser lors d’un choc.",
+   "question": "Quel matériau peut servir à fabriquer une fenêtre transparente ?",
+   "reponses": [
+    "L’argile",
+    "Le bois",
+    "Le verre"
+   ]
+  },
+  {
+   "bonne": 0,
+   "correction": "Le métal est dur et solide. Ces propriétés conviennent à la lame d’une daba.",
+   "question": "Pourquoi utilise-t-on du métal pour fabriquer la lame d’une daba ?",
+   "reponses": [
+    "Parce qu’il est dur et solide",
+    "Parce qu’il est transparent",
+    "Parce qu’il est fragile"
+   ]
+  },
+  {
+   "bonne": 1,
+   "correction": "Le plastique peut fondre ou brûler près du feu. Il faut donc éloigner le seau de la flamme.",
+   "question": "Pourquoi faut-il éloigner un seau en plastique du feu ?",
+   "reponses": [
+    "Parce que le plastique devient transparent",
+    "Parce que le plastique peut fondre ou brûler",
+    "Parce que le plastique peut rouiller"
+   ]
+  }
+ ]
+}
