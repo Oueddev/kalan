@@ -29,14 +29,14 @@ class _SubjectScreenState extends State<SubjectScreen> {
       context: context,
       barrierDismissible: false,
       builder: (ctx) => AlertDialog(
-        title: const Text('TÃ©lÃ©chargement'),
+        title: const Text('Téléchargement'),
         content: ValueListenableBuilder<int>(
           valueListenable: progression,
           builder: (c, v, _) => Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('${widget.subject.nom} â $v / $_total leÃ§ons'),
+              Text('${widget.subject.nom} — $v / $_total leçons'),
               const SizedBox(height: 12),
               LinearProgressIndicator(
                 value: _total == 0 ? 0 : v / _total,
@@ -46,7 +46,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
               ),
               const SizedBox(height: 12),
               const Text(
-                'Tu peux continuer Ã  lire pendant le tÃ©lÃ©chargement.',
+                'Tu peux continuer à lire pendant le téléchargement.',
                 style: TextStyle(fontSize: 11.5),
               ),
             ],
@@ -63,7 +63,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
     progression.dispose();
     setState(() => _enCours = false);
     ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('$recues leÃ§ons disponibles hors ligne.')),
+      SnackBar(content: Text('$recues leçons disponibles hors ligne.')),
     );
   }
 
@@ -96,7 +96,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        '${widget.subject.nbLecons} leÃ§on${widget.subject.nbLecons > 1 ? 's' : ''}',
+                        '${widget.subject.nbLecons} leçon${widget.subject.nbLecons > 1 ? 's' : ''}',
                         style: const TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.w700,
@@ -104,7 +104,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
                       ),
                       const SizedBox(height: 2),
                       Text(
-                        '${widget.subject.parties.length} partie${widget.subject.parties.length > 1 ? 's' : ''} Â· 6Ã¨me',
+                        '${widget.subject.parties.length} partie${widget.subject.parties.length > 1 ? 's' : ''} · 6ème',
                         style: TextStyle(
                           fontSize: 12,
                           color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -132,7 +132,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
             ),
             const SizedBox(height: 6),
             Text(
-              'RÃ©digÃ© dâaprÃ¨s le programme actuel du Burkina Faso.',
+              'Rédigé d’après le programme actuel du Burkina Faso.',
               style: TextStyle(
                 fontSize: 9.5,
                 color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -197,7 +197,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
                                   size: 15, color: kAmber),
                               const SizedBox(width: 6),
                               Text(
-                                'LeÃ§on en prÃ©paration',
+                                'Leçon en préparation',
                                 style: TextStyle(
                                   fontSize: 12,
                                   color: Theme.of(context)
@@ -244,7 +244,7 @@ class _SubjectScreenState extends State<SubjectScreen> {
       subtitle: Row(
         children: [
           Text(
-            'LeÃ§on',
+            'Leçon',
             style: const TextStyle(fontSize: 11.5),
           ),
           const SizedBox(width: 6),
