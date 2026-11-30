@@ -41,7 +41,7 @@ class _LessonScreenState extends State<LessonScreen> {
               ),
               const SizedBox(height: 10),
               Text(
-                'Un Ã©lÃ¨ve, un confort : ajuste la taille Ã  ta vue.',
+                'Un élève, un confort : ajuste la taille à ta vue.',
                 style: TextStyle(
                   fontSize: 13,
                   color: Theme.of(ctx).colorScheme.onSurfaceVariant,
@@ -90,7 +90,7 @@ class _LessonScreenState extends State<LessonScreen> {
             ),
             actions: [
               IconButton(
-                tooltip: fait ? 'LeÃ§on terminÃ©e' : 'Marquer comme lue',
+                tooltip: fait ? 'Leçon terminée' : 'Marquer comme lue',
                 onPressed: fait
                     ? null
                     : () => ProgressStore.instance
@@ -134,7 +134,7 @@ class _LessonScreenState extends State<LessonScreen> {
                                 widget.entry.lecon.fichier);
                           }),
                           icon: const Icon(Icons.refresh_rounded, size: 16),
-                          label: const Text('RÃ©essayer'),
+                          label: const Text('Réessayer'),
                         ),
                       ],
                     ),
@@ -161,7 +161,7 @@ class _LessonScreenState extends State<LessonScreen> {
           padding: const EdgeInsets.fromLTRB(22, 4, 22, 26),
           children: [
             Text(
-              '${l.partie} Â· ${l.chapitre}',
+              '${l.partie} · ${l.chapitre}',
               style: TextStyle(
                 fontSize: 11.5,
                 letterSpacing: 0.6,
@@ -198,7 +198,7 @@ class _LessonScreenState extends State<LessonScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
-                      'Ã la fin de cette leÃ§on, tu sauras',
+                      'À la fin de cette leçon, tu sauras',
                       style: TextStyle(
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
@@ -248,7 +248,7 @@ class _LessonScreenState extends State<LessonScreen> {
             Divider(color: Theme.of(context).dividerTheme.color),
             const SizedBox(height: 10),
             Text(
-              'RÃ©digÃ© dâaprÃ¨s le programme actuel du Burkina Faso. Contenu original Kalan, structure officielle du MENAPLN.',
+              'Rédigé d’après le programme actuel du Burkina Faso. Contenu original Kalan, structure officielle du MENAPLN.',
               style: TextStyle(
                 fontSize: 9,
                 height: 1.5,
