@@ -92,7 +92,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                         Container(width: 34, height: 3, color: kGreenDark),
                         const SizedBox(height: 6),
                         Text(
-                          '${idx.classe} Â· Burkina Faso',
+                          '${idx.classe} · Burkina Faso',
                           style: TextStyle(
                             fontSize: 12.5,
                             color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -100,7 +100,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                         ),
                         const SizedBox(height: 3),
                         Text(
-                          'RÃ©digÃ© dâaprÃ¨s le programme actuel du Burkina Faso.',
+                          'Rédigé d’après le programme actuel du Burkina Faso.',
                           style: TextStyle(
                             fontSize: 9,
                             color: Theme.of(context)
@@ -118,7 +118,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                       MaterialPageRoute(builder: (_) => SearchScreen(index: idx)),
                     ),
                     icon: const Icon(Icons.search_rounded),
-                    tooltip: 'Rechercher une leÃ§on',
+                    tooltip: 'Rechercher une leçon',
                   ),
                 ],
               ),
@@ -199,8 +199,8 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
               const SizedBox(height: 4),
               Text(
                 s.nbLecons == 0
-                    ? 'BientÃ´t'
-                    : '$faites/${s.nbLecons} leÃ§on${s.nbLecons > 1 ? 's' : ''}',
+                    ? 'Bientôt'
+                    : '$faites/${s.nbLecons} leçon${s.nbLecons > 1 ? 's' : ''}',
                 style: TextStyle(
                   fontSize: 11.5,
                   color: s.nbLecons == 0 ? kAmber : kGreenDark,
