@@ -1,32 +1,25 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import '../models.dart';
 import '../repository.dart';
 import '../theme.dart';
 import '../widgets/doodle_background.dart';
-import 'lesson_screen.dart';
-import 'subjects_screen.dart';
+import 'exercise_screen.dart';
 
-class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key});
+class ExercisesScreen extends StatefulWidget {
+  const ExercisesScreen({super.key});
 
   @override
-  State<HomeScreen> createState() => _HomeScreenState();
+  State<ExercisesScreen> createState() => _ExercisesScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _ExercisesScreenState extends State<ExercisesScreen> {
   late Future<SubjectIndex> _future;
 
   @override
   void initState() {
     super.initState();
     _future = ContentRepository.index();
-  }
-
-  String get _salutation {
-    final h = DateTime.now().hour;
-    if (h < 12) return 'Bonjour';
-    if (h < 17) return 'Bon après-midi';
-    return 'Bonsoir';
   }
 
   @override
@@ -39,10 +32,9 @@ class _HomeScreenState extends State<HomeScreen> {
             if (!snap.hasData) {
               return const Center(child: CircularProgressIndicator());
             }
-            final idx = snap.data!;
             return AnimatedBuilder(
               animation: ProgressStore.instance,
-              builder: (context, _) => _corps(context, idx),
+              builder: (context, _) => _corps(context, snap.data!),
             );
           },
         ),
@@ -50,261 +42,213 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
+  int _nbEx(Subject m) => m.parties
+      .expand((p) => p.chapitres)
+      .expand((c) => c.lecons)
+      .fold(0, (a, l) => a + l.nbExercices);
+
   Widget _corps(BuildContext context, SubjectIndex idx) {
-    final lecons = idx.toutesLesLecons;
-    final prog = ProgressStore.instance;
-    final faites = lecons.where((e) => prog.estTerminee(e.lecon.id)).length;
-    final notes = lecons.where((e) => prog.score(e.lecon.id) >= 0).toList();
-    final moyenne = notes.isEmpty
-        ? 0
-        : (notes.fold<int>(0, (s, e) {
-              final t = prog.totalQ(e.lecon.id);
-              if (t == 0) return s;
-              return s + ((prog.score(e.lecon.id) * 100) ~/ t);
-            }) /
-            notes.length)
-            .round();
-
-    LessonEntry? reprise;
-    final last = prog.derniere;
-    if (last != null) {
-      for (final e in lecons) {
-        if (e.lecon.fichier == last) reprise = e;
-      }
-    }
-    reprise ??= lecons.isNotEmpty ? lecons.first : null;
-
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final matieres = idx.matieres.where((m) => _nbEx(m) > 0).toList();
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
       children: [
-        Row(
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    _salutation,
-                    style: TextStyle(
-                      fontSize: 13,
-                      letterSpacing: 1.2,
-                      fontWeight: FontWeight.w600,
-                      color: Theme.of(context).colorScheme.onSurfaceVariant,
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  const Text(
-                    'Kalan',
-                    style: TextStyle(
-                      fontSize: 30,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: -0.8,
-                      color: kGreenDark,
-                    ),
-                  ),
-                  Text(
-                    '${idx.classe} · Burkina Faso',
-                    style: TextStyle(
-                      fontSize: 13,
-                      color: Theme.of(context).colorScheme.onSurfaceVariant,
-                    ),
-                  ),
-                ],
-              ),
+        Container(
+          padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
+          decoration: BoxDecoration(
+            color: dark
+                ? const Color(0xFF17201A)
+                : Colors.white.withOpacity(0.92),
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(
+              color: dark ? const Color(0xFF223028) : const Color(0xFFEDEBE3),
             ),
-            Container(
-              width: 46,
-              height: 46,
-              decoration: BoxDecoration(
-                color: kMint,
-                borderRadius: BorderRadius.circular(14),
-              ),
-              child: const Icon(Icons.school_rounded, color: kGreenDark),
-            ),
-          ],
-        ),
-        const SizedBox(height: 22),
-        if (reprise != null) _carteReprise(context, reprise),
-        const SizedBox(height: 14),
-        Row(
-          children: [
-            _stat('Leçons lues', '$faites', Icons.check_circle_outline_rounded),
-            const SizedBox(width: 10),
-            _stat('Sur ${idx.nbLecons}', '${idx.nbLecons}', Icons.menu_book_outlined),
-            const SizedBox(width: 10),
-            _stat('Moyenne', notes.isEmpty ? '—' : '$moyenne%', Icons.insights_rounded),
-          ],
-        ),
-        const SizedBox(height: 26),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            const Text(
-              'Matières',
-              style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
-            ),
-            TextButton(
-              onPressed: () => kTab.value = 1,
-              child: const Text('Voir tout'),
-            ),
-          ],
-        ),
-        const SizedBox(height: 6),
-        SizedBox(
-          height: 96,
-          child: ListView.separated(
-            scrollDirection: Axis.horizontal,
-            itemCount: idx.matieres.length,
-            separatorBuilder: (_, __) => const SizedBox(width: 10),
-            itemBuilder: (context, i) {
-              final m = idx.matieres[i];
-              return GestureDetector(
-                onTap: () => Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (_) => SubjectsScreen(initial: m.id),
-                  ),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'Exercices',
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -0.5,
                 ),
-                child: Container(
-                  width: 104,
-                  padding: const EdgeInsets.all(12),
-                  decoration: BoxDecoration(
-                    color: Theme.of(context).colorScheme.surface,
-                    borderRadius: BorderRadius.circular(16),
-                    border: Border.all(
-                      color: Theme.of(context).dividerTheme.color ?? kMint,
-                    ),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        m.nom,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                      Text(
-                        '${m.nbLecons} leçon${m.nbLecons > 1 ? 's' : ''}',
-                        style: const TextStyle(fontSize: 11, color: kGreenDark),
-                      ),
-                    ],
-                  ),
+              ),
+              const SizedBox(height: 4),
+              Container(width: 34, height: 3, color: kGreenDark),
+              const SizedBox(height: 6),
+              Text(
+                'Choisis une matiere, puis un chapitre. Le cours reste dans Cours.',
+                style: TextStyle(
+                  fontSize: 12.5,
+                  color: Theme.of(context).colorScheme.onSurfaceVariant,
                 ),
-              );
-            },
+              ),
+            ],
           ),
         ),
+        const SizedBox(height: 16),
+        if (matieres.isEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(
+              'Les exercices arrivent bientot.',
+              style: TextStyle(
+                fontSize: 13,
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+              ),
+            ),
+          )
+        else
+          ...matieres.map((m) => _matiere(context, m)),
       ],
     );
   }
 
-  Widget _carteReprise(BuildContext context, LessonEntry e) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(20),
-      onTap: () => Navigator.push(
-        context,
-        MaterialPageRoute(builder: (_) => LessonScreen(entry: e)),
+  Widget _matiere(BuildContext context, Subject m) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final chapitres = <List<Object>>[];
+    for (final p in m.parties) {
+      for (final c in p.chapitres) {
+        if (c.lecons.any((l) => l.nbExercices > 0)) chapitres.add([p, c]);
+      }
+    }
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      decoration: BoxDecoration(
+        color: dark
+            ? const Color(0xFF17201A)
+            : Colors.white.withOpacity(0.94),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(
+          color: dark ? const Color(0xFF223028) : const Color(0xFFEDEBE3),
+        ),
       ),
-      child: Container(
-        padding: const EdgeInsets.all(18),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(20),
-          gradient: const LinearGradient(
-            colors: [kGreenDark, Color(0xFF157A4F)],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
+      child: ExpansionTile(
+        shape: const Border(),
+        collapsedShape: const Border(),
+        leading: Container(
+          width: 42,
+          height: 42,
+          padding: const EdgeInsets.all(9),
+          decoration: BoxDecoration(
+            color: dark ? const Color(0xFF1F3A2B) : kMint,
+            borderRadius: BorderRadius.circular(12),
+          ),
+          child: SvgPicture.asset(
+            'assets/icons/${m.icone}.svg',
+            fit: BoxFit.contain,
           ),
         ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            const Text(
-              'REPRENDRE',
-              style: TextStyle(
-                fontSize: 11,
-                letterSpacing: 1.6,
-                fontWeight: FontWeight.w700,
-                color: Color(0xFFB9F3D2),
-              ),
-            ),
-            const SizedBox(height: 10),
-            Text(
-              e.lecon.titre,
-              style: const TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.w700,
-                color: Colors.white,
-                height: 1.2,
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              '${e.matiere.nom} · ${e.chapitre.nom}',
-              style: const TextStyle(fontSize: 12.5, color: Color(0xFFD6EFE1)),
-            ),
-            const SizedBox(height: 16),
-            Row(
-              children: [
-                Container(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
-                  decoration: BoxDecoration(
-                    color: Colors.white,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: const Row(
-                    children: [
-                      Text(
-                        'Continuer',
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w700,
-                          color: kGreenDark,
-                        ),
-                      ),
-                      SizedBox(width: 6),
-                      Icon(Icons.arrow_forward_rounded,
-                          size: 16, color: kGreenDark),
-                    ],
-                  ),
-                ),
-                const Spacer(),
-                Text(
-                  '${e.lecon.nbExercices} exercices',
-                  style: const TextStyle(fontSize: 12, color: Color(0xFFD6EFE1)),
-                ),
-              ],
-            ),
-          ],
+        title: Text(
+          m.nom,
+          style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w700),
         ),
+        subtitle: Text(
+          '${_nbEx(m)} exercices',
+          style: const TextStyle(fontSize: 11.5),
+        ),
+        children: chapitres
+            .map((e) => _ligne(context, m, e[0] as Part, e[1] as Chapter))
+            .toList(),
       ),
     );
   }
 
-  Widget _stat(String label, String valeur, IconData icone) {
-    return Expanded(
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 10),
+  Widget _ligne(BuildContext context, Subject m, Part p, Chapter c) {
+    final prog = ProgressStore.instance;
+    final lecons = c.lecons.where((l) => l.nbExercices > 0).toList();
+    final total =
+        lecons.fold<int>(0, (a, l) => a + l.nbExercices);
+    var bonnes = 0;
+    var poses = 0;
+    var fait = true;
+    for (final l in lecons) {
+      final s = prog.score(l.id);
+      if (s < 0) {
+        fait = false;
+      } else {
+        bonnes += s;
+        poses += prog.totalQ(l.id);
+      }
+    }
+    return ListTile(
+      dense: true,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 14),
+      leading: Container(
+        width: 30,
+        height: 30,
+        alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: Theme.of(context).colorScheme.surface,
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: Theme.of(context).dividerTheme.color ?? kMint),
+          color: fait ? kGreenDark : kMint,
+          shape: BoxShape.circle,
         ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+        child: fait
+            ? const Icon(Icons.check_rounded, size: 16, color: Colors.white)
+            : const Icon(Icons.play_arrow_rounded, size: 16, color: kGreenDark),
+      ),
+      title: Text(
+        c.nom,
+        style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
+      ),
+      subtitle: Text(
+        poses > 0 ? '$total exercices · score $bonnes/$poses' : '$total exercices',
+        style: const TextStyle(fontSize: 11.5),
+      ),
+      trailing: const Icon(Icons.chevron_right_rounded, size: 20),
+      onTap: () => _ouvrir(context, m, p, c, lecons),
+    );
+  }
+
+  Future<void> _ouvrir(
+    BuildContext context,
+    Subject m,
+    Part p,
+    Chapter c,
+    List<LessonRef> lecons,
+  ) async {
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      builder: (ctx) => SafeArea(
+        child: ListView(
+          shrinkWrap: true,
+          padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
           children: [
-            Icon(icone, size: 16, color: kGreenDark),
-            const SizedBox(height: 8),
-            Text(
-              valeur,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 4, 12, 6),
+              child: Text(
+                c.nom,
+                style: const TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
             ),
-            Text(label, style: const TextStyle(fontSize: 11)),
+            ...lecons.map(
+              (l) => ListTile(
+                dense: true,
+                leading: const Icon(Icons.edit_note_rounded),
+                title: Text(l.titre, style: const TextStyle(fontSize: 13.5)),
+                subtitle: Text(
+                  '${l.nbExercices} exercices',
+                  style: const TextStyle(fontSize: 11),
+                ),
+                onTap: () {
+                  Navigator.pop(ctx);
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => ExerciseScreen(
+                        entry: LessonEntry(m, p, c, l),
+                        lessonFuture: ContentRepository.lesson(l.fichier),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
           ],
         ),
       ),

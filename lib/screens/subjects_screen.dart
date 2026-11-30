@@ -79,19 +79,20 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Text(
+                        Text(
                           'Cours',
                           style: TextStyle(
                             fontSize: 24,
                             fontWeight: FontWeight.w800,
                             letterSpacing: -0.5,
+                            color: dark ? Colors.white : kInk,
                           ),
                         ),
                         const SizedBox(height: 4),
                         Container(width: 34, height: 3, color: kGreenDark),
                         const SizedBox(height: 6),
                         Text(
-                          '${idx.classe} · Burkina Faso',
+                          '${idx.classe} Â· Burkina Faso',
                           style: TextStyle(
                             fontSize: 12.5,
                             color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -99,7 +100,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                         ),
                         const SizedBox(height: 3),
                         Text(
-                          'Rédigé d’après le programme actuel du Burkina Faso.',
+                          'RÃ©digÃ© dâaprÃ¨s le programme actuel du Burkina Faso.',
                           style: TextStyle(
                             fontSize: 9,
                             color: Theme.of(context)
@@ -117,7 +118,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                       MaterialPageRoute(builder: (_) => SearchScreen(index: idx)),
                     ),
                     icon: const Icon(Icons.search_rounded),
-                    tooltip: 'Rechercher une leçon',
+                    tooltip: 'Rechercher une leÃ§on',
                   ),
                 ],
               ),
@@ -198,8 +199,8 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
               const SizedBox(height: 4),
               Text(
                 s.nbLecons == 0
-                    ? 'Bientôt'
-                    : '$faites/${s.nbLecons} leçon${s.nbLecons > 1 ? 's' : ''}',
+                    ? 'BientÃ´t'
+                    : '$faites/${s.nbLecons} leÃ§on${s.nbLecons > 1 ? 's' : ''}',
                 style: TextStyle(
                   fontSize: 11.5,
                   color: s.nbLecons == 0 ? kAmber : kGreenDark,

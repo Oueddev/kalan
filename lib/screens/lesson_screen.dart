@@ -1,509 +1,278 @@
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import '../models.dart';
 import '../repository.dart';
 import '../theme.dart';
-import 'exercise_screen.dart';
+import 'lesson_screen.dart';
 
-class LessonScreen extends StatefulWidget {
-  final LessonEntry entry;
-  const LessonScreen({super.key, required this.entry});
+class SubjectScreen extends StatefulWidget {
+  final Subject subject;
+  const SubjectScreen({super.key, required this.subject});
 
   @override
-  State<LessonScreen> createState() => _LessonScreenState();
+  State<SubjectScreen> createState() => _SubjectScreenState();
 }
 
-class _LessonScreenState extends State<LessonScreen> {
-  late Future<Lesson> _future;
+class _SubjectScreenState extends State<SubjectScreen> {
+  bool _enCours = false;
 
-  @override
-  void initState() {
-    super.initState();
-    _future = ContentRepository.lesson(widget.entry.lecon.fichier);
-    ProgressStore.instance.ouvrir(widget.entry.lecon.fichier);
-  }
+  int get _total => widget.subject.parties.fold(
+      0,
+      (s, p) =>
+          s + p.chapitres.fold(0, (a, c) => a + c.lecons.length));
 
-  Future<void> _tailleTexte() async {
-    final prefs = await SharedPreferences.getInstance();
-    double v = kBodySize.value;
-    await showModalBottomSheet<void>(
+  Future<void> _telecharger() async {
+    if (_enCours || _total == 0) return;
+    setState(() => _enCours = true);
+    final progression = ValueNotifier<int>(0);
+    showDialog<void>(
       context: context,
-      showDragHandle: true,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setSheet) => Padding(
-          padding: const EdgeInsets.fromLTRB(22, 0, 22, 26),
-          child: Column(
+      barrierDismissible: false,
+      builder: (ctx) => AlertDialog(
+        title: const Text('TÃ©lÃ©chargement'),
+        content: ValueListenableBuilder<int>(
+          valueListenable: progression,
+          builder: (c, v, _) => Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              Text('${widget.subject.nom} â $v / $_total leÃ§ons'),
+              const SizedBox(height: 12),
+              LinearProgressIndicator(
+                value: _total == 0 ? 0 : v / _total,
+                minHeight: 6,
+                backgroundColor: kMint,
+                valueColor: const AlwaysStoppedAnimation<Color>(kGreenDark),
+              ),
+              const SizedBox(height: 12),
               const Text(
-                'Taille du texte',
-                style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
-              ),
-              const SizedBox(height: 10),
-              Text(
-                'Un élève, un confort : ajuste la taille à ta vue.',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: Theme.of(ctx).colorScheme.onSurfaceVariant,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Row(
-                children: [
-                  const Text('A', style: TextStyle(fontSize: 13)),
-                  Expanded(
-                    child: Slider(
-                      value: v,
-                      min: 15,
-                      max: 24,
-                      divisions: 9,
-                      label: v.round().toString(),
-                      onChanged: (n) {
-                        setSheet(() => v = n);
-                        kBodySize.value = n;
-                      },
-                    ),
-                  ),
-                  const Text('A', style: TextStyle(fontSize: 22)),
-                ],
+                'Tu peux continuer Ã  lire pendant le tÃ©lÃ©chargement.',
+                style: TextStyle(fontSize: 11.5),
               ),
             ],
           ),
         ),
       ),
     );
-    await prefs.setDouble('body', kBodySize.value);
+    final recues = await ContentRepository.telechargerMatiere(
+      widget.subject,
+      (fait, total) => progression.value = fait,
+    );
+    if (!mounted) return;
+    Navigator.of(context, rootNavigator: true).pop();
+    progression.dispose();
+    setState(() => _enCours = false);
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('$recues leÃ§ons disponibles hors ligne.')),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(
-      animation: ProgressStore.instance,
-      builder: (context, _) {
-        final fait =
-            ProgressStore.instance.estTerminee(widget.entry.lecon.id);
-        return Scaffold(
-          appBar: AppBar(
-            title: Text(
-              widget.entry.matiere.nom,
-              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
-            ),
-            actions: [
-              IconButton(
-                tooltip: fait ? 'Leçon terminée' : 'Marquer comme lue',
-                onPressed: fait
-                    ? null
-                    : () => ProgressStore.instance
-                        .marquerTerminee(widget.entry.lecon.id),
-                icon: Icon(
-                  fait
-                      ? Icons.check_circle_rounded
-                      : Icons.check_circle_outline_rounded,
-                  color: fait ? kGreenDark : null,
-                ),
-              ),
-              IconButton(
-                tooltip: 'Taille du texte',
-                onPressed: _tailleTexte,
-                icon: const Icon(Icons.text_fields_rounded),
-              ),
-            ],
-          ),
-          body: FutureBuilder<Lesson>(
-            future: _future,
-            builder: (context, snap) {
-              if (snap.hasError) {
-                return Center(
-                  child: Padding(
-                    padding: const EdgeInsets.all(28),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        const Icon(Icons.cloud_off_rounded,
-                            size: 34, color: kAmber),
-                        const SizedBox(height: 12),
-                        Text(
-                          '${snap.error}',
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(fontSize: 13.5, height: 1.5),
-                        ),
-                        const SizedBox(height: 16),
-                        OutlinedButton.icon(
-                          onPressed: () => setState(() {
-                            _future = ContentRepository.lesson(
-                                widget.entry.lecon.fichier);
-                          }),
-                          icon: const Icon(Icons.refresh_rounded, size: 16),
-                          label: const Text('Réessayer'),
-                        ),
-                      ],
-                    ),
-                  ),
-                );
-              }
-              if (!snap.hasData) {
-                return const Center(child: CircularProgressIndicator());
-              }
-              return _corps(context, snap.data!);
-            },
-          ),
-          bottomNavigationBar: SafeArea(
-            minimum: const EdgeInsets.fromLTRB(20, 8, 20, 14),
-            child: SizedBox(
-              height: 50,
-              child: FilledButton.icon(
-                style: FilledButton.styleFrom(
-                  backgroundColor: kGreenDark,
-                  foregroundColor: Colors.white,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(14),
-                  ),
-                ),
-                onPressed: () => Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (_) => ExerciseScreen(
-                      entry: widget.entry,
-                      lessonFuture: _future,
-                    ),
-                  ),
-                ),
-                icon: const Icon(Icons.edit_note_rounded),
-                label: Text(
-                  'Faire les ${widget.entry.lecon.nbExercices} exercices',
-                  style: const TextStyle(fontWeight: FontWeight.w700),
-                ),
-              ),
-            ),
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _corps(BuildContext context, Lesson l) {
-    return ValueListenableBuilder<double>(
-      valueListenable: kBodySize,
-      builder: (context, taille, _) {
-        final dark = Theme.of(context).brightness == Brightness.dark;
-        return ListView(
-          padding: const EdgeInsets.fromLTRB(22, 4, 22, 26),
+      animation: Listenable.merge(
+        [ProgressStore.instance, ContentRepository.cacheChange],
+      ),
+      builder: (context, _) => Scaffold(
+        appBar: AppBar(title: Text(widget.subject.nom)),
+        body: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
           children: [
+            Row(
+              children: [
+                Container(
+                  width: 56,
+                  height: 56,
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                    color: kMint,
+                    borderRadius: BorderRadius.circular(16),
+                  ),
+                  child: SvgPicture.asset('assets/icons/${widget.subject.icone}.svg'),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${widget.subject.nbLecons} leÃ§on${widget.subject.nbLecons > 1 ? 's' : ''}',
+                        style: const TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        '${widget.subject.parties.length} partie${widget.subject.parties.length > 1 ? 's' : ''} Â· 6Ã¨me',
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (_total > 0)
+                  OutlinedButton.icon(
+                    onPressed: _enCours ? null : _telecharger,
+                    icon: _enCours
+                        ? const SizedBox(
+                            width: 14,
+                            height: 14,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : const Icon(Icons.download_rounded, size: 16),
+                    label: const Text(
+                      'Hors ligne',
+                      style: TextStyle(fontSize: 11.5),
+                    ),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 6),
             Text(
-              '${l.partie} · ${l.chapitre}',
+              'RÃ©digÃ© dâaprÃ¨s le programme actuel du Burkina Faso.',
               style: TextStyle(
-                fontSize: 11.5,
-                letterSpacing: 0.6,
-                fontWeight: FontWeight.w600,
+                fontSize: 9.5,
                 color: Theme.of(context).colorScheme.onSurfaceVariant,
               ),
             ),
-            const SizedBox(height: 8),
-            Text(
-              l.titre,
-              style: const TextStyle(
-                fontSize: 26,
-                fontWeight: FontWeight.w800,
-                height: 1.15,
-                letterSpacing: -0.6,
-              ),
-            ),
-            const SizedBox(height: 12),
-            Wrap(
-              spacing: 8,
-              children: [
-                _puce('${l.dureeMin} min de lecture', Icons.schedule_rounded),
-                _puce('${l.exercices.length} exercices', Icons.quiz_outlined),
-              ],
-            ),
-            if (l.objectifs.isNotEmpty) ...[
-              const SizedBox(height: 18),
-              Container(
-                padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: dark ? const Color(0xFF15261C) : kMint,
-                  borderRadius: BorderRadius.circular(16),
+            const SizedBox(height: 14),
+            for (final p in widget.subject.parties) ...[
+              Padding(
+                padding: const EdgeInsets.only(top: 10, bottom: 8),
+                child: Text(
+                  p.nom.toUpperCase(),
+                  style: TextStyle(
+                    fontSize: 11,
+                    letterSpacing: 1.4,
+                    fontWeight: FontWeight.w700,
+                    color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  ),
                 ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text(
-                      'À la fin de cette leçon, tu sauras',
-                      style: TextStyle(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w700,
-                        letterSpacing: 0.3,
-                        color: kGreenDark,
-                      ),
+              ),
+              for (final c in p.chapitres)
+                Container(
+                  margin: const EdgeInsets.only(bottom: 10),
+                  decoration: BoxDecoration(
+                    color: Theme.of(context).colorScheme.surface,
+                    borderRadius: BorderRadius.circular(16),
+                    border: Border.all(
+                      color: Theme.of(context).dividerTheme.color ?? kMint,
                     ),
-                    const SizedBox(height: 8),
-                    for (final o in l.objectifs)
+                  ),
+                  child: Column(
+                    children: [
                       Padding(
-                        padding: const EdgeInsets.only(bottom: 5),
+                        padding: const EdgeInsets.fromLTRB(14, 12, 14, 6),
                         child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            const Padding(
-                              padding: EdgeInsets.only(top: 6, right: 8),
-                              child: SizedBox(
-                                width: 5,
-                                height: 5,
-                                child: DecoratedBox(
-                                  decoration: BoxDecoration(
-                                    color: kGreenDark,
-                                    shape: BoxShape.circle,
-                                  ),
+                            Expanded(
+                              child: Text(
+                                c.nom,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
                                 ),
                               ),
                             ),
-                            Expanded(
-                              child: Text(
-                                o,
-                                style: const TextStyle(
-                                  fontSize: 13.5,
-                                  height: 1.35,
-                                ),
+                            Text(
+                              '${c.lecons.length}',
+                              style: const TextStyle(
+                                fontSize: 12,
+                                color: kGreenDark,
+                                fontWeight: FontWeight.w700,
                               ),
                             ),
                           ],
                         ),
                       ),
-                  ],
-                ),
-              ),
-            ],
-            const SizedBox(height: 8),
-            for (final b in l.blocs) _bloc(context, b, taille),
-            const SizedBox(height: 28),
-            Divider(color: Theme.of(context).dividerTheme.color),
-            const SizedBox(height: 10),
-            Text(
-              'Rédigé d’après le programme actuel du Burkina Faso. Contenu original Kalan, structure officielle du MENAPLN.',
-              style: TextStyle(
-                fontSize: 9,
-                height: 1.5,
-                color: Theme.of(context)
-                    .colorScheme
-                    .onSurfaceVariant
-                    .withOpacity(0.75),
-              ),
-            ),
-          ],
-        );
-      },
-    );
-  }
-
-  Widget _puce(String texte, IconData icone) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(9),
-        border: Border.all(
-          color: Theme.of(context).dividerTheme.color ?? kMint,
-        ),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icone, size: 13, color: kGreenDark),
-          const SizedBox(width: 5),
-          Text(texte, style: const TextStyle(fontSize: 11.5)),
-        ],
-      ),
-    );
-  }
-
-  Widget _bloc(BuildContext context, Block b, double taille) {
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    final texte = (b.texte ?? '').trim();
-    switch (b.type) {
-      case 'titre':
-        return Padding(
-          padding: const EdgeInsets.only(top: 24, bottom: 8),
-          child: Text(
-            texte,
-            style: TextStyle(
-              fontSize: taille + 3,
-              fontWeight: FontWeight.w800,
-              height: 1.25,
-              letterSpacing: -0.3,
-              color: dark ? const Color(0xFF9FE8BF) : kGreenDark,
-            ),
-          ),
-        );
-      case 'exemple':
-        return Container(
-          margin: const EdgeInsets.symmetric(vertical: 8),
-          padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-          decoration: BoxDecoration(
-            color: kAmber.withOpacity(dark ? 0.12 : 0.10),
-            borderRadius: const BorderRadius.only(
-              topRight: Radius.circular(12),
-              bottomRight: Radius.circular(12),
-            ),
-            border: const Border(
-              left: BorderSide(color: kAmber, width: 4),
-            ),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Text(
-                'EXEMPLE',
-                style: TextStyle(
-                  fontSize: 10,
-                  letterSpacing: 1.2,
-                  fontWeight: FontWeight.w800,
-                  color: Color(0xFFB8791A),
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(texte, style: TextStyle(fontSize: taille, height: 1.55)),
-            ],
-          ),
-        );
-      case 'formule':
-        return Container(
-          width: double.infinity,
-          margin: const EdgeInsets.symmetric(vertical: 10),
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: dark ? const Color(0xFF14231A) : kMint,
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: Text(
-            texte,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontFamily: 'monospace',
-              fontSize: taille - 1,
-              height: 1.5,
-              fontWeight: FontWeight.w600,
-            ),
-          ),
-        );
-      case 'liste':
-        return Padding(
-          padding: const EdgeInsets.symmetric(vertical: 4),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              for (final it in b.items)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 6),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Padding(
-                        padding: EdgeInsets.only(top: 8, right: 10),
-                        child: SizedBox(
-                          width: 6,
-                          height: 6,
-                          child: DecoratedBox(
-                            decoration: BoxDecoration(
-                              color: kGreenDark,
-                              shape: BoxShape.circle,
-                            ),
+                      if (c.lecons.isEmpty)
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+                          child: Row(
+                            children: [
+                              const Icon(Icons.schedule_rounded,
+                                  size: 15, color: kAmber),
+                              const SizedBox(width: 6),
+                              Text(
+                                'LeÃ§on en prÃ©paration',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  color: Theme.of(context)
+                                      .colorScheme
+                                      .onSurfaceVariant,
+                                ),
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                      Expanded(
-                        child: Text(
-                          it,
-                          style: TextStyle(fontSize: taille, height: 1.55),
-                        ),
-                      ),
+                      for (final l in c.lecons) _ligneLecon(context, c, l),
+                      const SizedBox(height: 6),
                     ],
                   ),
                 ),
             ],
-          ),
-        );
-      case 'tableau':
-        return Container(
-          margin: const EdgeInsets.symmetric(vertical: 10),
-          decoration: BoxDecoration(
-            border: Border.all(
-              color: Theme.of(context).dividerTheme.color ?? kMint,
-            ),
-            borderRadius: BorderRadius.circular(10),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            children: [
-              if (b.entetes.isNotEmpty)
-                Container(
-                  color: dark ? const Color(0xFF1B2C22) : kMint,
-                  child: Row(
-                    children: [
-                      for (final h in b.entetes)
-                        Expanded(child: _cellule(h, true, taille)),
-                    ],
-                  ),
-                ),
-              for (final r in b.lignes)
-                Row(
-                  children: [
-                    for (final c in r) Expanded(child: _cellule(c, false, taille)),
-                  ],
-                ),
-            ],
-          ),
-        );
-      case 'attention':
-        return Container(
-          margin: const EdgeInsets.symmetric(vertical: 10),
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: dark ? const Color(0xFF15261C) : kMint,
-            borderRadius: BorderRadius.circular(14),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Icon(Icons.lightbulb_outline_rounded,
-                  color: kGreenDark, size: 20),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  texte,
-                  style: TextStyle(fontSize: taille, height: 1.55),
-                ),
-              ),
-            ],
-          ),
-        );
-      default:
-        return Padding(
-          padding: const EdgeInsets.symmetric(vertical: 6),
-          child: Text(
-            texte,
-            style: TextStyle(fontSize: taille, height: 1.62),
-          ),
-        );
-    }
+          ],
+        ),
+      ),
+    );
   }
 
-  Widget _cellule(String t, bool entete, double taille) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 6),
-      decoration: BoxDecoration(
-        border: Border.all(
-          color: Theme.of(context).dividerTheme.color ?? kMint,
-          width: 0.5,
+  Widget _ligneLecon(BuildContext context, Chapter c, LessonRef l) {
+    final fait = ProgressStore.instance.estTerminee(l.id);
+      return ListTile(
+      dense: true,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 10),
+      leading: Container(
+        width: 30,
+        height: 30,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: fait ? kGreenDark : kMint,
+          shape: BoxShape.circle,
         ),
+        child: fait
+            ? const Icon(Icons.check_rounded, size: 16, color: Colors.white)
+            : const Icon(Icons.play_arrow_rounded, size: 16, color: kGreenDark),
       ),
-      child: Text(
-        t,
-        textAlign: TextAlign.center,
-        style: TextStyle(
-          fontSize: entete ? taille - 3.5 : taille - 2.5,
-          height: 1.3,
-          fontWeight: entete ? FontWeight.w700 : FontWeight.w400,
-        ),
+      title: Text(
+        l.titre,
+        style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
       ),
+      subtitle: Row(
+        children: [
+          Text(
+            'LeÃ§on',
+            style: const TextStyle(fontSize: 11.5),
+          ),
+          const SizedBox(width: 6),
+          FutureBuilder<bool>(
+            future: ContentRepository.enCache(l.fichier),
+            builder: (context, snap) => Icon(
+              snap.data == false
+                  ? Icons.cloud_download_outlined
+                  : Icons.offline_pin_outlined,
+              size: 12,
+              color: snap.data == false ? kAmber : kGreenDark,
+            ),
+          ),
+        ],
+      ),
+      trailing: const Icon(Icons.chevron_right_rounded, size: 20),
+      onTap: () {
+        final entry = LessonEntry(
+          widget.subject,
+          widget.subject.parties.firstWhere((p) => p.chapitres.contains(c)),
+          c,
+          l,
+        );
+        Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => LessonScreen(entry: entry)),
+        );
+      },
     );
   }
 }

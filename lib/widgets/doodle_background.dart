@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../theme.dart';
+
 class DoodleBackground extends StatelessWidget {
   final Widget child;
   const DoodleBackground({super.key, required this.child});
@@ -7,23 +9,26 @@ class DoodleBackground extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
-    return Stack(
-      children: [
-        Positioned.fill(
-          child: IgnorePointer(
-            child: Opacity(
-              opacity: dark ? 0.04 : 0.08,
-              child: Image.asset(
-                'assets/img/doodle.jpg',
-                fit: BoxFit.cover,
-                repeat: ImageRepeat.repeat,
-                filterQuality: FilterQuality.low,
+    return ColoredBox(
+      color: dark ? const Color(0xFF0E120F) : kCream,
+      child: Stack(
+        children: [
+          Positioned.fill(
+            child: IgnorePointer(
+              child: Opacity(
+                opacity: dark ? 0.05 : 0.08,
+                child: Image.asset(
+                  'assets/img/doodle.jpg',
+                  fit: BoxFit.cover,
+                  repeat: ImageRepeat.repeat,
+                  filterQuality: FilterQuality.low,
+                ),
               ),
             ),
           ),
-        ),
-        child,
-      ],
+          child,
+        ],
+      ),
     );
   }
 }
