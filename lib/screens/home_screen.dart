@@ -25,7 +25,7 @@ class _HomeScreenState extends State<HomeScreen> {
   String get _salutation {
     final h = DateTime.now().hour;
     if (h < 12) return 'Bonjour';
-    if (h < 17) return 'Bon aprÃ¨s-midi';
+    if (h < 17) return 'Bon après-midi';
     return 'Bonsoir';
   }
 
@@ -103,7 +103,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ),
                   Text(
-                    '${idx.classe} Â· Burkina Faso',
+                    '${idx.classe} · Burkina Faso',
                     style: TextStyle(
                       fontSize: 13,
                       color: Theme.of(context).colorScheme.onSurfaceVariant,
@@ -128,11 +128,11 @@ class _HomeScreenState extends State<HomeScreen> {
         const SizedBox(height: 14),
         Row(
           children: [
-            _stat('LeÃ§ons lues', '$faites', Icons.check_circle_outline_rounded),
+            _stat('Leçons lues', '$faites', Icons.check_circle_outline_rounded),
             const SizedBox(width: 10),
             _stat('Sur ${idx.nbLecons}', '${idx.nbLecons}', Icons.menu_book_outlined),
             const SizedBox(width: 10),
-            _stat('Moyenne', notes.isEmpty ? 'â' : '$moyenne%', Icons.insights_rounded),
+            _stat('Moyenne', notes.isEmpty ? '—' : '$moyenne%', Icons.insights_rounded),
           ],
         ),
         const SizedBox(height: 26),
@@ -140,7 +140,7 @@ class _HomeScreenState extends State<HomeScreen> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             const Text(
-              'MatiÃ¨res',
+              'Matières',
               style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
             ),
             TextButton(
@@ -189,7 +189,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                       ),
                       Text(
-                        '${m.nbLecons} leÃ§on${m.nbLecons > 1 ? 's' : ''}',
+                        '${m.nbLecons} leçon${m.nbLecons > 1 ? 's' : ''}',
                         style: const TextStyle(fontSize: 11, color: kGreenDark),
                       ),
                     ],
@@ -244,7 +244,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 4),
             Text(
-              '${e.matiere.nom} Â· ${e.chapitre.nom}',
+              '${e.matiere.nom} · ${e.chapitre.nom}',
               style: const TextStyle(fontSize: 12.5, color: Color(0xFFD6EFE1)),
             ),
             const SizedBox(height: 16),
