@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import '../models.dart';
 import '../repository.dart';
@@ -47,12 +49,23 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
 
   void _recommencer() {
     setState(() {
+      _ex = null;
       _i = 0;
       _choix = null;
       _corrige = false;
       _bonnes = 0;
       _fini = false;
     });
+  }
+
+  List<Exercise>? _ex;
+
+  List<Exercise> _session(List<Exercise> toutes) {
+    if (_ex != null) return _ex!;
+    final liste = List<Exercise>.from(toutes)
+      ..shuffle(Random(DateTime.now().microsecondsSinceEpoch));
+    _ex = liste.take(10).toList();
+    return _ex!;
   }
 
   @override
@@ -71,7 +84,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             body: Center(child: CircularProgressIndicator()),
           );
         }
-        final ex = snap.data!.exercices;
+        final ex = _session(snap.data!.exercices);
         if (ex.isEmpty) {
           return Scaffold(
             appBar: AppBar(title: const Text('Exercices')),
@@ -274,7 +287,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               alignment: Alignment.center,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: kMint,
+                color: Theme.of(context).brightness == Brightness.dark
+                    ? const Color(0xFF15261C)
+                    : kMint,
                 border: Border.all(color: kGreenDark, width: 6),
               ),
               child: Column(
