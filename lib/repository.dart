@@ -201,6 +201,9 @@ class ProgressStore with ChangeNotifier {
   int score(String id) => _p?.getInt('score.$id') ?? -1;
   int totalQ(String id) => _p?.getInt('total.$id') ?? 0;
 
+  int scoreChapitre(String id) => _p?.getInt('chap.score.$id') ?? -1;
+  int totalQChapitre(String id) => _p?.getInt('chap.total.$id') ?? 0;
+
   String? get derniere => _p?.getString('last');
 
   Future<void> ouvrir(String fichier) async {
@@ -224,6 +227,13 @@ class ProgressStore with ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> enregistrerScoreChapitre(
+      String id, int bonnes, int totalQ) async {
+    await _p?.setInt('chap.score.$id', bonnes);
+    await _p?.setInt('chap.total.$id', totalQ);
+    notifyListeners();
+  }
+
   Future<void> reinitialiser() async {
     final keys = _p
             ?.getKeys()
@@ -231,7 +241,8 @@ class ProgressStore with ChangeNotifier {
                 k == 'done' ||
                 k == 'last' ||
                 k.startsWith('score.') ||
-                k.startsWith('total.'))
+                k.startsWith('total.') ||
+                k.startsWith('chap.'))
             .toList() ??
         <String>[];
     for (final k in keys) {
