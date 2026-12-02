@@ -4,6 +4,7 @@ import '../models.dart';
 import '../repository.dart';
 import '../theme.dart';
 import '../widgets/doodle_background.dart';
+import 'chapter_exercise_screen.dart';
 import 'exercise_screen.dart';
 
 class ExercisesScreen extends StatefulWidget {
@@ -193,7 +194,11 @@ class _ExercisesScreenState extends State<ExercisesScreen> {
         style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
       ),
       subtitle: Text(
-        poses > 0 ? '$total exercices · score $bonnes/$poses' : '$total exercices',
+        prog.scoreChapitre(c.id) >= 0
+            ? '$total exercices · chapitre ${prog.scoreChapitre(c.id)}/${prog.totalQChapitre(c.id)}'
+            : (poses > 0
+                ? '$total exercices · score $bonnes/$poses'
+                : '$total exercices'),
         style: const TextStyle(fontSize: 11.5),
       ),
       trailing: const Icon(Icons.chevron_right_rounded, size: 20),
@@ -208,6 +213,7 @@ class _ExercisesScreenState extends State<ExercisesScreen> {
     Chapter c,
     List<LessonRef> lecons,
   ) async {
+    final total = lecons.fold<int>(0, (a, l) => a + l.nbExercices);
     await showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
@@ -226,6 +232,31 @@ class _ExercisesScreenState extends State<ExercisesScreen> {
                 ),
               ),
             ),
+            ListTile(
+              leading: const Icon(Icons.bolt_rounded, color: kGreenDark),
+              title: const Text(
+                'Tout le chapitre',
+                style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700),
+              ),
+              subtitle: Text(
+                'Session de 10 questions mélangées · $total exercices',
+                style: const TextStyle(fontSize: 11),
+              ),
+              onTap: () {
+                Navigator.pop(ctx);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => ChapterExerciseScreen(
+                      matiere: m,
+                      partie: p,
+                      chapitre: c,
+                    ),
+                  ),
+                );
+              },
+            ),
+            const Divider(height: 1),
             ...lecons.map(
               (l) => ListTile(
                 dense: true,
